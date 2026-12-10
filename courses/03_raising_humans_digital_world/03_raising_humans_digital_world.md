@@ -14,7 +14,7 @@
 
 **Learning Goal:** Understand how recommendation algorithms build a profile of your child within minutes and shape what they see.
 
-Your child opens TikTok. Within 40 minutes, the algorithm has figured out what makes them tick. A Mozilla Foundation study found that after just 40 minutes of interaction, TikTok locks in on a user's niche — and from that point, 80% of the videos in their feed reinforce that same theme. Even if the user stops engaging with that content, the algorithm keeps serving it.
+Your child opens TikTok. Within minutes, the algorithm starts learning what holds their attention. In a [2023 investigation by Amnesty International](https://www.amnesty.org/en/latest/news/2023/11/tiktok-risks-pushing-children-towards-harmful-content/), researchers used accounts registered as 13-year-olds. Once an account showed interest in mental health content, more than half of the videos in its "For You" feed were about mental health struggles within 3 to 20 minutes. The feed reacts to how long you linger on a video, not only to what you like or search for.
 
 Let that sink in. Your child is not choosing what they see. An algorithm is choosing for them — based on a profile built from their behavior, assembled faster than most people can finish a TV episode.
 
@@ -397,9 +397,9 @@ The WHO's ICD-11 recognizes Gaming Disorder (code 6C51) as a behavioral addictio
 2. **Increasing priority** — gaming takes over other life interests and daily activities.
 3. **Continuation or escalation** despite negative consequences — the person keeps gaming even as relationships, school, health, or work suffer.
 
-These criteria must be present for at least 12 months and must cause significant impairment. A 2025 meta-analysis found that approximately 6.1% of young adults (ages 18-35) meet criteria for Internet Gaming Disorder, and about 4.6% of adolescents worldwide meet criteria for Gaming Disorder.
+These criteria must be present for at least 12 months and must cause significant impairment. Reviews of many studies estimate that about 2 to 3% of people meet criteria for gaming disorder ([Stevens et al., 2021](https://pubmed.ncbi.nlm.nih.gov/33028074/)), and about 4.6% of adolescents ([Fam, 2018](https://doi.org/10.1111/sjop.12459)). Estimates vary with how gaming disorder is measured.
 
-That means approximately 94% of young gamers do not have a disorder. This is important context. Loving games is not the same as being addicted to them.
+That means the large majority of young gamers — more than 95% — do not have a disorder. This is important context. Loving games is not the same as being addicted to them.
 
 Here are the distinguishing signs:
 
@@ -407,11 +407,11 @@ Here are the distinguishing signs:
 
 **Concern looks like:** Gaming at the expense of everything else. Loss of interest in activities they used to enjoy. Persistent sleep disruption. Declining school performance. Social withdrawal (except for online gaming friends). Deception about how much they are playing. Inability to cut back even when they express a desire to. Intense irritability or anxiety when gaming is not available.
 
-If you are concerned, do not panic. Start with a compassionate conversation (use OARS). Then consult your pediatrician or a therapist familiar with behavioral addictions. Importantly, 64% of treatment-seeking youth do not actually meet full gaming disorder criteria — which means the concern is often about problematic use that has not yet reached clinical levels. Early intervention works.
+If you are concerned, do not panic. Start with a compassionate conversation (use OARS). Then consult your pediatrician or a therapist familiar with behavioral addictions. Many young people whose gaming worries their parents do not meet full criteria for gaming disorder. The concern is often problematic use that has not reached clinical levels. Early intervention works.
 
 **Exercise:** If your child is a gamer, run their behavior through the three ICD-11 criteria: impaired control, increasing priority, continuation despite harm. Be honest but not alarmist. Where does your child fall? Write down your assessment.
 
-**Key Takeaway:** Gaming disorder is real but affects a small minority (approximately 6%) of young gamers. Most children who love games are in the healthy range. Know the three ICD-11 criteria so you can distinguish passion from pathology — and intervene early if needed.
+**Key Takeaway:** Gaming disorder is real but affects a small minority (roughly 3 to 5%) of young gamers. Most children who love games are in the healthy range. Know the three ICD-11 criteria so you can distinguish passion from pathology — and intervene early if needed.
 
 ---
 
@@ -421,7 +421,7 @@ If you are concerned, do not panic. Start with a compassionate conversation (use
 
 Social media is a mirror that lies. It shows your child a world of perfect faces, perfect bodies, perfect lives — and then whispers: "Why don't you look like that?"
 
-The impact on body image is severe and well-documented. Research shows that 77.6% of adolescent females report body image issues linked to social media use. Platforms like Instagram and TikTok are designed around visual content — photos and videos of people, often filtered, edited, and curated to present an idealized version of reality. The comparison is constant and largely unconscious.
+The impact on body image is real and well documented. In a survey cited by the [US Surgeon General (2023)](https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html), 46% of adolescents aged 13 to 17 said social media makes them feel worse about their body image. Only 14% said it makes them feel better. Platforms like Instagram and TikTok are designed around visual content — photos and videos of people, often filtered, edited, and curated to present an idealized version of reality. The comparison is constant and largely unconscious.
 
 But the harm goes beyond body image. Social media affects self-worth in several ways:
 
@@ -431,9 +431,9 @@ But the harm goes beyond body image. Social media affects self-worth in several 
 
 **The algorithm amplifies pain.** If your child engages with body-image content — even once, out of insecurity — the algorithm serves more of it. A child who watches a "thinspo" or fitness transformation video will see more of the same. The platform does not distinguish between curiosity and vulnerability. It simply amplifies engagement.
 
-**FOMO.** Fear of Missing Out reaches about 50% prevalence in adolescence. Seeing friends at events they were not invited to, seeing social gatherings happening without them, and seeing the social lives of others in real time creates chronic anxiety about social standing.
+**FOMO.** Fear of Missing Out is especially common in adolescence. Seeing friends at events they were not invited to, seeing social gatherings happening without them, and seeing the social lives of others in real time creates chronic anxiety about social standing.
 
-The 2024 JAMA Pediatrics study found that teens who reduced social media to 30 minutes daily showed significant decreases in depression and loneliness after just three weeks. That is a remarkable finding — it suggests that for many teens, simply reducing exposure meaningfully improves wellbeing.
+In a [2018 University of Pennsylvania experiment](https://doi.org/10.1521/jscp.2018.37.10.751), college students who limited social media to about 30 minutes a day for three weeks reported less loneliness and depression than a comparison group. Not every study finds the same effect, but it suggests that for many young people, simply reducing exposure can improve wellbeing.
 
 What parents can do:
 
@@ -453,7 +453,7 @@ What parents can do:
 
 **Learning Goal:** Understand the scope and nature of cyberbullying and create the conditions for your child to tell you if it happens.
 
-Research indicates that 58% of students experience cyberbullying at some point during their school years. That is more than one in two children. If your child has not been affected, they very likely know someone who has.
+In a [2022 Pew Research Center survey](https://www.pewresearch.org/internet/2022/12/15/teens-and-cyberbullying-2022/), 46% of US teens aged 13 to 17 said they had experienced at least one form of cyberbullying. That is nearly one in two. If your child has not been affected, they very likely know someone who has.
 
 And here is the part that keeps researchers up at night: most children do not tell their parents.
 
@@ -484,7 +484,7 @@ What parents can do to create an environment where their child will come to them
 
 **Exercise:** Have a brief, calm conversation with your child about cyberbullying this week. Make the promise: "If something bad happens online, you can tell me and I will not take your phone away first." Ask them: "Have you ever seen cyberbullying happen — to you or to someone else?" Listen without reacting. Write down what you learn.
 
-**Key Takeaway:** Cyberbullying affects 58% of students, and most do not tell their parents for fear of losing device access. Create safety for disclosure by promising not to punish, asking gently, and taking it seriously when they do tell you.
+**Key Takeaway:** Nearly half of teens have experienced some form of cyberbullying, and most do not tell their parents for fear of losing device access. Create safety for disclosure by promising not to punish, asking gently, and taking it seriously when they do tell you.
 
 ---
 
@@ -921,3 +921,16 @@ You did not do this perfectly. Nobody does. You did it with courage, honesty, an
 Keep going. Keep learning. Keep showing up.
 
 Your child is lucky to have you.
+
+---
+
+## Course Resources
+
+Studies and guidelines cited in this course:
+
+- [Amnesty International (2023) — Driven into Darkness: TikTok's 'For You' feed and mental health content](https://www.amnesty.org/en/latest/news/2023/11/tiktok-risks-pushing-children-towards-harmful-content/)
+- [Stevens, M. W. R., et al. (2021) — Global prevalence of gaming disorder: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33028074/)
+- [Fam, J. Y. (2018) — Prevalence of internet gaming disorder in adolescents: A meta-analysis across three decades](https://doi.org/10.1111/sjop.12459)
+- [U.S. Surgeon General (2023) — Social Media and Youth Mental Health advisory](https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html)
+- [Hunt, M. G., et al. (2018) — No More FOMO: Limiting Social Media Decreases Loneliness and Depression](https://doi.org/10.1521/jscp.2018.37.10.751)
+- [Pew Research Center (2022) — Teens and Cyberbullying 2022](https://www.pewresearch.org/internet/2022/12/15/teens-and-cyberbullying-2022/)

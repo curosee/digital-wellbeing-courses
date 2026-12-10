@@ -18,7 +18,7 @@ Here is something most people will not tell you. If you feel like you cannot put
 
 According to Pew Research (2024), 46% of teens say they are online "almost constantly." Not sometimes. Not often. Almost constantly. That is nearly half of all teenagers. You are not some outlier with a willpower problem. You are a normal person using a product that was designed by some of the smartest engineers on the planet to keep you engaged.
 
-Here is where it gets interesting. About 50% of teens say they feel "addicted" to their devices. Half. So if you have ever had that moment where you told yourself "just five more minutes" and then an hour disappeared, you are in very large company.
+Here is where it gets interesting. In a [Common Sense Media survey (2016)](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance), about 50% of teens said they feel "addicted" to their devices. Half. So if you have ever had that moment where you told yourself "just five more minutes" and then an hour disappeared, you are in very large company.
 
 But here is the twist that really matters. When researchers ask teens whether social media has a mostly negative effect on people their age, 48% say yes. Almost half agree it is a problem. But only 14% think it is a problem for them personally. Psychologists call this the "bias blind spot." We can see the issue clearly in everyone else, but we are convinced we are the exception.
 
@@ -166,7 +166,7 @@ This also means that the screen habits you build now matter a lot. Your brain is
 
 **Learning Goal:** Understand how Fear of Missing Out works in your brain and how social media amplifies it by design.
 
-FOMO. Fear of Missing Out. It sounds like a joke, but it is a real psychological phenomenon with real effects on your wellbeing. Research shows that FOMO reaches about 50% prevalence during adolescence. Half of all young people experience it regularly. It is one of the most common emotional experiences of your age group.
+FOMO. Fear of Missing Out. It sounds like a joke, but it is a real psychological phenomenon with real effects on your wellbeing. Research shows that FOMO is especially common during adolescence. Many young people experience it regularly. It is one of the most common emotional experiences of your age group.
 
 FOMO is not new. People have always worried about being left out. But social media supercharges it. Before social media, you might not know about the party you were not invited to. Now you see it in real time, from multiple angles, with everyone looking like they are having the best night of their lives.
 
@@ -198,7 +198,7 @@ Researchers call this "attention fragmentation." Your attention gets broken into
 
 This matters because almost everything worth doing in life requires sustained attention. Learning an instrument. Writing an essay. Having a meaningful conversation. Understanding a complex idea. Building something. These things require the ability to stay focused even when the task is not constantly stimulating.
 
-The average person now checks their phone 96 times a day. That is once every 10 minutes during waking hours. Each check is a context switch. Each switch has a cost. Research suggests it takes an average of 23 minutes to fully regain focus after a distraction. Do the math on that. You may never be fully focused.
+In a Common Sense Media survey, 78% of teens said they check their phones at least once an hour. Each check is a context switch. Each switch has a cost. Research suggests it takes an average of 23 minutes to fully regain focus after a distraction. Do the math on that. You may never be fully focused.
 
 This is not permanent. Your brain is adaptable. But it takes intentional effort to rebuild your attention span. And it starts with understanding that the fragmentation is happening.
 
@@ -228,7 +228,7 @@ After completing this challenge, you earn the **Brain Hacker** badge.
 
 Let's start with the thing you probably already know but do not want to hear. Using your phone before bed is wrecking your sleep.
 
-It is not just the blue light, though that is part of it. Blue light from screens suppresses melatonin, the hormone that tells your brain it is time to sleep. When you are scrolling in bed, your brain is getting the signal that it is still daytime. But the bigger issue is the stimulation itself.
+Screen light plays a small part. Bright light late at night can delay melatonin, the hormone that tells your brain it is time to sleep. But the bigger issue is the stimulation itself.
 
 Think about what happens when you are scrolling before bed. You see a post that makes you angry. A comment that makes you anxious. A video that makes you laugh. A message that starts a conversation. Your brain is being activated and emotionally stimulated at exactly the moment it should be winding down.
 
@@ -242,7 +242,7 @@ The screen-sleep connection is one of the areas where a small change makes a big
 
 **Exercise:** Tonight, try charging your phone outside your bedroom. Use an actual alarm clock or keep the phone just outside your door. Do this for three nights and rate your sleep quality each morning on a scale of 1 to 10. Compare it to your normal baseline. Many people are surprised by the difference.
 
-**Key Takeaway:** Screens before bed disrupt your sleep through both blue light and mental stimulation. Sleep is the foundation of everything else in your life. Moving your phone out of your bedroom is one of the highest-impact changes you can make.
+**Key Takeaway:** Screens before bed disrupt your sleep mostly through mental stimulation, and a little through light. Sleep is the foundation of everything else in your life. Moving your phone out of your bedroom is one of the highest-impact changes you can make.
 
 ---
 
@@ -262,7 +262,7 @@ Here is what is tricky. When you spend a lot of time on social media, your brain
 
 This does not mean online friendships are fake. Some of the best friends you will ever have might be people you met online. But the depth of any relationship, online or offline, depends on real conversation, vulnerability, shared experience, and genuine attention. Those things are hard to do while you are also scrolling through three other apps.
 
-A study published in JAMA Pediatrics found that reducing social media use to 30 minutes per day led to significant reductions in depression and loneliness in just three weeks. Not because social media is poison. But because the time freed up was spent on things that actually meet social needs.
+In a [2018 University of Pennsylvania experiment](https://doi.org/10.1521/jscp.2018.37.10.751), college students who cut social media to about 30 minutes per day reported less depression and loneliness after just three weeks. Not because social media is poison. But because the time freed up was spent on things that actually meet social needs.
 
 **Exercise:** Think about your five closest friends. When was the last time you had a real conversation with each of them, not a text exchange or a meme share, but an actual conversation where you talked about something that mattered? If it has been a while, reach out to one of them today. Not with a meme. With a genuine question about how they are doing.
 
@@ -344,7 +344,7 @@ Habits are automatic behaviors. They are stored in a part of your brain that ope
 
 This is why we are going to use an experiment instead. An experiment is different from a commitment. A commitment says "I will never do this again." An experiment says "I am going to try this for a week and see what happens." There is no failure in an experiment. There is only data.
 
-Research backs this up. Structured strategies, the kind where you make specific plans and adjust based on results, reduce addiction symptoms by 47% over six months. Not because they require superhuman discipline. Because they work with your brain instead of against it.
+Research backs this up. Structured strategies, the kind where you make specific plans and adjust based on results, work better than willpower alone. Not because they require superhuman discipline. Because they work with your brain instead of against it.
 
 Your 7-day experiment is not about perfection. It is about curiosity. You are a scientist studying your own behavior. What happens when you change one variable? What do you notice? What is easier than expected? What is harder? The answers are genuinely interesting, and they are different for everyone.
 
@@ -372,7 +372,7 @@ Here is your toolkit. You do not need to use all of these. Pick the ones that ma
 
 **The Accountability Partner.** Find a friend who wants to try this too. Check in with each other daily. Share what is working and what is hard. Peer support makes everything easier.
 
-**The Dumb Phone Experiment.** This is the advanced move. Sales of basic phones (no apps, just calls and texts) have spiked 148% among 18-to-24-year-olds. You do not need to switch permanently. But trying a weekend with a dumb phone, or just leaving your smartphone at home for an afternoon, can be a powerful reset.
+**The Dumb Phone Experiment.** This is the advanced move. Some young people are choosing basic phones (no apps, just calls and texts). You do not need to switch permanently. But trying a weekend with a dumb phone, or just leaving your smartphone at home for an afternoon, can be a powerful reset.
 
 **Exercise:** From the toolkit above, choose 2 to 3 tools that you are willing to try for your 7-day experiment. Write them down. For each one, write specifically how you will implement it (when, where, what). Specificity matters. "I will use my phone less" is vague. "I will turn on grayscale mode and put my phone in the kitchen at 9 PM every night" is a plan.
 
@@ -445,4 +445,7 @@ After completing this challenge, you earn the **Freedom Taster** badge.
 - [LOG OFF movement (founded by Emma Lembke)](https://www.logoffmovement.org)
 - [Center for Humane Technology — Youth Resources](https://www.humanetech.com)
 - [Pew Research Center — Teens, Social Media and Technology](https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/)
+- [Pew Research Center — Teens, Social Media and Mental Health (2025)](https://www.pewresearch.org/internet/2025/04/22/teens-social-media-and-mental-health/)
+- [Common Sense Media — Technology Addiction: Concern, Controversy, and Finding Balance (2016)](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance)
+- [Hunt et al. (2018) — No More FOMO: Limiting Social Media Decreases Loneliness and Depression](https://doi.org/10.1521/jscp.2018.37.10.751)
 - [Common Sense Media — Digital Wellness](https://www.commonsensemedia.org)

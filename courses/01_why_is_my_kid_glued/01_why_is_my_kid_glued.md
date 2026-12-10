@@ -106,7 +106,7 @@ Here are some of the core needs screens fulfill:
 
 **Autonomy.** Especially for tweens and teens, choosing what to watch, who to follow, and how to spend time online feels like freedom. In a world where adults control most of their schedule, screens are something they can control.
 
-The AAP shifted its guidelines in 2024 for exactly this reason. The old approach — strict time limits — did not capture what actually mattered. Their new 5 C's framework asks parents to think about the *Child*, the *Content*, whether screens are being used for *Calm*, whether screens are *Crowding Out* other important activities, and the quality of *Communication* about media use. This is smarter than any timer.
+This is why the American Academy of Pediatrics (AAP) now encourages parents to look beyond the clock. Strict time limits alone do not capture what actually matters. The AAP's [5 C's of media use](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/) ask parents to think about the *Child*, the *Content*, whether screens are being used for *Calm*, whether screens are *Crowding Out* other important activities, and the quality of *Communication* about media use. This is smarter than any timer.
 
 **Exercise:** Without asking your child, write down what you think they get from their top two screen activities. Then ask them. Compare your answers. You might be surprised by what you learn about their experience.
 
@@ -145,7 +145,7 @@ The truth is a spectrum. On one end, there is healthy engagement — your child 
 
 Most children fall somewhere in the middle. They use screens a bit more than you would like. They sometimes resist putting them down. They occasionally choose a screen over something you think would be better for them. That is normal. It does not mean something is broken.
 
-The WHO's ICD-11 classification of Gaming Disorder requires three things: impaired control, increasing priority of gaming over other life interests, and continuation despite negative consequences — and these must be present for at least 12 months with significant functional impairment. Research suggests that about 6% of young adults meet criteria for gaming disorder. That means 94% do not. A 2025 meta-analysis found that approximately 3.3% of frequent social media users meet criteria for problematic use.
+The WHO's ICD-11 classification of Gaming Disorder requires three things: impaired control, increasing priority of gaming over other life interests, and continuation despite negative consequences — and these must be present for at least 12 months with significant functional impairment. A review of studies from 17 countries estimated that about 2 to 3% of people meet criteria for gaming disorder ([Stevens et al., 2021](https://pubmed.ncbi.nlm.nih.gov/33028074/)). A review of studies on adolescents put the figure at about 4.6% ([Fam, 2018](https://doi.org/10.1111/sjop.12459)). That means the large majority of young people who play games do not have a disorder.
 
 These numbers matter. They mean that while the problem is real, most children are navigating screens imperfectly — just like most adults. Your job is not to diagnose. Your job is to stay curious, stay connected, and know what to watch for.
 
@@ -195,13 +195,13 @@ None of these individually means there is a clinical problem. But several togeth
 
 A two-year-old watching an hour of television and a fifteen-year-old scrolling Instagram for an hour are not the same thing. Not even close. The child's age and developmental stage change everything about what screen use means and how to respond.
 
-**Under 2 years.** The WHO and AAP agree: outside of video calls with family, screen time should be avoided. Only 25% of children under 2 currently meet these guidelines. At this age, the brain is wiring itself through face-to-face interaction, physical exploration, and sensory experience. Screens cannot replicate what a caregiver's face, voice, and touch provide.
+**Under 2 years.** The [World Health Organization (WHO, 2019)](https://www.who.int/publications/i/item/9789241550536) recommends no sedentary screen time before age 2. The [AAP (2016)](https://doi.org/10.1542/peds.2016-2591) recommends avoiding screens other than video chatting before 18 months, and only high-quality programs watched together with an adult between 18 and 24 months. (In France, a [2024 expert commission](https://www.vie-publique.fr/rapport/293978-enfants-et-ecrans-la-recherche-du-temps-perdu) recommended no screens at all before age 3.) Only about 1 in 4 children under 2 meet the "no screen time" guideline ([McArthur et al., 2022](https://doi.org/10.1001/jamapediatrics.2021.6386)). At this age, the brain is wiring itself through face-to-face interaction, physical exploration, and sensory experience. Screens cannot replicate what a caregiver's face, voice, and touch provide.
 
-**Ages 2 to 5.** The AAP recommends no more than one hour per day of high-quality programming, co-viewed with a parent. "Co-viewed" is the key word. When you watch together and talk about what you see, screens become a shared experience rather than a babysitter. Content matters enormously at this age — educational, ad-free programming from trusted sources has a different impact than algorithm-driven content.
+**Ages 2 to 5.** The AAP recommends no more than one hour per day of high-quality programming, co-viewed with a parent. The WHO recommends no more than one hour of sedentary screen time per day for ages 2 to 4 — and says less is better. "Co-viewed" is the key word. When you watch together and talk about what you see, screens become a shared experience rather than a babysitter. Content matters enormously at this age — educational, ad-free programming from trusted sources has a different impact than algorithm-driven content.
 
 **Ages 6 to 12.** This is where things get nuanced. There is no single magic number. The AAP recommends consistent limits that protect sleep, physical activity, homework, and in-person social time. At this age, children are beginning to use screens socially. They may also encounter content they are not ready for. Supervision and conversation are your best tools.
 
-**Ages 13 to 18.** The AAP moved away from specific time limits for teens. Instead, the focus is on balance, content quality, and whether screen use is crowding out the things that matter. Teens need 8 to 10 hours of sleep. They need physical activity. They need face-to-face connection. If screens are stealing from those, there is a problem — regardless of the exact minutes.
+**Ages 13 to 18.** The AAP does not set a specific number of hours for teens. Instead, the focus is on balance, content quality, and whether screen use is crowding out the things that matter. Teens need 8 to 10 hours of sleep. They need physical activity. They need face-to-face connection. If screens are stealing from those, there is a problem — regardless of the exact minutes.
 
 The critical insight is that the same behavior can be healthy at one age and concerning at another. A five-year-old playing a learning game for 30 minutes is fine. A five-year-old scrolling TikTok for 30 minutes is not. A sixteen-year-old spending two hours chatting with friends online might be perfectly healthy social connection. Context matters.
 
@@ -223,9 +223,9 @@ In 2024, the American Academy of Pediatrics made a major shift. Instead of leadi
 
 **3. Calm.** This one surprises a lot of parents. It asks: is your child using screens as their primary way to manage emotions? There is nothing wrong with screens providing some comfort. But if a screen is the *only* tool in your child's calming toolbox, that is a concern. Children need a variety of coping strategies — physical movement, breathing techniques, talking to someone, creative outlets.
 
-**4. Crowding Out.** This is the big one. Is screen use displacing sleep, physical activity, homework, and face-to-face social interaction? A 2025 study in Humanities and Social Sciences Communications found that four or more hours of daily screen time was associated with 45% higher risk of anxiety and 61% higher risk of depression in youth. But the mechanism was not the screens themselves — it was what the screens were crowding out. When screens take the place of sleep, movement, and human connection, problems follow.
+**4. Crowding Out.** This is the big one. Is screen use displacing sleep, physical activity, homework, and face-to-face social interaction? A large US survey found that teens with four or more hours of daily screen time (not counting schoolwork) were more likely to report symptoms of anxiety (27% vs. 12%) and depression (26% vs. 10%) than teens with less ([CDC, NCHS Data Brief 513, 2024](https://www.cdc.gov/nchs/products/databriefs/db513.htm)). A survey like this shows a link, not a cause. Part of the link is likely what screens crowd out. When screens take the place of sleep, movement, and human connection, problems follow.
 
-**5. Communication.** Are you having open, curious conversations about your child's media use? Not lectures. Conversations. Do you co-view content together sometimes? Do you know what they are watching, playing, and who they are talking to? The AAP found that rules focusing on communication and content produced better wellbeing outcomes than rules focused on screen time alone.
+**5. Communication.** Are you having open, curious conversations about your child's media use? Not lectures. Conversations. Do you co-view content together sometimes? Do you know what they are watching, playing, and who they are talking to? The AAP encourages families to talk about media often and to build a [Family Media Plan](https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx) together, rather than relying on time limits alone.
 
 This framework gives you a way to evaluate any screen situation without needing a research degree. When in doubt, run it through the 5 C's.
 
@@ -265,7 +265,7 @@ This lesson might be uncomfortable. That is okay. It is also the most important 
 
 Here is the truth: your child's screen habits are shaped more by what you *do* than by what you *say*. Research on family media use consistently shows that children imitate their parents' screen behavior. If you scroll through your phone during dinner, your child learns that phones are welcome at the table. If you check notifications during conversations, your child learns that phones take priority over people.
 
-A 2025 Pew Research study found that 65% of parents say they themselves spend too much time on their smartphones. Most parents know their own habits are not ideal. The gap between "what I tell my child" and "what I show my child" creates confusion — and resentment.
+In a [2025 Pew Research Center survey](https://www.pewresearch.org/internet/2025/10/08/how-parents-approach-their-kids-screen-time/) of US parents, 65% said they themselves spend too much time on their smartphones. Most parents know their own habits are not ideal. The gap between "what I tell my child" and "what I show my child" creates confusion — and resentment.
 
 Devorah Heitner, author of *Screenwise*, talks about the difference between monitoring and mentoring. Monitoring is watching over your child's shoulder. Mentoring is walking alongside them — and that means being honest about your own struggles. You cannot mentor your child through a challenge you are pretending you do not face.
 
@@ -307,7 +307,7 @@ This does not mean you can never look at your phone around your child. That is u
 
 Now it is time to turn the lens fully on yourself. Not to feel bad. To get clear.
 
-You learned in Module 1 that apps use variable rewards, infinite scrolling, notifications, and other design tricks to keep users engaged. Those tricks do not stop working when you turn 30 or 40 or 50. In fact, adults check their phones an average of 142 times per day. That is roughly once every seven minutes during waking hours.
+You learned in Module 1 that apps use variable rewards, infinite scrolling, notifications, and other design tricks to keep users engaged. Those tricks do not stop working when you turn 30 or 40 or 50. In a [Common Sense Media survey (2016)](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance), 69% of parents said they check their mobile devices at least once an hour.
 
 Which apps pull you in? For many parents, it is social media — Instagram, Facebook, or TikTok. For others, it is news apps, email, or even work communication tools like Slack or Teams that blur the boundary between work and home. Some parents find themselves lost in online shopping, recipe browsing, or sports updates.
 
@@ -380,7 +380,7 @@ This is not about shame. It is about clarity. The mirror is your most powerful t
 
 **Learning Goal:** Shift your focus from counting minutes to understanding the context, quality, and purpose of screen use.
 
-You probably have a number in your head. A number of hours that feels like "too much" screen time for your child. Maybe two hours. Maybe three. Whatever the number is, here is a surprising finding: the AAP's 2024 guideline review found that rules focusing on balance, content, co-viewing, and communication were associated with better wellbeing outcomes than rules focused on screen time alone.
+You probably have a number in your head. A number of hours that feels like "too much" screen time for your child. Maybe two hours. Maybe three. Whatever the number is, here is a surprising fact: the AAP no longer gives a single screen-time number for school-age children and teens. Its 5 C's ask about the child, the content, calm, crowding out, and communication — not just minutes.
 
 This does not mean time does not matter. It does — especially for young children. But for most families, obsessing over minutes misses the point.
 
@@ -516,3 +516,21 @@ This is no small thing. Understanding is the soil in which change grows.
 When you are ready, *Screen-Smart Families* will help you turn understanding into action — with rules, routines, age-specific strategies, and the tools to handle the inevitable pushback.
 
 You are doing this. And your child is lucky to have a parent who cares enough to learn.
+
+---
+
+## Course Resources
+
+Studies and guidelines cited in this course:
+
+- [World Health Organization (2019) — Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age](https://www.who.int/publications/i/item/9789241550536)
+- [American Academy of Pediatrics (2016) — Media and Young Minds (policy statement)](https://doi.org/10.1542/peds.2016-2591)
+- [American Academy of Pediatrics — The 5 C's of Media Use](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/)
+- [American Academy of Pediatrics — Family Media Plan](https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx)
+- [Commission « Enfants et écrans » (France, 2024) — Enfants et écrans : à la recherche du temps perdu](https://www.vie-publique.fr/rapport/293978-enfants-et-ecrans-la-recherche-du-temps-perdu)
+- [McArthur, B. A., et al. (2022) — Global Prevalence of Meeting Screen Time Guidelines Among Children 5 Years and Younger (JAMA Pediatrics)](https://doi.org/10.1001/jamapediatrics.2021.6386)
+- [CDC / NCHS Data Brief No. 513 (2024) — Daily Screen Time Among Teenagers: United States, July 2021–December 2023](https://www.cdc.gov/nchs/products/databriefs/db513.htm)
+- [Pew Research Center (2025) — How Parents Approach Their Kids' Screen Time](https://www.pewresearch.org/internet/2025/10/08/how-parents-approach-their-kids-screen-time/)
+- [Common Sense Media (2016) — Technology Addiction: Concern, Controversy, and Finding Balance](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance)
+- [Stevens, M. W. R., et al. (2021) — Global prevalence of gaming disorder: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/33028074/)
+- [Fam, J. Y. (2018) — Prevalence of internet gaming disorder in adolescents: A meta-analysis across three decades](https://doi.org/10.1111/sjop.12459)

@@ -64,7 +64,7 @@ These red flags do not all need to be present. Even two or three of them, sustai
 
 Compulsive screen use rarely exists in isolation. It almost always coexists with other mental health challenges — sometimes as a cause, sometimes as an effect, and often as both in a self-reinforcing cycle.
 
-Research published in JAMA Pediatrics and other leading journals has found that adolescents with compulsive screen use patterns face two to three times the increased risk of depression and anxiety compared to their peers. This is not a minor statistical finding. It means that the teen you are worried about is significantly more likely to be dealing with depression or anxiety alongside their screen use — and each condition makes the other worse.
+A large US study followed more than 6,000 adolescents aged 12 to 15. Those who spent more than three hours a day on social media were more likely to report later problems such as depression and anxiety ([Riehm et al., JAMA Psychiatry, 2019](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2749480)). The US Surgeon General's 2023 advisory describes this as about double the risk. These studies show a link, not proof of cause, but it is not a minor finding. It means that the teen you are worried about is significantly more likely to be dealing with depression or anxiety alongside their screen use — and each condition makes the other worse.
 
 The relationship is bidirectional. Someone who is depressed may turn to screens for relief, because screens reliably provide stimulation and distraction. But excessive screen use disrupts sleep, reduces physical activity, displaces face-to-face social interaction, and can expose the user to social comparison, cyberbullying, and other stressors — all of which deepen depression and anxiety.
 
@@ -520,7 +520,8 @@ Write a letter to yourself — the person who started this journey worried, exha
 - Greene, R. W. (2016). Raising Human Beings. Scribner.
 - Twenge, J. M. (2017). iGen. Atria Books.
 - Kardefelt-Winther, D. (2014). "A Conceptual and Methodological Critique of Internet Addiction Research: Towards a Model of Compensatory Internet Use." Computers in Human Behavior, 31, 351-354.
-- JAMA Pediatrics — Multiple studies on adolescent screen use and mental health outcomes (2019-2024).
+- Riehm, K. E., et al. (2019). "Associations Between Time Spent Using Social Media and Internalizing and Externalizing Problems Among US Youth." JAMA Psychiatry, 76(12), 1266-1273. https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2749480
+- U.S. Surgeon General. (2023). Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory. https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html
 - McDaniel, B. T., & Coyne, S. M. (2016). "Technoference." Psychology of Popular Media Culture, 5(1), 85-98.
 - Roberts, J. A., & David, M. E. (2016). "My Life Has Become a Major Distraction from My Cell Phone." Computers in Human Behavior, 54, 134-141.
 - SMART Recovery Family & Friends: https://www.smartrecovery.org/family/

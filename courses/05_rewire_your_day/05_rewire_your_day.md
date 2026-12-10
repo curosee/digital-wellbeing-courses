@@ -48,7 +48,7 @@ Here is what the research says your brain actually needs first.
 
 **Movement.** Even gentle movement — a short walk, stretching, some basic exercises — increases blood flow to the brain, elevates mood through endorphin release, and accelerates the transition out of sleep inertia. You do not need to run a marathon. Ten minutes of movement is enough.
 
-**Hydration.** You have just spent seven to eight hours without water. Your brain is 75% water. Dehydration impairs cognitive function. A glass of water before anything else is a simple investment in your mental clarity.
+**Hydration.** You have just spent seven to eight hours without water. Even mild dehydration can make it harder to concentrate. A glass of water before anything else is a simple investment in your mental clarity.
 
 **Quiet.** This might be the most countercultural suggestion. Your brain benefits from a period of low stimulation in the morning. Not because stimulation is bad, but because your brain needs time to transition into its most focused state. The quiet of the morning is when many people report their best thinking, their most creative ideas, and their deepest sense of calm.
 
@@ -116,7 +116,7 @@ Here are the most common morning obstacles and how to handle them.
 
 **"I'm bored without my phone."** Good. Boredom is your brain transitioning into a different mode. Research shows that periods of boredom are when the brain's default mode network activates — the network associated with creativity, self-reflection, and problem-solving. Boredom is not empty. It is generative.
 
-**"I tried and failed."** You did not fail. You gathered data. What pulled you back? What was the trigger? Use it to adjust your plan. Every slip is information. Researchers have found that structured strategies for behavior change — including planning for setbacks — reduce problematic use symptoms by as much as 47% within six months.
+**"I tried and failed."** You did not fail. You gathered data. What pulled you back? What was the trigger? Use it to adjust your plan. Every slip is information. Research on behavior change consistently finds that structured plans — including planning for setbacks — work better than willpower alone.
 
 Write your obstacle plan now. Be specific. The more detailed your if-then statements, the more likely they are to work when the moment comes.
 
@@ -164,7 +164,7 @@ At the end of seven days, reflect:
 
 Every time your phone buzzes, your brain pays a tax. Even if you do not pick it up. Even if you just glance at the notification and dismiss it. The interruption triggers a context switch — your attention moves from what you were doing to the phone and then back again. That switch is not free.
 
-Research from the University of California, Irvine found that it takes an average of 23 minutes to fully return to a task after an interruption. Not 23 seconds. Twenty-three minutes. And most people receive dozens of notifications per day. The math is devastating.
+Research by Gloria Mark at the University of California, Irvine found that people took an average of about 23 minutes to get back to an interrupted task. Not 23 seconds. Twenty-three minutes. And most people receive dozens of notifications per day. The math is devastating.
 
 This is not just about productivity. It is about the quality of your inner life. When your attention is constantly fragmented, you never fully engage with anything. You are half-present in every conversation, half-focused on every task, half-resting during every break. It is exhausting — not because you are doing too much, but because you are never fully doing any one thing.
 
@@ -176,7 +176,7 @@ The good news is that attention is trainable. Just as fragmentation weakens focu
 
 **Exercise:** Count your notifications for one full day. Every buzz, ding, and banner — write a tick mark. At the end of the day, multiply the total by 23 minutes. That is the theoretical attention cost. How does that number make you feel?
 
-**Key Takeaway:** Every notification costs you 23 minutes of focused attention. Multitasking is a myth — your brain rapidly switches rather than doing two things at once. Protecting your attention starts with understanding what it costs to lose it.
+**Key Takeaway:** Interruptions cost far more focus than the few seconds they take. Multitasking is a myth — your brain rapidly switches rather than doing two things at once. Protecting your attention starts with understanding what it costs to lose it.
 
 ---
 
@@ -478,17 +478,17 @@ You have probably heard that blue light from screens is bad for your sleep. This
 
 Here is what the research actually shows. Your brain uses light — particularly short-wavelength blue light — as a signal to regulate your circadian rhythm, the internal clock that governs your sleep-wake cycle. When blue light enters your eyes, it signals to a part of your brain called the suprachiasmatic nucleus that it is daytime. In response, melatonin production is suppressed. Melatonin is the hormone that prepares your body for sleep.
 
-Screens emit blue light. When you use them in the evening, your brain receives a "daytime" signal at the wrong time. Studies show that evening screen use can suppress melatonin production by up to 50% and delay sleep onset by 30 to 60 minutes.
+Screens emit blue light. When you use them in the evening, your brain receives a "daytime" signal at the wrong time. In one well-known lab study, adults read on a bright tablet for four hours before bed, five nights in a row. Compared with reading a printed book, their melatonin was lower and later, and they took about 10 minutes longer to fall asleep ([Chang et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25535358/)). That was an extreme setup. In everyday use, the effect of screen light on its own is usually smaller.
 
 However, the research also shows that blue light is not the only — or even the primary — way screens disrupt sleep. The total amount of light matters more than the specific wavelength. And the brightness of modern screens, while significant, is far less than natural sunlight.
 
 Blue light filtering glasses and "night mode" settings on phones can help, but they are not complete solutions. Research on blue light filters shows modest improvements in sleep quality — helpful, but not transformative on their own.
 
-The honest takeaway: blue light is a real factor in sleep disruption, but it is only one piece of a larger puzzle. Reducing evening screen brightness and using night mode are good practices. But they are not a substitute for what really works, which we will cover in the next lessons.
+The honest takeaway: blue light is a real but small factor in sleep disruption. It is only one piece of a larger puzzle. Reducing evening screen brightness and using night mode are good practices. But they are not a substitute for what really works, which we will cover in the next lessons.
 
 **Exercise:** If you have not already, enable your phone's night mode or blue light filter and set it to activate automatically two hours before your typical bedtime. Notice if it changes how your eyes feel in the evening. This is a good start — but it is just a start.
 
-**Key Takeaway:** Blue light from screens genuinely suppresses melatonin and delays sleep. But it is only one factor in how screens disrupt sleep. Night mode and blue light filters help modestly — the bigger changes come from what else you do in the evening.
+**Key Takeaway:** Bright screen light late at night can delay melatonin a little. But it is only a small factor in how screens disrupt sleep. Night mode and blue light filters help modestly — the bigger changes come from what else you do in the evening.
 
 ---
 

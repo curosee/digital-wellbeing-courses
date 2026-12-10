@@ -387,5 +387,5 @@ Write down three small, specific, non-controlling actions you will take this wee
 - Roberts, J. A., & David, M. E. (2016). "My Life Has Become a Major Distraction from My Cell Phone: Partner Phubbing and Relationship Satisfaction." Computers in Human Behavior.
 - American Psychiatric Association. DSM-5 Criteria for Internet Gaming Disorder.
 - World Health Organization. ICD-11 Criteria for Gaming Disorder.
-- JAMA Pediatrics. Studies on adolescent screen use and mental health outcomes.
+- Riehm, K. E., et al. (2019). "Associations Between Time Spent Using Social Media and Internalizing and Externalizing Problems Among US Youth." JAMA Psychiatry, 76(12), 1266-1273. https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2749480
 - Al-Anon Family Groups: https://al-anon.org/
