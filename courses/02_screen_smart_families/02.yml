@@ -70,6 +70,19 @@ modules:
       title: "Draft Your Family Screen Plan"
       description: "Using the template from Lesson 4, draft a Family Screen Agreement with input from your child. It does not need to be perfect — it needs to exist. Write it, discuss it, and put it somewhere everyone can see."
       badge: plan-builder
+      translations:
+        fr:
+          title: "Rédigez votre plan écrans familial"
+          description: "À l'aide du modèle de la leçon 4, rédigez un accord familial sur les écrans avec la participation de votre enfant. Il n'a pas besoin d'être parfait : il doit exister. Écrivez-le, discutez-en et affichez-le là où tout le monde peut le voir."
+        es:
+          title: "Redacta tu plan familiar de pantallas"
+          description: "Con la plantilla de la lección 4, redacta un acuerdo familiar sobre pantallas con la participación de tu hijo o hija. No tiene que ser perfecto: tiene que existir. Escríbelo, coméntalo en familia y ponlo en un lugar donde todos puedan verlo."
+        ar:
+          title: "اكتب مسودة خطة الشاشات العائلية"
+          description: "باستخدام النموذج الوارد في الدرس الرابع، اكتب مسودة اتفاق عائلي حول الشاشات بمشاركة طفلك. لا يلزم أن يكون مثاليًا، بل يلزم أن يكون موجودًا. اكتبه، وناقشه، وضعه في مكان يراه الجميع."
+        fa:
+          title: "پیش‌نویس برنامهٔ صفحه‌نمایش خانواده"
+          description: "با استفاده از الگوی درس چهارم و با مشارکت فرزندتان، پیش‌نویس یک توافق‌نامهٔ خانوادگی دربارهٔ صفحه‌نمایش بنویسید. لازم نیست بی‌نقص باشد؛ لازم است وجود داشته باشد. آن را بنویسید، درباره‌اش گفت‌وگو کنید و جایی بگذارید که همه ببینند."
 
   - id: p2-m2
     title: "Age by Age"
@@ -94,6 +107,19 @@ modules:
       title: "The Age-Appropriate Update"
       description: "Revisit your Family Screen Plan with age-specific adjustments based on what you learned in this module. For each child, note what changes and why."
       badge: age-wise
+      translations:
+        fr:
+          title: "La mise à jour selon l'âge"
+          description: "Reprenez votre plan écrans familial et adaptez-le à l'âge de chacun, d'après ce que vous avez appris dans ce module. Pour chaque enfant, notez ce qui change et pourquoi."
+        es:
+          title: "La actualización según la edad"
+          description: "Revisa tu plan familiar de pantallas y ajústalo a la edad de cada hijo según lo que aprendiste en este módulo. Para cada hijo o hija, anota qué cambia y por qué."
+        ar:
+          title: "التحديث حسب العمر"
+          description: "راجِع خطة الشاشات العائلية وأدخِل عليها تعديلات تناسب عمر كل طفل بناءً على ما تعلّمته في هذه الوحدة. دوِّن لكل طفل ما الذي سيتغيّر ولماذا."
+        fa:
+          title: "به‌روزرسانی متناسب با سن"
+          description: "برنامهٔ صفحه‌نمایش خانواده را بر اساس آنچه در این بخش آموختید، متناسب با سن هر فرزند بازبینی کنید. برای هر فرزند بنویسید چه چیزی تغییر می‌کند و چرا."
 
   - id: p2-m3
     title: "When They Push Back"
@@ -118,6 +144,19 @@ modules:
       title: "The Plan B Conversation"
       description: "Choose one recurring screen conflict in your home. Use Ross Greene's Plan B approach (Empathy, Define the Problem, Invitation) to have a collaborative conversation with your child about it. Write down how it went."
       badge: cool-headed
+      translations:
+        fr:
+          title: "La conversation Plan B"
+          description: "Choisissez un conflit récurrent lié aux écrans à la maison. Utilisez l'approche Plan B de Ross Greene (empathie, définition du problème, invitation) pour en parler avec votre enfant et chercher une solution ensemble. Notez comment cela s'est passé."
+        es:
+          title: "La conversación del Plan B"
+          description: "Elige un conflicto recurrente sobre pantallas en tu casa. Usa el enfoque Plan B de Ross Greene (empatía, definir el problema, invitación) para tener una conversación colaborativa con tu hijo o hija sobre ese tema. Escribe cómo fue."
+        ar:
+          title: "محادثة الخطة ب"
+          description: "اختر خلافًا متكررًا حول الشاشات في بيتك. استخدم أسلوب «الخطة ب» لروس غرين (التعاطف، ثم تحديد المشكلة، ثم الدعوة إلى الحل المشترك) لإجراء محادثة تعاونية مع طفلك حوله. دوِّن كيف جرت المحادثة."
+        fa:
+          title: "گفت‌وگوی «برنامهٔ ب»"
+          description: "یکی از اختلاف‌های تکراری خانه‌تان بر سر صفحه‌نمایش را انتخاب کنید. با رویکرد «برنامهٔ ب» راس گرین (همدلی، تعریف مسئله، دعوت به راه‌حل مشترک) دربارهٔ آن با فرزندتان گفت‌وگویی مشارکتی داشته باشید. بنویسید گفت‌وگو چطور پیش رفت."
 
   - id: p2-m4
     title: "Screens and Sleep, School, and Sanity"
@@ -142,6 +181,19 @@ modules:
       title: "The Screen-Free Zone Experiment"
       description: "Establish one new screen-free zone or screen-free time in your home this week. Commit to it for seven days. Track what happens — both the resistance and the unexpected benefits."
       badge: guardian-of-balance
+      translations:
+        fr:
+          title: "L'expérience de la zone sans écran"
+          description: "Créez cette semaine une nouvelle zone ou un nouveau moment sans écran à la maison. Engagez-vous pendant sept jours. Notez ce qui se passe : les résistances comme les bénéfices inattendus."
+        es:
+          title: "El experimento de la zona sin pantallas"
+          description: "Crea esta semana una nueva zona o un nuevo momento sin pantallas en tu casa. Comprométete durante siete días. Anota lo que pasa: tanto la resistencia como los beneficios inesperados."
+        ar:
+          title: "تجربة المنطقة الخالية من الشاشات"
+          description: "خصّص هذا الأسبوع منطقة جديدة أو وقتًا جديدًا خاليًا من الشاشات في بيتك. التزم بذلك سبعة أيام. سجّل ما يحدث: المقاومة والفوائد غير المتوقعة على حد سواء."
+        fa:
+          title: "آزمایش منطقهٔ بدون صفحه‌نمایش"
+          description: "این هفته یک مکان یا زمان تازهٔ بدون صفحه‌نمایش در خانه تعیین کنید. هفت روز به آن پایبند بمانید. آنچه را پیش می‌آید ثبت کنید: هم مقاومت‌ها و هم فایده‌های غیرمنتظره را."
 
   - id: p2-m5
     title: "The Weekly Reset"
@@ -166,6 +218,19 @@ modules:
       title: "Your First Weekly Reset"
       description: "Hold your first 10-minute family screen check-in using the template from Lesson 2. Ask what is working, what is not, and what should change. Write down the outcome and schedule the next one."
       badge: rhythm-keeper
+      translations:
+        fr:
+          title: "Votre premier point hebdomadaire"
+          description: "Organisez votre premier point familial de 10 minutes sur les écrans à l'aide du modèle de la leçon 2. Demandez ce qui fonctionne, ce qui ne fonctionne pas et ce qui devrait changer. Notez le résultat et fixez la date du prochain point."
+        es:
+          title: "Tu primer repaso semanal"
+          description: "Haz tu primera reunión familiar de 10 minutos sobre pantallas con la plantilla de la lección 2. Pregunta qué funciona, qué no y qué debería cambiar. Anota el resultado y fija la fecha de la próxima."
+        ar:
+          title: "مراجعتك الأسبوعية الأولى"
+          description: "اعقد أول لقاء عائلي لمدة 10 دقائق حول الشاشات باستخدام النموذج الوارد في الدرس الثاني. اسألوا: ما الذي ينجح؟ وما الذي لا ينجح؟ وما الذي ينبغي تغييره؟ دوِّن النتيجة وحدِّد موعد اللقاء التالي."
+        fa:
+          title: "اولین مرور هفتگی شما"
+          description: "اولین گفت‌وگوی ۱۰ دقیقه‌ای خانوادگی دربارهٔ صفحه‌نمایش را با الگوی درس دوم برگزار کنید. بپرسید چه چیزی خوب پیش می‌رود، چه چیزی نه، و چه چیزی باید تغییر کند. نتیجه را یادداشت کنید و زمان جلسهٔ بعد را مشخص کنید."
 
 resources:
   - title: "AAP Family Media Plan Tool"

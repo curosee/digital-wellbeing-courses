@@ -82,6 +82,19 @@ Full lesson text with exercises, challenges, and resources. Uses Markdown with c
 - Maintain the existing YML schema exactly
 - Keep module 1 of each course `is_free_without_login: true`
 - Each module needs a challenge with badge reward
+- Each challenge carries its own translations under `challenge.translations.<locale>` (`fr`, `es`, `ar`, `fa`) with `title` and `description`. Lesson text is machine-translated by the CuroSee app, but challenges live in module metadata, which the app's translation job does not translate. When you change a challenge's English text, update all four translations in the same pull request. Example:
+
+  ```yaml
+  challenge:
+    id: p1-m1-ch1
+    title: "The Silent Observer"
+    description: "Spend 24 hours simply noticing..."
+    badge: magnetic-screen
+    translations:
+      fr:
+        title: "L'observateur silencieux"
+        description: "Pendant 24 heures, observez simplement..."
+  ```
 - XP rules: lesson_read: 5, exercise_completed: 10, challenge_completed: 15
 - Estimated times should be realistic (30–50 minutes per module)
 - Always include a `gamma_prompt` section for slide generation

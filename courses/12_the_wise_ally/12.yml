@@ -70,6 +70,19 @@ modules:
       title: "The Honest Assessment"
       description: "Using the red flags checklist from this module, honestly assess the person you are worried about. Check each criterion. Count the ones that apply. This is not a diagnosis — only a professional can provide that. But it gives you a clear-eyed picture of where things stand, and it will help you decide what to do next."
       badge: clear-eyed
+      translations:
+        fr:
+          title: "L'évaluation honnête"
+          description: "À l'aide de la liste des signaux d'alerte de ce module, évaluez honnêtement la situation de la personne qui vous inquiète. Vérifiez chaque critère. Comptez ceux qui s'appliquent. Ce n'est pas un diagnostic — seul un professionnel peut en poser un. Mais cela vous donne une image lucide de la situation et vous aidera à décider de la suite."
+        es:
+          title: "La evaluación honesta"
+          description: "Con la lista de señales de alerta de este módulo, evalúa con honestidad a la persona que te preocupa. Revisa cada criterio. Cuenta los que se cumplen. No es un diagnóstico: solo un profesional puede darlo. Pero te ofrece una imagen clara de la situación y te ayudará a decidir qué hacer después."
+        ar:
+          title: "التقييم الصادق"
+          description: "باستخدام قائمة العلامات التحذيرية في هذه الوحدة، قيّم وضع الشخص الذي تقلق عليه بصدق. راجِع كل معيار. عُدّ المعايير التي تنطبق. هذا ليس تشخيصًا، فالتشخيص لا يقدّمه إلا مختص. لكنه يمنحك صورة واضحة عن الوضع، وسيساعدك على تقرير الخطوة التالية."
+        fa:
+          title: "ارزیابی صادقانه"
+          description: "با فهرست نشانه‌های هشدار این بخش، وضعیت کسی را که نگرانش هستید صادقانه ارزیابی کنید. هر معیار را بررسی کنید. معیارهایی را که صدق می‌کنند بشمارید. این تشخیص نیست؛ تشخیص فقط از یک متخصص برمی‌آید. اما تصویری روشن از وضعیت به شما می‌دهد و کمک می‌کند دربارهٔ قدم بعدی تصمیم بگیرید."
 
   - id: h3-m2
     title: "The Professional Help Conversation"
@@ -94,6 +107,19 @@ modules:
       title: "The Research and the Conversation"
       description: "Research three therapists or counselors in your area who have experience with behavioral addictions, gaming disorder, or compulsive internet use. Write down their names, specialties, and contact information. Then draft a short, compassionate script for how you might suggest therapy using what you learned in this module. You do not have to use it yet. But having it ready changes the game."
       badge: bridge-builder
+      translations:
+        fr:
+          title: "La recherche et la conversation"
+          description: "Cherchez trois thérapeutes ou conseillers près de chez vous qui ont de l'expérience avec les addictions comportementales, le trouble du jeu vidéo ou l'usage compulsif d'internet. Notez leur nom, leur spécialité et leurs coordonnées. Puis rédigez un court texte bienveillant pour proposer une thérapie, en vous appuyant sur ce module. Vous n'avez pas besoin de l'utiliser tout de suite. Mais l'avoir sous la main change tout."
+        es:
+          title: "La búsqueda y la conversación"
+          description: "Busca tres terapeutas o consejeros de tu zona con experiencia en adicciones conductuales, trastorno por videojuegos o uso compulsivo de internet. Anota sus nombres, especialidades y datos de contacto. Luego redacta un guion breve y compasivo para sugerir la terapia, usando lo que aprendiste en este módulo. No tienes que usarlo todavía. Pero tenerlo preparado lo cambia todo."
+        ar:
+          title: "البحث والمحادثة"
+          description: "ابحث عن ثلاثة معالجين نفسيين أو مستشارين في منطقتك لديهم خبرة في الإدمان السلوكي، أو اضطراب الألعاب الإلكترونية، أو الاستخدام القهري للإنترنت. دوِّن أسماءهم وتخصصاتهم وطرق التواصل معهم. ثم اكتب نصًا قصيرًا ورحيمًا تقترح فيه العلاج النفسي مستعينًا بما تعلّمته في هذه الوحدة. لست مضطرًا إلى استخدامه الآن، لكن وجوده جاهزًا يغيّر الكثير."
+        fa:
+          title: "جست‌وجو و گفت‌وگو"
+          description: "سه درمانگر یا مشاور در منطقهٔ خودتان پیدا کنید که در اعتیادهای رفتاری، اختلال بازی یا استفادهٔ وسواسی از اینترنت تجربه دارند. نام، تخصص و راه تماس با آن‌ها را بنویسید. سپس با استفاده از آموخته‌های این بخش، متنی کوتاه و مهربانانه بنویسید برای اینکه پیشنهاد درمان را مطرح کنید. لازم نیست هنوز از آن استفاده کنید. اما آماده داشتنش همه‌چیز را عوض می‌کند."
 
   - id: h3-m3
     title: "Different Relationships, Different Approaches"
@@ -118,6 +144,19 @@ modules:
       title: "Your Relationship Strategy"
       description: "Based on the specific relationship you have with the person you are worried about, write a one-page strategy. Include: the specific challenges of your relationship dynamic, the boundaries that are appropriate for your role, the communication approaches that fit, and the support you will seek for yourself. This is your personalized roadmap."
       badge: wise-navigator
+      translations:
+        fr:
+          title: "Votre stratégie relationnelle"
+          description: "En fonction de la relation précise que vous avez avec la personne qui vous inquiète, rédigez une stratégie d'une page. Incluez : les difficultés propres à votre relation, les limites adaptées à votre rôle, les façons de communiquer qui conviennent et le soutien que vous chercherez pour vous-même. C'est votre feuille de route personnelle."
+        es:
+          title: "Tu estrategia según la relación"
+          description: "Según la relación concreta que tienes con la persona que te preocupa, escribe una estrategia de una página. Incluye: los retos propios de tu relación con esa persona, los límites adecuados para tu papel, las formas de comunicación que encajan y el apoyo que buscarás para ti. Es tu hoja de ruta personal."
+        ar:
+          title: "استراتيجيتك في العلاقة"
+          description: "بناءً على طبيعة علاقتك بالشخص الذي تقلق عليه، اكتب استراتيجية من صفحة واحدة. ضمِّنها: التحديات الخاصة بعلاقتكما، والحدود المناسبة لدورك، وأساليب التواصل الملائمة، والدعم الذي ستطلبه لنفسك. هذه خريطة طريقك الشخصية."
+        fa:
+          title: "راهبرد شما در این رابطه"
+          description: "بر اساس رابطهٔ مشخصی که با فرد مورد نگرانی‌تان دارید، راهبردی یک‌صفحه‌ای بنویسید. در آن بگنجانید: چالش‌های خاص رابطهٔ شما، مرزهای مناسب نقشتان، شیوه‌های گفت‌وگویی که با این رابطه جور است و حمایتی که برای خودتان جست‌وجو می‌کنید. این نقشهٔ راه شخصی شماست."
 
   - id: h3-m4
     title: "Your Own Recovery"
@@ -142,6 +181,19 @@ modules:
       title: "Your Recovery Plan"
       description: "Write a personal recovery plan. Include: one thing you will do for your physical health, one thing for your emotional health, one relationship you will invest in, and one interest or passion you will reclaim. Put dates on it. Share it with someone who will hold you accountable. Your recovery is not optional. It is essential."
       badge: healed-healer
+      translations:
+        fr:
+          title: "Votre plan de rétablissement"
+          description: "Rédigez votre plan personnel de rétablissement. Incluez : une chose que vous ferez pour votre santé physique, une pour votre santé émotionnelle, une relation dans laquelle vous allez vous investir et un intérêt ou une passion que vous allez retrouver. Datez chaque point. Partagez ce plan avec quelqu'un qui vous aidera à le tenir. Votre rétablissement n'est pas facultatif. Il est essentiel."
+        es:
+          title: "Tu plan de recuperación"
+          description: "Escribe un plan personal de recuperación. Incluye: una cosa que harás por tu salud física, una por tu salud emocional, una relación en la que vas a invertir y un interés o una pasión que vas a recuperar. Ponle fechas. Compártelo con alguien que te ayude a cumplirlo. Tu recuperación no es opcional. Es esencial."
+        ar:
+          title: "خطة تعافيك"
+          description: "اكتب خطة تعافٍ شخصية. ضمِّنها: شيئًا واحدًا ستفعله من أجل صحتك الجسدية، وشيئًا من أجل صحتك النفسية، وعلاقة واحدة ستستثمر فيها، واهتمامًا أو شغفًا واحدًا ستستعيده. ضع تواريخ لكل ذلك. شارك الخطة مع شخص سيساعدك على الالتزام بها. تعافيك ليس أمرًا اختياريًا، بل ضرورة."
+        fa:
+          title: "برنامهٔ بهبودی شما"
+          description: "یک برنامهٔ بهبودی شخصی بنویسید. در آن بگنجانید: یک کار برای سلامت جسمی‌تان، یک کار برای سلامت عاطفی‌تان، یک رابطه که می‌خواهید برایش وقت بگذارید و یک علاقه یا شوق که می‌خواهید دوباره به آن برگردید. برای هر کدام تاریخ بگذارید. برنامه را با کسی در میان بگذارید که کمکتان کند به آن پایبند بمانید. بهبودی شما اختیاری نیست. ضروری است."
 
   - id: h3-m5
     title: "The Long Road"
@@ -166,6 +218,19 @@ modules:
       title: "The Letter to Yourself"
       description: "Write a letter to yourself — the person who started this journey worried, exhausted, and unsure what to do. Tell yourself what you have learned. Tell yourself what you are proud of. Tell yourself what you will carry forward. Acknowledge how far you have come. Then read it out loud. You have done hard, brave, important work. This letter is your witness."
       badge: steady-light
+      translations:
+        fr:
+          title: "La lettre à vous-même"
+          description: "Écrivez une lettre à vous-même — à la personne qui a commencé ce parcours inquiète, épuisée et sans savoir quoi faire. Dites-lui ce que vous avez appris. Dites-lui ce dont vous êtes fier ou fière. Dites-lui ce que vous emporterez avec vous. Reconnaissez le chemin parcouru. Puis lisez-la à voix haute. Vous avez fait un travail difficile, courageux et important. Cette lettre en est le témoin."
+        es:
+          title: "La carta a ti mismo"
+          description: "Escribe una carta a ti mismo o a ti misma: a la persona que empezó este camino preocupada, agotada y sin saber qué hacer. Cuéntale lo que has aprendido. Cuéntale de qué te sientes orgulloso u orgullosa. Cuéntale lo que te llevarás contigo. Reconoce todo lo que has avanzado. Luego léela en voz alta. Has hecho un trabajo difícil, valiente e importante. Esta carta es tu testigo."
+        ar:
+          title: "رسالة إلى نفسك"
+          description: "اكتب رسالة إلى نفسك — إلى الشخص الذي بدأ هذه الرحلة قلقًا ومُنهَكًا ولا يعرف ماذا يفعل. أخبره بما تعلّمته. أخبره بما تفخر به. أخبره بما ستحمله معك في المستقبل. اعترف بالمسافة التي قطعتها. ثم اقرأها بصوت مرتفع. لقد قمت بعمل صعب وشجاع ومهم. هذه الرسالة شاهدة على ذلك."
+        fa:
+          title: "نامه به خودتان"
+          description: "نامه‌ای به خودتان بنویسید — به کسی که این مسیر را نگران، خسته و بی‌آنکه بداند چه باید بکند آغاز کرد. به او بگویید چه آموخته‌اید. بگویید به چه چیزی افتخار می‌کنید. بگویید چه چیزی را با خود به آینده می‌برید. راهی را که آمده‌اید به رسمیت بشناسید. بعد نامه را با صدای بلند بخوانید. شما کاری سخت، شجاعانه و مهم انجام داده‌اید. این نامه گواه آن است."
 
 resources:
   - title: "American Psychiatric Association — DSM-5 Internet Gaming Disorder"

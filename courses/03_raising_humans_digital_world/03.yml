@@ -73,6 +73,19 @@ modules:
       title: "The Algorithm Experiment"
       description: "Create a new account on your child's most-used platform (or use incognito mode). Spend 15 minutes interacting with content similar to what your child watches. Observe how quickly the algorithm learns your preferences and narrows your feed. Write down what you notice. If age-appropriate, do this experiment together with your child."
       badge: algorithm-decoder
+      translations:
+        fr:
+          title: "L'expérience de l'algorithme"
+          description: "Créez un nouveau compte sur la plateforme que votre enfant utilise le plus (ou utilisez la navigation privée). Passez 15 minutes à interagir avec des contenus proches de ce que regarde votre enfant. Observez à quelle vitesse l'algorithme apprend vos préférences et resserre votre fil. Notez ce que vous remarquez. Si son âge le permet, faites cette expérience avec votre enfant."
+        es:
+          title: "El experimento del algoritmo"
+          description: "Crea una cuenta nueva en la plataforma que más usa tu hijo o hija (o usa el modo incógnito). Pasa 15 minutos interactuando con contenido parecido al que ve. Observa lo rápido que el algoritmo aprende tus preferencias y estrecha tu feed. Escribe lo que notas. Si su edad lo permite, haz este experimento junto con tu hijo o hija."
+        ar:
+          title: "تجربة الخوارزمية"
+          description: "أنشئ حسابًا جديدًا على المنصة التي يستخدمها طفلك أكثر من غيرها (أو استخدم وضع التصفح الخاص). اقضِ 15 دقيقة في التفاعل مع محتوى يشبه ما يشاهده طفلك. لاحِظ مدى سرعة تعلّم الخوارزمية لتفضيلاتك وتضييقها لما تعرضه عليك. دوِّن ما تلاحظه. وإذا كان عمر طفلك مناسبًا، فقوما بهذه التجربة معًا."
+        fa:
+          title: "آزمایش الگوریتم"
+          description: "در پلتفرمی که فرزندتان بیشتر از همه استفاده می‌کند یک حساب تازه بسازید (یا از حالت ناشناس استفاده کنید). ۱۵ دقیقه با محتوایی شبیه به آنچه فرزندتان تماشا می‌کند تعامل کنید. ببینید الگوریتم با چه سرعتی سلیقهٔ شما را یاد می‌گیرد و فید شما را محدود می‌کند. آنچه را می‌بینید یادداشت کنید. اگر سن فرزندتان مناسب است، این آزمایش را با هم انجام دهید."
 
   - id: p3-m2
     title: "Digital Conversations That Actually Work"
@@ -100,6 +113,19 @@ modules:
       title: "The OARS Conversation"
       description: "Have one screen-related conversation with your child this week using only OARS techniques — open questions, affirmations, reflections, and summaries. No lectures, no advice, no fixing. Just listen, reflect, and affirm. Write down how it went and what you learned."
       badge: conversation-artist
+      translations:
+        fr:
+          title: "La conversation OARS"
+          description: "Cette semaine, ayez avec votre enfant une conversation liée aux écrans en utilisant uniquement les techniques OARS : questions ouvertes, valorisation, reflets et résumés. Pas de sermon, pas de conseil, pas de solution toute faite. Écoutez, reformulez et valorisez. Notez comment cela s'est passé et ce que vous avez appris."
+        es:
+          title: "La conversación OARS"
+          description: "Esta semana, ten con tu hijo o hija una conversación sobre pantallas usando solo las técnicas OARS: preguntas abiertas, afirmaciones, reflejos y resúmenes. Sin sermones, sin consejos, sin arreglar nada. Solo escucha, refleja y reconoce. Escribe cómo fue y qué aprendiste."
+        ar:
+          title: "محادثة OARS"
+          description: "أجرِ هذا الأسبوع محادثة واحدة مع طفلك حول الشاشات مستخدمًا تقنيات OARS فقط: الأسئلة المفتوحة، والتأكيد الإيجابي، والانعكاس (إعادة الصياغة)، والتلخيص. بلا محاضرات، وبلا نصائح، وبلا محاولة للإصلاح. استمع فقط، وأعِد صياغة ما تسمعه، وعبّر عن تقديرك. دوِّن كيف جرت المحادثة وما الذي تعلّمته."
+        fa:
+          title: "گفت‌وگوی OARS"
+          description: "این هفته یک گفت‌وگوی مرتبط با صفحه‌نمایش با فرزندتان داشته باشید و فقط از مهارت‌های OARS استفاده کنید: پرسش‌های باز، تأیید و قدردانی، بازتاب (بازگویی آنچه می‌شنوید) و جمع‌بندی. بدون سخنرانی، بدون نصیحت، بدون تلاش برای درست کردن. فقط گوش دهید، بازتاب دهید و قدردانی کنید. بنویسید گفت‌وگو چطور پیش رفت و چه آموختید."
 
   - id: p3-m3
     title: "The Big Scary Stuff"
@@ -127,6 +153,19 @@ modules:
       title: "The Safety Conversation"
       description: "Choose one topic from this module — gaming, social media harm, cyberbullying, or sexting — and have an age-appropriate conversation with your child about it. Use the OARS skills from Module 2. Focus on listening and understanding, not lecturing. Write down what you learned about your child's experience."
       badge: steady-hand
+      translations:
+        fr:
+          title: "La conversation sur la sécurité"
+          description: "Choisissez un sujet de ce module — jeux vidéo, effets néfastes des réseaux sociaux, cyberharcèlement ou sextos — et parlez-en avec votre enfant d'une manière adaptée à son âge. Utilisez les compétences OARS du module 2. Concentrez-vous sur l'écoute et la compréhension, pas sur la leçon de morale. Notez ce que vous avez appris sur ce que vit votre enfant."
+        es:
+          title: "La conversación sobre seguridad"
+          description: "Elige un tema de este módulo —videojuegos, daños de las redes sociales, ciberacoso o sexting— y habla de él con tu hijo o hija de forma adecuada a su edad. Usa las habilidades OARS del módulo 2. Céntrate en escuchar y comprender, no en sermonear. Escribe lo que aprendiste sobre la experiencia de tu hijo o hija."
+        ar:
+          title: "محادثة الأمان"
+          description: "اختر موضوعًا واحدًا من هذه الوحدة — الألعاب الإلكترونية، أو أضرار وسائل التواصل الاجتماعي، أو التنمّر الإلكتروني، أو تبادل الصور والرسائل الجنسية — وتحدّث فيه مع طفلك بطريقة تناسب عمره. استخدم مهارات OARS من الوحدة الثانية. ركّز على الإصغاء والفهم لا على الوعظ. دوِّن ما تعلّمته عن تجربة طفلك."
+        fa:
+          title: "گفت‌وگو دربارهٔ امنیت"
+          description: "یکی از موضوع‌های این بخش را انتخاب کنید — بازی‌های ویدیویی، آسیب‌های شبکه‌های اجتماعی، زورگویی سایبری یا ارسال پیام و تصاویر جنسی — و متناسب با سن فرزندتان دربارهٔ آن با او گفت‌وگو کنید. از مهارت‌های OARS بخش دوم استفاده کنید. تمرکزتان بر گوش دادن و فهمیدن باشد، نه موعظه. بنویسید دربارهٔ تجربهٔ فرزندتان چه آموختید."
 
   - id: p3-m4
     title: "Building a Child Who Can Self-Regulate"
@@ -151,6 +190,19 @@ modules:
       title: "The Freedom Experiment"
       description: "Choose one area where you currently control your child's screen use. Hand over responsibility for it for one week — with a clear check-in at the end. Discuss the results together. Was your child ready for this freedom? What did both of you learn?"
       badge: compass-builder
+      translations:
+        fr:
+          title: "L'expérience de la liberté"
+          description: "Choisissez un domaine où vous contrôlez actuellement l'usage des écrans de votre enfant. Confiez-lui cette responsabilité pendant une semaine, avec un point clair à la fin. Discutez des résultats ensemble. Votre enfant était-il prêt pour cette liberté ? Qu'avez-vous appris l'un et l'autre ?"
+        es:
+          title: "El experimento de la libertad"
+          description: "Elige un área en la que ahora controlas el uso de pantallas de tu hijo o hija. Cédele esa responsabilidad durante una semana, con una revisión clara al final. Revisa los resultados junto con tu hijo o hija. ¿Estaba preparado o preparada para esa libertad? ¿Qué aprendió cada uno?"
+        ar:
+          title: "تجربة الحرية"
+          description: "اختر مجالًا واحدًا تتحكّم فيه حاليًا في استخدام طفلك للشاشات. سلِّمه مسؤوليته لمدة أسبوع، مع لقاء واضح للمراجعة في نهايته. ناقشا النتائج معًا. هل كان طفلك مستعدًا لهذه الحرية؟ وماذا تعلّم كلٌّ منكما؟"
+        fa:
+          title: "آزمایش آزادی"
+          description: "حوزه‌ای را انتخاب کنید که اکنون استفادهٔ فرزندتان از صفحه‌نمایش را در آن کنترل می‌کنید. مسئولیت آن را برای یک هفته به خودش بسپارید و در پایان هفته یک گفت‌وگوی بازبینی روشن داشته باشید. نتیجه را با هم بررسی کنید. آیا فرزندتان برای این آزادی آماده بود؟ هر کدام از شما چه آموختید؟"
 
   - id: p3-m5
     title: "The Long Game"
@@ -175,6 +227,19 @@ modules:
       title: "The Letter to Your Future Self"
       description: "Write a letter to yourself to open in one year. Include: where your family is today with screens, what you have learned through these courses, what you are most proud of, and what you hope will be true a year from now. Seal it, date it, and put it somewhere safe."
       badge: digital-mentor
+      translations:
+        fr:
+          title: "La lettre à votre futur moi"
+          description: "Écrivez-vous une lettre à ouvrir dans un an. Indiquez : où en est votre famille aujourd'hui avec les écrans, ce que vous avez appris grâce à ces cours, ce dont vous êtes le plus fier ou la plus fière, et ce que vous espérez voir devenir vrai dans un an. Fermez-la, datez-la et rangez-la en lieu sûr."
+        es:
+          title: "La carta a tu yo del futuro"
+          description: "Escríbete una carta para abrirla dentro de un año. Incluye: dónde está hoy tu familia con las pantallas, qué has aprendido con estos cursos, de qué te sientes más orgulloso u orgullosa y qué esperas que sea realidad dentro de un año. Ciérrala, ponle fecha y guárdala en un lugar seguro."
+        ar:
+          title: "رسالة إلى نفسك في المستقبل"
+          description: "اكتب رسالة إلى نفسك تفتحها بعد عام. ضمِّنها: أين تقف عائلتك اليوم من الشاشات، وما الذي تعلّمته من هذه الدورات، وأكثر ما تفخر به، وما الذي تأمل أن يتحقق بعد عام من الآن. أغلقها، وأرِّخها، واحفظها في مكان آمن."
+        fa:
+          title: "نامه به خودِ آینده‌تان"
+          description: "نامه‌ای به خودتان بنویسید که یک سال بعد باز کنید. در آن بنویسید: خانواده‌تان امروز در رابطه با صفحه‌نمایش کجا ایستاده است، از این دوره‌ها چه آموختید، به چه چیزی بیش از همه افتخار می‌کنید و امیدوارید یک سال بعد چه چیزی به واقعیت پیوسته باشد. نامه را ببندید، تاریخ بزنید و در جای امنی نگه دارید."
 
 resources:
   - title: "Center for Humane Technology — The CHT Perspective"

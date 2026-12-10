@@ -64,6 +64,19 @@ modules:
       title: "The Two-Column Letter"
       description: "Take a piece of paper and draw a line down the middle. On the left, write what you see and feel. On the right, try to write what they might be feeling and needing. You do not have to show this to anyone. It is for you."
       badge: both-sides
+      translations:
+        fr:
+          title: "La lettre en deux colonnes"
+          description: "Prenez une feuille de papier et tracez une ligne au milieu. À gauche, écrivez ce que vous voyez et ressentez. À droite, essayez d'écrire ce que l'autre personne ressent peut-être et ce dont elle a peut-être besoin. Vous n'avez à la montrer à personne. C'est pour vous."
+        es:
+          title: "La carta de dos columnas"
+          description: "Toma una hoja de papel y traza una línea por el centro. A la izquierda, escribe lo que ves y lo que sientes. A la derecha, intenta escribir lo que la otra persona podría estar sintiendo y necesitando. No tienes que enseñársela a nadie. Es para ti."
+        ar:
+          title: "رسالة العمودين"
+          description: "خذ ورقة وارسم خطًا في منتصفها. على اليمين، اكتب ما تراه وما تشعر به. وعلى اليسار، حاول أن تكتب ما قد يشعر به الشخص الآخر وما قد يحتاج إليه. لست مضطرًا إلى إطلاع أحد عليها. إنها لك وحدك."
+        fa:
+          title: "نامهٔ دوستونی"
+          description: "یک برگ کاغذ بردارید و از وسط آن خطی بکشید. در ستون راست بنویسید چه می‌بینید و چه حسی دارید. در ستون چپ سعی کنید بنویسید او احتمالاً چه حسی دارد و به چه چیزی نیاز دارد. لازم نیست آن را به کسی نشان دهید. این برای خودتان است."
 
   - id: h1-m2
     title: "Why They Can't Just Stop"
@@ -88,6 +101,19 @@ modules:
       title: "The Needs Detective"
       description: "Without asking them directly yet, observe for one week and try to identify what needs their screen use might be meeting. Loneliness? Stress relief? Boredom? A sense of accomplishment? Write down your best guesses."
       badge: deeper-look
+      translations:
+        fr:
+          title: "Le détective des besoins"
+          description: "Sans lui poser la question directement pour l'instant, observez pendant une semaine et essayez d'identifier les besoins que son usage des écrans comble peut-être. La solitude ? Le besoin de décompresser ? L'ennui ? Un sentiment de réussite ? Notez vos meilleures hypothèses."
+        es:
+          title: "El detective de necesidades"
+          description: "Sin preguntarle directamente todavía, observa durante una semana e intenta identificar qué necesidades podría estar cubriendo su uso de pantallas. ¿Soledad? ¿Alivio del estrés? ¿Aburrimiento? ¿Sensación de logro? Anota tus mejores suposiciones."
+        ar:
+          title: "محقّق الاحتياجات"
+          description: "دون أن تسأله مباشرةً حتى الآن، راقِب لمدة أسبوع وحاول تحديد الاحتياجات التي قد يلبّيها استخدامه للشاشات. الوحدة؟ تخفيف التوتر؟ الملل؟ الشعور بالإنجاز؟ دوِّن أفضل تخميناتك."
+        fa:
+          title: "کارآگاه نیازها"
+          description: "بی‌آنکه فعلاً مستقیم از او بپرسید، یک هفته مشاهده کنید و سعی کنید بفهمید استفاده‌اش از صفحه‌نمایش ممکن است چه نیازهایی را برآورده کند. تنهایی؟ کاهش استرس؟ بی‌حوصلگی؟ حس موفقیت؟ بهترین حدس‌هایتان را بنویسید."
 
   - id: h1-m3
     title: "Your Pain Matters Too"
@@ -112,6 +138,19 @@ modules:
       title: "One Thing for You"
       description: "This week, do one thing that is purely for your own wellbeing. Not to help them. Not to model good behavior. Something that fills your cup. Write down what you did and how it felt."
       badge: your-oxygen-mask
+      translations:
+        fr:
+          title: "Une chose pour vous"
+          description: "Cette semaine, faites une chose uniquement pour votre propre bien-être. Pas pour l'aider. Pas pour montrer l'exemple. Quelque chose qui vous ressource. Notez ce que vous avez fait et ce que vous avez ressenti."
+        es:
+          title: "Una cosa para ti"
+          description: "Esta semana, haz algo que sea solo para tu propio bienestar. No para ayudar a la otra persona. No para dar ejemplo. Algo que te recargue. Escribe qué hiciste y cómo te sentiste."
+        ar:
+          title: "شيء واحد لك"
+          description: "افعل هذا الأسبوع شيئًا واحدًا من أجل راحتك أنت فقط. ليس لمساعدته. وليس لتكون قدوة. بل شيئًا يجدّد طاقتك. دوِّن ما فعلته وكيف شعرت."
+        fa:
+          title: "یک کار برای خودتان"
+          description: "این هفته یک کار فقط برای حال خوب خودتان انجام دهید. نه برای کمک به او. نه برای الگو شدن. کاری که شما را سرشار کند. بنویسید چه کردید و چه حسی داشت."
 
   - id: h1-m4
     title: "First Steps"
@@ -136,6 +175,19 @@ modules:
       title: "Three Things I Will Try"
       description: "Write down three small, specific, non-controlling actions you will take this week. They should be things you can do regardless of how the other person responds. Share them with a trusted friend or write them somewhere you will see them."
       badge: first-steps
+      translations:
+        fr:
+          title: "Trois choses que je vais essayer"
+          description: "Notez trois actions petites, précises et sans contrôle que vous allez mener cette semaine. Ce doivent être des choses que vous pouvez faire quelle que soit la réaction de l'autre personne. Partagez-les avec un ami de confiance ou écrivez-les à un endroit où vous les verrez."
+        es:
+          title: "Tres cosas que voy a probar"
+          description: "Escribe tres acciones pequeñas, concretas y sin control sobre la otra persona que vas a realizar esta semana. Deben ser cosas que puedas hacer sin importar cómo responda la otra persona. Compártelas con una amistad de confianza o escríbelas en un lugar donde las veas."
+        ar:
+          title: "ثلاثة أشياء سأجرّبها"
+          description: "اكتب ثلاث خطوات صغيرة ومحددة لا تنطوي على السيطرة على الآخر، ستقوم بها هذا الأسبوع. يجب أن تكون أشياء تستطيع فعلها بغضّ النظر عن ردّ فعل الشخص الآخر. شاركها مع صديق تثق به أو اكتبها في مكان تراه."
+        fa:
+          title: "سه کاری که امتحان می‌کنم"
+          description: "سه اقدام کوچک، مشخص و بدون کنترل کردن دیگری بنویسید که این هفته انجام می‌دهید. باید کارهایی باشند که فارغ از واکنش طرف مقابل از عهده‌شان برمی‌آیید. آن‌ها را با یک دوست مورد اعتماد در میان بگذارید یا جایی بنویسید که جلوی چشمتان باشد."
 
 resources:
   - title: "Compensatory Internet Use Model — Kardefelt-Winther (2014)"

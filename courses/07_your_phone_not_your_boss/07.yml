@@ -66,6 +66,19 @@ modules:
       id: "y1-m1-ch1"
       title: "The Screen Time Audit"
       description: "Check your actual screen time stats right now. Write down the number. Then list the top 3 apps eating your time. No judgment. Just the facts."
+      translations:
+        fr:
+          title: "L'audit de votre temps d'écran"
+          description: "Regardez vos vraies statistiques de temps d'écran, maintenant. Notez le chiffre. Puis listez les 3 applis qui vous prennent le plus de temps. Sans jugement. Juste les faits."
+        es:
+          title: "La auditoría de tu tiempo de pantalla"
+          description: "Mira ahora mismo tus estadísticas reales de tiempo de pantalla. Anota el número. Luego haz una lista de las 3 apps que más tiempo te quitan. Sin juzgarte. Solo los hechos."
+        ar:
+          title: "تدقيق وقت الشاشة"
+          description: "افحص إحصاءات وقت الشاشة الحقيقية لديك الآن. دوِّن الرقم. ثم اكتب أكثر 3 تطبيقات تستهلك وقتك. بلا أحكام. الحقائق فقط."
+        fa:
+          title: "ممیزی زمان صفحه‌نمایش"
+          description: "همین حالا آمار واقعی زمان صفحه‌نمایشتان را ببینید. عدد را یادداشت کنید. بعد سه برنامه‌ای را که بیشترین وقتتان را می‌گیرند بنویسید. بدون قضاوت. فقط واقعیت."
 
   - id: "y1-m2"
     index: 2
@@ -91,6 +104,19 @@ modules:
       id: "y1-m2-ch1"
       title: "Map Your Triggers"
       description: "For 24 hours, notice every time you reach for your phone. Write down what triggered it: boredom, anxiety, habit, notification, or FOMO. Find your top 3 triggers."
+      translations:
+        fr:
+          title: "Repérez vos déclencheurs"
+          description: "Pendant 24 heures, remarquez chaque fois que vous prenez votre téléphone. Notez ce qui l'a déclenché : ennui, anxiété, habitude, notification ou peur de rater quelque chose (FOMO). Trouvez vos 3 déclencheurs principaux."
+        es:
+          title: "Descubre tus disparadores"
+          description: "Durante 24 horas, fíjate en cada vez que tomas el teléfono. Anota qué lo provocó: aburrimiento, ansiedad, costumbre, una notificación o miedo a perderte algo (FOMO). Encuentra tus 3 disparadores principales."
+        ar:
+          title: "حدِّد محفّزاتك"
+          description: "لمدة 24 ساعة، لاحِظ كل مرة تمدّ فيها يدك إلى هاتفك. دوِّن ما الذي حفّزك: الملل، أو القلق، أو العادة، أو إشعار، أو الخوف من تفويت شيء (FOMO). اكتشف أهم 3 محفّزات لديك."
+        fa:
+          title: "محرک‌هایتان را پیدا کنید"
+          description: "۲۴ ساعت، هر بار که دستتان به سمت گوشی رفت، توجه کنید. بنویسید چه چیزی محرکش بود: بی‌حوصلگی، اضطراب، عادت، اعلان یا ترس از جا ماندن (FOMO). سه محرک اصلی‌تان را پیدا کنید."
 
   - id: "y1-m3"
     index: 3
@@ -116,6 +142,19 @@ modules:
       id: "y1-m3-ch1"
       title: "The Time Trade Calculator"
       description: "Take your average daily screen time and multiply it by 365. Calculate how many hours that is per year. Then list 3 things you wish you had more time for. What would it take to trade just 30 minutes a day?"
+      translations:
+        fr:
+          title: "Le calculateur d'échange de temps"
+          description: "Prenez votre temps d'écran quotidien moyen et multipliez-le par 365. Calculez combien d'heures cela fait par an. Puis listez 3 choses pour lesquelles vous aimeriez avoir plus de temps. Que faudrait-il pour échanger seulement 30 minutes par jour ?"
+        es:
+          title: "La calculadora de intercambio de tiempo"
+          description: "Toma tu tiempo de pantalla diario medio y multiplícalo por 365. Calcula cuántas horas son al año. Luego haz una lista de 3 cosas para las que te gustaría tener más tiempo. ¿Qué haría falta para cambiar solo 30 minutos al día?"
+        ar:
+          title: "حاسبة مقايضة الوقت"
+          description: "خذ متوسط وقت الشاشة اليومي لديك واضربه في 365. احسب عدد الساعات في السنة. ثم اكتب 3 أشياء تتمنّى لو كان لديك وقت أكثر لها. ما الذي يلزمك لتقايض 30 دقيقة فقط في اليوم؟"
+        fa:
+          title: "ماشین‌حساب معاوضهٔ زمان"
+          description: "میانگین زمان روزانهٔ صفحه‌نمایشتان را در ۳۶۵ ضرب کنید. حساب کنید در سال چند ساعت می‌شود. بعد سه کاری را بنویسید که دلتان می‌خواهد برایشان وقت بیشتری داشته باشید. برای اینکه فقط ۳۰ دقیقه در روز را معاوضه کنید، چه چیزی لازم است؟"
 
   - id: "y1-m4"
     index: 4
@@ -141,6 +180,19 @@ modules:
       id: "y1-m4-ch1"
       title: "The 7-Day Screen Experiment"
       description: "Choose one change from the toolkit and commit to it for 7 days. Journal briefly each day about what you notice. After 7 days, write a short reflection on what changed and what you want to do next."
+      translations:
+        fr:
+          title: "L'expérience écrans sur 7 jours"
+          description: "Choisissez un changement dans la boîte à outils et engagez-vous pendant 7 jours. Écrivez chaque jour quelques lignes sur ce que vous remarquez. Au bout de 7 jours, écrivez une courte réflexion sur ce qui a changé et sur ce que vous voulez faire ensuite."
+        es:
+          title: "El experimento de 7 días con la pantalla"
+          description: "Elige un cambio de la caja de herramientas y comprométete con él durante 7 días. Escribe cada día un poco sobre lo que notas. Al cabo de 7 días, escribe una breve reflexión sobre qué cambió y qué quieres hacer después."
+        ar:
+          title: "تجربة الشاشة لمدة 7 أيام"
+          description: "اختر تغييرًا واحدًا من صندوق الأدوات والتزم به 7 أيام. اكتب كل يوم بإيجاز ما تلاحظه. وبعد 7 أيام، اكتب تأملًا قصيرًا حول ما تغيّر وما تريد فعله بعد ذلك."
+        fa:
+          title: "آزمایش هفت‌روزهٔ صفحه‌نمایش"
+          description: "یک تغییر از جعبه‌ابزار انتخاب کنید و هفت روز به آن پایبند بمانید. هر روز چند خط دربارهٔ آنچه متوجه می‌شوید بنویسید. بعد از هفت روز، تأملی کوتاه بنویسید دربارهٔ اینکه چه چیزی تغییر کرد و بعد از این می‌خواهید چه کنید."
 
 resources:
   - title: "LOG OFF movement (founded by Emma Lembke)"
