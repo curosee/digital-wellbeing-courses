@@ -53,6 +53,7 @@ Each module needs: `id`, `index`, `title`, `summary`, `is_free_without_login`, `
 
 ### MD File (content)
 Full lesson text with exercises, challenges, and resources. Uses Markdown with clear heading hierarchy.
+Each lesson starts with `**Learning Goal:**` and ends with `**Key Takeaway:**`; exercises use `**Exercise:**` and prompts use `**Reflection:**`. These four labels are reserved (exact spelling, colon inside the bold) because the app localizes them. Do not use `###` headings inside a lesson: every `###` heading starts a new lesson section for the app parser. See CONTRIBUTING.md.
 
 ## ID Conventions
 

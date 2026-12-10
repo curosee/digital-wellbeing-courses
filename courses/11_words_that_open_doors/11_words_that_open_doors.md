@@ -12,7 +12,7 @@
 
 ### Lesson 1: Why Most Conversations Go Wrong
 
-**Learning goal**: Identify the common mistakes that turn well-intentioned conversations about screen use into arguments, so you can avoid them.
+**Learning Goal:** Identify the common mistakes that turn well-intentioned conversations about screen use into arguments, so you can avoid them.
 
 You have tried to talk to them. Maybe many times. And it has not gone well. The conversation starts with your concern and ends with their defensiveness. Or their silence. Or a fight that leaves you both feeling worse than before.
 
@@ -24,15 +24,15 @@ None of these approaches are wrong in their intention. You want to connect. You 
 
 The good news is that there are specific, learnable ways to have these conversations that dramatically increase the chances of being heard. That is what this course is about.
 
-**Reflection**: Think about the last conversation you had about their screen use. Which of the patterns above was present? What happened as a result? No judgment — just observation.
+**Reflection:** Think about the last conversation you had about their screen use. Which of the patterns above was present? What happened as a result? No judgment — just observation.
 
-**Key takeaway**: Most conversations about screen use fail not because of what you want to say, but because of how and when you say it.
+**Key Takeaway:** Most conversations about screen use fail not because of what you want to say, but because of how and when you say it.
 
 ---
 
 ### Lesson 2: Check Your Emotional Weather
 
-**Learning goal**: Learn to assess your own emotional state before initiating a conversation, and recognize when you need to wait.
+**Learning Goal:** Learn to assess your own emotional state before initiating a conversation, and recognize when you need to wait.
 
 Before you talk to them, you need to talk to yourself. Not in a motivational-poster way. In a practical, honest way. Because your emotional state when you start a conversation determines where that conversation goes.
 
@@ -42,15 +42,15 @@ This does not mean you need to be perfectly calm. That is not realistic. It mean
 
 Check your emotional weather before every important conversation. Ask yourself: Can I listen right now, truly listen, or do I just need to be heard? Am I trying to connect, or am I trying to win? If they say something defensive, can I stay steady? If the answer to any of these is no, wait. Have the conversation later. Later today. Tomorrow. This week. The conversation will still be there. Having it when you are ready is always better than having it when you are reactive.
 
-**Exercise**: Create a personal "readiness checklist" — three to five questions you will ask yourself before initiating a difficult conversation. Keep it somewhere accessible. Use it every time.
+**Exercise:** Create a personal "readiness checklist" — three to five questions you will ask yourself before initiating a difficult conversation. Keep it somewhere accessible. Use it every time.
 
-**Key takeaway**: Your emotional state determines the conversation's trajectory. Checking your own weather before you speak is not weakness. It is wisdom.
+**Key Takeaway:** Your emotional state determines the conversation's trajectory. Checking your own weather before you speak is not weakness. It is wisdom.
 
 ---
 
 ### Lesson 3: What Do You Actually Want?
 
-**Learning goal**: Clarify your real goal for a conversation so you can approach with focus and intention rather than scattered frustration.
+**Learning Goal:** Clarify your real goal for a conversation so you can approach with focus and intention rather than scattered frustration.
 
 When you think about talking to them about their screen use, what do you actually want? This question seems simple. It is not.
 
@@ -62,15 +62,15 @@ Before you speak, choose one goal. Just one. And make it as clear and specific a
 
 Notice what these goals have in common. They are achievable. They are specific. And they do not require the other person to have a complete transformation. That is important. If your goal for a conversation is "I want them to realize they have a problem and agree to change," you are setting yourself up for disappointment. Change is a process. Each conversation is one step in that process.
 
-**Exercise**: Write down everything you want from a conversation about their screen use. Get it all out. Then circle just one thing. The most important thing right now. That is your goal for the next conversation.
+**Exercise:** Write down everything you want from a conversation about their screen use. Get it all out. Then circle just one thing. The most important thing right now. That is your goal for the next conversation.
 
-**Key takeaway**: One clear, achievable goal per conversation. That is how progress happens — one step at a time.
+**Key Takeaway:** One clear, achievable goal per conversation. That is how progress happens — one step at a time.
 
 ---
 
 ### Lesson 4: The Mindset Shift
 
-**Learning goal**: Move from a fixing mindset to a connecting mindset, which paradoxically makes change more likely.
+**Learning Goal:** Move from a fixing mindset to a connecting mindset, which paradoxically makes change more likely.
 
 There is a paradox at the heart of helping someone change. The harder you try to fix them, the more they resist. The more you focus on understanding them, the more open they become.
 
@@ -82,9 +82,9 @@ The mindset shift sounds like this. From "I need to make them understand" to "I 
 
 This shift does not mean you abandon your own needs. It does not mean you stop caring about the outcome. It means you recognize that the fastest path to change runs through understanding, not through force.
 
-**Reflection**: Which mindset do you default to — fixing or connecting? Be honest. There is no wrong answer. Awareness is the first step.
+**Reflection:** Which mindset do you default to — fixing or connecting? Be honest. There is no wrong answer. Awareness is the first step.
 
-**Key takeaway**: The paradox of change — the less you try to fix, the more space you create for change to happen.
+**Key Takeaway:** The paradox of change — the less you try to fix, the more space you create for change to happen.
 
 ---
 
@@ -102,7 +102,7 @@ Before your next conversation about screen use, pause and answer these questions
 
 ### Lesson 1: The First Thirty Seconds
 
-**Learning goal**: Understand that the opening moments of a conversation set the entire emotional tone and determine whether the other person will engage or shut down.
+**Learning Goal:** Understand that the opening moments of a conversation set the entire emotional tone and determine whether the other person will engage or shut down.
 
 Research from the Gottman Institute has shown that you can predict the outcome of a conversation with remarkable accuracy based on the first three minutes alone. If a conversation starts with what John Gottman calls a "harsh startup" — criticism, contempt, blame — it will almost certainly end badly. If it starts with a "soft startup" — gentleness, respect, a genuine bid for connection — the chances of a productive exchange increase dramatically.
 
@@ -114,15 +114,15 @@ A soft startup sounds different. It sounds like an invitation, not a summons. It
 
 The good news is that this is a skill, not a personality trait. You can learn to start conversations softly, even when you are feeling anything but soft inside. The next few lessons will show you exactly how.
 
-**Reflection**: Think about how conversations about screen use typically start in your relationship. Who usually initiates? What words are used? How does the other person respond in those first moments?
+**Reflection:** Think about how conversations about screen use typically start in your relationship. Who usually initiates? What words are used? How does the other person respond in those first moments?
 
-**Key takeaway**: The first thirty seconds determine the entire conversation. A soft startup is the single most powerful thing you can do.
+**Key Takeaway:** The first thirty seconds determine the entire conversation. A soft startup is the single most powerful thing you can do.
 
 ---
 
 ### Lesson 2: Lead with Curiosity, Not Criticism
 
-**Learning goal**: Learn to use open-ended questions that invite the other person to share, rather than statements that put them on the defensive.
+**Learning Goal:** Learn to use open-ended questions that invite the other person to share, rather than statements that put them on the defensive.
 
 The most powerful conversation tool you have is a question. Not a rhetorical question. Not an accusation disguised as a question. A real, genuinely curious question — one where you actually want to hear the answer.
 
@@ -136,15 +136,15 @@ Compare these with closed or loaded questions. "Don't you think you spend too mu
 
 Leading with curiosity takes practice, especially when you are frustrated. But it works. When someone feels genuinely curious about their experience rather than judgmental, they lower their guard. And behind that guard is usually someone who is more aware of the problem than you might think.
 
-**Exercise**: Write down five open questions you could ask the person you are worried about. Make sure each one is something you are genuinely curious about. Practice saying them in a tone of real interest, not interrogation.
+**Exercise:** Write down five open questions you could ask the person you are worried about. Make sure each one is something you are genuinely curious about. Practice saying them in a tone of real interest, not interrogation.
 
-**Key takeaway**: A genuinely curious question opens more doors than the most carefully crafted argument.
+**Key Takeaway:** A genuinely curious question opens more doors than the most carefully crafted argument.
 
 ---
 
 ### Lesson 3: The Power of "I" Statements
 
-**Learning goal**: Express your own feelings and needs without blame, using "I" statements that keep the conversation safe.
+**Learning Goal:** Express your own feelings and needs without blame, using "I" statements that keep the conversation safe.
 
 "You" statements attack. "I" statements share. This distinction is simple in theory and revolutionary in practice.
 
@@ -158,15 +158,15 @@ Notice the shift. You are sharing your experience, not diagnosing theirs. You ar
 
 There is an important nuance. "I feel like you are addicted" is not a real "I" statement. It is a "you" statement in disguise. A real "I" statement stays with your experience. "I feel scared when I think about what might be happening" is genuine. "I feel hurt when we have plans and the screen takes priority" is genuine. Stay with what you feel, not what you think about them.
 
-**Exercise**: Take three "you" statements you have said or thought recently and rewrite them as genuine "I" statements. Notice how it changes the energy. Practice saying them out loud.
+**Exercise:** Take three "you" statements you have said or thought recently and rewrite them as genuine "I" statements. Notice how it changes the energy. Practice saying them out loud.
 
-**Key takeaway**: "I" statements share your experience without putting the other person on trial. They keep the conversation safe enough for honesty.
+**Key Takeaway:** "I" statements share your experience without putting the other person on trial. They keep the conversation safe enough for honesty.
 
 ---
 
 ### Lesson 4: Timing, Setting, and Tone
 
-**Learning goal**: Choose the right moment, place, and tone for a conversation, because even the perfect words fail in the wrong context.
+**Learning Goal:** Choose the right moment, place, and tone for a conversation, because even the perfect words fail in the wrong context.
 
 You could have the best opening line in the world, and it would still fail if you said it at the wrong time, in the wrong place, or in the wrong tone. Context matters as much as content.
 
@@ -178,9 +178,9 @@ Tone. Your tone carries more information than your words. Research on communicat
 
 One more thing: brevity. Short conversations are often more effective than long ones. Say what you need to say. Ask what you want to ask. Then stop. Give them space to process. You do not have to resolve everything in one sitting. In fact, you almost certainly will not. And that is okay.
 
-**Exercise**: Plan the logistics for your next conversation. When will you initiate it? Where? What will you be doing? How long will you aim to keep it? Write this down alongside the opening line you prepared in the previous lesson.
+**Exercise:** Plan the logistics for your next conversation. When will you initiate it? Where? What will you be doing? How long will you aim to keep it? Write this down alongside the opening line you prepared in the previous lesson.
 
-**Key takeaway**: The right words at the wrong time still fail. Plan the when, where, and how as carefully as the what.
+**Key Takeaway:** The right words at the wrong time still fail. Plan the when, where, and how as carefully as the what.
 
 ---
 
@@ -198,7 +198,7 @@ Write three different ways you could open a conversation about screen use with t
 
 ### Lesson 1: OARS — The Listening Framework That Changes Everything
 
-**Learning goal**: Learn the four components of the OARS technique from Motivational Interviewing and understand how each one creates safety and openness.
+**Learning Goal:** Learn the four components of the OARS technique from Motivational Interviewing and understand how each one creates safety and openness.
 
 OARS is the core listening framework of Motivational Interviewing. It stands for Open questions, Affirmations, Reflective listening, and Summarizing. Together, these four skills create a conversational environment where the other person feels genuinely heard — and when people feel heard, they become more honest, more open, and more willing to consider change.
 
@@ -214,15 +214,15 @@ Summarizing means pulling together what has been shared at the end of a conversa
 
 When you use OARS together, something shifts. The other person stops defending and starts reflecting. And that reflection is where change begins.
 
-**Exercise**: Write down one example of each OARS skill that you could use with the person you are worried about. One open question. One affirmation. One reflective statement. One summary. Keep them ready.
+**Exercise:** Write down one example of each OARS skill that you could use with the person you are worried about. One open question. One affirmation. One reflective statement. One summary. Keep them ready.
 
-**Key takeaway**: OARS creates a conversational environment where people feel safe enough to be honest. That honesty is the starting point for change.
+**Key Takeaway:** OARS creates a conversational environment where people feel safe enough to be honest. That honesty is the starting point for change.
 
 ---
 
 ### Lesson 2: Reflective Listening in Practice
 
-**Learning goal**: Practice the skill of reflective listening — hearing what someone says and reflecting it back in a way that deepens understanding and builds trust.
+**Learning Goal:** Practice the skill of reflective listening — hearing what someone says and reflecting it back in a way that deepens understanding and builds trust.
 
 Reflective listening is the heart of OARS. It is also the skill that feels most unnatural at first. That is because most of us do not actually listen. We wait. We plan our response. We judge. We fix. We listen just long enough to find the flaw in the argument and then pounce.
 
@@ -234,15 +234,15 @@ Notice what happens with the complex reflection. You have not judged. You have n
 
 Reflective listening is a skill that improves with practice. It will feel awkward at first. You will get it wrong sometimes. The other person might correct you — and that is actually a good thing, because it deepens the conversation further. "That is not quite what I meant" is a sign of engagement, not failure.
 
-**Exercise**: Practice reflective listening in a low-stakes conversation this week — with a friend, a colleague, anyone. For five minutes, resist the urge to advise, judge, or share your own experience. Just reflect back what you hear. Notice what happens.
+**Exercise:** Practice reflective listening in a low-stakes conversation this week — with a friend, a colleague, anyone. For five minutes, resist the urge to advise, judge, or share your own experience. Just reflect back what you hear. Notice what happens.
 
-**Key takeaway**: Reflective listening is the most powerful tool you have. It does not require you to agree. It requires you to understand. And understanding opens doors.
+**Key Takeaway:** Reflective listening is the most powerful tool you have. It does not require you to agree. It requires you to understand. And understanding opens doors.
 
 ---
 
 ### Lesson 3: Listening for the Need Behind the Words
 
-**Learning goal**: Develop the ability to hear the unmet needs and emotions beneath what someone says about their screen use, even when the words are defensive or dismissive.
+**Learning Goal:** Develop the ability to hear the unmet needs and emotions beneath what someone says about their screen use, even when the words are defensive or dismissive.
 
 People rarely say exactly what they mean, especially about topics that carry shame. When someone with compulsive screen use talks about their behavior, the words on the surface often mask something deeper. Learning to listen for that deeper layer is one of the most valuable skills you can develop.
 
@@ -258,15 +258,15 @@ You do not need to be a mind reader. You do not need to be right. You just need 
 
 This kind of listening draws on what Motivational Interviewing calls "developing discrepancy" — helping someone see, through their own words, the gap between where they are and where they want to be. But it only works if they feel safe. And they only feel safe if they feel heard.
 
-**Reflection**: Think about something defensive or dismissive they have said about their screen use. What might the words beneath the words be? Write down your guess. Hold it lightly — it is a hypothesis, not a verdict.
+**Reflection:** Think about something defensive or dismissive they have said about their screen use. What might the words beneath the words be? Write down your guess. Hold it lightly — it is a hypothesis, not a verdict.
 
-**Key takeaway**: The most important things are usually said beneath the surface. Listen for the need behind the words, and you will hear what they cannot yet say directly.
+**Key Takeaway:** The most important things are usually said beneath the surface. Listen for the need behind the words, and you will hear what they cannot yet say directly.
 
 ---
 
 ### Lesson 4: What to Do When They Shut Down
 
-**Learning goal**: Learn strategies for staying calm and present when the other person withdraws, becomes angry, or refuses to engage.
+**Learning Goal:** Learn strategies for staying calm and present when the other person withdraws, becomes angry, or refuses to engage.
 
 You will do everything right. You will choose the right time. You will lead with curiosity. You will use "I" statements. You will listen deeply. And sometimes, they will still shut down. They will walk away. They will put headphones on. They will say "I don't want to talk about this." They will get angry. They will go silent.
 
@@ -276,9 +276,9 @@ When they shut down, here is what to do. First, regulate yourself. Take a breath
 
 Then — and this is crucial — do not interpret their shutdown as the final answer. People often need time to process. Something you said might land hours or days later. You may never get credit for the seed you planted. But that does not mean it did not take root.
 
-**Exercise**: Write a script for what you will say to yourself when they shut down. Something grounding and true. "Their shutdown is not about my worth." "I did my best, and that is enough." "I can try again another time." Keep it accessible for when you need it.
+**Exercise:** Write a script for what you will say to yourself when they shut down. Something grounding and true. "Their shutdown is not about my worth." "I did my best, and that is enough." "I can try again another time." Keep it accessible for when you need it.
 
-**Key takeaway**: Shutting down is not rejection. It is overwhelm. Leave the door open, tend to yourself, and trust that seeds can grow in silence.
+**Key Takeaway:** Shutting down is not rejection. It is overwhelm. Leave the door open, tend to yourself, and trust that seeds can grow in silence.
 
 ---
 
@@ -296,7 +296,7 @@ Have a five-minute conversation with anyone — the person you are worried about
 
 ### Lesson 1: Boundaries Are Not Punishments
 
-**Learning goal**: Understand what a boundary truly is — a line that protects you, not a weapon that punishes them.
+**Learning Goal:** Understand what a boundary truly is — a line that protects you, not a weapon that punishes them.
 
 There is a critical distinction that most people miss, and it changes everything: a boundary is about you. A punishment is about them.
 
@@ -310,15 +310,15 @@ See the difference? A boundary defines what you will do. A punishment tries to c
 
 This distinction matters enormously. When you set a boundary, you are exercising your right to take care of yourself. You are not asking for permission, and you are not issuing a threat. You are simply being clear about what you need and what you will do to meet that need. This is healthy. This is your right. And paradoxically, clear boundaries often improve relationships rather than damaging them — because they replace the cycle of resentment, explosion, and guilt with clarity and honesty.
 
-**Reflection**: Think about the rules or limits you have tried to set around their screen use. Were they boundaries (about what you will do) or punishments (about what they must do)? There is no judgment here. Just clarity.
+**Reflection:** Think about the rules or limits you have tried to set around their screen use. Were they boundaries (about what you will do) or punishments (about what they must do)? There is no judgment here. Just clarity.
 
-**Key takeaway**: A boundary protects you. A punishment targets them. Knowing the difference is the foundation of healthy limit-setting.
+**Key Takeaway:** A boundary protects you. A punishment targets them. Knowing the difference is the foundation of healthy limit-setting.
 
 ---
 
 ### Lesson 2: The Anatomy of a Good Boundary
 
-**Learning goal**: Learn to construct a boundary that is clear, specific, compassionate, and enforceable — and that you can actually hold.
+**Learning Goal:** Learn to construct a boundary that is clear, specific, compassionate, and enforceable — and that you can actually hold.
 
 A good boundary has four qualities. It is clear. It is specific. It is about your own behavior. And it is something you can actually follow through on.
 
@@ -330,15 +330,15 @@ About your own behavior means the boundary describes what you will do, not what 
 
 Actually holdable means you can realistically follow through. Do not set a boundary you know you will not keep. If you say "I will leave the house if you game past midnight" but you know you will not actually leave, the boundary means nothing and your credibility erodes. Start with boundaries you can genuinely hold, even if they feel small.
 
-**Exercise**: Write one boundary using this template: "When [specific situation happens], I will [specific action I will take for myself]." Test it: Is it clear? Specific? About your behavior? Can you actually hold it?
+**Exercise:** Write one boundary using this template: "When [specific situation happens], I will [specific action I will take for myself]." Test it: Is it clear? Specific? About your behavior? Can you actually hold it?
 
-**Key takeaway**: A good boundary is clear, specific, about your own actions, and something you can actually follow through on. Start small and build from there.
+**Key Takeaway:** A good boundary is clear, specific, about your own actions, and something you can actually follow through on. Start small and build from there.
 
 ---
 
 ### Lesson 3: Holding the Line with Compassion
 
-**Learning goal**: Learn to maintain your boundaries when they are tested — because they will be — while keeping warmth and connection intact.
+**Learning Goal:** Learn to maintain your boundaries when they are tested — because they will be — while keeping warmth and connection intact.
 
 Setting a boundary is the easy part. Holding it is where the real work begins.
 
@@ -352,15 +352,15 @@ At the same time, stay connected. A boundary is not a wall. It is a fence with a
 
 If you slip — if you fail to hold the boundary one time — do not give up. Restate it. Try again. Consistency over time matters more than perfection in any single moment.
 
-**Reflection**: Think about a boundary you have tried to set in the past that did not hold. What happened? What got in the way? Was it the boundary itself that was the problem, or was it the follow-through?
+**Reflection:** Think about a boundary you have tried to set in the past that did not hold. What happened? What got in the way? Was it the boundary itself that was the problem, or was it the follow-through?
 
-**Key takeaway**: Boundaries will be tested. Hold them with warmth and without apology. Consistency matters more than perfection.
+**Key Takeaway:** Boundaries will be tested. Hold them with warmth and without apology. Consistency matters more than perfection.
 
 ---
 
 ### Lesson 4: Boundaries in Different Relationships
 
-**Learning goal**: Understand how boundary-setting differs depending on whether the person is your partner, your child, your friend, or your sibling.
+**Learning Goal:** Understand how boundary-setting differs depending on whether the person is your partner, your child, your friend, or your sibling.
 
 The principles of good boundaries are universal. But the application changes depending on the relationship. What works with a partner may not work with a teenager. What is appropriate with a friend is different from what is appropriate with a sibling who lives in your home.
 
@@ -372,9 +372,9 @@ With a friend, your boundaries are softer but no less valid. You cannot control 
 
 With a sibling, especially one you live with, boundaries may involve shared spaces — the dinner table, the living room, car rides. You may need to involve parents or other family members in setting household norms, while also setting personal boundaries about your own space and attention.
 
-**Exercise**: Identify which relationship category applies to your situation. Write one boundary that is appropriate for that specific dynamic. Consider: what do you have the right and the ability to set a boundary around?
+**Exercise:** Identify which relationship category applies to your situation. Write one boundary that is appropriate for that specific dynamic. Consider: what do you have the right and the ability to set a boundary around?
 
-**Key takeaway**: The same boundary principles apply everywhere, but the execution changes with the relationship. Know your role, your rights, and your limits.
+**Key Takeaway:** The same boundary principles apply everywhere, but the execution changes with the relationship. Know your role, your rights, and your limits.
 
 ---
 
@@ -392,7 +392,7 @@ Identify one boundary you need to set. Write it down using this format: "When [s
 
 ### Lesson 1: The Stages of Change
 
-**Learning goal**: Understand Prochaska and DiClemente's Stages of Change model and recognize which stage the person you love might be in.
+**Learning Goal:** Understand Prochaska and DiClemente's Stages of Change model and recognize which stage the person you love might be in.
 
 Change is not a single moment. It is a process with identifiable stages. Understanding where someone is in that process changes what you do and what you expect.
 
@@ -404,15 +404,15 @@ In precontemplation, the most helpful thing you can do is plant seeds of awarene
 
 Knowing the stage does not make the waiting easier. But it helps you understand that their lack of action is not about lack of care. It is about readiness. And readiness cannot be forced.
 
-**Reflection**: Which stage of change do you think the person you love is in right now? What evidence leads you to that assessment? What kind of support matches that stage?
+**Reflection:** Which stage of change do you think the person you love is in right now? What evidence leads you to that assessment? What kind of support matches that stage?
 
-**Key takeaway**: Change is a process, not an event. Meeting someone where they are — instead of where you want them to be — is the most effective support you can offer.
+**Key Takeaway:** Change is a process, not an event. Meeting someone where they are — instead of where you want them to be — is the most effective support you can offer.
 
 ---
 
 ### Lesson 2: Planting Seeds You May Never See Grow
 
-**Learning goal**: Find meaning and motivation in actions that may not produce visible results, trusting that influence works over time.
+**Learning Goal:** Find meaning and motivation in actions that may not produce visible results, trusting that influence works over time.
 
 This might be the hardest part of being a supporter. You do the right things. You listen. You set boundaries. You invite. You stay patient. And nothing seems to change.
 
@@ -424,15 +424,15 @@ Every time you listen without judging, you plant a seed. Every time you express 
 
 This does not mean you should wait forever. There are limits to patience, and we will discuss them. But in this moment, give yourself credit for the quiet, invisible work you are doing. It matters more than you know.
 
-**Exercise**: Write down three seeds you have already planted — things you have said, done, or modeled that the person you love may have noticed, even if they did not respond. Acknowledge them. They count.
+**Exercise:** Write down three seeds you have already planted — things you have said, done, or modeled that the person you love may have noticed, even if they did not respond. Acknowledge them. They count.
 
-**Key takeaway**: Influence is cumulative and often invisible. The seeds you plant today may not bloom for months or years. That does not mean they are not growing.
+**Key Takeaway:** Influence is cumulative and often invisible. The seeds you plant today may not bloom for months or years. That does not mean they are not growing.
 
 ---
 
 ### Lesson 3: Protecting Hope Without Enabling
 
-**Learning goal**: Learn the difference between patient, loving support and enabling behavior that allows the problem to continue unchecked.
+**Learning Goal:** Learn the difference between patient, loving support and enabling behavior that allows the problem to continue unchecked.
 
 There is a fine line between patience and enabling. Both look like waiting. But they come from very different places and lead to very different outcomes.
 
@@ -446,15 +446,15 @@ You can be patient and still hold boundaries. You can be loving and still allow 
 
 If you recognize enabling patterns in yourself, be gentle. You were doing the best you could. But now you know more, and you can begin to shift.
 
-**Reflection**: Is there a way you have been shielding the person you love from the consequences of their screen use? Be honest. What would change if you stopped?
+**Reflection:** Is there a way you have been shielding the person you love from the consequences of their screen use? Be honest. What would change if you stopped?
 
-**Key takeaway**: Patience is not the same as enabling. You can love someone, believe in their capacity to change, and still allow them to face reality.
+**Key Takeaway:** Patience is not the same as enabling. You can love someone, believe in their capacity to change, and still allow them to face reality.
 
 ---
 
 ### Lesson 4: Knowing When You Have Done Enough
 
-**Learning goal**: Give yourself permission to set limits on your own support, recognizing that you cannot save someone who is not ready to participate in their own change.
+**Learning Goal:** Give yourself permission to set limits on your own support, recognizing that you cannot save someone who is not ready to participate in their own change.
 
 You are here because you love someone. That love has driven you to learn, to change your approach, to develop new skills, to stretch your patience beyond what you thought possible. That love is real and powerful and worthy of respect.
 
@@ -468,9 +468,9 @@ This does not mean you give up on them. You can continue to love someone, to lea
 
 Sometimes, stepping back is the most loving thing you can do. It gives them space. It gives you air. And sometimes, it is the absence of your tireless effort that finally creates the space for them to take responsibility for their own.
 
-**Exercise**: Complete this sentence: "I have done enough when..." Write at least three endings. Read them to yourself. Let them sink in. You do not need to reach that point today. But knowing where it is gives you ground to stand on.
+**Exercise:** Complete this sentence: "I have done enough when..." Write at least three endings. Read them to yourself. Let them sink in. You do not need to reach that point today. But knowing where it is gives you ground to stand on.
 
-**Key takeaway**: You are not responsible for saving someone who is not ready to save themselves. Knowing your limits is an act of love — for them and for you.
+**Key Takeaway:** You are not responsible for saving someone who is not ready to save themselves. Knowing your limits is an act of love — for them and for you.
 
 ---
 
