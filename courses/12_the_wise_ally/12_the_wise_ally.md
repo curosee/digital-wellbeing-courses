@@ -12,7 +12,7 @@
 
 ### Lesson 1: Beyond Heavy Use — When It Becomes a Disorder
 
-**Learning goal**: Understand the clinical criteria that distinguish heavy screen use from a diagnosable disorder, using the DSM-5 and ICD-11 frameworks.
+**Learning Goal:** Understand the clinical criteria that distinguish heavy screen use from a diagnosable disorder, using the DSM-5 and ICD-11 frameworks.
 
 There is a difference between someone who uses screens a lot and someone whose screen use has become a disorder. That difference matters. It matters because it changes what kind of help is needed. It matters because it validates what you have been feeling. And it matters because naming something accurately gives you power to address it.
 
@@ -24,15 +24,15 @@ While these criteria focus specifically on gaming, researchers and clinicians in
 
 You are not a clinician. You cannot and should not diagnose anyone. But understanding these criteria gives you a framework for assessing what you are seeing. It moves the conversation from "I think there is a problem" to "There are specific, recognized patterns, and several of them are present."
 
-**Exercise**: Read through the DSM-5 criteria listed above. Without trying to diagnose, note which ones you have observed in the person you love. This is for your own clarity, not for confrontation.
+**Exercise:** Read through the DSM-5 criteria listed above. Without trying to diagnose, note which ones you have observed in the person you love. This is for your own clarity, not for confrontation.
 
-**Key takeaway**: Clinical criteria exist that distinguish heavy use from a disorder. Understanding them gives you clarity and credibility when you need it most.
+**Key Takeaway:** Clinical criteria exist that distinguish heavy use from a disorder. Understanding them gives you clarity and credibility when you need it most.
 
 ---
 
 ### Lesson 2: The Red Flags Checklist
 
-**Learning goal**: Identify specific behavioral red flags that indicate screen use has moved into dangerous territory, beyond what the clinical criteria alone describe.
+**Learning Goal:** Identify specific behavioral red flags that indicate screen use has moved into dangerous territory, beyond what the clinical criteria alone describe.
 
 Clinical criteria give you a framework. But the day-to-day reality often shows up in more immediate, visible ways. These are the red flags — the warning signs that something has gone seriously wrong.
 
@@ -52,15 +52,15 @@ Mood dependence. Their emotional state is tightly linked to screen access. Up wh
 
 These red flags do not all need to be present. Even two or three of them, sustained over time, warrant serious attention.
 
-**Exercise**: Go through the red flags above. For each one, write yes, no, or sometimes. Be honest. This checklist is a tool for clarity, not a weapon.
+**Exercise:** Go through the red flags above. For each one, write yes, no, or sometimes. Be honest. This checklist is a tool for clarity, not a weapon.
 
-**Key takeaway**: Red flags are the daily, visible signs that screen use has become dangerous. Recognizing them clearly helps you know what you are dealing with.
+**Key Takeaway:** Red flags are the daily, visible signs that screen use has become dangerous. Recognizing them clearly helps you know what you are dealing with.
 
 ---
 
 ### Lesson 3: The Mental Health Connection
 
-**Learning goal**: Understand the relationship between compulsive screen use and mental health conditions, including the evidence on depression, anxiety, and risk in adolescents.
+**Learning Goal:** Understand the relationship between compulsive screen use and mental health conditions, including the evidence on depression, anxiety, and risk in adolescents.
 
 Compulsive screen use rarely exists in isolation. It almost always coexists with other mental health challenges — sometimes as a cause, sometimes as an effect, and often as both in a self-reinforcing cycle.
 
@@ -74,15 +74,15 @@ For adults, the picture is similar. Compulsive screen use in adults is associate
 
 This is important for you to understand because it changes the scope of what might be needed. This might not be something that a screen time agreement or a family conversation can fix. This might need professional help. And knowing that is not a defeat. It is a realistic assessment that opens the door to real solutions.
 
-**Reflection**: Have you noticed signs of depression, anxiety, or other mental health challenges in the person you love — beyond the screen use itself? Changes in mood, appetite, sleep, motivation, social engagement? Write down what you have observed.
+**Reflection:** Have you noticed signs of depression, anxiety, or other mental health challenges in the person you love — beyond the screen use itself? Changes in mood, appetite, sleep, motivation, social engagement? Write down what you have observed.
 
-**Key takeaway**: Compulsive screen use is deeply intertwined with depression, anxiety, and other mental health conditions. Addressing only the screen use without addressing the mental health rarely works.
+**Key Takeaway:** Compulsive screen use is deeply intertwined with depression, anxiety, and other mental health conditions. Addressing only the screen use without addressing the mental health rarely works.
 
 ---
 
 ### Lesson 4: Trust Your Gut, But Check the Facts
 
-**Learning goal**: Balance your intuitive sense that something is wrong with an evidence-based assessment, giving yourself both emotional and factual ground to stand on.
+**Learning Goal:** Balance your intuitive sense that something is wrong with an evidence-based assessment, giving yourself both emotional and factual ground to stand on.
 
 You knew something was wrong before you read any of this. Your gut told you. The tightness in your chest. The worry that kept you up. The grief for the relationship or the person you remembered. That instinct is real and it is valuable.
 
@@ -96,9 +96,9 @@ It also means you can make informed decisions about next steps. If you have iden
 
 Trust your gut. It brought you here. And now you have the facts to back it up.
 
-**Exercise**: Write a brief summary — for yourself — of what you know. Include both your felt experience ("I feel worried because...") and the factual indicators ("I have observed these specific red flags..."). This summary is for you. It is your foundation.
+**Exercise:** Write a brief summary — for yourself — of what you know. Include both your felt experience ("I feel worried because...") and the factual indicators ("I have observed these specific red flags..."). This summary is for you. It is your foundation.
 
-**Key takeaway**: Your instinct and the evidence say the same thing. Together, they give you the confidence and clarity to take the next step.
+**Key Takeaway:** Your instinct and the evidence say the same thing. Together, they give you the confidence and clarity to take the next step.
 
 ---
 
@@ -116,7 +116,7 @@ Using the red flags checklist and the DSM-5/ICD-11 criteria from this module, ho
 
 ### Lesson 1: Why Therapy Works for Screen Overuse
 
-**Learning goal**: Understand the evidence-based treatments available for compulsive screen use, so you can speak about professional help with confidence and specificity.
+**Learning Goal:** Understand the evidence-based treatments available for compulsive screen use, so you can speak about professional help with confidence and specificity.
 
 When you suggest therapy, it helps to know what you are suggesting. Not in clinical detail, but enough to speak about it with confidence. Because "you should see someone" is vague and easy to dismiss. "There are specific therapies that have been shown to help people with exactly this pattern" is harder to ignore.
 
@@ -130,15 +130,15 @@ Other approaches that have shown promise include acceptance and commitment thera
 
 The point is this: help exists. It is specific. It is researched. And it works. Knowing this gives you credibility when you raise the topic.
 
-**Exercise**: Write down, in your own words, what you would say to the person you love about why therapy might help. Keep it brief — three to four sentences. Use what you learned here.
+**Exercise:** Write down, in your own words, what you would say to the person you love about why therapy might help. Keep it brief — three to four sentences. Use what you learned here.
 
-**Key takeaway**: Effective, evidence-based treatments for compulsive screen use exist. Knowing this transforms "you need help" into something specific, credible, and hopeful.
+**Key Takeaway:** Effective, evidence-based treatments for compulsive screen use exist. Knowing this transforms "you need help" into something specific, credible, and hopeful.
 
 ---
 
 ### Lesson 2: Overcoming the Stigma Barrier
 
-**Learning goal**: Understand why the person you love might resist the idea of therapy, and learn to address that resistance with empathy rather than argument.
+**Learning Goal:** Understand why the person you love might resist the idea of therapy, and learn to address that resistance with empathy rather than argument.
 
 When you suggest therapy, expect resistance. Not because therapy is bad, but because the suggestion often lands like a verdict: "Something is wrong with you."
 
@@ -154,15 +154,15 @@ And sometimes the resistance is practical. "I do not know how to find someone." 
 
 Your job is not to eliminate the resistance. It is to understand it, acknowledge it, and gently keep the door open.
 
-**Reflection**: What resistance do you anticipate from the person you love? Write it down. For each point of resistance, write one compassionate response.
+**Reflection:** What resistance do you anticipate from the person you love? Write it down. For each point of resistance, write one compassionate response.
 
-**Key takeaway**: Resistance to therapy is normal and understandable. Meeting it with empathy and patience — not argument — is what keeps the door open.
+**Key Takeaway:** Resistance to therapy is normal and understandable. Meeting it with empathy and patience — not argument — is what keeps the door open.
 
 ---
 
 ### Lesson 3: How to Bring It Up
 
-**Learning goal**: Learn specific, tested approaches for suggesting professional help in a way that minimizes shame and maximizes the chance of a positive response.
+**Learning Goal:** Learn specific, tested approaches for suggesting professional help in a way that minimizes shame and maximizes the chance of a positive response.
 
 This conversation is one of the most difficult you may ever have. And the way you approach it matters enormously. Here are strategies that work, drawn from Motivational Interviewing and clinical best practice.
 
@@ -180,15 +180,15 @@ If the person is your child, consider suggesting a family counseling approach ra
 
 If they say no, do not panic. Say, "I understand. I just want you to know the option is there whenever you are ready." And mean it. The seed is planted.
 
-**Exercise**: Write a brief script for how you would bring up therapy. Include an opening "I" statement, a normalizing sentence, and an offer to help with logistics. Practice it out loud.
+**Exercise:** Write a brief script for how you would bring up therapy. Include an opening "I" statement, a normalizing sentence, and an offer to help with logistics. Practice it out loud.
 
-**Key takeaway**: Suggest therapy as an act of love, not a verdict. Frame it as information. Preserve their autonomy. And if they say no, leave the door open.
+**Key Takeaway:** Suggest therapy as an act of love, not a verdict. Frame it as information. Preserve their autonomy. And if they say no, leave the door open.
 
 ---
 
 ### Lesson 4: Finding the Right Help
 
-**Learning goal**: Know what to look for in a therapist or treatment program, and have practical steps for finding appropriate professional support.
+**Learning Goal:** Know what to look for in a therapist or treatment program, and have practical steps for finding appropriate professional support.
 
 If they say yes — or when they do — you want to be ready. Finding the right therapist can be the difference between a positive experience that leads to change and a negative experience that confirms their belief that therapy does not work.
 
@@ -202,9 +202,9 @@ For severe cases — especially where the person has stopped attending school or
 
 One important note: therapy is not just for them. You may benefit enormously from your own therapist or from a support group for families of people with compulsive behaviors. SMART Recovery Family and Friends and similar programs offer structured support specifically for people in your situation.
 
-**Exercise**: Spend thirty minutes researching therapists in your area or online who specialize in compulsive screen use. Write down three names, their specialties, and their contact information. If the person you love is ready, you are ready too.
+**Exercise:** Spend thirty minutes researching therapists in your area or online who specialize in compulsive screen use. Write down three names, their specialties, and their contact information. If the person you love is ready, you are ready too.
 
-**Key takeaway**: Finding the right therapist matters. Look for specific experience with behavioral addictions and evidence-based approaches. And do not forget to get support for yourself.
+**Key Takeaway:** Finding the right therapist matters. Look for specific experience with behavioral addictions and evidence-based approaches. And do not forget to get support for yourself.
 
 ---
 
@@ -222,7 +222,7 @@ Do two things this week. First, research three therapists or counselors who have
 
 ### Lesson 1: When It Is Your Partner
 
-**Learning goal**: Understand the unique challenges and strategies for supporting a romantic partner whose screen use has become compulsive.
+**Learning Goal:** Understand the unique challenges and strategies for supporting a romantic partner whose screen use has become compulsive.
 
 When the person you love is your partner, the screen use feels deeply personal. It is not just a behavior problem. It is a relationship problem. Every hour they spend on a screen instead of with you feels like a choice. A rejection. A statement about where you rank.
 
@@ -234,15 +234,15 @@ Key strategies for partner relationships include having conversations during cal
 
 One critical point: do not sacrifice your own standards for the relationship to keep the peace. If their screen use is genuinely damaging the relationship and they are unwilling to address it, you have the right to say so — clearly, lovingly, and with consequences you are prepared to follow through on.
 
-**Reflection**: What does the screen use cost your relationship specifically? Write down three concrete things you have lost. These are not grievances to weaponize. They are truths that deserve to be named.
+**Reflection:** What does the screen use cost your relationship specifically? Write down three concrete things you have lost. These are not grievances to weaponize. They are truths that deserve to be named.
 
-**Key takeaway**: When your partner's screen use hurts the relationship, you have the right to name it, to set boundaries, and to ask for change. You are equals, and your needs matter as much as theirs.
+**Key Takeaway:** When your partner's screen use hurts the relationship, you have the right to name it, to set boundaries, and to ask for change. You are equals, and your needs matter as much as theirs.
 
 ---
 
 ### Lesson 2: When It Is Your Child
 
-**Learning goal**: Navigate the complex balance of authority, care, and collaboration when your child's screen use has become compulsive.
+**Learning Goal:** Navigate the complex balance of authority, care, and collaboration when your child's screen use has become compulsive.
 
 When the person is your child, the dynamic is different in every way. You have authority. You have responsibility. You have a developmental perspective they do not. And you have a love so fierce it can make you do things that are well-intentioned but counterproductive.
 
@@ -256,15 +256,15 @@ If your child is younger — preteen — you have more room for direct structure
 
 If your child is an older teen or young adult, your authority diminishes and your influence becomes everything. Here, the skills of MI — open questions, affirmations, reflective listening, summarizing — are your most powerful tools. You cannot force change in an 18-year-old. But you can create conditions where change becomes their idea.
 
-**Exercise**: If your child is the person you are worried about, try a Plan B conversation this week. Start with empathy. Share your concern. Then ask, "What do you think we could do about this together?" Write down what happens.
+**Exercise:** If your child is the person you are worried about, try a Plan B conversation this week. Start with empathy. Share your concern. Then ask, "What do you think we could do about this together?" Write down what happens.
 
-**Key takeaway**: With children, collaboration works better than control. Seek to understand before being understood, and involve them in the solution.
+**Key Takeaway:** With children, collaboration works better than control. Seek to understand before being understood, and involve them in the solution.
 
 ---
 
 ### Lesson 3: When It Is a Friend or Sibling
 
-**Learning goal**: Understand the unique limitations and opportunities of supporting a friend or sibling whose screen use concerns you.
+**Learning Goal:** Understand the unique limitations and opportunities of supporting a friend or sibling whose screen use concerns you.
 
 When the person is a friend or sibling, you have the least structural power and, in some ways, the most relational power. You are not their parent. You are not their partner. You have no authority over them. But you may be the person they trust most. The person they will listen to precisely because you have no agenda other than caring about them.
 
@@ -280,15 +280,15 @@ If the person is your sibling and you live together, you may have more daily exp
 
 Know your limits. You cannot save a friend or sibling. You can love them. You can be present. You can say what you see. And then you need to take care of yourself, because watching someone you care about struggle without being able to fix it is its own kind of grief.
 
-**Reflection**: What is your specific concern about your friend or sibling? What would you want to say to them if you could say one thing without fear of damaging the relationship? Write it down.
+**Reflection:** What is your specific concern about your friend or sibling? What would you want to say to them if you could say one thing without fear of damaging the relationship? Write it down.
 
-**Key takeaway**: Friends and siblings support through presence, honesty, and compassion — not through control. Say what you see, offer your presence, and respect the limits of your role.
+**Key Takeaway:** Friends and siblings support through presence, honesty, and compassion — not through control. Say what you see, offer your presence, and respect the limits of your role.
 
 ---
 
 ### Lesson 4: When Multiple Relationships Are Affected
 
-**Learning goal**: Develop strategies for situations where one person's screen use is impacting an entire family or social circle.
+**Learning Goal:** Develop strategies for situations where one person's screen use is impacting an entire family or social circle.
 
 Sometimes the problem does not stay contained. One person's screen overuse ripples outward, affecting the entire family or friend group. A teen's gaming disrupts the whole household. A partner's scrolling creates tension that the children absorb. A friend's withdrawal from the group changes the social dynamics for everyone.
 
@@ -302,9 +302,9 @@ For friend groups, it might mean naming what has changed. "I miss when we used t
 
 If you are considering involving multiple people in a conversation or intervention, do so with care. Make sure it comes from love, not frustration. Make sure the person at the center does not feel ambushed. And consider professional guidance — a family therapist can facilitate these conversations in ways that protect everyone involved.
 
-**Exercise**: Map the ripple effect. Draw a simple diagram showing how the person's screen use affects each person in the family or friend group. Who is impacted? How? This systemic view can reveal patterns and opportunities you have not noticed.
+**Exercise:** Map the ripple effect. Draw a simple diagram showing how the person's screen use affects each person in the family or friend group. Who is impacted? How? This systemic view can reveal patterns and opportunities you have not noticed.
 
-**Key takeaway**: When screen overuse affects multiple relationships, think systemically. Invite collective problem-solving rather than targeting one person. Change in any part of the system affects the whole.
+**Key Takeaway:** When screen overuse affects multiple relationships, think systemically. Invite collective problem-solving rather than targeting one person. Change in any part of the system affects the whole.
 
 ---
 
@@ -322,7 +322,7 @@ Based on the specific relationship you have with the person you are worried abou
 
 ### Lesson 1: You Have Been Through Something Hard
 
-**Learning goal**: Acknowledge and name the grief, anger, exhaustion, and loss you have experienced as a supporter, and give yourself permission to tend to those wounds.
+**Learning Goal:** Acknowledge and name the grief, anger, exhaustion, and loss you have experienced as a supporter, and give yourself permission to tend to those wounds.
 
 We have spent much of this course series focused on what you can do for someone else. This module is entirely about you. Because you have been through something hard. And you deserve healing too.
 
@@ -336,15 +336,15 @@ You may have experienced exhaustion. The kind that sleep does not fix. The kind 
 
 Name what you have been through. Not to wallow in it. But because unnamed pain stays stuck. Named pain can begin to move.
 
-**Reflection**: Complete these sentences honestly. "The hardest part has been..." "I have lost..." "I feel angry about..." "I feel guilty about..." "I am exhausted from..." Let yourself write without filtering. This is for you alone.
+**Reflection:** Complete these sentences honestly. "The hardest part has been..." "I have lost..." "I feel angry about..." "I feel guilty about..." "I am exhausted from..." Let yourself write without filtering. This is for you alone.
 
-**Key takeaway**: You have been through something genuinely hard. Naming your pain is not self-pity. It is the beginning of healing.
+**Key Takeaway:** You have been through something genuinely hard. Naming your pain is not self-pity. It is the beginning of healing.
 
 ---
 
 ### Lesson 2: Secondary Trauma and Supporter Burnout
 
-**Learning goal**: Understand the psychological concepts of secondary trauma and supporter burnout, and recognize their signs in yourself.
+**Learning Goal:** Understand the psychological concepts of secondary trauma and supporter burnout, and recognize their signs in yourself.
 
 There are clinical terms for what you may be experiencing. They matter because they validate that what you feel is not just "being upset." It is a recognized psychological response to prolonged stress.
 
@@ -358,15 +358,15 @@ Signs to watch for in yourself include persistent fatigue that does not improve 
 
 If you recognize several of these, please take them seriously. You are not "just stressed." You may be in burnout. And burnout requires real intervention — rest, support, boundaries, and often professional help.
 
-**Exercise**: Review the signs of burnout listed above. Rate each one on a scale of 1 to 5 based on how much you are experiencing it. Add up your total. This is not a clinical assessment, but it gives you a snapshot of where you stand.
+**Exercise:** Review the signs of burnout listed above. Rate each one on a scale of 1 to 5 based on how much you are experiencing it. Add up your total. This is not a clinical assessment, but it gives you a snapshot of where you stand.
 
-**Key takeaway**: Secondary stress and supporter burnout are real, documented conditions. Recognizing them in yourself is not weakness. It is the first step toward recovery.
+**Key Takeaway:** Secondary stress and supporter burnout are real, documented conditions. Recognizing them in yourself is not weakness. It is the first step toward recovery.
 
 ---
 
 ### Lesson 3: Rebuilding Your Own Life
 
-**Learning goal**: Begin the process of reclaiming the interests, relationships, and identity you may have lost or neglected while focused on supporting someone else.
+**Learning Goal:** Begin the process of reclaiming the interests, relationships, and identity you may have lost or neglected while focused on supporting someone else.
 
 At some point, you may have stopped being yourself. Not all at once. Gradually. The hobbies fell away because you were too worried or too tired. The friendships faded because you did not have the energy. The things that made you you — your interests, your passions, your sense of purpose beyond this situation — got pushed to the margins.
 
@@ -380,15 +380,15 @@ Invest in something just for you. Not something that improves the situation at h
 
 This is not selfish. This is survival. And it is also modeling something important: that a person's life should not revolve around managing someone else's behavior.
 
-**Exercise**: Make a list of ten things that bring you joy or energy that have nothing to do with the person you are supporting. Circle three. Commit to doing at least one of them this week.
+**Exercise:** Make a list of ten things that bring you joy or energy that have nothing to do with the person you are supporting. Circle three. Commit to doing at least one of them this week.
 
-**Key takeaway**: Rebuilding your own life is not abandonment. It is reclamation. You are a whole person, and your life matters beyond this situation.
+**Key Takeaway:** Rebuilding your own life is not abandonment. It is reclamation. You are a whole person, and your life matters beyond this situation.
 
 ---
 
 ### Lesson 4: Getting Help for Yourself
 
-**Learning goal**: Explore the specific support options available to you as a supporter — therapy, support groups, and community resources.
+**Learning Goal:** Explore the specific support options available to you as a supporter — therapy, support groups, and community resources.
 
 You have been learning how to help someone else get help. Now it is time to talk about getting help for yourself.
 
@@ -402,9 +402,9 @@ Online communities can also provide support, though be mindful of quality. Look 
 
 And do not underestimate the power of informal support. A trusted friend who will listen without judgment. A family member who understands the situation. A colleague who checks in on you. These connections sustain you in ways that formal support cannot replace.
 
-**Exercise**: Choose one form of support and take a concrete step toward accessing it this week. Book a therapy appointment. Attend a support group meeting. Call a trusted friend and be honest about how you are doing.
+**Exercise:** Choose one form of support and take a concrete step toward accessing it this week. Book a therapy appointment. Attend a support group meeting. Call a trusted friend and be honest about how you are doing.
 
-**Key takeaway**: Getting help for yourself is not an indulgence. It is a necessity. You deserve the same quality of support that you are trying to give someone else.
+**Key Takeaway:** Getting help for yourself is not an indulgence. It is a necessity. You deserve the same quality of support that you are trying to give someone else.
 
 ---
 
@@ -422,7 +422,7 @@ Write a personal recovery plan. This is not about the other person. This is abou
 
 ### Lesson 1: Relapses Are Part of Recovery
 
-**Learning goal**: Understand that setbacks are a normal, expected part of the change process, and learn to respond to them without losing hope.
+**Learning Goal:** Understand that setbacks are a normal, expected part of the change process, and learn to respond to them without losing hope.
 
 If the person you love begins to change — reduces their screen time, starts therapy, re-engages with life — there will likely come a moment when they slip. They will binge-game for a weekend. They will fall back into old scrolling patterns. They will miss a therapy appointment. They will disappear into the screen again, and all of your hope will feel like it was misplaced.
 
@@ -436,15 +436,15 @@ A helpful response sounds like: "I see that this has been a hard week. I know th
 
 This does not mean you hide your own feelings. You can be disappointed and compassionate at the same time. You can feel frustrated and still choose a response that helps rather than harms. That is what you have been learning throughout this entire course series.
 
-**Reflection**: How do you typically respond to setbacks — in yourself, in others? What response would you want from someone you love if you had a setback?
+**Reflection:** How do you typically respond to setbacks — in yourself, in others? What response would you want from someone you love if you had a setback?
 
-**Key takeaway**: Relapse is part of recovery, not proof of failure. Your response to a setback can either rebuild hope or confirm despair. Choose hope.
+**Key Takeaway:** Relapse is part of recovery, not proof of failure. Your response to a setback can either rebuild hope or confirm despair. Choose hope.
 
 ---
 
 ### Lesson 2: Celebrating Small Wins
 
-**Learning goal**: Train yourself to notice and honor incremental progress, even when the overall situation is still difficult.
+**Learning Goal:** Train yourself to notice and honor incremental progress, even when the overall situation is still difficult.
 
 When you have been hurting for a long time, it becomes easy to see only what is wrong. The brain has a negativity bias — it pays more attention to threats and problems than to improvements and positives. This bias is amplified when you are stressed, exhausted, and watching for red flags.
 
@@ -456,15 +456,15 @@ These are not the solution. But they are signs of life in a landscape that has f
 
 Be careful not to make affirmations sound conditional or backhanded. "You were so great at dinner — why can't you be like that all the time?" is not an affirmation. It is a criticism in disguise. A genuine affirmation has no "but" attached to it.
 
-**Exercise**: This week, notice one small positive thing each day — in them, in the situation, or in yourself. Write it down. At the end of the week, read the list. Let it remind you that change, however slow, is happening.
+**Exercise:** This week, notice one small positive thing each day — in them, in the situation, or in yourself. Write it down. At the end of the week, read the list. Let it remind you that change, however slow, is happening.
 
-**Key takeaway**: Small wins are evidence of possibility. Noticing them sustains your hope and reinforces the changes you want to see.
+**Key Takeaway:** Small wins are evidence of possibility. Noticing them sustains your hope and reinforces the changes you want to see.
 
 ---
 
 ### Lesson 3: The Relationship After the Crisis
 
-**Learning goal**: Begin to envision and work toward a healed relationship, understanding that recovery changes both people and the dynamic between them.
+**Learning Goal:** Begin to envision and work toward a healed relationship, understanding that recovery changes both people and the dynamic between them.
 
 If things improve — if they reduce their screen use, get help, re-engage with life — you might expect to feel pure relief. And you will feel relief. But you may also feel other things that surprise you.
 
@@ -478,15 +478,15 @@ This rebuilding is both a challenge and an opportunity. You have both learned th
 
 Couples therapy or family therapy can be valuable during this phase. A skilled therapist can help you navigate the complex emotions of recovery and rebuild trust, communication, and connection.
 
-**Reflection**: If things improve, what do you want the relationship to look like? Not what it was before, but what it could become. Write down your vision. Share it, when the time is right, with the person you love.
+**Reflection:** If things improve, what do you want the relationship to look like? Not what it was before, but what it could become. Write down your vision. Share it, when the time is right, with the person you love.
 
-**Key takeaway**: Recovery changes both people. The relationship needs to be rebuilt, not restored. That rebuilding can create something stronger than what came before.
+**Key Takeaway:** Recovery changes both people. The relationship needs to be rebuilt, not restored. That rebuilding can create something stronger than what came before.
 
 ---
 
 ### Lesson 4: You Were Always Enough
 
-**Learning goal**: Reflect on your journey, honor what you have learned and who you have become, and carry forward the wisdom you have gained.
+**Learning Goal:** Reflect on your journey, honor what you have learned and who you have become, and carry forward the wisdom you have gained.
 
 You started this journey worried, confused, and probably feeling very alone. You did not know what to do. You may have felt like you were failing. You may have wondered if there was something wrong with you for caring so much, for trying so hard, for not being able to fix it.
 
@@ -498,9 +498,9 @@ You have gained wisdom through this experience that you did not ask for and woul
 
 Carry these things forward. They will serve you in every relationship for the rest of your life. And carry this too: the person who started this course series and the person finishing it are not the same. You have grown. You have changed. And that change — the one change you could always make — was always enough.
 
-**Exercise**: Write a letter to the version of yourself who started this journey. Tell them what you have learned. Tell them what you want them to know. Tell them they are going to be okay.
+**Exercise:** Write a letter to the version of yourself who started this journey. Tell them what you have learned. Tell them what you want them to know. Tell them they are going to be okay.
 
-**Key takeaway**: You were always enough. Not because you had all the answers, but because you kept showing up. That is the most powerful thing anyone can do.
+**Key Takeaway:** You were always enough. Not because you had all the answers, but because you kept showing up. That is the most powerful thing anyone can do.
 
 ---
 

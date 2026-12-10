@@ -60,6 +60,24 @@ Each module contains:
 - A hands-on challenge
 - A badge and XP rewards
 
+### Reserved Lesson Labels
+Every lesson uses the same bold labels, at the start of a line, spelled exactly like this:
+
+| Label | Use |
+|-------|-----|
+| `**Learning Goal:**` | First line of every lesson (one per lesson) |
+| `**Exercise:**` | A practical task inside the lesson |
+| `**Reflection:**` | A writing or thinking prompt (instead of, or in addition to, an exercise) |
+| `**Key Takeaway:**` | Last line of every lesson (one per lesson) |
+
+The colon goes inside the bold markers. The CuroSee app treats these labels as reserved words and shows them in the reader's language, so do not change their casing or wording, and do not translate them in the English source.
+
+### Headings the App Parses
+The app maps Markdown to the YAML lessons by heading. Keep this structure:
+- `# Module N: Title` starts a module.
+- `### Lesson N: Title` starts a lesson. Every `###` (or deeper) heading starts a new lesson section, so do not use `###` headings inside a lesson; use bold text instead.
+- `### Module N Challenge: Title` ends the last lesson of the module.
+
 ---
 
 ## How to Submit Changes
