@@ -399,7 +399,7 @@ The WHO's ICD-11 recognizes Gaming Disorder (code 6C51) as a behavioral addictio
 
 These criteria must be present for at least 12 months and must cause significant impairment. Reviews of many studies estimate that about 2 to 3% of people meet criteria for gaming disorder ([Stevens et al., 2021](https://pubmed.ncbi.nlm.nih.gov/33028074/)), and about 4.6% of adolescents ([Fam, 2018](https://doi.org/10.1111/sjop.12459)). Estimates vary with how gaming disorder is measured.
 
-That means the large majority of young gamers — more than 95% — do not have a disorder. This is important context. Loving games is not the same as being addicted to them.
+That means the large majority of adolescents, including those who game a lot, do not have a disorder. This is important context. Loving games is not the same as being addicted to them.
 
 Here are the distinguishing signs:
 
@@ -411,7 +411,7 @@ If you are concerned, do not panic. Start with a compassionate conversation (use
 
 **Exercise:** If your child is a gamer, run their behavior through the three ICD-11 criteria: impaired control, increasing priority, continuation despite harm. Be honest but not alarmist. Where does your child fall? Write down your assessment.
 
-**Key Takeaway:** Gaming disorder is real but affects a small minority (roughly 3 to 5%) of young gamers. Most children who love games are in the healthy range. Know the three ICD-11 criteria so you can distinguish passion from pathology — and intervene early if needed.
+**Key Takeaway:** Gaming disorder is real but affects a small minority of young people (around 5% of adolescents or fewer, depending on how it is measured). Most children who love games are in the healthy range. Know the three ICD-11 criteria so you can distinguish passion from pathology — and intervene early if needed.
 
 ---
 

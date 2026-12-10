@@ -542,7 +542,7 @@ If you are struggling with depression, anxiety, or thoughts of self-harm, this i
 
 Peer support matters too. If you have a friend who gets it, someone who also wants to change their screen habits, that relationship is gold. Accountability partners, people who check in with each other and support each other's goals, make lasting change much more likely. Research on peer support models for digital wellness shows significantly better outcomes when people do not try to change alone.
 
-You are not alone in this. 50% of teens feel what you feel. And there are people who can help: professionals, peers, mentors, and organizations like LOG OFF that were built by young people for young people.
+You are not alone in this. In one US survey, half of teens said they feel addicted to their phones ([Common Sense Media, 2016](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance)). And there are people who can help: professionals, peers, mentors, and organizations like LOG OFF that were built by young people for young people.
 
 **Exercise:** Identify three people you could talk to if your screen habits or mental health started to feel overwhelming. Write their names down. You do not have to contact them now. But knowing who you would turn to makes it easier if the time comes. If you do not have three people, look up one resource (Crisis Text Line, a school counselor, a helpline) and save the number.
 
@@ -565,3 +565,4 @@ After completing this challenge, you earn the **Resilient Responder** badge.
 - [Crisis Text Line — Text HOME to 741741](https://www.crisistextline.org)
 - [Common Sense Media — Game and App Reviews](https://www.commonsensemedia.org)
 - [Hunt et al. (2018) — No More FOMO: Limiting Social Media Decreases Loneliness and Depression](https://doi.org/10.1521/jscp.2018.37.10.751)
+- [Common Sense Media — Technology Addiction: Concern, Controversy, and Finding Balance (2016)](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance)

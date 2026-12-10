@@ -149,6 +149,12 @@ resources:
     url: "https://www.humanetech.com"
   - title: "Pew Research Center — Teens, Social Media and Technology"
     url: "https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/"
+  - title: "Pew Research Center — Teens, Social Media and Mental Health (2025)"
+    url: "https://www.pewresearch.org/internet/2025/04/22/teens-social-media-and-mental-health/"
+  - title: "Common Sense Media — Technology Addiction: Concern, Controversy, and Finding Balance (2016)"
+    url: "https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance"
+  - title: "Hunt, M. G., et al. (2018) — No More FOMO: Limiting Social Media Decreases Loneliness and Depression"
+    url: "https://doi.org/10.1521/jscp.2018.37.10.751"
   - title: "Common Sense Media — Digital Wellness"
     url: "https://www.commonsensemedia.org"
 

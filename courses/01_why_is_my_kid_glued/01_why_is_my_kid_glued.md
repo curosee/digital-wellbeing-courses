@@ -215,7 +215,7 @@ The critical insight is that the same behavior can be healthy at one age and con
 
 **Learning Goal:** Master the AAP's 5 C's framework as your primary tool for evaluating screen use.
 
-In 2024, the American Academy of Pediatrics made a major shift. Instead of leading with time limits, they introduced the 5 C's of Media Use. This framework is more useful than any timer app because it captures what actually matters.
+The American Academy of Pediatrics now suggests a different starting point. Instead of leading with time limits, its Center of Excellence on Social Media and Youth Mental Health offers the 5 C's of Media Use. This framework is more useful than any timer app because it captures what actually matters.
 
 **1. Child.** Start with your specific child. Their age, temperament, developmental stage, and vulnerabilities matter. A child with anxiety might be more affected by social media than their sibling who shrugs it off. A child with ADHD might find certain games harder to disengage from. There is no one-size-fits-all answer because there is no one-size-fits-all child.
 
@@ -265,7 +265,7 @@ This lesson might be uncomfortable. That is okay. It is also the most important 
 
 Here is the truth: your child's screen habits are shaped more by what you *do* than by what you *say*. Research on family media use consistently shows that children imitate their parents' screen behavior. If you scroll through your phone during dinner, your child learns that phones are welcome at the table. If you check notifications during conversations, your child learns that phones take priority over people.
 
-In a [2025 Pew Research Center survey](https://www.pewresearch.org/internet/2025/10/08/how-parents-approach-their-kids-screen-time/) of US parents, 65% said they themselves spend too much time on their smartphones. Most parents know their own habits are not ideal. The gap between "what I tell my child" and "what I show my child" creates confusion — and resentment.
+In a [2025 Pew Research Center survey](https://www.pewresearch.org/internet/2025/10/08/how-parents-approach-their-kids-screen-time/) of US parents of children aged 12 and under, 65% said they themselves spend too much time on their smartphones. Most parents know their own habits are not ideal. The gap between "what I tell my child" and "what I show my child" creates confusion — and resentment.
 
 Devorah Heitner, author of *Screenwise*, talks about the difference between monitoring and mentoring. Monitoring is watching over your child's shoulder. Mentoring is walking alongside them — and that means being honest about your own struggles. You cannot mentor your child through a challenge you are pretending you do not face.
 

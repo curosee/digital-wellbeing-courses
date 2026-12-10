@@ -180,8 +180,10 @@ resources:
     url: "https://www.crisistextline.org"
   - title: "Common Sense Media — Game and App Reviews"
     url: "https://www.commonsensemedia.org"
-  - title: "JAMA Pediatrics — Social Media and Depression Study"
-    url: "https://jamanetwork.com/journals/jamapediatrics"
+  - title: "Hunt, M. G., et al. (2018) — No More FOMO: Limiting Social Media Decreases Loneliness and Depression"
+    url: "https://doi.org/10.1521/jscp.2018.37.10.751"
+  - title: "Common Sense Media — Technology Addiction: Concern, Controversy, and Finding Balance (2016)"
+    url: "https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance"
 
 gamma_prompt: >
-  Create a visually engaging presentation for teens and young adults (ages 13-25) about building a fulfilling offline life while maintaining a healthy relationship with technology. Modern, bold design with vibrant colors. Cover daily routines, social media detox strategies, balanced gaming, offline hobbies, and stress management without screens. Include the 30-minute social media rule backed by JAMA Pediatrics research. Tone should be encouraging and practical — like a friend who has figured some things out and wants to share. No judgment. No scare tactics. Focus on what you gain, not what you lose.
+  Create a visually engaging presentation for teens and young adults (ages 13-25) about building a fulfilling offline life while maintaining a healthy relationship with technology. Modern, bold design with vibrant colors. Cover daily routines, social media detox strategies, balanced gaming, offline hobbies, and stress management without screens. Include the 30-minute social media experiment from Hunt et al. (2018), Journal of Social and Clinical Psychology. Tone should be encouraging and practical — like a friend who has figured some things out and wants to share. No judgment. No scare tactics. Focus on what you gain, not what you lose.
