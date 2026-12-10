@@ -2,6 +2,7 @@ id: h3
 slug: the-wise-ally
 title: "The Wise Ally"
 subtitle: "Advanced Support When Screen Use Becomes a Crisis"
+description: "Support someone whose screen use has become a crisis. Recognize red flags and links to mental health, suggest professional help without shame, adapt your approach to your relationship, and protect your own recovery for the long road."
 persona: supporter
 level: advanced
 estimated_duration_hours: 3
@@ -48,10 +49,13 @@ gamification:
 
 modules:
   - id: h3-m1
+    index: 1
     title: "Red Flags and Reality Checks"
     subtitle: "When screen use crosses the line"
+    summary: "How to tell when screen use has become a serious problem. You will learn the difference between heavy use and a disorder, a red flags checklist, the links with mental health, and how to check your gut feeling against the facts."
     is_free_without_login: true
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h3-m1-l1
         title: "Beyond Heavy Use — When It Becomes a Disorder"
@@ -72,10 +76,13 @@ modules:
       badge: clear-eyed
 
   - id: h3-m2
+    index: 2
     title: "The Professional Help Conversation"
     subtitle: "Suggesting therapy without shaming"
+    summary: "How to suggest professional help without shame. You will learn which treatments work, how to get past stigma, how to bring the subject up, and how to find the right help."
     is_free_without_login: false
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h3-m2-l1
         title: "Why Therapy Works for Screen Overuse"
@@ -96,10 +103,13 @@ modules:
       badge: bridge-builder
 
   - id: h3-m3
+    index: 3
     title: "Different Relationships, Different Approaches"
     subtitle: "Partner vs parent vs friend strategies"
+    summary: "How your approach changes with the relationship. You will learn strategies for supporting a partner, a child, a friend or sibling, and what to do when several relationships are affected."
     is_free_without_login: false
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: h3-m3-l1
         title: "When It Is Your Partner"
@@ -120,10 +130,13 @@ modules:
       badge: wise-navigator
 
   - id: h3-m4
+    index: 4
     title: "Your Own Recovery"
     subtitle: "Healing from the toll of supporting someone"
+    summary: "Your own recovery after supporting someone through a hard time. You will learn about supporter burnout and secondary trauma, how to rebuild your own life, and where to find help for yourself."
     is_free_without_login: false
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h3-m4-l1
         title: "You Have Been Through Something Hard"
@@ -144,10 +157,13 @@ modules:
       badge: healed-healer
 
   - id: h3-m5
+    index: 5
     title: "The Long Road"
     subtitle: "Patience, hope, and sustainable support"
+    summary: "Patience and hope for the long road. You will learn why relapses are part of recovery, how to celebrate small wins, how to rebuild the relationship after the crisis, and why you were always enough."
     is_free_without_login: false
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h3-m5-l1
         title: "Relapses Are Part of Recovery"

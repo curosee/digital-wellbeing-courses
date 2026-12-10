@@ -2,6 +2,7 @@ id: p1
 slug: why-is-my-kid-glued
 title: "Why Is My Kid Glued to That Screen?"
 subtitle: "Understanding Your Child's Digital World"
+description: "Find out why screens pull so hard on children, how to tell normal use from real warning signs, and how your own habits shape theirs. You finish with a calm, judgment-free map of your family's screen life."
 persona: parent
 level: foundations
 estimated_duration_hours: 3
@@ -42,10 +43,13 @@ gamification:
 
 modules:
   - id: p1-m1
+    index: 1
     title: "The Magnetic Screen"
     subtitle: "Why your child can't look away"
+    summary: "Why screens are so hard for children to put down. You will learn how variable rewards and persuasive design work, what dopamine really does, and which real needs screens meet for your child."
     is_free_without_login: true
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: p1-m1-l1
         title: "The Slot Machine in Their Pocket"
@@ -66,10 +70,13 @@ modules:
       badge: magnetic-screen
 
   - id: p1-m2
+    index: 2
     title: "Is This Normal or Should I Worry?"
     subtitle: "Reading the signals"
+    summary: "How to tell everyday screen use from real warning signs. You will see the spectrum from healthy to worrying, why age changes what is normal, and how the AAP's 5 C's give you a better guide than a timer."
     is_free_without_login: false
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: p1-m2-l1
         title: "The Spectrum of Screen Use"
@@ -90,10 +97,13 @@ modules:
       badge: signal-reader
 
   - id: p1-m3
+    index: 3
     title: "The Mirror Effect"
     subtitle: "How your own screen habits shape theirs"
+    summary: "How your own screen habits shape your child's. You will look honestly at your phone use, the effect of phubbing on children, and how to model better habits without pretending to be perfect."
     is_free_without_login: false
-    estimated_minutes: 45
+    estimated_time_minutes: 45
+    xp: 55
     lessons:
       - id: p1-m3-l1
         title: "Do As I Say, Not As I Scroll"
@@ -114,10 +124,13 @@ modules:
       badge: mirror-gazer
 
   - id: p1-m4
+    index: 4
     title: "Your Family's Screen Story"
     subtitle: "Mapping where you stand"
+    summary: "A calm, judgment-free picture of where your family stands. You will audit the screens in your home, notice what already works, and set a compassionate starting line before making changes."
     is_free_without_login: false
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: p1-m4-l1
         title: "Screen Moments, Not Screen Time"

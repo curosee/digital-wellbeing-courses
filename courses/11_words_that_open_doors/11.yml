@@ -2,6 +2,7 @@ id: h2
 slug: words-that-open-doors
 title: "Words That Open Doors"
 subtitle: "Having the Conversations That Actually Help"
+description: "Learn to talk about screen use without starting a fight. Prepare yourself, open with curiosity, listen with the OARS method, set boundaries that protect you without punishing them, and keep hope alive when they are not ready to change."
 persona: supporter
 level: intermediate
 estimated_duration_hours: 3
@@ -48,10 +49,13 @@ gamification:
 
 modules:
   - id: h2-m1
+    index: 1
     title: "Before You Speak"
     subtitle: "Preparing yourself for a real conversation"
+    summary: "How to prepare yourself before a hard conversation. You will learn why most conversations about screens go wrong, how to check your own emotions, and how to get clear on what you really want."
     is_free_without_login: true
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h2-m1-l1
         title: "Why Most Conversations Go Wrong"
@@ -72,10 +76,13 @@ modules:
       badge: grounded-voice
 
   - id: h2-m2
+    index: 2
     title: "The Art of the Opener"
     subtitle: "Starting without starting a fight"
+    summary: "How to start a conversation without starting a fight. You will learn what matters in the first thirty seconds, how to lead with curiosity and 'I' statements, and how to choose the right time and place."
     is_free_without_login: false
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h2-m2-l1
         title: "The First Thirty Seconds"
@@ -96,10 +103,13 @@ modules:
       badge: door-opener
 
   - id: h2-m3
+    index: 3
     title: "Listen Like You Mean It"
     subtitle: "Advanced listening for hard topics"
+    summary: "Listening that helps on hard topics. You will learn the OARS framework, practice reflective listening, listen for the need behind the words, and know what to do when the other person shuts down."
     is_free_without_login: false
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: h2-m3-l1
         title: "OARS — The Listening Framework That Changes Everything"
@@ -120,10 +130,13 @@ modules:
       badge: deep-listener
 
   - id: h2-m4
+    index: 4
     title: "Boundaries Without Battles"
     subtitle: "Protecting yourself while staying connected"
+    summary: "Boundaries that protect you without becoming punishments. You will learn what makes a good boundary, how to hold it with compassion, and how boundaries differ across relationships."
     is_free_without_login: false
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: h2-m4-l1
         title: "Boundaries Are Not Punishments"
@@ -144,10 +157,13 @@ modules:
       badge: boundary-keeper
 
   - id: h2-m5
+    index: 5
     title: "When They're Not Ready"
     subtitle: "What to do when nothing seems to work"
+    summary: "What to do when the person you love is not ready to change. You will learn the stages of change, how to plant seeds and protect hope without enabling, and how to know when you have done enough."
     is_free_without_login: false
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h2-m5-l1
         title: "The Stages of Change"

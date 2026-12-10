@@ -2,6 +2,7 @@ id: p3
 slug: raising-humans-digital-world
 title: "Raising Humans in a Digital World"
 subtitle: "From Screen Police to Digital Mentor"
+description: "Move from screen police to digital mentor. Learn how apps and algorithms target children, have conversations that work, handle gaming, social media harm, cyberbullying and sexting, and help your child build self-control for life."
 persona: parent
 level: advanced
 estimated_duration_hours: 4
@@ -48,10 +49,13 @@ gamification:
 
 modules:
   - id: p3-m1
+    index: 1
     title: "Behind the Screen"
     subtitle: "How apps, algorithms, and AI target your child"
+    summary: "How apps, algorithms and AI target your child. You will learn how recommendation feeds and persuasive design work, what data apps collect, and how to teach your child to see the machine behind the screen."
     is_free_without_login: true
-    estimated_minutes: 50
+    estimated_time_minutes: 50
+    xp: 60
     lessons:
       - id: p3-m1-l1
         title: "The Algorithm Knows Your Kid"
@@ -75,10 +79,13 @@ modules:
       badge: algorithm-decoder
 
   - id: p3-m2
+    index: 2
     title: "Digital Conversations That Actually Work"
     subtitle: "Motivational Interviewing and Collaborative Problem-Solving with your child"
+    summary: "Conversations about screens that actually work. You will learn why lectures backfire, how to use the OARS skills from Motivational Interviewing, and how to repair a conversation that went wrong."
     is_free_without_login: false
-    estimated_minutes: 50
+    estimated_time_minutes: 50
+    xp: 60
     lessons:
       - id: p3-m2-l1
         title: "Why Lectures Backfire"
@@ -102,10 +109,13 @@ modules:
       badge: conversation-artist
 
   - id: p3-m3
+    index: 3
     title: "The Big Scary Stuff"
     subtitle: "Gaming addiction, social media harm, cyberbullying, and sexting"
+    summary: "How to handle the big worries: gaming that crosses the line, social media harm, cyberbullying and sexting. You will learn the warning signs, how to talk about each topic, and when to get professional help."
     is_free_without_login: false
-    estimated_minutes: 50
+    estimated_time_minutes: 50
+    xp: 60
     lessons:
       - id: p3-m3-l1
         title: "When Gaming Crosses the Line"
@@ -129,10 +139,13 @@ modules:
       badge: steady-hand
 
   - id: p3-m4
+    index: 4
     title: "Building a Child Who Can Self-Regulate"
     subtitle: "From rules to internal compass"
+    summary: "How to help your child move from following rules to self-control. You will learn how to build their inner braking system, teach decision-making, and hand over freedom step by step."
     is_free_without_login: false
-    estimated_minutes: 45
+    estimated_time_minutes: 45
+    xp: 55
     lessons:
       - id: p3-m4-l1
         title: "The Goal Is Not Obedience"
@@ -153,10 +166,13 @@ modules:
       badge: compass-builder
 
   - id: p3-m5
+    index: 5
     title: "The Long Game"
     subtitle: "Digital wisdom for life"
+    summary: "The long game of digital parenting. You will learn to act as a mentor, prepare your child for independence, stay connected as they grow, and pass on lasting digital wisdom."
     is_free_without_login: false
-    estimated_minutes: 45
+    estimated_time_minutes: 45
+    xp: 55
     lessons:
       - id: p3-m5-l1
         title: "The Mentor Mindset"

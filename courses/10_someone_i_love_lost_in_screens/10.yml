@@ -2,6 +2,7 @@ id: h1
 slug: someone-i-love-lost-in-screens
 title: "Someone I Love Is Lost in Screens"
 subtitle: "What You Need to Know (And What You Can Actually Do)"
+description: "For anyone worried about a partner, child, parent or friend. Understand what compulsive screen use looks and feels like from both sides, why willpower is not enough, how to care for yourself, and the small first steps that help."
 persona: supporter
 level: foundations
 estimated_duration_hours: 2.5
@@ -42,10 +43,13 @@ gamification:
 
 modules:
   - id: h1-m1
+    index: 1
     title: "What You See vs What They Feel"
     subtitle: "Understanding screen overuse from both sides"
+    summary: "Understanding screen overuse from both sides. You will see that your worry is valid, what the situation looks like from where you stand, and what it may feel like for the person you love."
     is_free_without_login: true
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h1-m1-l1
         title: "You Are Not Overreacting"
@@ -66,10 +70,13 @@ modules:
       badge: both-sides
 
   - id: h1-m2
+    index: 2
     title: "Why They Can't Just Stop"
     subtitle: "The science behind compulsive screen use"
+    summary: "Why the person you love cannot just stop. You will learn how compulsive screen use works in the brain, the needs it meets, and why willpower alone is not enough."
     is_free_without_login: false
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: h1-m2-l1
         title: "More Than a Bad Habit"
@@ -90,10 +97,13 @@ modules:
       badge: deeper-look
 
   - id: h1-m3
+    index: 3
     title: "Your Pain Matters Too"
     subtitle: "Taking care of yourself in this situation"
+    summary: "Taking care of yourself while someone you love struggles. You will name the toll this takes on you, understand technoference and phubbing, avoid the codependency trap, and put yourself back on the list."
     is_free_without_login: false
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: h1-m3-l1
         title: "The Toll Nobody Talks About"
@@ -114,10 +124,13 @@ modules:
       badge: your-oxygen-mask
 
   - id: h1-m4
+    index: 4
     title: "First Steps"
     subtitle: "What you can actually do right now"
+    summary: "First steps you can take right now. You will separate what you can control from what you cannot, choose small moves over grand interventions, and write a simple first-steps plan."
     is_free_without_login: false
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: h1-m4-l1
         title: "What You Can Control (And What You Cannot)"
