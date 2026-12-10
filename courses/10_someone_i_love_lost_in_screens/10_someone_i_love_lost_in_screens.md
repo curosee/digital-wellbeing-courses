@@ -226,7 +226,7 @@ The term "phubbing" was coined to describe the act of snubbing someone in favor 
 
 Technoference — the everyday intrusions and interruptions of technology in relationships — has been studied extensively by researcher Brandon McDaniel and his colleagues. Their findings are striking. Even small, repeated interruptions from devices during conversations, meals, and shared time erode the sense of being valued. You do not need a dramatic confrontation for damage to occur. The slow drip of interrupted moments is enough.
 
-For parents watching a child disappear into screens, the pain is different but equally real. You may feel rejected by the very person you are trying to protect. You may feel helpless watching them disengage from the family, from school, from friendships. Research published in JAMA Pediatrics has found that teens with compulsive screen use patterns face two to three times the risk of depression and anxiety. You are not imagining the danger. The data supports your concern.
+For parents watching a child disappear into screens, the pain is different but equally real. You may feel rejected by the very person you are trying to protect. You may feel helpless watching them disengage from the family, from school, from friendships. A large US study found that adolescents who spent more than three hours a day on social media were more likely to report later problems such as depression and anxiety ([Riehm et al., JAMA Psychiatry, 2019](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2749480)). These studies show a link, not proof of cause, but you are not imagining the risk. The data supports your concern.
 
 If the person is a partner, you may feel replaced. If the person is a friend, you may feel abandoned. If the person is a sibling, you may feel invisible. The relationship dynamics differ, but the underlying wound is similar: you are reaching for someone who is not reaching back.
 
@@ -387,5 +387,5 @@ Write down three small, specific, non-controlling actions you will take this wee
 - Roberts, J. A., & David, M. E. (2016). "My Life Has Become a Major Distraction from My Cell Phone: Partner Phubbing and Relationship Satisfaction." Computers in Human Behavior.
 - American Psychiatric Association. DSM-5 Criteria for Internet Gaming Disorder.
 - World Health Organization. ICD-11 Criteria for Gaming Disorder.
-- JAMA Pediatrics. Studies on adolescent screen use and mental health outcomes.
+- Riehm, K. E., et al. (2019). "Associations Between Time Spent Using Social Media and Internalizing and Externalizing Problems Among US Youth." JAMA Psychiatry, 76(12), 1266-1273. https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2749480
 - Al-Anon Family Groups: https://al-anon.org/

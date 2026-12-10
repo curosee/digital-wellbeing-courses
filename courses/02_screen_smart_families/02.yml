@@ -178,8 +178,22 @@ resources:
     url: "https://www.commonsensemedia.org/family-media-agreement"
   - title: "Emily Weinstein & Carrie James — Behind Their Screens"
     url: "https://www.behindtheirscreens.com/"
-  - title: "Pew Research: Parenting Children in the Age of Screens (2025)"
+  - title: "Pew Research: How Teens and Parents Approach Screen Time (2024)"
     url: "https://www.pewresearch.org/internet/2024/03/11/how-teens-and-parents-approach-screen-time/"
+  - title: "World Health Organization (2019) — Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age"
+    url: "https://www.who.int/publications/i/item/9789241550536"
+  - title: "American Academy of Pediatrics (2016) — Media and Young Minds (policy statement)"
+    url: "https://doi.org/10.1542/peds.2016-2591"
+  - title: "American Academy of Pediatrics — The 5 C's of Media Use"
+    url: "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/"
+  - title: "Commission « Enfants et écrans » (France, 2024) — Enfants et écrans : à la recherche du temps perdu"
+    url: "https://www.vie-publique.fr/rapport/293978-enfants-et-ecrans-la-recherche-du-temps-perdu"
+  - title: "McArthur, B. A., et al. (2022) — Global Prevalence of Meeting Screen Time Guidelines Among Children 5 Years and Younger (JAMA Pediatrics)"
+    url: "https://doi.org/10.1001/jamapediatrics.2021.6386"
+  - title: "U.S. Surgeon General (2023) — Social Media and Youth Mental Health advisory"
+    url: "https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html"
+  - title: "CDC — Youth Risk Behavior Survey: Dietary, Physical Activity, and Sleep Behaviors (2013–2023)"
+    url: "https://www.cdc.gov/yrbs/dstr/dietary-physical-sleep-behaviors.html"
 
 gamma_prompt: |
   Create a practical, action-oriented slide deck for parents titled "Screen-Smart Families." The tone is warm and encouraging — like a parenting coach who has seen it all. Use clean, structured design with warm colors. Include a visual Family Screen Agreement template, age-by-age guideline graphics, Ross Greene's Plan B conversation flow chart, and a Weekly Reset checklist. Show diverse family structures. Emphasize collaboration over control. Each module gets its own section. End with the Weekly Reset habit as the key sustainable practice.

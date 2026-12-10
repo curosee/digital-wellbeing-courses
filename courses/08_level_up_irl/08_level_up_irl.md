@@ -146,9 +146,9 @@ The key is to reduce the passive, mindless consumption while keeping the parts t
 
 Here is a number worth remembering. Thirty minutes.
 
-A study published in JAMA Pediatrics found that when people reduced their social media use to 30 minutes per day, they experienced significant reductions in depression and loneliness in just three weeks. Not three months. Three weeks.
+In a [2018 University of Pennsylvania experiment](https://doi.org/10.1521/jscp.2018.37.10.751), college students who reduced their social media use to about 30 minutes per day reported less depression and loneliness in just three weeks. Not three months. Three weeks.
 
-Thirty minutes is not zero. You are not cutting yourself off. You are setting a boundary. And that boundary appears to be the sweet spot where you get the benefits of social media (staying connected, seeing what is happening) without the costs (comparison, FOMO, doom-scrolling, wasted time).
+Thirty minutes is not zero. You are not cutting yourself off. You are setting a boundary. And it is a useful target: enough to get the benefits of social media (staying connected, seeing what is happening) without the costs (comparison, FOMO, doom-scrolling, wasted time).
 
 But let's be real. If you are currently using social media for three or four hours a day, going to 30 minutes overnight is a big jump. Here is a more realistic approach.
 
@@ -166,7 +166,7 @@ Turn off all social media notifications. If you are only checking at designated 
 
 **Exercise:** Check your phone's screen time data for social media. Write down your daily average. Now set a goal that is half that number for this week. Set up app timers to enforce it. At the end of the week, reflect on what was hard, what was easy, and how you felt.
 
-**Key Takeaway:** Reducing social media to 30 minutes per day significantly reduces depression and loneliness within three weeks. Get there gradually by cutting your usage in half each week.
+**Key Takeaway:** In one experiment, cutting social media to about 30 minutes per day reduced depression and loneliness within three weeks. Get there gradually by cutting your usage in half each week.
 
 ---
 
@@ -262,7 +262,7 @@ Most gamers are in the healthy category. But the design of modern games, with th
 
 **Learning Goal:** Understand gaming disorder, its prevalence, and the specific design features in games that can lead to compulsive play.
 
-Gaming disorder is recognized by the World Health Organization. It is a real thing. It affects an estimated 4.6% of adolescents. That is not a huge percentage. But for the people affected, it is serious.
+Gaming disorder is recognized by the World Health Organization. It is a real thing. It affects an estimated 4.6% of adolescents ([Fam, 2018](https://doi.org/10.1111/sjop.12459)). That is not a huge percentage. But for the people affected, it is serious.
 
 Gaming disorder is not just "playing a lot of games." It is defined by three criteria. First, impaired control over gaming. You cannot stop when you want to. Second, increasing priority given to gaming over other activities. Gaming takes over. Third, continuation despite negative consequences. You keep playing even when it is clearly hurting you.
 
@@ -542,7 +542,7 @@ If you are struggling with depression, anxiety, or thoughts of self-harm, this i
 
 Peer support matters too. If you have a friend who gets it, someone who also wants to change their screen habits, that relationship is gold. Accountability partners, people who check in with each other and support each other's goals, make lasting change much more likely. Research on peer support models for digital wellness shows significantly better outcomes when people do not try to change alone.
 
-You are not alone in this. 50% of teens feel what you feel. And there are people who can help: professionals, peers, mentors, and organizations like LOG OFF that were built by young people for young people.
+You are not alone in this. In one US survey, half of teens said they feel addicted to their phones ([Common Sense Media, 2016](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance)). And there are people who can help: professionals, peers, mentors, and organizations like LOG OFF that were built by young people for young people.
 
 **Exercise:** Identify three people you could talk to if your screen habits or mental health started to feel overwhelming. Write their names down. You do not have to contact them now. But knowing who you would turn to makes it easier if the time comes. If you do not have three people, look up one resource (Crisis Text Line, a school counselor, a helpline) and save the number.
 
@@ -564,4 +564,5 @@ After completing this challenge, you earn the **Resilient Responder** badge.
 - [Center for Humane Technology](https://www.humanetech.com)
 - [Crisis Text Line — Text HOME to 741741](https://www.crisistextline.org)
 - [Common Sense Media — Game and App Reviews](https://www.commonsensemedia.org)
-- [JAMA Pediatrics — Social Media and Depression Study](https://jamanetwork.com/journals/jamapediatrics)
+- [Hunt et al. (2018) — No More FOMO: Limiting Social Media Decreases Loneliness and Depression](https://doi.org/10.1521/jscp.2018.37.10.751)
+- [Common Sense Media — Technology Addiction: Concern, Controversy, and Finding Balance (2016)](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance)

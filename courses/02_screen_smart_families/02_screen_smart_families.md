@@ -46,7 +46,7 @@ Authoritative parenting has three ingredients:
 
 **Structure.** There are clear, consistent boundaries. Your child knows what is expected. Consequences are predictable and proportionate. You follow through on what you say.
 
-**Explained rationale.** You tell your child *why*. Not in a lecture. In a brief, honest explanation. "We are turning screens off an hour before bed because blue light and stimulating content make it harder for your brain to wind down. I want you to get the sleep you need."
+**Explained rationale.** You tell your child *why*. Not in a lecture. In a brief, honest explanation. "We are turning screens off an hour before bed because exciting videos and games make it harder for your brain to wind down. I want you to get the sleep you need."
 
 This is different from permissive parenting (warm but no structure), authoritarian parenting (strict but no warmth or explanation), and uninvolved parenting (neither warmth nor structure).
 
@@ -157,13 +157,13 @@ If you have a child under five, you are in the most critical window for screen h
 
 Here is what the research says:
 
-**Under 18 months:** The AAP and WHO are aligned — no screen time except video calls with loved ones. At this age, babies learn through face-to-face interaction, physical touch, and sensory exploration. Screens cannot provide what a parent's face, voice, and responsiveness offer. Video chatting is the exception because it involves a live, responsive human on the other end.
+**Under 18 months:** The [AAP (2016)](https://doi.org/10.1542/peds.2016-2591) recommends no screen time except video calls with loved ones. The [WHO (2019)](https://www.who.int/publications/i/item/9789241550536) goes further and recommends no sedentary screen time at all before age 2. At this age, babies learn through face-to-face interaction, physical touch, and sensory exploration. Screens cannot provide what a parent's face, voice, and responsiveness offer. Video chatting is the exception because it involves a live, responsive human on the other end.
 
 **18 to 24 months:** If you choose to introduce screens, stick to high-quality, educational programming and watch together. Co-viewing at this age is essential because toddlers learn more from screens when an adult is narrating, asking questions, and connecting what they see to the real world. A toddler watching alone gets very little from the experience.
 
-**2 to 5 years:** The AAP recommends no more than one hour per day of high-quality programming, co-viewed whenever possible. "High-quality" means educational, age-appropriate, and ad-free — programs from PBS, Sesame Workshop, and similar sources. The difference between a curated educational show and algorithm-driven YouTube content is enormous at this age.
+**2 to 5 years:** The AAP recommends no more than one hour per day of high-quality programming, co-viewed whenever possible. The WHO also recommends no more than one hour of sedentary screen time per day for ages 2 to 4. (In France, a 2024 expert commission recommended no screens before age 3.) "High-quality" means educational, age-appropriate, and ad-free — programs from PBS, Sesame Workshop, and similar sources. The difference between a curated educational show and algorithm-driven YouTube content is enormous at this age.
 
-Only 25% of children under 2 currently meet screen time guidelines. If your family is in the other 75%, you are in good company. The point is not guilt — it is awareness and gradual change.
+Only about 1 in 4 children under 2 meet the "no screen time" guideline ([McArthur et al., 2022](https://doi.org/10.1001/jamapediatrics.2021.6386)). If your family is in the other 75%, you are in good company. The point is not guilt — it is awareness and gradual change.
 
 Practical strategies for the little ones:
 
@@ -222,7 +222,7 @@ This is also the age when research shows the most vulnerability. Jean Twenge's d
 
 Here is what you are navigating:
 
-**The social media question.** Most social media platforms officially require users to be 13 — but 40% of children ages 8 to 12 use social media anyway. You will face pressure from your child: "Everyone has it." That pressure is real. So is the research suggesting that early social media use, especially passive scrolling and social comparison, is associated with worse mental health outcomes.
+**The social media question.** Most social media platforms officially require users to be 13 — but nearly 40% of children ages 8 to 12 use social media anyway ([US Surgeon General, 2023](https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html)). You will face pressure from your child: "Everyone has it." That pressure is real. So is the research suggesting that early social media use, especially passive scrolling and social comparison, is associated with worse mental health outcomes.
 
 You have options. You can hold the line at 13 (or later). You can allow supervised access to certain platforms. You can explore alternatives designed for younger users. There is no single right answer, but there is a right process: talk with your child about *why* you are making the decision you are making, listen to their perspective, and revisit the decision as they mature.
 
@@ -230,7 +230,7 @@ You have options. You can hold the line at 13 (or later). You can allow supervis
 
 **The privacy question.** Tweens want more privacy. This is developmentally normal and healthy. But privacy is not the same as secrecy. You can respect your child's growing need for autonomy while maintaining agreed-upon check-ins. Heitner's framework distinguishes between "monitoring" (watching over their shoulder, which breeds distrust) and "mentoring" (guiding them with regular, respectful conversations).
 
-**The body image issue.** Research shows that 77.6% of adolescent females report body image issues linked to social media. Platforms like Instagram and TikTok are designed around visual comparison. If your tween is starting to engage with these platforms, have honest conversations about filters, editing, and the difference between curated images and real life.
+**The body image issue.** In a survey cited by the [US Surgeon General (2023)](https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html), 46% of adolescents aged 13 to 17 said social media makes them feel worse about their body image. Only 14% said it makes them feel better. Platforms like Instagram and TikTok are designed around visual comparison. If your tween is starting to engage with these platforms, have honest conversations about filters, editing, and the difference between curated images and real life.
 
 **Exercise:** If your child is a tween, ask them this question: "If you could have any phone or app in the world with no rules, what would you choose — and why?" Their answer will tell you a lot about what they want, what their peers are doing, and what matters to them. Use it as a starting point for a collaborative conversation.
 
@@ -456,11 +456,11 @@ This does not have to go perfectly. The fact that you are having the conversatio
 
 If you take away one thing from this entire course, let it be this: protect your child's sleep from screens. Sleep is the foundation that everything else rests on — mood, learning, physical health, emotional regulation, and resilience. When sleep goes, everything else follows.
 
-The research is stark. Between 2010 and 2021, the percentage of 10th and 12th graders sleeping seven or fewer hours per night rose from one-third to nearly one-half. Screens are a major driver.
+The numbers are clear. In the United States, only about 1 in 4 high school students get the recommended 8 or more hours of sleep on school nights ([CDC, Youth Risk Behavior Survey 2023](https://www.cdc.gov/yrbs/dstr/dietary-physical-sleep-behaviors.html)). Screens are one important driver, along with early school start times, homework, and stress.
 
 How do screens steal sleep? Three mechanisms:
 
-**Blue light.** Screens emit blue-spectrum light that suppresses melatonin production — the hormone that signals your brain it is time to sleep. Exposure to blue light within two hours of bedtime delays sleep onset and reduces sleep quality. Night mode and blue-light filters help, but they do not eliminate the effect.
+**Evening light.** Bright light late in the evening, including from screens, can delay the release of melatonin — the hormone that signals your brain it is time to sleep. In everyday use this effect is usually small compared with the content itself and the sleep time a screen takes away. Night mode helps a little, but it does not solve the problem.
 
 **Stimulating content.** A fast-paced game, a dramatic video, a heated group chat — these activate the brain at exactly the time it should be winding down. The arousal persists after the screen is off. Your child lies in bed with a buzzing brain.
 
@@ -478,7 +478,7 @@ Other evidence-based sleep protections:
 
 **Exercise:** For one week, move all devices out of bedrooms 30 minutes before bedtime — including your own. Track whether bedtimes change, whether anyone sleeps better, and how much resistance you encounter. Write down what you observe.
 
-**Key Takeaway:** Screens steal sleep through blue light, stimulating content, and the expectation of notifications. The single most effective change you can make is getting devices out of bedrooms before bedtime.
+**Key Takeaway:** Screens steal sleep mostly through stimulating content and the expectation of notifications, and a little through evening light. The single most effective change you can make is getting devices out of bedrooms before bedtime.
 
 ---
 
@@ -748,3 +748,18 @@ You have completed *Screen-Smart Families.* You have a written Family Screen Agr
 You are ready for the final course in the Parent Pathway: *Raising Humans in a Digital World* — where you will go deeper into the big challenges, learn advanced conversation techniques, and help your child build the self-regulation skills they need for life.
 
 Keep going. You are doing this well.
+
+---
+
+## Course Resources
+
+Studies and guidelines cited in this course:
+
+- [World Health Organization (2019) — Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age](https://www.who.int/publications/i/item/9789241550536)
+- [American Academy of Pediatrics (2016) — Media and Young Minds (policy statement)](https://doi.org/10.1542/peds.2016-2591)
+- [American Academy of Pediatrics — The 5 C's of Media Use](https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/5cs-of-media-use/)
+- [American Academy of Pediatrics — Family Media Plan](https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx)
+- [Commission « Enfants et écrans » (France, 2024) — Enfants et écrans : à la recherche du temps perdu](https://www.vie-publique.fr/rapport/293978-enfants-et-ecrans-la-recherche-du-temps-perdu)
+- [McArthur, B. A., et al. (2022) — Global Prevalence of Meeting Screen Time Guidelines Among Children 5 Years and Younger (JAMA Pediatrics)](https://doi.org/10.1001/jamapediatrics.2021.6386)
+- [U.S. Surgeon General (2023) — Social Media and Youth Mental Health advisory](https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html)
+- [CDC — Youth Risk Behavior Survey: Dietary, Physical Activity, and Sleep Behaviors (2013–2023)](https://www.cdc.gov/yrbs/dstr/dietary-physical-sleep-behaviors.html)

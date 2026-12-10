@@ -195,6 +195,18 @@ resources:
     url: "https://www.commonsensemedia.org/articles"
   - title: "WHO — Gaming Disorder Fact Sheet"
     url: "https://www.who.int/news-room/questions-and-answers/item/addictive-behaviours-gaming-disorder"
+  - title: "Amnesty International (2023) — Driven into Darkness: TikTok's 'For You' feed and mental health content"
+    url: "https://www.amnesty.org/en/latest/news/2023/11/tiktok-risks-pushing-children-towards-harmful-content/"
+  - title: "Stevens, M. W. R., et al. (2021) — Global prevalence of gaming disorder: A systematic review and meta-analysis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33028074/"
+  - title: "Fam, J. Y. (2018) — Prevalence of internet gaming disorder in adolescents: A meta-analysis across three decades"
+    url: "https://doi.org/10.1111/sjop.12459"
+  - title: "U.S. Surgeon General (2023) — Social Media and Youth Mental Health advisory"
+    url: "https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html"
+  - title: "Hunt, M. G., et al. (2018) — No More FOMO: Limiting Social Media Decreases Loneliness and Depression"
+    url: "https://doi.org/10.1521/jscp.2018.37.10.751"
+  - title: "Pew Research Center (2022) — Teens and Cyberbullying 2022"
+    url: "https://www.pewresearch.org/internet/2022/12/15/teens-and-cyberbullying-2022/"
 
 gamma_prompt: |
   Create a deep, thoughtful slide deck for parents titled "Raising Humans in a Digital World — From Screen Police to Digital Mentor." The tone is wise, empathetic, and empowering. Use sophisticated, clean design with deeper, richer colors (navy, forest green, warm amber). Include visuals of the Hook Model, OARS conversation technique, a graduated freedom framework, and the mentor vs. monitor spectrum. Show diverse families navigating real situations. Include infographics for gaming disorder criteria, cyberbullying statistics, and the self-regulation development timeline. End with the mentor mindset and long-game vision. This is a mastery-level course — the design should feel elevated and confident.

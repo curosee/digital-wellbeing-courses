@@ -90,11 +90,11 @@ The Center for Humane Technology, co-founded by former Google design ethicist Tr
 
 Emma Lembke founded LOG OFF when she was a teenager in Alabama. She noticed the impact social media was having on her own mental health and the mental health of her peers, and she decided to do something about it. LOG OFF is a youth-led movement that advocates for a healthier relationship between young people and technology. Emma did not wait for adults to solve the problem. She started the conversation herself.
 
-The dumb phone movement is another form of pushback. Sales of basic phones, the kind with no apps and no internet, have spiked 148% among 18-to-24-year-olds. Young people are voluntarily choosing less technology, not because they are anti-tech, but because they want more control. Companies like Light Phone have built entire brands around the idea of a phone that does less.
+The dumb phone movement is another form of pushback. Some young people are choosing basic phones, the kind with no apps and no internet. They are voluntarily choosing less technology, not because they are anti-tech, but because they want more control. Companies like Light Phone have built entire brands around the idea of a phone that does less.
 
 Legislative efforts are happening too. The EU's Digital Services Act, various US state laws around children's online safety, and global conversations about age-appropriate design all represent attempts to change the systemic incentives we discussed in Lesson 1. These are imperfect and slow-moving, but they matter.
 
-Researchers are producing evidence that matters. The studies we have cited throughout this course, about dopamine, about the 30-minute rule, about FOMO prevalence, about structured strategies reducing addiction symptoms by 47%, all come from researchers committed to understanding this problem and finding solutions.
+Researchers are producing evidence that matters. The studies we have cited throughout this course, about dopamine, about limiting social media, about FOMO, about structured strategies for change, all come from researchers committed to understanding this problem and finding solutions.
 
 And then there is you. If you have made it to this course, you are already part of the solution. You understand the system. You have changed your own habits. You have the knowledge to help others. The movement needs people who get it and who can talk about it in a way that resonates with their peers.
 
@@ -442,7 +442,7 @@ Lead by example, not by announcement. You do not need to make a big declaration 
 
 Have a simple explanation ready. If someone asks why you are not on your phone, keep it light. "I am trying to be more present." "I am doing an experiment." "I just feel better when I am not on it all the time." You do not need to justify yourself. A simple, confident explanation is enough.
 
-Find your people. You do not need everyone in your life to share your digital philosophy. But having even one or two people who get it makes a massive difference. Find them. They are out there. The fact that sales of basic phones have spiked 148% among young adults means this is not a fringe movement. It is growing.
+Find your people. You do not need everyone in your life to share your digital philosophy. But having even one or two people who get it makes a massive difference. Find them. They are out there. Youth-led groups like LOG OFF show that this is not a fringe movement. It is growing.
 
 Expect pushback. Some people will not understand. Some might tease you. Some might feel judged by your choices even though you are not judging them. That is their discomfort, not your problem. You do not need everyone's approval to live according to your values.
 

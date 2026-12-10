@@ -38,7 +38,7 @@ That is what this course is about. Not guilt. Not going cold turkey. Not throwin
 
 Here is a question most of us would rather not answer honestly: How much time do you actually spend on your phone each day?
 
-Most people guess they spend about two to three hours. The real number is almost always higher. Research shows the average person checks their phone 142 times per day. That is roughly once every seven minutes during waking hours.
+Most people guess they spend about two to three hours. The real number is almost always higher. Many people check their phones dozens of times a day, often without deciding to. Your own data will show your real number.
 
 Your phone already tracks this. Both iPhone (Screen Time) and Android (Digital Wellbeing) have built-in tools that show you exactly how much time you spend, which apps consume the most, and how often you pick up your device. If you have never looked at this data, today is the day.
 
@@ -323,7 +323,7 @@ There are four main categories of triggers.
 
 **Situational triggers.** Certain places and contexts make phone use almost automatic. The couch. The bed. Waiting rooms. Public transport. The bathroom. The desk during a dull meeting. These situations have become so tightly linked to phone use that being in the situation is itself the trigger.
 
-**Temporal triggers.** Time of day matters enormously. Many people reach for their phone first thing in the morning before they are even fully awake. The post-lunch energy dip is another vulnerable time. And the evening — when willpower is depleted and you are looking for easy entertainment — is the peak danger zone. Research on sleep disruption consistently links nighttime screen use to poorer sleep quality, in part through blue light's interference with melatonin production.
+**Temporal triggers.** Time of day matters enormously. Many people reach for their phone first thing in the morning before they are even fully awake. The post-lunch energy dip is another vulnerable time. And the evening — when willpower is depleted and you are looking for easy entertainment — is the peak danger zone. Research on sleep consistently links nighttime screen use to poorer sleep — mostly because of what you do on the screen and the sleep time it takes, and a little because bright light late at night can delay melatonin.
 
 **Social triggers.** These include notifications, messages, and the knowledge that other people are active on platforms. Fear of missing out (FOMO) is a powerful social trigger. So is the desire to see how people responded to something you posted.
 

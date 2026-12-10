@@ -92,7 +92,7 @@ The personal cost of the attention economy is something you feel every day — t
 
 **Democracy.** Algorithmic feeds prioritize content that triggers strong reactions. Political outrage and misinformation generate more engagement than nuanced policy discussion. The result: increasingly polarized populations making decisions based on algorithmically amplified emotions rather than informed deliberation. The Center for Humane Technology identifies political polarization as one of the systemic harms of the attention economy.
 
-**Mental health at population scale.** The numbers are staggering. Adults spend over seven hours per day on screens. The average person checks their phone 142 times daily. Research links daily screen time of four or more hours with 45% higher risk of anxiety and 61% higher risk of depression. These are not individual stories — they are population-level effects.
+**Mental health at population scale.** The numbers are large. Many adults spend most of their waking hours in front of screens, and most people check their phones dozens of times a day. In a large US survey, teens with four or more hours of daily screen time were about twice as likely to report anxiety or depression symptoms as teens with less ([CDC, NCHS Data Brief 513, 2024](https://www.cdc.gov/nchs/products/databriefs/db513.htm)). These links do not prove cause. These are not individual stories — they are population-level effects.
 
 **Relationships.** Every moment you spend scrolling is a moment you are not present with the people around you. Research on "phubbing" (phone snubbing — using your phone while someone is trying to interact with you) shows it reduces relationship satisfaction, increases conflict, and makes partners feel devalued. The attention you give to your phone is attention you are taking from someone else.
 
@@ -510,7 +510,7 @@ This is not a prediction of failure. It is an acknowledgment of how behavior cha
 
 The Transtheoretical Model of Change — one of the most widely validated models in psychology, developed by Prochaska and DiClemente — includes relapse as a standard stage. Not an anomaly. Not a deviation. A stage. Just like precontemplation, contemplation, preparation, action, and maintenance, relapse is built into the model because the researchers found that it happened to virtually everyone.
 
-Research on structured behavior change strategies shows that they can reduce addiction symptoms by approximately 47% within six months. That is a remarkable outcome. But note: it is a reduction, not an elimination. Even with the best strategies, some level of backsliding is normal.
+Research on behavior change consistently finds that structured strategies — specific plans, tracking, and adjusting — work better than willpower alone. But note: they reduce problems; they do not eliminate them. Even with the best strategies, some level of backsliding is normal.
 
 Here is why relapse happens from a neurological perspective. The old neural pathways you built over years of compulsive screen use do not disappear when you build new ones. They weaken, but they remain. Under stress, fatigue, emotional upheaval, or significant life changes, the brain reverts to the strongest, most practiced pathways — and for most of us, those pathways still lead to the phone.
 
