@@ -2,6 +2,7 @@ id: p2
 slug: screen-smart-families
 title: "Screen-Smart Families"
 subtitle: "Building Rules, Routines, and Real Connection"
+description: "Turn understanding into a plan your family can live with. Write screen rules together, adapt them to each age, handle pushback calmly, protect sleep and homework, and keep the plan alive with a short weekly check-in."
 persona: parent
 level: intermediate
 estimated_duration_hours: 3.5
@@ -48,10 +49,13 @@ gamification:
 
 modules:
   - id: p2-m1
+    index: 1
     title: "The Family Screen Plan"
     subtitle: "Creating rules that actually work"
+    summary: "Screen rules that actually work. You will learn why most rules fail, how warm, firm and explained rules work better, and how to write a Family Screen Agreement together with your child."
     is_free_without_login: true
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: p2-m1-l1
         title: "Why Most Screen Rules Fail"
@@ -72,10 +76,13 @@ modules:
       badge: plan-builder
 
   - id: p2-m2
+    index: 2
     title: "Age by Age"
     subtitle: "What works for toddlers, kids, tweens, and teens"
+    summary: "What healthy screen use looks like at each age, from toddlers to teens. You will learn what the WHO and AAP recommend for young children and how to adapt your plan as your child grows."
     is_free_without_login: false
-    estimated_minutes: 45
+    estimated_time_minutes: 45
+    xp: 55
     lessons:
       - id: p2-m2-l1
         title: "The Tiny Ones (0-5)"
@@ -96,10 +103,13 @@ modules:
       badge: age-wise
 
   - id: p2-m3
+    index: 3
     title: "When They Push Back"
     subtitle: "Handling resistance without losing your cool"
+    summary: "How to handle pushback without losing your cool. You will learn what happens during a screen meltdown, how to solve problems together with Plan B, and simple scripts that keep everyone calm."
     is_free_without_login: false
-    estimated_minutes: 45
+    estimated_time_minutes: 45
+    xp: 55
     lessons:
       - id: p2-m3-l1
         title: "The Meltdown Moment"
@@ -120,10 +130,13 @@ modules:
       badge: cool-headed
 
   - id: p2-m4
+    index: 4
     title: "Screens and Sleep, School, and Sanity"
     subtitle: "Protecting what matters"
+    summary: "How to protect sleep, homework and family time from screens. You will learn how screens steal sleep, how to screen-proof study time, and how to replace screen time with activities your child enjoys."
     is_free_without_login: false
-    estimated_minutes: 40
+    estimated_time_minutes: 40
+    xp: 50
     lessons:
       - id: p2-m4-l1
         title: "The Sleep Thief"
@@ -144,10 +157,13 @@ modules:
       badge: guardian-of-balance
 
   - id: p2-m5
+    index: 5
     title: "The Weekly Reset"
     subtitle: "Keeping your plan alive"
+    summary: "How to keep your family plan alive. You will set up a 10-minute weekly check-in, adjust the plan without giving in, and celebrate progress instead of chasing perfection."
     is_free_without_login: false
-    estimated_minutes: 35
+    estimated_time_minutes: 35
+    xp: 50
     lessons:
       - id: p2-m5-l1
         title: "Plans Die on Monday"

@@ -45,7 +45,11 @@ digital-wellbeing-courses/
 Each course has two files:
 
 ### YML File (metadata)
-Required fields: `id`, `slug`, `title`, `subtitle`, `persona`, `level`, `estimated_duration_hours`, `goals`, `intended_outcomes`, `gamification`, `modules`, `resources`, `gamma_prompt`
+Required fields: `id`, `slug`, `title`, `subtitle`, `description`, `persona`, `level`, `estimated_duration_hours`, `goals`, `intended_outcomes`, `gamification`, `modules`, `resources`, `gamma_prompt`
+
+`description` is the course summary shown in the app catalog and course page (2–3 sentences, 150–300 characters). Without it, the app falls back to the list of goals.
+
+Each module needs: `id`, `index`, `title`, `summary`, `is_free_without_login`, `estimated_time_minutes`, `xp`, `lessons` (each with `id`, `title`, `summary`) and `challenge`. `subtitle` is optional and is not shown by the app. The CuroSee parser (`src/lib/course-source-parser.ts` in the app repo) reads `summary` and `estimated_time_minutes`; `estimated_minutes` and a module without `summary` leave the module description empty in the app.
 
 ### MD File (content)
 Full lesson text with exercises, challenges, and resources. Uses Markdown with clear heading hierarchy.
