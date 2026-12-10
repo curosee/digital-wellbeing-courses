@@ -551,7 +551,9 @@ Where to turn:
 
 **School counselor.** Schools often have resources and can provide a supportive environment during the process.
 
-**Crisis resources.** If your child is in immediate danger or expressing suicidal thoughts, contact the 988 Suicide & Crisis Lifeline (call or text 988) or go to your nearest emergency room.
+**Crisis resources.** If your child is in immediate danger or expressing suicidal thoughts, get help right away. Do not wait.
+
+> **Need help now?** If you or someone else is in immediate danger, call your local emergency number (for example 112 in Europe or 911 in North America) or go to the nearest emergency department. To find a free, confidential helpline in your country, visit [findahelpline.com](https://findahelpline.com). In the United States, you can call or text 988 (Suicide & Crisis Lifeline).
 
 A note on medication: there is no medication specifically approved for screen addiction. However, if your child has underlying conditions like ADHD, depression, or anxiety that are driving compulsive screen use, treating those conditions can reduce problematic digital behavior.
 

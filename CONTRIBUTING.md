@@ -48,6 +48,16 @@ Thank you for caring about digital wellness enough to contribute. Whether you're
 - Blaming parents, youth, or anyone for their habits
 - Culture-specific idioms that don't translate
 - Emojis in course content
+- Country-specific crisis numbers presented as if they work everywhere
+
+### Safety and Crisis Resources
+Learners read these courses in English, French, Spanish, Arabic and Persian, in many countries. Wherever a lesson talks about danger, self-harm or suicide, use the standard crisis block below instead of a single national hotline. Keep its wording identical so the CuroSee app can recognise it and show localized resources:
+
+```markdown
+> **Need help now?** If you or someone else is in immediate danger, call your local emergency number (for example 112 in Europe or 911 in North America) or go to the nearest emergency department. To find a free, confidential helpline in your country, visit [findahelpline.com](https://findahelpline.com). In the United States, you can call or text 988 (Suicide & Crisis Lifeline).
+```
+
+National services (988, Crisis Text Line, SAMHSA, Psychology Today) may be listed as clearly labelled examples, for example "Crisis Text Line (US example)".
 
 ### Structure
 Each course follows this structure:

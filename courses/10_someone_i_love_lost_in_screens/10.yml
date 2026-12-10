@@ -138,6 +138,8 @@ modules:
       badge: first-steps
 
 resources:
+  - title: "Find A Helpline — free, confidential helplines in your country"
+    url: "https://findahelpline.com"
   - title: "Compensatory Internet Use Model — Kardefelt-Winther (2014)"
     url: "https://doi.org/10.1016/j.chb.2013.10.003"
   - title: "Technoference: The Interference of Technology in Couple Relationships — McDaniel & Coyne"

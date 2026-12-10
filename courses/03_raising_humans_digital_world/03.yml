@@ -177,6 +177,8 @@ modules:
       badge: digital-mentor
 
 resources:
+  - title: "Find A Helpline — free, confidential helplines in your country"
+    url: "https://findahelpline.com"
   - title: "Center for Humane Technology — The CHT Perspective"
     url: "https://www.humanetech.com/the-cht-perspective"
   - title: "Ross Greene — Lives in the Balance (Collaborative & Proactive Solutions)"

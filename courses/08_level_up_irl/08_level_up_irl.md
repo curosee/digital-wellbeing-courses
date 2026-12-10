@@ -538,13 +538,15 @@ But here is the truth. Every single person who has overcome a serious struggle h
 
 If your screen habits are affecting your sleep, your grades, your relationships, or your mental health in a way that feels beyond your control, tell someone. A parent. A school counselor. A doctor. A trusted adult. You do not need a perfect speech. You can say something as simple as "I am having a hard time with my phone and I do not know what to do."
 
-If you are struggling with depression, anxiety, or thoughts of self-harm, this is bigger than screen habits. Please reach out to a mental health professional. Your school likely has resources. Crisis Text Line is available (text HOME to 741741). You can talk to your doctor. These are not signs of weakness. They are signs of intelligence.
+If you are struggling with depression, anxiety, or thoughts of self-harm, this is bigger than screen habits. Please reach out to a mental health professional. Your school likely has resources. You can talk to your doctor. These are not signs of weakness. They are signs of intelligence.
+
+> **Need help now?** If you or someone else is in immediate danger, call your local emergency number (for example 112 in Europe or 911 in North America) or go to the nearest emergency department. To find a free, confidential helpline in your country, visit [findahelpline.com](https://findahelpline.com). In the United States, you can call or text 988 (Suicide & Crisis Lifeline).
 
 Peer support matters too. If you have a friend who gets it, someone who also wants to change their screen habits, that relationship is gold. Accountability partners, people who check in with each other and support each other's goals, make lasting change much more likely. Research on peer support models for digital wellness shows significantly better outcomes when people do not try to change alone.
 
 You are not alone in this. In one US survey, half of teens said they feel addicted to their phones ([Common Sense Media, 2016](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance)). And there are people who can help: professionals, peers, mentors, and organizations like LOG OFF that were built by young people for young people.
 
-**Exercise:** Identify three people you could talk to if your screen habits or mental health started to feel overwhelming. Write their names down. You do not have to contact them now. But knowing who you would turn to makes it easier if the time comes. If you do not have three people, look up one resource (Crisis Text Line, a school counselor, a helpline) and save the number.
+**Exercise:** Identify three people you could talk to if your screen habits or mental health started to feel overwhelming. Write their names down. You do not have to contact them now. But knowing who you would turn to makes it easier if the time comes. If you do not have three people, look up one resource (a school counselor, or a helpline in your country from findahelpline.com) and save the number.
 
 **Key Takeaway:** Asking for help is not weakness. It is one of the bravest and smartest things you can do. If your screen habits or mental health feel beyond your control, reach out. You do not have to do this alone.
 
@@ -562,7 +564,8 @@ After completing this challenge, you earn the **Resilient Responder** badge.
 
 - [LOG OFF movement (founded by Emma Lembke)](https://www.logoffmovement.org)
 - [Center for Humane Technology](https://www.humanetech.com)
-- [Crisis Text Line — Text HOME to 741741](https://www.crisistextline.org)
+- [Find A Helpline — free, confidential helplines in your country](https://findahelpline.com)
+- [Crisis Text Line (US example) — Text HOME to 741741](https://www.crisistextline.org)
 - [Common Sense Media — Game and App Reviews](https://www.commonsensemedia.org)
 - [Hunt et al. (2018) — No More FOMO: Limiting Social Media Decreases Loneliness and Depression](https://doi.org/10.1521/jscp.2018.37.10.751)
 - [Common Sense Media — Technology Addiction: Concern, Controversy, and Finding Balance (2016)](https://www.commonsensemedia.org/research/technology-addiction-concern-controversy-and-finding-balance)
