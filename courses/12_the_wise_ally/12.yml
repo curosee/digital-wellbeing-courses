@@ -168,6 +168,8 @@ modules:
       badge: steady-light
 
 resources:
+  - title: "Find A Helpline — free, confidential helplines in your country"
+    url: "https://findahelpline.com"
   - title: "American Psychiatric Association — DSM-5 Internet Gaming Disorder"
     url: "https://www.psychiatry.org/patients-families/internet-gaming"
   - title: "World Health Organization — ICD-11 Gaming Disorder"
@@ -182,7 +184,7 @@ resources:
     url: "https://www.psychologytoday.com/us/therapists"
   - title: "Game Quitters — Support for Gaming Disorder"
     url: "https://gamequitters.com/"
-  - title: "SAMHSA National Helpline"
+  - title: "SAMHSA National Helpline (United States)"
     url: "https://www.samhsa.gov/find-help/national-helpline"
 
 gamma_prompt: |

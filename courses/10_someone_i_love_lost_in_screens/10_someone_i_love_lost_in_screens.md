@@ -22,6 +22,10 @@ Here is what matters right now. The fact that you are here means you are already
 
 Research consistently shows that the people closest to someone with compulsive screen use experience real distress. You may feel lonely in a room full of people. You may feel angry and then guilty for being angry. You may grieve the relationship or the person you remember. All of that is valid.
 
+Most of the time there is no emergency, and you have time to learn. The one exception: if you ever believe the person you love is in danger — talking about suicide or self-harm, or unable to care for themselves — do not wait and do not handle it alone.
+
+> **Need help now?** If you or someone else is in immediate danger, call your local emergency number (for example 112 in Europe or 911 in North America) or go to the nearest emergency department. To find a free, confidential helpline in your country, visit [findahelpline.com](https://findahelpline.com). In the United States, you can call or text 988 (Suicide & Crisis Lifeline).
+
 You do not need to have all the answers today. You do not even need to do anything yet. Right now, the most important thing is this: your concern matters. Your pain matters. And there are things you can learn and do that will help — not to control another person, but to take care of yourself and to be the kind of support that actually makes a difference.
 
 **Reflection**: Write down the moment when you first thought, "Something is not right." What did you notice? How did it make you feel? There is no wrong answer here.
@@ -382,6 +386,7 @@ Write down three small, specific, non-controlling actions you will take this wee
 
 # Course Resources
 
+- Find A Helpline — free, confidential helplines in your country: https://findahelpline.com
 - Kardefelt-Winther, D. (2014). "A Conceptual and Methodological Critique of Internet Addiction Research: Towards a Model of Compensatory Internet Use." Computers in Human Behavior.
 - McDaniel, B. T., & Coyne, S. M. (2016). "Technoference: The Interference of Technology in Couple Relationships and Implications for Women's Personal and Relational Well-Being." Psychology of Popular Media Culture.
 - Roberts, J. A., & David, M. E. (2016). "My Life Has Become a Major Distraction from My Cell Phone: Partner Phubbing and Relationship Satisfaction." Computers in Human Behavior.

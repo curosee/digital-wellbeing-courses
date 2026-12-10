@@ -326,7 +326,7 @@ For this person, peer support is not enough. They need professional help. A scho
 
 This is a hard shift. You might worry about overreacting. You might worry about betraying their trust. You might worry about being wrong. Here is a useful guideline: if you are genuinely worried about someone's wellbeing, you are not overreacting. Trust your instincts.
 
-How to step up: express concern without judgment. "I have noticed you seem really stressed lately and I am worried about you." Offer specific help. "Would you want me to come with you to talk to the school counselor?" Know the resources. Have the Crisis Text Line number (text HOME to 741741), know where your school counselor's office is, know what mental health resources are available in your community.
+How to step up: express concern without judgment. "I have noticed you seem really stressed lately and I am worried about you." Offer specific help. "Would you want me to come with you to talk to the school counselor?" Know the resources. Save a helpline number for your country (you can find one at findahelpline.com; in the United States, call or text 988), know where your school counselor's office is, know what mental health resources are available in your community. If someone is in immediate danger, call your local emergency number.
 
 And take care of yourself too. Supporting a friend through a mental health crisis is emotionally heavy. You are not a therapist. You do not need to carry their weight alone. Make sure you have your own support system in place.
 
@@ -592,5 +592,6 @@ After completing this challenge, you earn the **Change Maker** badge.
 - [Center for Humane Technology](https://www.humanetech.com)
 - [The Social Dilemma (documentary)](https://www.thesocialdilemma.com)
 - [Design for Wellbeing (Stanford d.school)](https://dschool.stanford.edu)
-- [Crisis Text Line — Text HOME to 741741](https://www.crisistextline.org)
+- [Find A Helpline — free, confidential helplines in your country](https://findahelpline.com)
+- [Crisis Text Line (US example) — Text HOME to 741741](https://www.crisistextline.org)
 - [Pew Research Center — Teens, Social Media and Technology](https://www.pewresearch.org/internet/2024/12/12/teens-social-media-and-technology-2024/)

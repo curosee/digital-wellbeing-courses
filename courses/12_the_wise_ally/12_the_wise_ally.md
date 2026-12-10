@@ -50,6 +50,10 @@ Deception. Hiding screen use. Lying about how much time they spend. Creating sec
 
 Mood dependence. Their emotional state is tightly linked to screen access. Up when they are online. Down when they are not. Using screens specifically to manage negative emotions, with decreasing ability to cope any other way.
 
+Some signs are emergencies, not red flags. If the person talks about suicide or self-harm, threatens to hurt someone, or cannot take care of basic needs, get help immediately — even if they are angry with you for it.
+
+> **Need help now?** If you or someone else is in immediate danger, call your local emergency number (for example 112 in Europe or 911 in North America) or go to the nearest emergency department. To find a free, confidential helpline in your country, visit [findahelpline.com](https://findahelpline.com). In the United States, you can call or text 988 (Suicide & Crisis Lifeline).
+
 These red flags do not all need to be present. Even two or three of them, sustained over time, warrant serious attention.
 
 **Exercise**: Go through the red flags above. For each one, write yes, no, or sometimes. Be honest. This checklist is a tool for clarity, not a weapon.
@@ -196,7 +200,7 @@ Look for a therapist who has specific experience with behavioral addictions, int
 
 Questions to ask a potential therapist include: Do you have experience working with internet or gaming overuse? What approach do you use? (Look for CBT, MI, or ACT.) Do you work with families or just individuals? How do you measure progress? What does a typical treatment plan look like?
 
-Where to look: Psychology Today's therapist finder allows you to search by specialty. Your primary care provider may have referrals. Organizations like Game Quitters, SMART Recovery, and the SAMHSA National Helpline can point you in the right direction. If you are in a rural area or cost is a barrier, telehealth options have expanded dramatically and can provide access to specialized therapists regardless of location.
+Where to look depends on where you live. Your doctor or primary care provider may have referrals. National health services and professional associations of psychologists often list therapists by specialty. Online programs like Game Quitters and SMART Recovery are available in many countries. In the United States, Psychology Today's therapist finder and the SAMHSA National Helpline can point you in the right direction. If you are in a rural area or cost is a barrier, telehealth options have expanded dramatically and can provide access to specialized therapists regardless of location.
 
 For severe cases — especially where the person has stopped attending school or work, is experiencing significant mental health crises, or has been unable to change despite outpatient therapy — residential treatment programs exist that specialize in internet and gaming addiction. These are intensive and costly, but they can be life-changing for people in crisis.
 
@@ -525,5 +529,6 @@ Write a letter to yourself — the person who started this journey worried, exha
 - Roberts, J. A., & David, M. E. (2016). "My Life Has Become a Major Distraction from My Cell Phone." Computers in Human Behavior, 54, 134-141.
 - SMART Recovery Family & Friends: https://www.smartrecovery.org/family/
 - Game Quitters: https://gamequitters.com/
-- SAMHSA National Helpline: https://www.samhsa.gov/find-help/national-helpline
-- Psychology Today Therapist Finder: https://www.psychologytoday.com/us/therapists
+- SAMHSA National Helpline (United States): https://www.samhsa.gov/find-help/national-helpline
+- Psychology Today Therapist Finder (United States): https://www.psychologytoday.com/us/therapists
+- Find A Helpline — free, confidential helplines in your country: https://findahelpline.com
