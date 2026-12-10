@@ -71,6 +71,19 @@ modules:
       id: s2-m1-ch1
       title: "Seven Screen-Free Mornings"
       description: "Commit to not looking at your phone for the first 60 minutes after waking up for seven consecutive days. Use a physical alarm clock. Fill the time with a simple routine you design. Track each morning with a brief note: What did you do instead? How did the day feel different? At the end of seven days, reflect on what you noticed."
+      translations:
+        fr:
+          title: "Sept matins sans écran"
+          description: "Pendant sept jours d'affilée, ne regardez pas votre téléphone pendant les 60 premières minutes après le réveil. Utilisez un vrai réveil. Remplissez ce temps avec une routine simple que vous aurez conçue. Notez brièvement chaque matin : qu'avez-vous fait à la place ? En quoi la journée était-elle différente ? Au bout de sept jours, faites le point sur ce que vous avez remarqué."
+        es:
+          title: "Siete mañanas sin pantallas"
+          description: "Durante siete días seguidos, no mires el teléfono en los primeros 60 minutos después de despertarte. Usa un despertador físico. Llena ese tiempo con una rutina sencilla diseñada por ti. Anota cada mañana una nota breve: ¿qué hiciste en su lugar? ¿En qué se notó diferente el día? Al cabo de siete días, reflexiona sobre lo que observaste."
+        ar:
+          title: "سبعة صباحات بلا شاشات"
+          description: "التزم بعدم النظر إلى هاتفك خلال أول 60 دقيقة بعد الاستيقاظ لمدة سبعة أيام متتالية. استخدم منبّهًا عاديًا. املأ هذا الوقت بروتين بسيط تصمّمه بنفسك. دوِّن كل صباح ملاحظة قصيرة: ماذا فعلت بدلًا من ذلك؟ وكيف اختلف يومك؟ وفي نهاية الأيام السبعة، تأمّل فيما لاحظته."
+        fa:
+          title: "هفت صبح بدون صفحه‌نمایش"
+          description: "هفت روز پشت سر هم، در ۶۰ دقیقهٔ اول بعد از بیدار شدن به گوشی‌تان نگاه نکنید. از یک ساعت زنگ‌دار معمولی استفاده کنید. این زمان را با روال ساده‌ای که خودتان طراحی می‌کنید پر کنید. هر صبح یادداشتی کوتاه بنویسید: به جای گوشی چه کردید؟ روزتان چه فرقی داشت؟ در پایان هفت روز، به آنچه متوجه شدید فکر کنید."
 
   - id: s2-m2
     index: 2
@@ -99,6 +112,19 @@ modules:
       id: s2-m2-ch1
       title: "Five Days of Deep Focus"
       description: "For five consecutive workdays, protect at least one 45-minute block of deep work. Phone in another room, notifications off, single task only. After each block, write one sentence about what you accomplished and how it felt. At the end, reflect on the difference between fragmented and focused work."
+      translations:
+        fr:
+          title: "Cinq jours de concentration profonde"
+          description: "Pendant cinq jours de travail consécutifs, protégez au moins un bloc de 45 minutes de travail en profondeur : téléphone dans une autre pièce, notifications coupées, une seule tâche. Après chaque bloc, écrivez une phrase sur ce que vous avez accompli et ce que vous avez ressenti. À la fin, réfléchissez à la différence entre un travail fragmenté et un travail concentré."
+        es:
+          title: "Cinco días de concentración profunda"
+          description: "Durante cinco días laborables seguidos, protege al menos un bloque de 45 minutos de trabajo profundo: teléfono en otra habitación, notificaciones desactivadas y una sola tarea. Después de cada bloque, escribe una frase sobre lo que lograste y cómo te sentiste. Al final, reflexiona sobre la diferencia entre el trabajo fragmentado y el trabajo concentrado."
+        ar:
+          title: "خمسة أيام من التركيز العميق"
+          description: "لمدة خمسة أيام عمل متتالية، احمِ فترة واحدة على الأقل مدتها 45 دقيقة للعمل العميق: الهاتف في غرفة أخرى، والإشعارات متوقفة، ومهمة واحدة فقط. بعد كل فترة، اكتب جملة واحدة عمّا أنجزته وكيف شعرت. وفي النهاية، تأمّل في الفرق بين العمل المتقطّع والعمل المركّز."
+        fa:
+          title: "پنج روز تمرکز عمیق"
+          description: "پنج روز کاری پشت سر هم، دست‌کم یک بازهٔ ۴۵ دقیقه‌ای را برای کار عمیق حفظ کنید: گوشی در اتاقی دیگر، اعلان‌ها خاموش، فقط یک کار. بعد از هر بازه، یک جمله دربارهٔ آنچه انجام دادید و حسی که داشتید بنویسید. در پایان، به تفاوت کار پراکنده و کار متمرکز فکر کنید."
 
   - id: s2-m3
     index: 3
@@ -124,6 +150,19 @@ modules:
       id: s2-m3-ch1
       title: "The Friction Overhaul"
       description: "Complete a full friction audit of your digital life. Implement at least three friction-based changes across your phone, computer, and physical spaces. Document each change and track its effect over one week. Share what worked best with a friend, family member, or fellow course participant."
+      translations:
+        fr:
+          title: "La grande révision des frictions"
+          description: "Faites un audit complet des frictions dans votre vie numérique. Mettez en place au moins trois changements de friction sur votre téléphone, votre ordinateur et dans vos espaces physiques. Notez chaque changement et suivez son effet pendant une semaine. Partagez ce qui a le mieux fonctionné avec un ami, un proche ou un autre participant au cours."
+        es:
+          title: "La gran revisión de fricciones"
+          description: "Haz una auditoría completa de fricción en tu vida digital. Aplica al menos tres cambios de fricción en tu teléfono, tu computadora u ordenador y tus espacios físicos. Documenta cada cambio y sigue su efecto durante una semana. Comparte lo que mejor funcionó con un amigo, un familiar u otra persona del curso."
+        ar:
+          title: "إعادة تصميم الاحتكاك"
+          description: "أجرِ تدقيقًا كاملًا للاحتكاك في حياتك الرقمية. طبّق ثلاثة تغييرات على الأقل قائمة على الاحتكاك في هاتفك وحاسوبك ومساحاتك المادية. وثّق كل تغيير وتابِع أثره لمدة أسبوع. شارك ما نجح أكثر مع صديق أو أحد أفراد العائلة أو مشارك آخر في الدورة."
+        fa:
+          title: "بازطراحی اصطکاک"
+          description: "یک ممیزی کامل از اصطکاک در زندگی دیجیتالتان انجام دهید. دست‌کم سه تغییر مبتنی بر اصطکاک را در گوشی، رایانه و فضاهای فیزیکی‌تان اجرا کنید. هر تغییر را ثبت کنید و اثرش را یک هفته دنبال کنید. آنچه را بهتر از همه جواب داد با یک دوست، یکی از اعضای خانواده یا یکی دیگر از شرکت‌کنندگان دوره در میان بگذارید."
 
   - id: s2-m4
     index: 4
@@ -149,6 +188,19 @@ modules:
       id: s2-m4-ch1
       title: "Seven Nights of Wind-Down"
       description: "Design and follow an evening wind-down routine for seven consecutive nights. No screens for the last 60 minutes before bed. Track your sleep quality each morning with a simple rating (1-10) and one sentence about how you slept. At the end of seven nights, compare your sleep ratings to your normal baseline."
+      translations:
+        fr:
+          title: "Sept soirs pour décompresser"
+          description: "Concevez et suivez une routine du soir pour décompresser pendant sept soirs d'affilée. Pas d'écran pendant les 60 dernières minutes avant le coucher. Chaque matin, notez la qualité de votre sommeil (de 1 à 10) et écrivez une phrase sur votre nuit. Au bout de sept nuits, comparez ces notes à vos nuits habituelles."
+        es:
+          title: "Siete noches para desconectar"
+          description: "Diseña y sigue una rutina de desconexión nocturna durante siete noches seguidas. Sin pantallas en los últimos 60 minutos antes de dormir. Cada mañana, puntúa la calidad de tu sueño (de 1 a 10) y escribe una frase sobre cómo dormiste. Al cabo de siete noches, compara esas puntuaciones con tus noches habituales."
+        ar:
+          title: "سبع ليالٍ من الاسترخاء قبل النوم"
+          description: "صمِّم روتينًا مسائيًا للاسترخاء واتبعه سبع ليالٍ متتالية. لا شاشات خلال آخر 60 دقيقة قبل النوم. قيّم جودة نومك كل صباح بدرجة بسيطة (من 1 إلى 10) واكتب جملة واحدة عن نومك. وفي نهاية الليالي السبع، قارن هذه الدرجات بنومك المعتاد."
+        fa:
+          title: "هفت شب آرام شدن پیش از خواب"
+          description: "یک روال شبانه برای آرام شدن طراحی کنید و هفت شب پشت سر هم آن را اجرا کنید. در ۶۰ دقیقهٔ آخر پیش از خواب، هیچ صفحه‌نمایشی نه. هر صبح به کیفیت خوابتان نمره‌ای ساده (از ۱ تا ۱۰) بدهید و یک جمله دربارهٔ خوابتان بنویسید. در پایان هفت شب، این نمره‌ها را با خواب همیشگی‌تان مقایسه کنید."
 
   - id: s2-m5
     index: 5
@@ -177,6 +229,19 @@ modules:
       id: s2-m5-ch1
       title: "Your Intentional Digital Life Plan"
       description: "Create your personal Intentional Digital Life plan. Include: your screen-free morning routine, your deep work blocks, your friction-based changes, your evening wind-down routine, and your personal values around technology. Test it for one full week. At the end, revise it based on what you learned. This is your living document — it will evolve with you."
+      translations:
+        fr:
+          title: "Votre plan de vie numérique intentionnelle"
+          description: "Créez votre plan personnel de vie numérique intentionnelle. Incluez : votre routine du matin sans écran, vos blocs de travail en profondeur, vos changements de friction, votre routine du soir et vos valeurs personnelles face à la technologie. Testez-le pendant une semaine complète. À la fin, révisez-le selon ce que vous avez appris. C'est un document vivant : il évoluera avec vous."
+        es:
+          title: "Tu plan de vida digital intencional"
+          description: "Crea tu plan personal de vida digital intencional. Incluye: tu rutina de mañana sin pantallas, tus bloques de trabajo profundo, tus cambios de fricción, tu rutina de desconexión nocturna y tus valores personales sobre la tecnología. Pruébalo durante una semana completa. Al final, revísalo según lo que aprendiste. Es un documento vivo: evolucionará contigo."
+        ar:
+          title: "خطة حياتك الرقمية الواعية"
+          description: "أنشئ خطتك الشخصية لحياة رقمية واعية. ضمِّنها: روتينك الصباحي الخالي من الشاشات، وفترات العمل العميق، وتغييرات الاحتكاك، وروتين الاسترخاء المسائي، وقيمك الشخصية تجاه التكنولوجيا. جرّبها لمدة أسبوع كامل. وفي النهاية، عدِّلها بناءً على ما تعلّمته. هذه وثيقة حيّة ستتطوّر معك."
+        fa:
+          title: "برنامهٔ زندگی دیجیتال آگاهانهٔ شما"
+          description: "برنامهٔ شخصی خودتان را برای یک زندگی دیجیتال آگاهانه بنویسید. در آن بگنجانید: روال صبحگاهی بدون صفحه‌نمایش، بازه‌های کار عمیق، تغییرات اصطکاکی، روال آرام شدن شبانه و ارزش‌های شخصی‌تان دربارهٔ فناوری. آن را یک هفتهٔ کامل امتحان کنید. در پایان، بر اساس آنچه آموختید بازنگری‌اش کنید. این سندی زنده است و همراه شما تغییر می‌کند."
 
 resources:
   - title: "Atomic Habits by James Clear"

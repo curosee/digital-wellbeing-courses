@@ -73,6 +73,19 @@ modules:
       id: "y3-m1-ch1"
       title: "The System Map"
       description: "Choose one app you use frequently. Map its entire engagement system: business model, revenue source, design hooks, algorithm behavior, and the user behaviors it incentivizes. Present your analysis to a friend or write it up in detail."
+      translations:
+        fr:
+          title: "La carte du système"
+          description: "Choisissez une appli que vous utilisez souvent. Cartographiez tout son système d'engagement : modèle économique, source de revenus, hameçons de design, fonctionnement de l'algorithme et comportements qu'elle encourage chez les utilisateurs. Présentez votre analyse à un ami ou rédigez-la en détail."
+        es:
+          title: "El mapa del sistema"
+          description: "Elige una app que uses a menudo. Haz un mapa de todo su sistema de enganche: modelo de negocio, fuente de ingresos, ganchos de diseño, comportamiento del algoritmo y las conductas que fomenta en los usuarios. Presenta tu análisis a un amigo o escríbelo en detalle."
+        ar:
+          title: "خريطة النظام"
+          description: "اختر تطبيقًا تستخدمه كثيرًا. ارسم خريطة لنظام جذب المستخدمين فيه بالكامل: نموذج العمل، ومصدر الدخل، وخطافات التصميم، وسلوك الخوارزمية، والسلوكيات التي يشجّعها لدى المستخدمين. اعرض تحليلك على صديق أو اكتبه بالتفصيل."
+        fa:
+          title: "نقشهٔ سیستم"
+          description: "یک برنامه را که زیاد استفاده می‌کنید انتخاب کنید. کل سازوکار جذب کاربرش را ترسیم کنید: مدل کسب‌وکار، منبع درآمد، قلاب‌های طراحی، رفتار الگوریتم و رفتارهایی که در کاربران تشویق می‌کند. تحلیلتان را برای یک دوست توضیح دهید یا با جزئیات بنویسید."
 
   - id: "y3-m2"
     index: 2
@@ -98,6 +111,19 @@ modules:
       id: "y3-m2-ch1"
       title: "The Trigger Journal"
       description: "Keep a detailed trigger journal for 3 days. Every time you reach for your phone, write down the emotion, the need, the context, and what happened next. At the end, identify your top 3 emotional triggers and write a plan for meeting those needs differently."
+      translations:
+        fr:
+          title: "Le journal des déclencheurs"
+          description: "Tenez un journal détaillé de vos déclencheurs pendant 3 jours. Chaque fois que vous prenez votre téléphone, notez l'émotion, le besoin, le contexte et ce qui s'est passé ensuite. À la fin, identifiez vos 3 principaux déclencheurs émotionnels et écrivez un plan pour répondre autrement à ces besoins."
+        es:
+          title: "El diario de disparadores"
+          description: "Lleva un diario detallado de disparadores durante 3 días. Cada vez que tomes el teléfono, anota la emoción, la necesidad, el contexto y lo que pasó después. Al final, identifica tus 3 principales disparadores emocionales y escribe un plan para cubrir esas necesidades de otra manera."
+        ar:
+          title: "يوميات المحفّزات"
+          description: "احتفظ بيوميات مفصّلة لمحفّزاتك لمدة 3 أيام. كل مرة تمدّ فيها يدك إلى هاتفك، دوِّن الشعور، والحاجة، والسياق، وما حدث بعد ذلك. وفي النهاية، حدِّد أهم 3 محفّزات عاطفية لديك واكتب خطة لتلبية هذه الاحتياجات بطريقة مختلفة."
+        fa:
+          title: "دفترچهٔ محرک‌ها"
+          description: "سه روز یک دفترچهٔ دقیق از محرک‌هایتان داشته باشید. هر بار که دستتان به سمت گوشی رفت، احساس، نیاز، موقعیت و اتفاقی را که بعدش افتاد بنویسید. در پایان، سه محرک عاطفی اصلی‌تان را مشخص کنید و برنامه‌ای بنویسید برای اینکه این نیازها را جور دیگری برآورده کنید."
 
   - id: "y3-m3"
     index: 3
@@ -123,6 +149,19 @@ modules:
       id: "y3-m3-ch1"
       title: "The Support Conversation"
       description: "Have a genuine conversation with one friend about screen habits. Do not lecture. Use the techniques from this module: ask questions, share your experience, listen. Afterward, write a reflection about what happened and what you learned."
+      translations:
+        fr:
+          title: "La conversation de soutien"
+          description: "Ayez une vraie conversation avec un ami ou une amie sur vos habitudes d'écran. Pas de leçon de morale. Utilisez les techniques de ce module : posez des questions, partagez votre expérience, écoutez. Ensuite, écrivez ce qui s'est passé et ce que vous avez appris."
+        es:
+          title: "La conversación de apoyo"
+          description: "Ten una conversación sincera con un amigo o amiga sobre los hábitos de pantalla. No sermonees. Usa las técnicas de este módulo: haz preguntas, comparte tu experiencia, escucha. Después, escribe una reflexión sobre lo que pasó y lo que aprendiste."
+        ar:
+          title: "محادثة الدعم"
+          description: "أجرِ محادثة صادقة مع صديق واحد حول عادات استخدام الشاشات. لا تُلقِ محاضرة. استخدم أساليب هذه الوحدة: اطرح الأسئلة، وشارك تجربتك، واستمع. بعد ذلك، اكتب تأملًا حول ما حدث وما تعلّمته."
+        fa:
+          title: "گفت‌وگوی حمایتی"
+          description: "با یکی از دوستانتان گفت‌وگویی واقعی دربارهٔ عادت‌های صفحه‌نمایش داشته باشید. سخنرانی نکنید. از روش‌های این بخش استفاده کنید: سؤال بپرسید، تجربه‌تان را بگویید، گوش بدهید. بعد بنویسید چه اتفاقی افتاد و چه آموختید."
 
   - id: "y3-m4"
     index: 4
@@ -148,6 +187,19 @@ modules:
       id: "y3-m4-ch1"
       title: "Write Your Digital Philosophy"
       description: "Write a personal digital philosophy of 200-500 words. Include your values, your boundaries, your intentions, and why they matter to you. Share it with at least one person. Revisit it in 30 days to see how it is holding up."
+      translations:
+        fr:
+          title: "Écrivez votre philosophie numérique"
+          description: "Écrivez votre philosophie numérique personnelle en 200 à 500 mots. Parlez de vos valeurs, de vos limites, de vos intentions et de la raison pour laquelle elles comptent pour vous. Partagez-la avec au moins une personne. Relisez-la dans 30 jours pour voir si elle tient toujours."
+        es:
+          title: "Escribe tu filosofía digital"
+          description: "Escribe tu filosofía digital personal en 200 a 500 palabras. Incluye tus valores, tus límites, tus intenciones y por qué te importan. Compártela con al menos una persona. Vuelve a leerla dentro de 30 días para ver si se mantiene."
+        ar:
+          title: "اكتب فلسفتك الرقمية"
+          description: "اكتب فلسفتك الرقمية الشخصية في 200 إلى 500 كلمة. ضمِّنها قيمك، وحدودك، ونواياك، ولماذا تهمّك. شاركها مع شخص واحد على الأقل. ثم عُد إليها بعد 30 يومًا لترى مدى صمودها."
+        fa:
+          title: "فلسفهٔ دیجیتالتان را بنویسید"
+          description: "فلسفهٔ دیجیتال شخصی‌تان را در ۲۰۰ تا ۵۰۰ کلمه بنویسید. ارزش‌ها، مرزها و نیت‌هایتان را بنویسید و اینکه چرا برایتان مهم‌اند. آن را دست‌کم با یک نفر در میان بگذارید. ۳۰ روز بعد دوباره سراغش بروید و ببینید چقدر پابرجا مانده است."
 
   - id: "y3-m5"
     index: 5
@@ -173,6 +225,19 @@ modules:
       id: "y3-m5-ch1"
       title: "Your First Act of Advocacy"
       description: "Take one concrete action to promote digital wellness in your community. Start a phone-free lunch table. Have a conversation with your school counselor about digital wellness programming. Create a social media post sharing what you have learned. Write about your experience and its impact."
+      translations:
+        fr:
+          title: "Votre première action de sensibilisation"
+          description: "Faites une action concrète pour promouvoir le bien-être numérique autour de vous. Lancez une table sans téléphone à la cantine. Parlez avec le conseiller ou la conseillère de votre établissement d'un programme sur le bien-être numérique. Créez une publication sur les réseaux sociaux pour partager ce que vous avez appris. Écrivez sur votre expérience et son impact."
+        es:
+          title: "Tu primera acción de cambio"
+          description: "Haz una acción concreta para promover el bienestar digital en tu comunidad. Organiza una mesa sin teléfonos a la hora del almuerzo. Habla con el orientador u orientadora de tu centro sobre un programa de bienestar digital. Crea una publicación en redes sociales para compartir lo que has aprendido. Escribe sobre tu experiencia y su impacto."
+        ar:
+          title: "أول خطوة لك في المناصرة"
+          description: "قم بخطوة عملية واحدة لتعزيز الرفاه الرقمي في مجتمعك. أطلِق طاولة غداء بلا هواتف. تحدّث مع المرشد الطلابي في مدرستك عن برامج الرفاه الرقمي. أنشئ منشورًا على وسائل التواصل الاجتماعي تشارك فيه ما تعلّمته. اكتب عن تجربتك وأثرها."
+        fa:
+          title: "اولین قدمتان برای ایجاد تغییر"
+          description: "یک قدم عملی برای ترویج سلامت دیجیتال در محیط اطرافتان بردارید. یک میز ناهار بدون گوشی راه بیندازید. با مشاور مدرسه دربارهٔ برنامه‌های سلامت دیجیتال صحبت کنید. یک پست در شبکه‌های اجتماعی بسازید و آنچه را آموخته‌اید به اشتراک بگذارید. دربارهٔ تجربه‌تان و اثرش بنویسید."
 
 resources:
   - title: "LOG OFF movement (founded by Emma Lembke)"

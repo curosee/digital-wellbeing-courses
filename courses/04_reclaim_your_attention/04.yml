@@ -66,6 +66,19 @@ modules:
       id: s1-m1-ch1
       title: "Your 48-Hour Screen Audit"
       description: "Track your screen time for 48 hours using your phone's built-in screen time tools. At the end, sort each app into nutritious, neutral, or draining. No judgment — just data. Share one observation that surprised you."
+      translations:
+        fr:
+          title: "Votre audit d'écran de 48 heures"
+          description: "Suivez votre temps d'écran pendant 48 heures avec les outils intégrés à votre téléphone. À la fin, classez chaque application : nourrissante, neutre ou épuisante. Sans jugement, juste des données. Partagez une observation qui vous a surpris."
+        es:
+          title: "Tu auditoría de pantalla de 48 horas"
+          description: "Registra tu tiempo de pantalla durante 48 horas con las herramientas integradas de tu teléfono. Al final, clasifica cada aplicación como nutritiva, neutra o agotadora. Sin juicios: solo datos. Comparte una observación que te haya sorprendido."
+        ar:
+          title: "تدقيق الشاشة لمدة 48 ساعة"
+          description: "تتبّع وقت الشاشة لمدة 48 ساعة باستخدام أدوات وقت الشاشة المدمجة في هاتفك. في النهاية، صنّف كل تطبيق: مُغذٍّ، أو محايد، أو مُستنزِف. بلا أحكام، مجرد بيانات. شارك ملاحظة واحدة فاجأتك."
+        fa:
+          title: "ممیزی ۴۸ ساعتهٔ صفحه‌نمایش"
+          description: "با ابزارهای داخلی زمان صفحه‌نمایش گوشی‌تان، ۴۸ ساعت زمان استفاده را ثبت کنید. در پایان، هر برنامه را در یکی از سه دسته بگذارید: مغذی، خنثی یا فرساینده. بدون قضاوت؛ فقط داده. یک نکته را که غافلگیرتان کرد با دیگران در میان بگذارید."
 
   - id: s1-m2
     index: 2
@@ -94,6 +107,19 @@ modules:
       id: s1-m2-ch1
       title: "Spot the Hooks"
       description: "Open your three most-used apps and identify at least two Hook Model elements in each — triggers, variable rewards, and investments that keep you coming back. Write down what you find. Knowledge is the first form of resistance."
+      translations:
+        fr:
+          title: "Repérez les hameçons"
+          description: "Ouvrez vos trois applications les plus utilisées et repérez dans chacune au moins deux éléments du modèle Hook : déclencheurs, récompenses variables et investissements qui vous font revenir. Notez ce que vous trouvez. Comprendre est la première forme de résistance."
+        es:
+          title: "Detecta los ganchos"
+          description: "Abre tus tres aplicaciones más usadas e identifica en cada una al menos dos elementos del modelo Hook: disparadores, recompensas variables e inversiones que te hacen volver. Escribe lo que encuentres. Conocer es la primera forma de resistencia."
+        ar:
+          title: "اكتشف الخطافات"
+          description: "افتح أكثر ثلاثة تطبيقات تستخدمها، وحدِّد في كلٍّ منها عنصرين على الأقل من «نموذج الخطّاف» (Hook): المحفّزات، والمكافآت المتغيرة، والاستثمارات التي تجعلك تعود. دوِّن ما تجده. المعرفة هي أول أشكال المقاومة."
+        fa:
+          title: "قلاب‌ها را پیدا کنید"
+          description: "سه برنامه‌ای را که بیشتر از همه استفاده می‌کنید باز کنید و در هر کدام دست‌کم دو عنصر از «مدل قلاب» (Hook) را پیدا کنید: محرک‌ها، پاداش‌های متغیر و سرمایه‌گذاری‌هایی که شما را به بازگشت وامی‌دارند. یافته‌هایتان را بنویسید. شناختن، اولین شکل مقاومت است."
 
   - id: s1-m3
     index: 3
@@ -122,6 +148,19 @@ modules:
       id: s1-m3-ch1
       title: "Your Loop Journal"
       description: "For three days, catch yourself reaching for your phone and log the loop: What triggered you? What was the urge? What did you do? What relief did you feel? What was the cost? Aim for at least five entries. You are building your personal map of change."
+      translations:
+        fr:
+          title: "Votre journal des boucles"
+          description: "Pendant trois jours, surprenez-vous au moment où vous prenez votre téléphone et notez la boucle : qu'est-ce qui l'a déclenchée ? Quelle était l'envie ? Qu'avez-vous fait ? Quel soulagement avez-vous ressenti ? Quel en a été le coût ? Visez au moins cinq entrées. Vous construisez votre carte personnelle du changement."
+        es:
+          title: "Tu diario de bucles"
+          description: "Durante tres días, date cuenta de cuándo vas a tomar el teléfono y registra el bucle: ¿qué lo provocó? ¿Cuál era el impulso? ¿Qué hiciste? ¿Qué alivio sentiste? ¿Qué te costó? Intenta llegar al menos a cinco entradas. Estás creando tu mapa personal del cambio."
+        ar:
+          title: "يوميات الحلقة"
+          description: "لمدة ثلاثة أيام، انتبه إلى اللحظة التي تمدّ فيها يدك إلى هاتفك، وسجّل الحلقة: ما الذي حفّزك؟ ما الرغبة التي شعرت بها؟ ماذا فعلت؟ ما الارتياح الذي شعرت به؟ وما الثمن؟ اهدف إلى خمسة تسجيلات على الأقل. أنت ترسم خريطتك الشخصية للتغيير."
+        fa:
+          title: "دفترچهٔ چرخه"
+          description: "سه روز، هر بار که دستتان به سمت گوشی رفت، خودتان را غافلگیر کنید و چرخه را ثبت کنید: چه چیزی محرک بود؟ میل چه بود؟ چه کردید؟ چه آرامشی حس کردید؟ هزینه‌اش چه بود؟ هدفتان دست‌کم پنج مورد باشد. دارید نقشهٔ شخصی تغییر خودتان را می‌سازید."
 
   - id: s1-m4
     index: 4
@@ -150,6 +189,19 @@ modules:
       id: s1-m4-ch1
       title: "The 7-Day Friction Experiment"
       description: "Choose two friction-based changes from the lesson and commit to them for seven days. Options include: moving social media off your home screen, enabling grayscale mode, disabling autoplay on streaming apps, or charging your phone outside the bedroom. Track what happens daily. At the end, write a short reflection on what changed — and what surprised you."
+      translations:
+        fr:
+          title: "L'expérience de friction sur 7 jours"
+          description: "Choisissez deux changements de friction proposés dans la leçon et engagez-vous pendant sept jours. Par exemple : retirer les réseaux sociaux de l'écran d'accueil, activer le mode niveaux de gris, désactiver la lecture automatique des plateformes vidéo ou recharger votre téléphone hors de la chambre. Notez chaque jour ce qui se passe. À la fin, écrivez une courte réflexion sur ce qui a changé et sur ce qui vous a surpris."
+        es:
+          title: "El experimento de fricción de 7 días"
+          description: "Elige dos cambios de fricción de la lección y comprométete con ellos durante siete días. Por ejemplo: quitar las redes sociales de la pantalla de inicio, activar la escala de grises, desactivar la reproducción automática en las plataformas de vídeo o cargar el teléfono fuera del dormitorio. Anota cada día lo que pasa. Al final, escribe una breve reflexión sobre qué cambió y qué te sorprendió."
+        ar:
+          title: "تجربة الاحتكاك لمدة 7 أيام"
+          description: "اختر تغييرين من تغييرات «الاحتكاك» الواردة في الدرس والتزم بهما سبعة أيام. من الخيارات: نقل تطبيقات التواصل الاجتماعي من الشاشة الرئيسية، أو تفعيل وضع التدرّج الرمادي، أو إيقاف التشغيل التلقائي في تطبيقات البث، أو شحن هاتفك خارج غرفة النوم. سجّل ما يحدث يوميًا. وفي النهاية، اكتب تأملًا قصيرًا حول ما تغيّر وما فاجأك."
+        fa:
+          title: "آزمایش اصطکاک هفت‌روزه"
+          description: "دو تغییر مبتنی بر اصطکاک را از درس انتخاب کنید و هفت روز به آن‌ها پایبند بمانید. چند گزینه: برداشتن شبکه‌های اجتماعی از صفحهٔ اصلی گوشی، فعال کردن حالت سیاه‌وسفید، خاموش کردن پخش خودکار در برنامه‌های ویدیویی، یا شارژ کردن گوشی بیرون از اتاق خواب. هر روز آنچه را پیش می‌آید ثبت کنید. در پایان، تأملی کوتاه بنویسید دربارهٔ اینکه چه چیزی تغییر کرد و چه چیزی غافلگیرتان کرد."
 
 resources:
   - title: "Dopamine Nation by Anna Lembke"

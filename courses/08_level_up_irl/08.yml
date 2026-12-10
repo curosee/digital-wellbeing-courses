@@ -71,6 +71,19 @@ modules:
       id: "y2-m1-ch1"
       title: "Design Your Ideal Day"
       description: "Map out your ideal weekday and weekend day, including specific phone-free blocks. Try following this plan for 3 days and adjust based on what works."
+      translations:
+        fr:
+          title: "Imaginez votre journée idéale"
+          description: "Dessinez votre journée idéale en semaine et le week-end, avec des moments précis sans téléphone. Essayez de suivre ce plan pendant 3 jours et ajustez-le selon ce qui marche."
+        es:
+          title: "Diseña tu día ideal"
+          description: "Planifica tu día ideal entre semana y en fin de semana, con bloques concretos sin teléfono. Intenta seguir este plan durante 3 días y ajústalo según lo que funcione."
+        ar:
+          title: "صمِّم يومك المثالي"
+          description: "خطِّط ليومك المثالي في أيام الدراسة وفي عطلة نهاية الأسبوع، مع فترات محددة بلا هاتف. حاول اتباع هذه الخطة 3 أيام وعدِّلها بحسب ما ينجح."
+        fa:
+          title: "روز ایده‌آلتان را طراحی کنید"
+          description: "روز ایده‌آلتان را برای یک روز عادی هفته و یک روز تعطیل طراحی کنید و بازه‌های مشخصی بدون گوشی در آن بگذارید. سه روز سعی کنید طبق این برنامه پیش بروید و بر اساس آنچه جواب می‌دهد تنظیمش کنید."
 
   - id: "y2-m2"
     index: 2
@@ -96,6 +109,19 @@ modules:
       id: "y2-m2-ch1"
       title: "The 5-Day Social Media Reset"
       description: "Limit social media to 30 minutes per day for 5 days. Replace at least 15 minutes of freed-up time each day with a real conversation (call, video chat, or in person). Journal what you notice."
+      translations:
+        fr:
+          title: "La remise à zéro des réseaux sociaux en 5 jours"
+          description: "Limitez les réseaux sociaux à 30 minutes par jour pendant 5 jours. Chaque jour, remplacez au moins 15 minutes de ce temps libéré par une vraie conversation (appel, appel vidéo ou en personne). Notez ce que vous remarquez."
+        es:
+          title: "El reinicio de redes sociales de 5 días"
+          description: "Limita las redes sociales a 30 minutos al día durante 5 días. Cada día, sustituye al menos 15 minutos del tiempo liberado por una conversación real (llamada, videollamada o en persona). Escribe lo que notas."
+        ar:
+          title: "إعادة ضبط وسائل التواصل في 5 أيام"
+          description: "حدِّد استخدام وسائل التواصل الاجتماعي بـ30 دقيقة يوميًا لمدة 5 أيام. استبدل كل يوم 15 دقيقة على الأقل من الوقت الذي وفّرته بمحادثة حقيقية (مكالمة، أو مكالمة فيديو، أو لقاء وجهًا لوجه). دوِّن ما تلاحظه."
+        fa:
+          title: "بازنشانی پنج‌روزهٔ شبکه‌های اجتماعی"
+          description: "پنج روز، استفاده از شبکه‌های اجتماعی را به ۳۰ دقیقه در روز محدود کنید. هر روز دست‌کم ۱۵ دقیقه از وقت آزادشده را با یک گفت‌وگوی واقعی پر کنید (تماس تلفنی، تماس تصویری یا حضوری). آنچه را متوجه می‌شوید بنویسید."
 
   - id: "y2-m3"
     index: 3
@@ -121,6 +147,19 @@ modules:
       id: "y2-m3-ch1"
       title: "The Intentional Play Week"
       description: "For one week, set a specific time limit for gaming or streaming each day. Before each session, decide how long you will play or watch. When the time is up, stop. Write a sentence about how it felt to be in control of the session."
+      translations:
+        fr:
+          title: "La semaine du jeu choisi"
+          description: "Pendant une semaine, fixez chaque jour une limite de temps précise pour les jeux vidéo ou le streaming. Avant chaque session, décidez combien de temps vous allez jouer ou regarder. Quand le temps est écoulé, arrêtez. Écrivez une phrase sur ce que l'on ressent quand on garde le contrôle de la session."
+        es:
+          title: "La semana del juego intencional"
+          description: "Durante una semana, ponte cada día un límite de tiempo concreto para videojuegos o streaming. Antes de cada sesión, decide cuánto vas a jugar o ver. Cuando se acabe el tiempo, para. Escribe una frase sobre cómo te sentiste al tener el control de la sesión."
+        ar:
+          title: "أسبوع اللعب الواعي"
+          description: "لمدة أسبوع، ضع حدًا زمنيًا محددًا للألعاب أو مشاهدة البث كل يوم. قبل كل جلسة، قرّر كم ستلعب أو تشاهد. وحين ينتهي الوقت، توقّف. اكتب جملة عن شعورك وأنت تتحكّم في الجلسة."
+        fa:
+          title: "هفتهٔ بازی آگاهانه"
+          description: "یک هفته، هر روز برای بازی یا تماشای ویدیو یک محدودیت زمانی مشخص بگذارید. پیش از هر نوبت، تصمیم بگیرید چقدر بازی یا تماشا می‌کنید. وقتی زمان تمام شد، دست بکشید. یک جمله بنویسید دربارهٔ اینکه در دست داشتن کنترل آن نوبت چه حسی داشت."
 
   - id: "y2-m4"
     index: 4
@@ -146,6 +185,19 @@ modules:
       id: "y2-m4-ch1"
       title: "The Offline Adventure"
       description: "This week, try one new offline activity you have been curious about. It can be anything: a sport, a recipe, a creative project, a walk somewhere new. Spend at least 2 hours on it. No phone during the activity. Write about what you experienced."
+      translations:
+        fr:
+          title: "L'aventure hors ligne"
+          description: "Cette semaine, essayez une nouvelle activité hors ligne qui vous attire. Cela peut être n'importe quoi : un sport, une recette, un projet créatif, une balade dans un endroit nouveau. Consacrez-y au moins 2 heures. Pas de téléphone pendant l'activité. Écrivez ce que vous avez vécu."
+        es:
+          title: "La aventura sin conexión"
+          description: "Esta semana, prueba una actividad nueva sin conexión que te despierte curiosidad. Puede ser cualquier cosa: un deporte, una receta, un proyecto creativo, un paseo por un lugar nuevo. Dedícale al menos 2 horas. Sin teléfono durante la actividad. Escribe sobre lo que viviste."
+        ar:
+          title: "مغامرة بلا إنترنت"
+          description: "جرّب هذا الأسبوع نشاطًا جديدًا بعيدًا عن الإنترنت لطالما أثار فضولك. يمكن أن يكون أي شيء: رياضة، أو وصفة طبخ، أو مشروعًا إبداعيًا، أو نزهة في مكان جديد. اقضِ فيه ساعتين على الأقل. بلا هاتف أثناء النشاط. اكتب عن تجربتك."
+        fa:
+          title: "ماجراجویی آفلاین"
+          description: "این هفته یک فعالیت آفلاین تازه را که کنجکاوش بوده‌اید امتحان کنید. هر چیزی می‌تواند باشد: یک ورزش، یک دستور آشپزی، یک کار خلاقانه، قدم زدن در جایی تازه. دست‌کم دو ساعت برایش وقت بگذارید. در طول فعالیت گوشی نه. دربارهٔ تجربه‌تان بنویسید."
 
   - id: "y2-m5"
     index: 5
@@ -171,6 +223,19 @@ modules:
       id: "y2-m5-ch1"
       title: "Build Your Stress Toolkit"
       description: "Create a personal list of 5 non-screen things you can do when stressed. Try each one at least once this week. Rate how effective each one was. Keep the list on a physical card you carry with you."
+      translations:
+        fr:
+          title: "Construisez votre boîte à outils anti-stress"
+          description: "Faites une liste personnelle de 5 choses sans écran que vous pouvez faire quand vous êtes stressé(e). Essayez chacune au moins une fois cette semaine. Notez à quel point chacune a été efficace. Gardez la liste sur une carte que vous avez toujours sur vous."
+        es:
+          title: "Arma tu caja de herramientas contra el estrés"
+          description: "Haz una lista personal de 5 cosas sin pantalla que puedes hacer cuando te sientes estresado o estresada. Prueba cada una al menos una vez esta semana. Puntúa lo eficaz que fue cada una. Guarda la lista en una tarjeta que lleves siempre contigo."
+        ar:
+          title: "ابنِ صندوق أدواتك لمواجهة التوتر"
+          description: "أعِدّ قائمة شخصية بخمسة أشياء لا تتطلّب شاشة يمكنك فعلها حين تشعر بالتوتر. جرّب كلًّا منها مرة واحدة على الأقل هذا الأسبوع. قيّم مدى فاعلية كل منها. احتفظ بالقائمة على بطاقة ورقية تحملها معك."
+        fa:
+          title: "جعبه‌ابزار مقابله با استرس"
+          description: "فهرستی شخصی از پنج کار بدون صفحه‌نمایش درست کنید که وقتی استرس دارید می‌توانید انجامشان دهید. این هفته هر کدام را دست‌کم یک بار امتحان کنید. به اثر هر کدام نمره بدهید. فهرست را روی یک کارت کاغذی نگه دارید و همیشه همراهتان داشته باشید."
 
 resources:
   - title: "LOG OFF movement (founded by Emma Lembke)"

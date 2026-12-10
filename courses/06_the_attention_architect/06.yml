@@ -74,6 +74,19 @@ modules:
       id: s3-m1-ch1
       title: "The Attention Economy Deep Dive"
       description: "Spend one week observing the attention economy in your own life. Each day, document one example of persuasive design you encounter — in apps, websites, notifications, or marketing. For each, identify the technique, the psychological vulnerability it targets, and how it affected your behavior. At the end of the week, write a one-page summary of what you found and share it with your accountability partner."
+      translations:
+        fr:
+          title: "Plongée dans l'économie de l'attention"
+          description: "Pendant une semaine, observez l'économie de l'attention dans votre propre vie. Chaque jour, notez un exemple de design persuasif que vous rencontrez — dans des applications, des sites, des notifications ou de la publicité. Pour chacun, identifiez la technique, la vulnérabilité psychologique qu'elle vise et son effet sur votre comportement. À la fin de la semaine, rédigez une synthèse d'une page et partagez-la avec votre partenaire de responsabilité."
+        es:
+          title: "Inmersión en la economía de la atención"
+          description: "Durante una semana, observa la economía de la atención en tu propia vida. Cada día, documenta un ejemplo de diseño persuasivo que encuentres en aplicaciones, sitios web, notificaciones o publicidad. Para cada uno, identifica la técnica, la vulnerabilidad psicológica a la que apunta y cómo afectó a tu comportamiento. Al final de la semana, escribe un resumen de una página y compártelo con tu compañero o compañera de responsabilidad."
+        ar:
+          title: "الغوص في اقتصاد الانتباه"
+          description: "خصّص أسبوعًا لملاحظة اقتصاد الانتباه في حياتك. كل يوم، وثّق مثالًا واحدًا على التصميم الإقناعي الذي تصادفه في التطبيقات أو المواقع أو الإشعارات أو الإعلانات. حدِّد لكل مثال الأسلوب المستخدم، ونقطة الضعف النفسية التي يستهدفها، وكيف أثّر في سلوكك. وفي نهاية الأسبوع، اكتب ملخصًا من صفحة واحدة لما وجدته وشاركه مع شريك المساءلة."
+        fa:
+          title: "کندوکاو در اقتصاد توجه"
+          description: "یک هفته اقتصاد توجه را در زندگی خودتان زیر نظر بگیرید. هر روز یک نمونه از طراحی متقاعدکننده را که با آن روبه‌رو می‌شوید ثبت کنید — در برنامه‌ها، وب‌سایت‌ها، اعلان‌ها یا تبلیغات. برای هر نمونه، شگرد به‌کاررفته، آسیب‌پذیری روانی‌ای که هدف می‌گیرد و اثرش بر رفتارتان را مشخص کنید. در پایان هفته، خلاصه‌ای یک‌صفحه‌ای از یافته‌هایتان بنویسید و با همراهِ پاسخ‌گویی‌تان در میان بگذارید."
 
   - id: s3-m2
     index: 2
@@ -102,6 +115,19 @@ modules:
       id: s3-m2-ch1
       title: "The Two-Week Rewire"
       description: "Choose one deeply entrenched screen habit you want to change. Using the neuroplasticity principles from this module, design a two-week plan that includes: a specific replacement behavior, a daily mindfulness practice (even five minutes), consistent repetition at the same time each day, and emotional reinforcement (celebration after each success). Track daily. At the end of two weeks, write a reflection on what shifted — in your behavior and in how the old habit feels."
+      translations:
+        fr:
+          title: "Deux semaines pour reprogrammer"
+          description: "Choisissez une habitude d'écran bien ancrée que vous voulez changer. En vous appuyant sur les principes de neuroplasticité de ce module, concevez un plan de deux semaines comprenant : un comportement de remplacement précis, une pratique quotidienne de pleine conscience (même cinq minutes), une répétition régulière à la même heure chaque jour et un renforcement émotionnel (célébrer chaque réussite). Faites un suivi quotidien. Au bout de deux semaines, écrivez ce qui a changé, dans votre comportement et dans la façon dont vous ressentez l'ancienne habitude."
+        es:
+          title: "Dos semanas para reprogramar"
+          description: "Elige un hábito de pantalla muy arraigado que quieras cambiar. Con los principios de neuroplasticidad de este módulo, diseña un plan de dos semanas que incluya: una conducta de sustitución concreta, una práctica diaria de atención plena (aunque sean cinco minutos), repetición constante a la misma hora cada día y refuerzo emocional (celebrar cada logro). Haz un seguimiento diario. Al cabo de dos semanas, escribe qué cambió, en tu conducta y en cómo sientes el viejo hábito."
+        ar:
+          title: "إعادة البرمجة في أسبوعين"
+          description: "اختر عادة شاشة راسخة تريد تغييرها. واستنادًا إلى مبادئ المرونة العصبية في هذه الوحدة، صمِّم خطة لمدة أسبوعين تتضمّن: سلوكًا بديلًا محددًا، وممارسة يومية لليقظة الذهنية (ولو خمس دقائق)، وتكرارًا منتظمًا في الوقت نفسه كل يوم، وتعزيزًا عاطفيًا (الاحتفال بعد كل نجاح). تابِع يوميًا. وفي نهاية الأسبوعين، اكتب تأملًا حول ما تغيّر في سلوكك وفي شعورك تجاه العادة القديمة."
+        fa:
+          title: "بازسیم‌کشی دوهفته‌ای"
+          description: "یک عادت ریشه‌دار صفحه‌نمایش را که می‌خواهید تغییر دهید انتخاب کنید. با تکیه بر اصول انعطاف‌پذیری مغز در این بخش، برنامه‌ای دوهفته‌ای طراحی کنید که شامل این‌ها باشد: یک رفتار جایگزین مشخص، تمرین روزانهٔ ذهن‌آگاهی (حتی پنج دقیقه)، تکرار منظم در ساعت ثابت هر روز، و تقویت عاطفی (جشن گرفتن بعد از هر موفقیت). هر روز پیگیری کنید. در پایان دو هفته، بنویسید چه چیزی تغییر کرد؛ هم در رفتارتان و هم در حسی که به عادت قدیمی دارید."
 
   - id: s3-m3
     index: 3
@@ -130,6 +156,19 @@ modules:
       id: s3-m3-ch1
       title: "The Emotion-Action Experiment"
       description: "For ten days, track every time you reach for your phone in response to an uncomfortable emotion. Log the emotion, the urge intensity (1-10), and what you chose to do. For at least half of these moments, try an alternative from your coping toolkit instead of the phone. At the end, compare: How did the screen response feel versus the alternative? Which emotions were hardest to sit with? What alternatives worked best for you?"
+      translations:
+        fr:
+          title: "L'expérience émotion-action"
+          description: "Pendant dix jours, notez chaque fois que vous prenez votre téléphone en réaction à une émotion désagréable. Notez l'émotion, l'intensité de l'envie (de 1 à 10) et ce que vous avez choisi de faire. Pour au moins la moitié de ces moments, essayez une alternative de votre boîte à outils plutôt que le téléphone. À la fin, comparez : qu'avez-vous ressenti avec l'écran et avec l'alternative ? Quelles émotions ont été les plus difficiles à accueillir ? Quelles alternatives ont le mieux fonctionné pour vous ?"
+        es:
+          title: "El experimento emoción-acción"
+          description: "Durante diez días, registra cada vez que vas a por el teléfono en respuesta a una emoción incómoda. Anota la emoción, la intensidad del impulso (de 1 a 10) y lo que elegiste hacer. En al menos la mitad de esos momentos, prueba una alternativa de tu caja de herramientas en lugar del teléfono. Al final, compara: ¿cómo te sentiste con la pantalla y con la alternativa? ¿Qué emociones te costó más sostener? ¿Qué alternativas te funcionaron mejor?"
+        ar:
+          title: "تجربة الشعور والفعل"
+          description: "لمدة عشرة أيام، سجّل كل مرة تمدّ فيها يدك إلى هاتفك استجابةً لشعور مزعج. دوِّن الشعور، وشدّة الرغبة (من 1 إلى 10)، وما اخترت أن تفعله. في نصف هذه اللحظات على الأقل، جرّب بديلًا من صندوق أدواتك بدلًا من الهاتف. وفي النهاية، قارن: كيف شعرت مع الشاشة مقارنةً بالبديل؟ ما المشاعر التي كان تحمّلها أصعب؟ وما البدائل التي نجحت معك أكثر؟"
+        fa:
+          title: "آزمایش احساس و عمل"
+          description: "ده روز، هر بار که در واکنش به احساسی ناخوشایند سراغ گوشی رفتید، آن را ثبت کنید. احساس، شدت میل (از ۱ تا ۱۰) و کاری را که انتخاب کردید بنویسید. دست‌کم در نیمی از این لحظه‌ها، به جای گوشی یکی از راهکارهای جعبه‌ابزارتان را امتحان کنید. در پایان مقایسه کنید: واکنش با صفحه‌نمایش چه حسی داشت و راهکار جایگزین چه حسی؟ تحمل کدام احساس‌ها سخت‌تر بود؟ کدام جایگزین‌ها برایتان بهتر جواب داد؟"
 
   - id: s3-m4
     index: 4
@@ -158,6 +197,19 @@ modules:
       id: s3-m4-ch1
       title: "Your Personal Relapse Playbook"
       description: "Create your written Relapse Playbook. Include: your top five high-risk situations, specific early warning signs for each, concrete response actions for when you notice a setback beginning, a self-compassion statement for when you slip, and a 24-hour recovery protocol for getting back on track. Test the playbook by deliberately exposing yourself to a moderate-risk situation and practicing your response. Reflect on what worked and revise."
+      translations:
+        fr:
+          title: "Votre guide personnel anti-rechute"
+          description: "Rédigez votre guide anti-rechute. Incluez : vos cinq situations les plus à risque, des signaux d'alerte précis pour chacune, des actions concrètes à mener quand vous sentez un recul s'amorcer, une phrase d'auto-compassion pour les moments où vous glissez et un protocole de 24 heures pour reprendre le cap. Testez ce guide en vous exposant volontairement à une situation à risque modéré et en appliquant votre réponse. Réfléchissez à ce qui a fonctionné et ajustez."
+        es:
+          title: "Tu manual personal contra las recaídas"
+          description: "Crea por escrito tu manual contra las recaídas. Incluye: tus cinco situaciones de mayor riesgo, señales de alerta concretas para cada una, acciones concretas para cuando notes que empieza un retroceso, una frase de autocompasión para cuando tropieces y un protocolo de 24 horas para retomar el rumbo. Pon a prueba el manual exponiéndote a propósito a una situación de riesgo moderado y practicando tu respuesta. Reflexiona sobre lo que funcionó y ajústalo."
+        ar:
+          title: "دليلك الشخصي لمواجهة الانتكاس"
+          description: "اكتب دليلك لمواجهة الانتكاس. ضمِّنه: أخطر خمسة مواقف بالنسبة إليك، وعلامات إنذار مبكرة محددة لكل منها، وخطوات عملية تتخذها حين تلاحظ بداية التراجع، وعبارة تعاطف مع الذات للحظات التعثّر، وبروتوكولًا لمدة 24 ساعة للعودة إلى المسار. اختبر الدليل بتعريض نفسك عمدًا لموقف متوسط الخطورة وتطبيق استجابتك. تأمّل فيما نجح وعدِّل الدليل."
+        fa:
+          title: "راهنمای شخصی پیشگیری از بازگشت"
+          description: "راهنمای مکتوب پیشگیری از بازگشت خودتان را بنویسید. در آن بگنجانید: پنج موقعیت پرخطر اصلی‌تان، نشانه‌های هشدار زودهنگام مشخص برای هر کدام، اقدام‌های عملی برای زمانی که شروع عقب‌گرد را حس می‌کنید، جمله‌ای از سر مهربانی با خود برای لحظه‌هایی که می‌لغزید، و یک برنامهٔ ۲۴ ساعته برای بازگشت به مسیر. راهنما را امتحان کنید: عمداً در یک موقعیت با خطر متوسط قرار بگیرید و واکنشتان را تمرین کنید. به آنچه جواب داد فکر کنید و راهنما را اصلاح کنید."
 
   - id: s3-m5
     index: 5
@@ -186,6 +238,19 @@ modules:
       id: s3-m5-ch1
       title: "Your Attention Legacy Plan"
       description: "Create your comprehensive Attention Legacy Plan. Include: your core values and how technology relates to them, your daily practices (morning, focus, friction, evening), your relapse playbook, your digital sabbath practice, one way you will influence others, and your Attention Legacy Statement. Try a mini digital sabbath (12 hours without screens) as part of this challenge. Reflect on the entire journey from the first course to now. What has changed? Who are you becoming?"
+      translations:
+        fr:
+          title: "Votre plan d'héritage attentionnel"
+          description: "Créez votre plan complet d'héritage attentionnel. Incluez : vos valeurs fondamentales et leur lien avec la technologie, vos pratiques quotidiennes (matin, concentration, friction, soir), votre guide anti-rechute, votre pratique de sabbat numérique, une façon d'influencer les autres et votre déclaration d'héritage attentionnel. Dans le cadre de ce défi, essayez un mini sabbat numérique (12 heures sans écran). Repensez à tout le parcours, du premier cours à aujourd'hui. Qu'est-ce qui a changé ? Qui êtes-vous en train de devenir ?"
+        es:
+          title: "Tu plan de legado de atención"
+          description: "Crea tu plan completo de legado de atención. Incluye: tus valores fundamentales y su relación con la tecnología, tus prácticas diarias (mañana, concentración, fricción, noche), tu manual contra las recaídas, tu práctica de descanso digital, una forma en que influirás en los demás y tu declaración de legado de atención. Como parte de este reto, prueba un minidescanso digital (12 horas sin pantallas). Reflexiona sobre todo el camino, desde el primer curso hasta hoy. ¿Qué ha cambiado? ¿En quién te estás convirtiendo?"
+        ar:
+          title: "خطة إرثك في الانتباه"
+          description: "أنشئ خطتك الشاملة لإرثك في الانتباه. ضمِّنها: قيمك الأساسية وعلاقتها بالتكنولوجيا، وممارساتك اليومية (الصباح، والتركيز، والاحتكاك، والمساء)، ودليلك لمواجهة الانتكاس، وممارستك لاستراحة رقمية دورية، وطريقة واحدة ستؤثّر بها في الآخرين، وبيان إرثك في الانتباه. جرّب استراحة رقمية مصغّرة (12 ساعة بلا شاشات) ضمن هذا التحدي. تأمّل الرحلة كلها من الدورة الأولى حتى الآن. ما الذي تغيّر؟ ومن الشخص الذي تصبحه؟"
+        fa:
+          title: "برنامهٔ میراث توجه شما"
+          description: "برنامهٔ جامع میراث توجه خودتان را بنویسید. در آن بگنجانید: ارزش‌های اصلی‌تان و نسبت آن‌ها با فناوری، تمرین‌های روزانه‌تان (صبح، تمرکز، اصطکاک، شب)، راهنمای پیشگیری از بازگشت، تمرین «روز تعطیل دیجیتال»، یک راه برای اثرگذاری بر دیگران و بیانیهٔ میراث توجه‌تان. به‌عنوان بخشی از این چالش، یک تعطیلی دیجیتال کوچک (۱۲ ساعت بدون صفحه‌نمایش) را امتحان کنید. به کل این مسیر، از اولین دوره تا امروز، فکر کنید. چه چیزی تغییر کرده است؟ به چه کسی تبدیل می‌شوید؟"
 
 resources:
   - title: "Dopamine Nation by Anna Lembke"

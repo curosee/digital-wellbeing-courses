@@ -74,6 +74,19 @@ modules:
       title: "The Pre-Conversation Check-In"
       description: "Before your next conversation about screen use, pause and answer these questions in writing: What am I feeling right now? What is my real goal? Am I trying to control or to connect? Am I emotionally ready, or do I need to wait? Do not have the conversation until you can answer these honestly."
       badge: grounded-voice
+      translations:
+        fr:
+          title: "Le point avant la conversation"
+          description: "Avant votre prochaine conversation sur les écrans, faites une pause et répondez par écrit à ces questions : qu'est-ce que je ressens en ce moment ? Quel est mon véritable objectif ? Est-ce que je cherche à contrôler ou à créer du lien ? Suis-je prêt ou prête émotionnellement, ou dois-je attendre ? N'ayez pas cette conversation tant que vous ne pouvez pas y répondre honnêtement."
+        es:
+          title: "La revisión antes de la conversación"
+          description: "Antes de tu próxima conversación sobre el uso de pantallas, haz una pausa y responde por escrito: ¿qué estoy sintiendo ahora mismo? ¿Cuál es mi verdadero objetivo? ¿Intento controlar o conectar? ¿Estoy emocionalmente preparado o preparada, o necesito esperar? No tengas la conversación hasta que puedas responder con sinceridad."
+        ar:
+          title: "وقفة ما قبل المحادثة"
+          description: "قبل محادثتك القادمة حول استخدام الشاشات، توقّف وأجب كتابةً عن هذه الأسئلة: بماذا أشعر الآن؟ ما هدفي الحقيقي؟ هل أحاول السيطرة أم التواصل؟ هل أنا مستعد عاطفيًا، أم أحتاج إلى الانتظار؟ لا تبدأ المحادثة حتى تستطيع الإجابة عن هذه الأسئلة بصدق."
+        fa:
+          title: "مکث پیش از گفت‌وگو"
+          description: "پیش از گفت‌وگوی بعدی‌تان دربارهٔ استفاده از صفحه‌نمایش، مکث کنید و به این پرسش‌ها کتبی پاسخ دهید: الان چه حسی دارم؟ هدف واقعی‌ام چیست؟ می‌خواهم کنترل کنم یا ارتباط بگیرم؟ از نظر عاطفی آماده‌ام یا باید صبر کنم؟ تا وقتی نتوانسته‌اید صادقانه به این پرسش‌ها پاسخ دهید، گفت‌وگو را شروع نکنید."
 
   - id: h2-m2
     index: 2
@@ -101,6 +114,19 @@ modules:
       title: "Your Opening Line"
       description: "Write three different ways you could open a conversation about screen use. Each one should lead with curiosity or an 'I' statement. Practice saying them out loud. Choose the one that feels most natural and genuine. You do not have to use it yet — just have it ready."
       badge: door-opener
+      translations:
+        fr:
+          title: "Votre phrase d'ouverture"
+          description: "Écrivez trois façons différentes d'ouvrir une conversation sur les écrans. Chacune doit commencer par de la curiosité ou par un message en « je ». Entraînez-vous à les dire à voix haute. Choisissez celle qui vous semble la plus naturelle et la plus sincère. Vous n'avez pas besoin de l'utiliser tout de suite : gardez-la simplement prête."
+        es:
+          title: "Tu frase de apertura"
+          description: "Escribe tres formas distintas de empezar una conversación sobre el uso de pantallas. Cada una debe comenzar con curiosidad o con un mensaje en primera persona («yo»). Practica decirlas en voz alta. Elige la que te resulte más natural y sincera. No tienes que usarla todavía: solo tenla preparada."
+        ar:
+          title: "جملتك الافتتاحية"
+          description: "اكتب ثلاث طرق مختلفة لبدء محادثة حول استخدام الشاشات. يجب أن تبدأ كلٌّ منها بالفضول أو بعبارة تتحدث فيها عن نفسك («أنا»). تدرّب على قولها بصوت مرتفع. اختر الأكثر طبيعية وصدقًا بالنسبة إليك. لست مضطرًا إلى استخدامها الآن، فقط اجعلها جاهزة."
+        fa:
+          title: "جملهٔ آغاز شما"
+          description: "سه راه مختلف برای شروع گفت‌وگو دربارهٔ استفاده از صفحه‌نمایش بنویسید. هر کدام باید با کنجکاوی یا با جمله‌ای از زبان خودتان («من…») شروع شود. گفتنشان را با صدای بلند تمرین کنید. جمله‌ای را انتخاب کنید که طبیعی‌تر و صادقانه‌تر به نظرتان می‌رسد. لازم نیست هنوز از آن استفاده کنید؛ فقط آماده‌اش داشته باشید."
 
   - id: h2-m3
     index: 3
@@ -128,6 +154,19 @@ modules:
       title: "The Listening Practice"
       description: "Have a five-minute conversation with anyone — the person you are worried about, a friend, a family member — where your only goal is to listen using OARS. Ask open questions. Affirm something they share. Reflect back what you hear. Summarize at the end. Write down what happened and how it felt for both of you."
       badge: deep-listener
+      translations:
+        fr:
+          title: "L'exercice d'écoute"
+          description: "Ayez une conversation de cinq minutes avec n'importe qui — la personne qui vous inquiète, un ami, un membre de la famille — avec un seul objectif : écouter en utilisant OARS. Posez des questions ouvertes. Valorisez quelque chose qu'elle partage. Reformulez ce que vous entendez. Résumez à la fin. Notez ce qui s'est passé et ce que vous avez ressenti l'un et l'autre."
+        es:
+          title: "La práctica de escucha"
+          description: "Ten una conversación de cinco minutos con cualquier persona —la persona que te preocupa, un amigo, un familiar— en la que tu único objetivo sea escuchar usando OARS. Haz preguntas abiertas. Reconoce algo que comparta. Refleja lo que oyes. Resume al final. Escribe qué pasó y cómo se sintió cada uno."
+        ar:
+          title: "تمرين الإصغاء"
+          description: "أجرِ محادثة مدتها خمس دقائق مع أي شخص — الشخص الذي تقلق عليه، أو صديق، أو أحد أفراد العائلة — يكون هدفك الوحيد فيها الإصغاء باستخدام OARS. اطرح أسئلة مفتوحة. عبّر عن تقديرك لشيء يشاركك به. أعِد صياغة ما تسمعه. لخّص في النهاية. دوِّن ما حدث وكيف كان شعور كلٍّ منكما."
+        fa:
+          title: "تمرین گوش دادن"
+          description: "پنج دقیقه با هر کسی گفت‌وگو کنید — همان کسی که نگرانش هستید، یک دوست یا یکی از اعضای خانواده — و تنها هدفتان این باشد که با روش OARS گوش دهید. پرسش‌های باز بپرسید. از چیزی که با شما در میان می‌گذارد قدردانی کنید. آنچه را می‌شنوید بازتاب دهید. در پایان جمع‌بندی کنید. بنویسید چه اتفاقی افتاد و برای هر دوی شما چه حسی داشت."
 
   - id: h2-m4
     index: 4
@@ -155,6 +194,19 @@ modules:
       title: "One Boundary This Week"
       description: "Identify one boundary you need to set. Write it down using this format: 'When [specific situation], I will [specific action I will take for myself].' For example: 'When screens are being used during our dinner time, I will eat my meal and then go do something I enjoy.' Share it with a trusted person. Then hold it for one week."
       badge: boundary-keeper
+      translations:
+        fr:
+          title: "Une limite cette semaine"
+          description: "Identifiez une limite que vous devez poser. Écrivez-la sous cette forme : « Quand [situation précise], je [action précise que je ferai pour moi]. » Par exemple : « Quand des écrans sont utilisés pendant notre dîner, je finirai mon repas puis j'irai faire quelque chose que j'aime. » Partagez-la avec une personne de confiance. Puis tenez-la pendant une semaine."
+        es:
+          title: "Un límite esta semana"
+          description: "Identifica un límite que necesitas poner. Escríbelo con este formato: «Cuando [situación concreta], yo [acción concreta que haré por mí]». Por ejemplo: «Cuando se usen pantallas durante nuestra cena, terminaré mi comida y luego iré a hacer algo que disfrute». Compártelo con una persona de confianza. Luego mantenlo durante una semana."
+        ar:
+          title: "حدّ واحد هذا الأسبوع"
+          description: "حدِّد حدًا واحدًا تحتاج إلى وضعه. اكتبه بهذه الصيغة: «عندما [موقف محدد]، سوف [خطوة محددة أتخذها من أجل نفسي]». مثال: «عندما تُستخدم الشاشات أثناء عشائنا، سأُنهي وجبتي ثم أذهب لأفعل شيئًا أستمتع به». شاركه مع شخص تثق به. ثم التزم به لمدة أسبوع."
+        fa:
+          title: "یک مرز در این هفته"
+          description: "مرزی را که باید بگذارید مشخص کنید. آن را با این قالب بنویسید: «وقتی [موقعیت مشخص]، من [کار مشخصی که برای خودم انجام می‌دهم].» برای مثال: «وقتی سر شام از صفحه‌نمایش استفاده می‌شود، غذایم را تمام می‌کنم و بعد سراغ کاری می‌روم که از آن لذت می‌برم.» آن را با یک فرد مورد اعتماد در میان بگذارید. سپس یک هفته به آن پایبند بمانید."
 
   - id: h2-m5
     index: 5
@@ -182,6 +234,19 @@ modules:
       title: "The Letter You Do Not Send"
       description: "Write a letter to the person you are worried about. Say everything — your love, your fear, your frustration, your hope. Be completely honest. Then put it away. You do not send it. This letter is for you. It is a way of saying what needs to be said without requiring them to hear it. Keep it somewhere safe. You may choose to share it one day, or you may not."
       badge: patient-heart
+      translations:
+        fr:
+          title: "La lettre que vous n'envoyez pas"
+          description: "Écrivez une lettre à la personne qui vous inquiète. Dites tout : votre amour, votre peur, votre frustration, votre espoir. Soyez totalement honnête. Puis rangez-la. Vous ne l'envoyez pas. Cette lettre est pour vous. C'est une façon de dire ce qui doit être dit sans exiger que l'autre l'entende. Gardez-la en lieu sûr. Vous choisirez peut-être de la partager un jour, ou peut-être pas."
+        es:
+          title: "La carta que no envías"
+          description: "Escribe una carta a la persona que te preocupa. Dilo todo: tu amor, tu miedo, tu frustración, tu esperanza. Sé completamente sincero o sincera. Luego guárdala. No la envías. Esta carta es para ti. Es una forma de decir lo que hay que decir sin exigir que la otra persona lo escuche. Guárdala en un lugar seguro. Quizá decidas compartirla algún día, o quizá no."
+        ar:
+          title: "الرسالة التي لا تُرسَل"
+          description: "اكتب رسالة إلى الشخص الذي تقلق عليه. قل فيها كل شيء: حبك، وخوفك، وإحباطك، وأملك. كن صادقًا تمامًا. ثم ضعها جانبًا. لن ترسلها. هذه الرسالة لك. إنها طريقة لقول ما يجب أن يُقال دون أن تطلب منه أن يسمعه. احفظها في مكان آمن. ربما تقرّر مشاركتها يومًا ما، وربما لا."
+        fa:
+          title: "نامه‌ای که فرستاده نمی‌شود"
+          description: "نامه‌ای به کسی که نگرانش هستید بنویسید. همه‌چیز را بگویید: عشقتان، ترستان، دلخوری‌تان و امیدتان. کاملاً صادق باشید. بعد آن را کنار بگذارید. نامه را نمی‌فرستید. این نامه برای خودتان است؛ راهی برای گفتن حرف‌هایی که باید گفته شوند، بی‌آنکه از او بخواهید آن‌ها را بشنود. آن را در جای امنی نگه دارید. شاید روزی تصمیم بگیرید آن را به او بدهید، شاید هم نه."
 
 resources:
   - title: "Miller, W. R., & Rollnick, S. — Motivational Interviewing: Helping People Change (3rd Edition)"

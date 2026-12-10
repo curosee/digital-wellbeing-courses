@@ -68,6 +68,19 @@ modules:
       title: "The Silent Observer"
       description: "Spend 24 hours simply noticing when and why your child reaches for a screen — no judging, no intervening. Write down what you see."
       badge: magnetic-screen
+      translations:
+        fr:
+          title: "L'observateur silencieux"
+          description: "Pendant 24 heures, observez simplement quand et pourquoi votre enfant prend un écran — sans juger, sans intervenir. Notez ce que vous voyez."
+        es:
+          title: "El observador silencioso"
+          description: "Durante 24 horas, simplemente observa cuándo y por qué tu hijo o hija busca una pantalla, sin juzgar y sin intervenir. Escribe lo que ves."
+        ar:
+          title: "المراقِب الصامت"
+          description: "خصّص 24 ساعة لملاحظة متى ولماذا يلجأ طفلك إلى الشاشة فقط، دون إصدار أحكام ودون تدخّل. دوِّن ما تراه."
+        fa:
+          title: "ناظر خاموش"
+          description: "۲۴ ساعت فقط توجه کنید که فرزندتان کی و چرا سراغ صفحه‌نمایش می‌رود؛ بدون قضاوت و بدون دخالت. آنچه را می‌بینید یادداشت کنید."
 
   - id: p1-m2
     index: 2
@@ -95,6 +108,19 @@ modules:
       title: "The 5 C's Check-In"
       description: "Apply the AAP's 5 C's framework (Child, Content, Calm, Crowding Out, Communication) to your child's most-used app or activity. Write a brief assessment for each C."
       badge: signal-reader
+      translations:
+        fr:
+          title: "Le bilan des 5 C"
+          description: "Appliquez le cadre des 5 C de l'AAP (l'enfant, le contenu, le calme, ce que l'écran remplace, la communication) à l'application ou à l'activité que votre enfant utilise le plus. Écrivez une courte évaluation pour chaque C."
+        es:
+          title: "Revisión de las 5 C"
+          description: "Aplica el marco de las 5 C de la AAP (el niño, el contenido, la calma, lo que la pantalla desplaza y la comunicación) a la aplicación o actividad que tu hijo o hija usa más. Escribe una breve evaluación para cada C."
+        ar:
+          title: "مراجعة المعايير الخمسة"
+          description: "طبّق إطار المعايير الخمسة للأكاديمية الأمريكية لطب الأطفال (الطفل، والمحتوى، والهدوء، وما تُزيحه الشاشة من أنشطة، والتواصل) على التطبيق أو النشاط الذي يستخدمه طفلك أكثر من غيره. اكتب تقييمًا قصيرًا لكل معيار."
+        fa:
+          title: "بررسی پنج معیار"
+          description: "چارچوب «پنج معیار» آکادمی اطفال آمریکا (کودک، محتوا، آرامش، فعالیت‌هایی که صفحه‌نمایش جایشان را می‌گیرد، و گفت‌وگو) را برای برنامه یا فعالیتی که فرزندتان بیشتر از همه استفاده می‌کند به کار ببرید. برای هر معیار یک ارزیابی کوتاه بنویسید."
 
   - id: p1-m3
     index: 3
@@ -122,6 +148,19 @@ modules:
       title: "The Screen Time Mirror"
       description: "Check your own screen time data for the past week. Write down your top 3 apps by time spent. Ask yourself: if my child used screens exactly like I do, would I be okay with that?"
       badge: mirror-gazer
+      translations:
+        fr:
+          title: "Le miroir du temps d'écran"
+          description: "Consultez vos propres données de temps d'écran de la semaine passée. Notez vos 3 applications les plus utilisées. Demandez-vous : si mon enfant utilisait les écrans exactement comme moi, est-ce que cela me conviendrait ?"
+        es:
+          title: "El espejo del tiempo de pantalla"
+          description: "Revisa tus propios datos de tiempo de pantalla de la última semana. Anota tus 3 aplicaciones con más tiempo de uso. Pregúntate: si mi hijo o hija usara las pantallas exactamente como yo, ¿me parecería bien?"
+        ar:
+          title: "مرآة وقت الشاشة"
+          description: "راجِع بيانات وقت الشاشة الخاصة بك خلال الأسبوع الماضي. دوِّن أكثر 3 تطبيقات استهلاكًا لوقتك. ثم اسأل نفسك: لو استخدم طفلي الشاشات تمامًا كما أستخدمها أنا، هل سأكون راضيًا عن ذلك؟"
+        fa:
+          title: "آینهٔ زمان صفحه‌نمایش"
+          description: "داده‌های زمان صفحه‌نمایش خودتان را در هفتهٔ گذشته بررسی کنید. سه برنامه‌ای را که بیشترین وقت را گرفته‌اند یادداشت کنید. از خودتان بپرسید: اگر فرزندم دقیقاً مثل من از صفحه‌نمایش استفاده می‌کرد، از این وضع راضی بودم؟"
 
   - id: p1-m4
     index: 4
@@ -149,6 +188,19 @@ modules:
       title: "The Family Screen Map"
       description: "Create a simple map of your family's screen use: who uses what, when, where, and for what purpose. Include yourself. Share it with your partner or co-parent if applicable. This is your starting line — not a report card."
       badge: family-mapper
+      translations:
+        fr:
+          title: "La carte des écrans de la famille"
+          description: "Créez une carte simple de l'usage des écrans dans votre famille : qui utilise quoi, quand, où et dans quel but. Incluez-vous. Partagez-la avec votre partenaire ou l'autre parent, si c'est le cas. C'est votre point de départ, pas un bulletin de notes."
+        es:
+          title: "El mapa de pantallas de la familia"
+          description: "Crea un mapa sencillo del uso de pantallas en tu familia: quién usa qué, cuándo, dónde y para qué. Inclúyete. Compártelo con tu pareja o con el otro progenitor, si corresponde. Es tu punto de partida, no una libreta de calificaciones."
+        ar:
+          title: "خريطة الشاشات العائلية"
+          description: "ارسم خريطة بسيطة لاستخدام الشاشات في عائلتك: من يستخدم ماذا، ومتى، وأين، ولأي غرض. أدرج نفسك فيها. شاركها مع شريكك أو مع الوالد الآخر إن وُجد. هذه نقطة انطلاقك، وليست كشف درجات."
+        fa:
+          title: "نقشهٔ صفحه‌نمایش خانواده"
+          description: "یک نقشهٔ ساده از استفادهٔ خانواده‌تان از صفحه‌نمایش بکشید: چه کسی، از چه چیزی، کی، کجا و برای چه هدفی استفاده می‌کند. خودتان را هم در آن بگذارید. اگر همسر یا والد دیگری در کار است، نقشه را با او در میان بگذارید. این نقطهٔ شروع شماست، نه کارنامه."
 
 resources:
   - title: "AAP's 5 C's of Media Use"
