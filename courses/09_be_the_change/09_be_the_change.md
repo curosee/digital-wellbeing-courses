@@ -328,9 +328,11 @@ This is a hard shift. You might worry about overreacting. You might worry about 
 
 How to step up: express concern without judgment. "I have noticed you seem really stressed lately and I am worried about you." Offer specific help. "Would you want me to come with you to talk to the school counselor?" Know the resources. Save a helpline number for your country (you can find one at findahelpline.com; in the United States, call or text 988), know where your school counselor's office is, know what mental health resources are available in your community. If someone is in immediate danger, call your local emergency number.
 
+> **Need help now?** If you or someone else is in immediate danger, call your local emergency number (for example 112 in Europe or 911 in North America) or go to the nearest emergency department. To find a free, confidential helpline in your country, visit [findahelpline.com](https://findahelpline.com). In the United States, you can call or text 988 (Suicide & Crisis Lifeline).
+
 And take care of yourself too. Supporting a friend through a mental health crisis is emotionally heavy. You are not a therapist. You do not need to carry their weight alone. Make sure you have your own support system in place.
 
-**Exercise:** Make a mental health resource card. Write down the Crisis Text Line number, your school counselor's name and office location, one local mental health resource, and one trusted adult you could talk to if you were worried about a friend. Keep this card somewhere accessible. You may never need it. But if you do, you will be glad you have it.
+**Exercise:** Make a mental health resource card. Write down a helpline number for your country (from findahelpline.com), your school counselor's name and office location, one local mental health resource, and one trusted adult you could talk to if you were worried about a friend. Keep this card somewhere accessible. You may never need it. But if you do, you will be glad you have it.
 
 **Key Takeaway:** Peer support works for everyday screen struggles, but some situations require professional help. If a friend is showing signs of serious mental health issues, your role is to help them access support, not to be their therapist. Know the resources before you need them.
 
