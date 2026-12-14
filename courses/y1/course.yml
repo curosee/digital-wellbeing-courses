@@ -57,7 +57,7 @@ modules:
     title: What studies say, and what you say
     summary: What studies of social media and teenagers found, and your own words for an adult who complains about your phone.
     free: false
-    minutes: 17
+    minutes: 18
     lessons:
       - y1-m3-l1
       - y1-m3-l2
@@ -74,7 +74,7 @@ modules:
     title: Your choice, and an adult on your side
     summary: The adult you would tell, one change of your own, and your first measure taken again.
     free: false
-    minutes: 17
+    minutes: 18
     lessons:
       - y1-m4-l1
       - y1-m4-l2

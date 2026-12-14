@@ -56,7 +56,7 @@ modules:
     title: Limits and agreements
     summary: A limit on your own actions, and one rule that binds you both.
     free: false
-    minutes: 16
+    minutes: 17
     lessons:
       - h2-m3-l1
       - h2-m3-l2

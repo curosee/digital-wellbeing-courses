@@ -71,3 +71,48 @@ Evidence already told, so that h2-m4-l1 recalls it in a sentence and does not te
 Links the plan names for your lessons, which I could not check for fit with two adults: `/printables/calm-limit-setter` (h2-m3-l1), `/print/family-agreement-blank` and `/tools/screen-time` (h2-m3-l2), `/printables/conflict-de-escalation` (h2-m4-l2). The plan's `If that fails` for h2-m4-l2 points to h3-m4-l1; the slug of h3 is `supporting-an-adult-hard-cases`.
 
 The plan's scene for h2-m3-l1 is "Sara waits while dinner goes cold". In this cast Sara is Lina's mother, so she waits for Lina, or for a husband who has no name yet. The plan's "son of 26 at home" for h2-m3-l2 would be a second grown child of 26: Lina already has that place, so use her, or give the new person another age and family.
+
+## Stage 2: modules 3 and 4, notes for the editor
+
+Modules 3 and 4 were written by one writer, cut off by a usage limit after the last lesson file, and finished by a second writer. All six lessons were complete on disk; the second writer did the last pass, wrote the record of h2-m4-l3, this section and the cast rows, and set the module minutes. The check reports no error and no warning.
+
+### Promises of stage 1, and where they are kept
+
+| Promise | Kept in |
+| --- | --- |
+| "What Omar pays on a contract in his own name is his to decide, and module 3 comes back to that" | h2-m3-l1, check question 1 ("From next month I will take purchases off my contract"); closed in h2-m4-l3 (Nour pays for her game herself) |
+| "The last lesson of the course asks for the two numbers again" | h2-m4-l3, "The two numbers again", word for word as a blockquote, with Omar's pairs |
+| Nour: "Ten minutes. And I can say stop." | h2-m4-l2, "The stop rule", quoted as the rule's source |
+| h2-m2-l1 links to [What these listening skills were tested for] | h2-m4-l1 keeps that title. It gives `zhu-2024`, `beck-2023` (sizes in words), `archer-2020` (as the accepted manuscript), `bottel-2023`, `horita-2024` and `cahill-2010` (as the abstract), and recalls `frost-2018` in one sentence |
+| "Module 3 turns to the other half: what you yourself will do" | h2-m3-l1 |
+| "Every practice week in this course ends with the same decision" | h2-m3-l3 and h2-m4-l2 link to h2-m1-l3 and apply it without explaining it again |
+
+### Shapes and figures of stage 2
+
+| Lesson | Figure | Other visual | Exercise shape | Printable |
+| --- | --- | --- | --- | --- |
+| h2-m3-l1 | `loop` (threats that grow) | table of five tests | Write one sentence, test it, say it once, do it | none (`/printables/calm-limit-setter` left out: its cards limit a child's screen) |
+| h2-m3-l2 | none | the finished agreement as a four-line table | A talk in which each names a moment, a paper of four lines, a weekly check | `/print/family-agreement-blank`, with the warning that it was written for families with children (`/tools/screen-time` left out: it scores one person) |
+| h2-m3-l3 | none | a strip of seven boxes with stars | One mark a day for the reader's own act, a question in the middle of the week, a decision on day seven | `/printables/screen-map`, "One week of marks", slot "Meal", the star only |
+| h2-m4-l1 | `compare` (in the studies, at your table) | none | Finish one sentence from memory, then check it | none |
+| h2-m4-l2 | `timeline` (the ten minutes) | three lines after the talk, as a table | A card before one talk, a timer both know of, three lines about your own side | `/printables/conflict-de-escalation`, with the two cards that fit adults |
+| h2-m4-l3 | `scale` (0 to 10, Omar then and now) | recall table of the four modules | The two numbers, guessed first, then counted; one sentence of your own underlined; one next step | none |
+
+The course uses five of the six figure types; only `bars` is not used. No module repeats a format three times in a row.
+
+### What stage 1 lessons still need
+
+1. **The fixed help sentence for this reader.** `docs/help-wording.md` ("An adult, about another adult") gives: "If the person talks about hurting themselves or not wanting to be alive, get help today and stay with them." All six lessons of modules 3 and 4 copy it after the danger sentence. None of the six lessons of modules 1 and 2 has it: h2-m1-l1, h2-m1-l2, h2-m2-l1, h2-m2-l2 and h2-m2-l3 write their own version ("Stay with them, ask them directly what they mean, and get help today"), and h2-m1-l3 has none. Add the fixed sentence under the danger sentence in all six; their own sentence ("ask them directly") may stay above it.
+2. **The short form of the help rule.** `_cast.md` asks for "a cost to sleep, work, friends or mood is enough to see a doctor" in each `## Get help`. h2-m1-l1, h2-m1-l2 and h2-m1-l3 do not have it. Stage 2 added it to h2-m3-l1, h2-m3-l2 and h2-m3-l3 in the last pass.
+3. No lesson of stage 1 says anything that stage 2 had to contradict.
+
+### Decisions left to the editor
+
+- **The label of h2-m4-l1** is `guideline`, as the plan says. The action taught is to say what the reviews found and did not test, which rests on systematic reviews; the body says that none studied relatives or screens. If "in the people it teaches it to" is read strictly, the label is `view` (handover point 7 above).
+- **The `archer-2020` card's citation** does not say that the accepted manuscript was read; the card's `limits` do, and h2-m4-l1's sentence says so. If a researcher adds it to the citation, copy the `## Sources` line of h2-m4-l1 again (and of h3-m1-l2, which cites the same card).
+- **The star in h2-m3-l3** means "I did what I wrote", narrower than the sheet's "it went well, with a screen or without". The lesson defines it; a translator should keep the lesson's definition.
+- **Help first.** No lesson of the course puts `## Get help` first. Every lesson is read before a planned talk, at a calm hour; the fear case is answered in each `## Get help` and in h2-m1-l1, "One case comes first". If the editor expects readers to open h2-m3-l1 or h2-m3-l3 just after an angry reaction to a limit, those two are the candidates.
+
+### Reading time
+
+Module minutes from the files: 16, 15, 17, 16. Total 64 minutes, so `hours: 1`.

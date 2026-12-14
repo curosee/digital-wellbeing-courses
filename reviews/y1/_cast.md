@@ -13,10 +13,15 @@ One cast for the whole course. A name has one age and one family in every lesson
 | Maya | 16 | Lives with her parents. Getting ready for a cousin's wedding. Her older cousin Ines is the adult she talks to | y1-m2-l2 |
 | Ines | 24 | Maya's cousin, an adult. Named once | y1-m2-l2 |
 | Leo | 13 | Lives with his father and his older sister. Football videos and a group chat with his team | y1-m2-l3 |
-| Omar | not set | Reserved by the curriculum for y1-m3-l2, with his father | y1-m3-l2 |
-| Sara | not set | Reserved by the curriculum for y1-m4-l1, with her aunt | y1-m4-l1 |
+| Dani | 16 | A boy. Eats a family meal at his grandparents' home with an uncle and an older cousin (neither named) | y1-m3-l1 |
+| Omar | 15 | Lives with his father (nobody else at home is named). The father works and answers work messages at dinner. A physics group project at school; a video app and a game with timed events | y1-m3-l2 (log 3 hours and 40 minutes, the three facts), y1-m3-l3 (five purposes) |
+| Omar's father | adult | Not named | y1-m3-l2, y1-m3-l3 |
+| Sara | 14 | Lives with her parents. Her aunt lives one floor below. Her second adult is the school nurse | y1-m4-l1 |
+| Sara's aunt | adult | Not named. Grabs for the phone, then listens | y1-m4-l1 |
+| Adam | 14 | As above. Returns with his papers and an if-then plan (autoplay off in the video app) | y1-m4-l2 |
+| Lina | 15 | As above. Returns five weeks after the first lesson with her second measure (guess 3 hours and 30 minutes, log 3 hours and 50 minutes, rating 8) | y1-m4-l3 |
 
-Names still free from the list of the brief: Dani, Sam.
+Names still free from the list of the brief: Sam.
 
 ## Standing rules
 

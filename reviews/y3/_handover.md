@@ -154,3 +154,78 @@ from that scene.
 - **A help-line number inside a citation.** The citation of `e-enfance-2026-extorsion-sexuelle`
   contains France's short help-line number. Citing the card would print that number under
   `## Sources`, so module 1 cites `france-2026-sextorsion` for France instead.
+
+## Stage 2: modules 3 and 4, and notes for the editor
+
+Written by the finisher of modules 3 and 4 on 2026-12-14. The first writer of stage 2 wrote all six
+lessons and five records, and was cut off before the record of `y3-m4-l3`, the cast and this
+section. Nothing was cut off inside a lesson file.
+
+### What stage 2 holds
+
+| Lesson | Format, label | It teaches | Figure | Exercise shape |
+| --- | --- | --- | --- | --- |
+| `y3-m3-l1` | skill, view | One open question, say back what you heard, ask before you advise; borrowed from motivational interviewing | `loop` (advice and defence at the break) | Once today on a small subject; two lines on paper: the question, what the person did next |
+| `y3-m3-l2` | skill, guideline | A friend's unsafe secret: promise nothing, say you will tell an adult, offer to go together, tell that adult today | `scale` (where a secret sits) | Two sentences (before and after), said aloud; check the adults on the first paper |
+| `y3-m3-l3` | experiment, view | Five days of asking first, marked on a small hand-drawn card; on day five, ask one person how it was | none (a finished card as a table) | A tally of marks, and a sitting with one person from the week |
+| `y3-m4-l1` | verdict, view | The three-week claim against `singh-2024`; one missed day (`lally-2010`); the teenage break pilot (`sullivan-2026`); four lines for after a slip | `bars` (four values from `singh-2024`) | Four lines on paper, kept where the change happens |
+| `y3-m4-l2` | experiment, view | One small rule with an end date, the adult in charge first, the group decides | `timeline` (five lunches) | A decision taken by a group |
+| `y3-m4-l3` | review, view | Recall from memory, both counts in the words of `y3-m1-l1`, two dates (30 and 60 days) | `scale` (Maya's counts) | The counts, a first step under every no |
+
+Promises of stage 1 kept: both counts in the exact words; a clear first step for "friend in danger"
+(`y3-m3-l2`) and "slip" (`y3-m4-l1`); keep, adjust or drop linked to `y3-m1-l3` and not explained
+again (`y3-m3-l3`, `y3-m4-l2`); module 3 opens with a friend who comes to the reader; `y3-m3-l2`
+says more than "stay with them and get an adult today". `course.yml`: module minutes 16 and 16 (the
+sum of the files), course 65 minutes, `hours: 1`; the goals of modules 3 and 4 match the lessons.
+
+Labels that differ from the curriculum: `y3-m4-l1` is `view` (plan: `guideline`; the review measures
+habit time, no card tests a plan for after a slip); `y3-m4-l3` is `view` (plan: `trial`).
+
+### Help first
+
+`y3-m3-l2` is the one lesson of modules 3 and 4 that a reader may open in the middle of danger: a
+friend has just written "tell no one". Its `## Get help` is written to be read first (four short
+sentences of what to do now, then the fixed sentences) and still stands after `## Takeaway`. Move it
+to the top when you restructure module 1. No other lesson of modules 3 and 4 needs it.
+
+Consider help first also for `y3-m2-l2` (a chat that turns on the reader may be happening as they
+read). Its `## Get help` would need rewriting into four short sentences first.
+
+### What stage 1 lessons still need (do not take these as done)
+
+1. **The fixed help sentences for this reader.** Every `## Get help` of modules 1 and 2 uses its own
+   sentence, "If you think about hurting yourself or about dying, do not stay alone with it. Go to
+   an adult now, or use the helpline finder below." (`y3-m1-l1` and `y3-m1-l2` vary it). Replace it
+   with the fixed sentence of `docs/help-wording.md` for a teenager about themselves. `y3-m1-l3` has
+   no such sentence at all. `y3-m2-l2` ("If a friend says this to you, stay with them and get an
+   adult today") also needs the fixed sentence for a teenager about a friend. Modules 3 and 4 use
+   both fixed sentences in every `## Get help`.
+2. **`france-2026-sextorsion` must not be cited.** `y3-m1-l1` cites it four times. What can replace
+   it: "the victim is not to blame" is already carried by `ncmec-2026-sextortion`; "screenshot the
+   messages" and "keep proof before you block" by `c3p-2026-sextortion` and
+   `c3p-2026-needhelpnow` (screenshots before stopping contact, then report, block, tell); "the
+   person only claims to have a picture" by `incibe-2024-extorsion-menores`. No card in the course
+   says "the same steps for a faked picture" once the French card goes: cut "faked" or find a card.
+   `e-enfance-2026-extorsion-sexuelle` stays uncited (its citation carries a phone number).
+3. **Help first in module 1.** The notice now stands in the guess question (`y3-m1-l1`,
+   `y3-m1-l2`) and at the top of `## Lesson` (`y3-m1-l3`). With the new format it moves into a
+   `## Get help` placed first, and the guess and lesson lose the notice.
+4. **Links to y1 and y2**, which now exist (`see-what-your-phone-does`,
+   `set-up-your-phone-nights-and-rules`): "I need help, not a punishment" (`y1-m4-l1`) in `y3-m1-l1`
+   and `y3-m2-l2`; reply pressure in group chats (`y2-m1-l2`) in `y3-m2-l1`. `y3-m4-l1` already
+   links `y2-m2-l1` and `y2-m1-l2`.
+5. The two `source.definition-citation` warnings the stage 1 handover expected no longer appear: the
+   check now reports 0 warnings.
+
+### Missing sources (for the researchers)
+
+Any study of advice, questions or listening between teenage friends (`y3-m3-l1`, `y3-m3-l3`);
+guidance written for teenagers in French, Spanish, Arabic or Persian on a friend's unsafe secret
+(`y3-m3-l2` rests on one Australian page); a card for "a friend who has stopped eating" as an unsafe
+secret (given as our view); any study of habit time in under-18s or for stopping a behaviour
+(`y3-m4-l1`); any study of a rule proposed by a teenager to a class or a team (`y3-m4-l2`).
+
+### Weakest lesson
+
+`y3-m4-l3`: it is at the top of the reading limit (five check questions) and its `scale` figure only
+places two counts on a line. It is sound, and it is the first to cut if anything is added.

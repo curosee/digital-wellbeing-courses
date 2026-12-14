@@ -73,3 +73,38 @@ Read `docs/curriculum/evidence-answers/cluster-05.md` (5.11 to 5.14) and `cluste
 - Site paths that the check accepts: `/courses/keep-going-with-screens/lessons/<lesson-id>` and `/courses/see-screens-in-your-family/lessons/<lesson-id>`. I did not link to the second course, because it was being written.
 - The check's `wording.contrast-tic` fires on a sentence with "is not" followed by a sentence that starts with "This is", "It is" or "That is". The first sentence of `p3-m2-l2` is ordered "This is not your fault. You are not in trouble with me. I am glad you told me." for that reason. Quote it in that order.
 - A source line must repeat the card's citation exactly. A card citation changed while I was writing (`sharma-2023`); copy citations from the cards at the end, not at the start.
+
+## Stage 2: modules 3 and 4, notes for the editor
+
+Written on 2026-12-14. A first writer wrote all six lessons of modules 3 and 4 and was cut off before the records, the cast and this section; a second writer made the last pass, wrote the records, and finished this file. The check reports no error and no warning for `p3`.
+
+### What each lesson teaches, in one line
+
+| Lesson | Format, label | What it teaches | Figure or table | Exercise shape |
+| --- | --- | --- | --- | --- |
+| `p3-m3-l1` | skill, view | Ask another adult for one rule (nights) in four moves: thank, one request, the reason about the child, "how would you do it?". The other parent's home: write yourself, the child is no messenger, a "no" is final. | none (dialogue between two adults) | Four lines written, said once, face to face or by phone |
+| `p3-m3-l2` | setup, view | For a child who finds stopping much harder: the order on a card, one instruction at a time, the change told the day before. Planned with the professional who knows the child. | `steps` (Leo's card) | The card made with the child, shown first to a professional |
+| `p3-m3-l3` | experiment, view | One rule in two places for seven days, or the adapted ending alone. One number from memory before, each adult marks their own days, ten minutes on day 7 that open with thanks. | Table: seven nights marked in two homes, with a counting task | Before and after count, a sitting with another adult |
+| `p3-m4-l1` | setup, view | Each decision about screens on a five-step ladder; one moves up for a week; the step back is agreed first and is never the answer to telling. | `scale` (five steps) and a table of four decisions | Parent and child each place the decisions, then compare |
+| `p3-m4-l2` | experiment, view | The child runs one area for seven days and keeps the sheet; the parent marks only the urges to step in; one safety exception; the child speaks first on day 7. | Table: three of Sam's lines, with a task | The child's own sheet, the parent's count of urges |
+| `p3-m4-l3` | review, view | Both questions of the first measure again, one sentence per module, dates in 30 and 60 days, and an offer of two family weeks with fewer screens. | `loop` (the small round) and a recall table | One sitting with the paper from lesson 1 |
+
+### Labels that differ from the plan
+
+- `p3-m3-l2`: `view`, plan `link`. The plan's idea ("need more notice") goes against `hiniker-2016` (a two-minute warning went with more upset; routines went with easier endings), and the reviews do not carry "many with ADHD or autism" (answers 5.11 to 5.14). The three changes come from NHS advice for daily life and are said to be our view.
+- `p3-m4-l3`: `view`, plan `trial`. The action taught is counting again and choosing a next step; the Danish trial is reported with its limits.
+
+### Promises kept
+
+All eight promises above are kept: the review asks both questions in the same words and says what one family's numbers cannot show; reading is 78 minutes (`hours: 1`, whole hours, as the brief now asks) and modules 3 and 4 are one week each; `p3-m3-l3` and `p3-m4-l2` link "keep, adjust or drop" to `p3-m1-l3`; the step back of `p3-m4-l1` and `p3-m4-l2` is announced, explained and never the answer to telling; the challenge texts and goals 6 and 7 stand as written.
+
+### What stage 1 lessons still need (do not change without the editor)
+
+- **Help first for `p3-m2-l2`.** A parent may open the lesson on the threat over a picture in the middle of it, at night. Its `## Get help` is at the end. It should stand first, with at most four short sentences of what to do now (stay with your child; nobody answers, pays or deletes; copy no picture; police or child-protection service the same day), then the fixed sentences. No other stage 1 lesson needs help first.
+- **The fixed sentences.** Every lesson of the course is for a parent, so the parent table of `docs/help-wording.md` applies, and stage 1 copied both sentences as they are. `p3-m1-l2` has the danger sentence only; its subject is a row that can end in aggression, not self-harm, so it may stay, but the editor may want the parent sentence on self-harm there too, as in all twelve other lessons.
+- No lesson of modules 1 and 2 says something that modules 3 and 4 had to contradict.
+
+### Weakest points
+
+- `p3-m3-l2` stands on advice written for daily life, not for screens, and on one small study of under-6s that it recalls from `p2-m3-l1`. It is honest about this, and it is the lesson most likely to be scored down on evidence.
+- `p3-m4-l3` reads in just over six minutes (about 1,230 words with five check questions).

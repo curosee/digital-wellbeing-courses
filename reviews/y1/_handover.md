@@ -136,3 +136,42 @@ Read `docs/curriculum/evidence-answers/cluster-04.md`, `cluster-06.md`, `cluster
 - The check prints `source.definition-citation` for five cards opened as abstracts whose citation does not say so (`hartstein-2024`, `brosnan-2024`, `duraccio-2021`, `de-valle-2021`, `danthinne-2020`). The source lines add "Read as the abstract". I did not edit the cards. If you cite other abstract cards, do the same and name them in your report.
 - No card describes the phone's own usage log. y1-m1-l1 stays generic ("search for 'screen time' or 'wellbeing'"). Do the same in the review.
 - Words that the check refuses and that are easy to write in a verdict lesson: "studies show", "research shows", "experts agree".
+
+## Stage 2: modules 3 and 4, and notes for the editor
+
+Written on 2026-12-14 by the writer who finished modules 3 and 4 after the first stage 2 writer was cut off. All six lessons of modules 3 and 4 were on disk and complete; none had a record. This pass checked each against its cards and the brief, made the fixes listed in each record ("Stage 2 pass"), and wrote the six records.
+
+### What modules 3 and 4 hold
+
+| Lesson | Format, label (plan) | Figure | Exercise shape |
+| --- | --- | --- | --- |
+| y1-m3-l1 | verdict, `link` (`guideline`) | `scale`: two sentences at the table and where reviews sit, named as our own picture | two sentences written, checked against the lesson, said aloud once |
+| y1-m3-l2 | skill, `view` | none; dialogue, first repair fails | a card of three facts, said by choice to one adult at a calm moment |
+| y1-m3-l3 | experiment, `view` | none; Omar's filled-in notice sheet | a guess first, then five mornings and five nights, compared with the guess |
+| y1-m4-l1 | skill, `view` (`guideline`); **help first** | none; dialogue that starts well and still meets push-back | name, first sentence, second adult; one sentence said to the first adult this week |
+| y1-m4-l2 | experiment, `view` (`trial`) | `steps`: choose, plan, mark, decide | one if-then plan, seven evening marks on the seven-day chart |
+| y1-m4-l3 | review, `view` (`trial`) | `timeline`: the papers of the course, then today, then thirty days | the first measure again, word for word, then a date for a third measure |
+
+Module minutes are now 18, 17, 18 and 18 (71 minutes); `hours: 1` holds.
+
+### Promises of the first half, and how they were kept
+
+1. The first measure is repeated word for word in y1-m4-l3, with the same fallback for a phone with no log or a locked or shared log.
+2. y1-m3-l3 and y1-m4-l2 end with keep, adjust or drop and link to y1-m1-l3 without explaining it again.
+3. y1-m4-l2 offers the list "leaves me worse" to choose the app; y1-m4-l3 tells the reader that y2 starts from the three nights and that list. **The writers of y2 must keep this promise.**
+4. y1-m4-l1 links to the help rule in y1-m1-l1 and does not state it again.
+5. The if-then plan is explained for the first time in y1-m4-l2.
+
+### For the editor: what stage 1 lessons still need (not edited here)
+
+- **Fixed help sentence for a teenager about themselves.** `docs/help-wording.md` asks every `## Get help` of a y course to copy the danger sentence and the sentence for the reader. Missing in y1-m1-l1, y1-m1-l2, y1-m1-l3, y1-m2-l1 and y1-m2-l2: add "If you think about hurting yourself or about not wanting to be alive, tell an adult you trust today." y1-m2-l3 wrote its own version ("If you have thoughts of hurting yourself, tell an adult you trust now, and do not stay alone."): replace it with the fixed sentence. y1-m2-l2 touches eating and body image, so it needs it most.
+- **y1-m1-l1 says "in thirteen short lessons".** The course has twelve. Change "thirteen" to "twelve". The reading time (about an hour; the lessons add up to 71 minutes) is right.
+- The stage 2 lessons put the self-harm sentence just before the danger sentence, except y1-m4-l1, where help comes first and the danger sentence leads. Use the same order when the sentence is added to stage 1.
+
+### Labels that differ from the plan
+
+y1-m3-l1 `link` (plan `guideline`), y1-m4-l1 `view` (plan `guideline`), y1-m4-l2 `view` (plan `trial`), y1-m4-l3 `view` (plan `trial`). The reasons are in each record.
+
+### Not linked, on purpose
+
+`/tools/sleep-risk-calculator` (advises night mode) and `/tools/screen-time` (grades a day by hours) are linked nowhere in y1.

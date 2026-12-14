@@ -7,24 +7,29 @@ a new person. All ten names of the brief are now in use, so modules 3 and 4 reus
 
 | Name | Age | Family or role | Appears in |
 | --- | --- | --- | --- |
-| Omar | 15 | Lives with his father. Was threatened over a picture; told his father; they went to the police | y3-m1-l1 (scene), y3-m1-l3 (his page of five checks, a week later) |
+| Omar | 15 | Lives with his father. Was threatened over a picture; told his father; they went to the police | y3-m1-l1 (scene), y3-m1-l3 (his page of five checks, a week later), y3-m4-l2 (proposes the phone box at his team's lunches; plays in one team with Leo and Adam) |
 | Omar's father | adult | Unnamed. Does not take the phone, says "You did right to wake me" | y3-m1-l1, y3-m1-l3 (mentioned) |
 | Omar's cousin | not given | Unnamed girl; could not see his posts after day two | y3-m1-l3 (table) |
-| Maya | 16 | Niece of Ines. Likes Dani; said a short no | y3-m1-l2 |
+| Maya | 16 | Niece of Ines. Likes Dani; said a short no | y3-m1-l2, y3-m3-l2 (Nour's secret; takes her promise back), y3-m4-l3 (her counts) |
 | Dani | 17 | Goes to Maya's school. Asked Maya for a picture, and asked again after her no. He has one quoted line in the whole course | y3-m1-l2 |
-| Nour | 16 | Maya's friend. First judges Dani, then asks questions | y3-m1-l2 (dialogue) |
-| Ines | adult | Maya's aunt, and Maya's trusted adult | y3-m1-l2 |
-| Adam | 14 | Lives with his mother. Left out of an evening; friend of Leo; has a cousin and a classmate from last year | y3-m2-l1 (scene and dialogue), y3-m2-l3 (his week) |
-| Leo | 14 | Adam's friend, same sports training | y3-m2-l1 (dialogue), y3-m2-l3 (table). The curriculum gives him y3-m3-l1 |
+| Nour | 16 | Maya's friend. First judges Dani, then asks questions | y3-m1-l2 (dialogue), y3-m3-l2 (tells Maya she has been hurting herself; angry when Maya says she will tell) |
+| Ines | adult | Maya's aunt, and Maya's trusted adult | y3-m1-l2, y3-m3-l2 ("From here it is my job"), y3-m4-l3 |
+| Adam | 14 | Lives with his mother. Left out of an evening; friend of Leo; has a cousin and a classmate from last year | y3-m2-l1 (scene and dialogue), y3-m2-l3 (his week), y3-m3-l1 (plays online until one; "Not today"), y3-m3-l3 (dialogue on day five), y3-m4-l2 (keeps his phone for his mother's call at lunch) |
+| Leo | 14 | Adam's friend, same sports training | y3-m2-l1 (dialogue), y3-m2-l3 (table), y3-m3-l1 (lectures Adam, then asks), y3-m3-l3 (his card of five days), y3-m4-l2 ("Four lunches. Not one more.") |
 | Lina | 15 | Daughter of Sara. A class chat was renamed to mock her | y3-m2-l2 (scene and dialogue). The curriculum names her nowhere else |
 | Sara | adult | Lina's mother. First wants to take the phone, then goes to the school with Lina | y3-m2-l2 (dialogue) |
-| Sam | 15 | Lina's classmate and friend. Wrote nothing in the chat, then wrote to Lina alone | y3-m2-l2 |
+| Sam | 15 | Lina's classmate and friend. Wrote nothing in the chat, then wrote to Lina alone. Keeps his phone on the shelf in the hall at night; slipped before an exam | y3-m2-l2, y3-m4-l1 (his slip in week three, and his four lines) |
+| Leo's sister | not given | Unnamed. Answers "Fine" | y3-m3-l3 (Leo's card, day two) |
+| Leo's grandfather | adult | Unnamed. Cannot use his new phone; asks Leo's view | y3-m3-l3 (Leo's card, day four) |
+| Omar's coach | adult | Unnamed. The adult in charge of the team; says yes; his own phone stays on for calls from parents | y3-m4-l2 |
+| Maya's mother | adult | Unnamed. One of Maya's three adults at the end | y3-m4-l3 |
+| Maya's school counsellor | adult | Unnamed. Added to Maya's paper after Nour's message | y3-m4-l3 |
 
-Not used as a person: Lina's teacher (unnamed, "your teacher"), Adam's mother (unnamed).
+Not used as a person: Lina's teacher (unnamed, "your teacher"), Adam's mother (unnamed; she calls him at lunch in y3-m4-l2). In check questions only, never as cast: the reader's brother (`y3-m3-l3`), the reader's older cousin (`y3-m4-l3`).
 
-Free for modules 3 and 4: Leo and Adam fit `y3-m3-l1` (Leo tells a friend to play less: the friend
-can be Adam). For `y3-m3-l2` the friend who writes "tell no one" can be Nour writing to Maya, or
-Sam to Lina. Omar has not been seen with friends yet.
+Modules 3 and 4 used: Leo and Adam (`y3-m3-l1`, `y3-m3-l3`), Nour writing to Maya (`y3-m3-l2`), Sam
+(`y3-m4-l1`), Omar with Leo and Adam in one team (`y3-m4-l2`), Maya (`y3-m4-l3`). Ages and families
+are unchanged. Omar is 15 and Leo and Adam 14: the team mixes ages.
 
 ## Standing rules
 
@@ -45,3 +50,8 @@ need it, a link.
 | An adult who wants to take the phone: "Please do not take it. If you take it, I cannot tell you the next time." | `y3-m2-l2`, dialogue, Lina's third line | as quoted | "I need help, not a punishment" is used in `y3-m1-l1`; its home is `y1-m4-l1` |
 | Notes: no names, no secrets of other people on any sheet; nothing in an exercise is shared | each `## Try it` says it in a few words | | |
 | The first measure | `y3-m1-l1`, `## Try it`, steps 3 and 4 | see `_handover.md` | The review `y3-m4-l3` repeats the words exactly |
+| Ask first: one open question ("how" or "what"), say back what you heard, ask before you advise ("Do you want to hear what I think?"); borrowed from motivational interviewing, not a treatment | `y3-m3-l1`, "### The three moves" | as listed | `y3-m3-l3` recalls it in its guess and links it; `y3-m4-l3` links it |
+| A friend's unsafe secret: promise nothing, say you will tell an adult, offer to go together, tell that adult today; the friend's safety is the adults' work; no watching, no checking accounts | `y3-m3-l2`, "### The three moves" | "After that, your friend's safety is the adults' work." | `y3-m3-l1` and `y3-m3-l3` (Get help, a check question) hand over to it; `y3-m4-l3` recalls it |
+| After a slip: read why ("What was different that day?"), change one thing in the set-up, restart at the next chance; no stricter rule as a penalty | `y3-m4-l1`, "### After a slip" | as listed | `y3-m4-l3` recalls it (check question 5) |
+| A group rule: about what the group does together, never showing a screen, a message, a location or a screen-time number; anyone may say no and nobody is named; the adult in charge first, and their no is final | `y3-m4-l2`, "### Three sizes of rule" and "### The adult in charge comes first" | "It never asks anyone to show a screen, a message, a location or a screen-time number." | |
+| The fixed help sentences of `docs/help-wording.md` for a teenager (about themselves, about a friend) | every `## Get help` of modules 3 and 4, copied as they are | | Modules 1 and 2 use their own sentence instead (see `_handover.md`, stage 2) |

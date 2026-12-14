@@ -116,3 +116,40 @@ Read `docs/curriculum/evidence-answers/cluster-05.md`, `cluster-06.md`, `cluster
 - The fixed help sentence is in every one of the six lessons. The second sentence ("If your child talks about hurting themselves") is in `p2-m1-l1` and `p2-m2-l1` only.
 - p1's review links to `/courses/set-up-screens-at-home`; that link resolves now that `courses/p2/course.yml` exists.
 - "Day 7" must not be written with a digit inside `## Get help` (the check forbids digits there): write "the seventh day".
+
+## Stage 2: modules 3 and 4, and notes for the editor
+
+Written by the writer who finished the course after the second writer was cut off. All six lessons of modules 3 and 4 were on disk, complete, with records for five of them; `p2-m4-l3` had no record. `node scripts/check.mjs --course p2` now reports 0 errors and 0 warnings (14 notes: cards opened as abstracts).
+
+### What the last pass changed
+
+| Lesson | Change |
+| --- | --- |
+| `p2-m3-l1` | "The tablet stands on the table while it plays" made plain: "plays on the table, not in Nour's hands" |
+| `p2-m3-l2` | The 2023 trial no longer "found the same" (it had no waiting list): "The two did equally well" |
+| `p2-m4-l2` | `## Get help`: an unsourced claim ("Some young people use a phone at night to reach a helpline") turned into a condition about the reader's own child |
+| `p2-m4-l3` | Reading cut from 6.6 to 6.2 minutes; check question 3 named a son only in its option; question 1's right answer was the longest; record written |
+| `p2-m2-l1` (stage 1) | Mechanical only: the footnote of `uk-dcms-2022-loot-boxes` now copies the card's citation ("Only the first part of the page was read"), which changed after stage 1. The lesson's sentence already said "of which we read the first part". This was the course's one warning |
+| `course.yml` | Module minutes 18, 17, 18, 18 from the files (71 minutes, `hours: 1`). Goals 6 and 7, the summary of module 4, and the badge and challenge texts of modules 3 and 4 now say what the lessons ask ("the same four steps", a sticker for the steps, "every device that takes part", "away from the beds", one number each morning) |
+
+### Promises of the first half, kept
+
+- The six statements: `p2-m4-l3` repeats the question and the six statements word for word (diffed against `p2-m1-l1`).
+- Four weeks at home: `p2-m3-l3` and `p2-m4-l2` each have their seven days. The sentence in `p2-m1-l1` and `course.yml` stays true.
+- The ending, with the allowed move for the hard moment, has its home in `p2-m3-l1`.
+- `p2-m3-l3` and `p2-m4-l2` end with keep, adjust or drop and link to `p2-m1-l3`. `p2-m4-l3` restarts set-ups at the weekly check-in.
+- Leo's thread (his friend online on day 7) is the argument of `p2-m3-l2`.
+
+### What stage 1 lessons still need (for the editor; not edited here)
+
+- **`p2-m1-l1` links `/printables/calm-limit-setter`.** That set includes a card "Five more minutes", which is notice, and `p2-m3-l1` says that in the one study found a two-minute warning went with more upset. The course is told not to link this printable. Remove the line "[The calm limit setter](/printables/calm-limit-setter) is a set of eight pocket cards with more sentences for a limit." from `## Try it` of `p2-m1-l1`, or replace it by a printable without that card.
+- **The second fixed sentence for parents** ("If your child talks about hurting themselves or not wanting to be alive, get help today and stay with them.") is in `p2-m1-l1` and `p2-m2-l1` only. `p2-m1-l3` (anyone at home afraid, hitting) and `p2-m2-l2` (a child who saw something frightening; worries about speech and behaviour) touch distress, and the help wording says to use both sentences then. Add it after the danger sentence in both. No stage 1 lesson wrote its own version of a fixed sentence.
+- **Numbers of the second family.** `p2-m3-l1` reuses Ines and Nour (5) from `p2-m2-l2`; nothing in stage 1 needs to change for that.
+
+### Exercise shapes and figures across the course
+
+Experiments: marks on the agreement (`p2-m1-l3`), the child's own paper with a guess (`p2-m2-l3`), a count before and after with a sticker for the steps (`p2-m3-l3`), a rehearsal by day and one number each morning (`p2-m4-l2`). Figures: `steps`, `timeline`, `steps`, `timeline`, `bars`, `timeline`, `loop`, none, `compare`, `scale`, none. Dialogues: `p2-m1-l1`, `p2-m2-l1`, `p2-m3-l2` (the parent jumps to a solution at "I do not know", repairs with two guesses, and the first guess is wrong).
+
+### Help first
+
+No lesson of the course puts `## Get help` first. None places a reader in danger or acute distress at the moment of reading; the closest are `p2-m3-l1` (crying and aggression at an ending) and `p2-m4-l2` (a child who may be very low at night), and both carry the fixed sentences at the end.

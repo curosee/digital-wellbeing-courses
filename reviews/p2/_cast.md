@@ -4,16 +4,16 @@ One cast for the whole course. A name has one age and one family here. The names
 
 ## Cast
 
-### The main family (modules 1 and 2; the plan names Leo, 12, again for `p2-m3-l2`)
+### The main family (the whole course)
 
 | Name | Age | Who | Lessons |
 | --- | --- | --- | --- |
-| Lina | adult | Mother of Leo and Maya. The parent the reader follows | `p2-m1-l1`, `p2-m1-l2`, `p2-m1-l3`, `p2-m2-l1`, `p2-m2-l3` |
-| Omar | adult | Father, Lina's husband. Asked for the homework rule; took no rule for his own phone | `p2-m1-l2`, `p2-m1-l3` |
-| Leo | 12 | Their son. Has a phone that was his cousin's until the week of `p2-m2-l1`. Plays a football game with matches of about ten minutes | `p2-m1-l2`, `p2-m1-l3` (his rule), `p2-m2-l1`, `p2-m2-l3` |
-| Maya | 9 | Their daughter. Plays a game in rounds on the family tablet, often with a friend online | `p2-m1-l1`, `p2-m1-l2`, `p2-m1-l3` |
+| Lina | adult | Mother of Leo and Maya. The parent the reader follows | `p2-m1-l1`, `p2-m1-l2`, `p2-m1-l3`, `p2-m2-l1`, `p2-m2-l3`, `p2-m3-l2`, `p2-m3-l3`, `p2-m4-l1`, `p2-m4-l2`, `p2-m4-l3` |
+| Omar | adult | Father, Lina's husband. Asked for the homework rule; took no rule for his own phone. Ends the game his own way on day 5 of the endings; tests his alarm and a call from the bed, then puts his phone on the shelf | `p2-m1-l2`, `p2-m1-l3`, `p2-m3-l3`, `p2-m4-l2` |
+| Leo | 12 | Their son. Has a phone that was his cousin's until the week of `p2-m2-l1`. Plays a football game with matches of about ten minutes | `p2-m1-l2`, `p2-m1-l3` (his rule), `p2-m2-l1`, `p2-m2-l3`, `p2-m3-l2`, `p2-m4-l1`, `p2-m4-l2`, `p2-m4-l3` (named) |
+| Maya | 9 | Their daughter. Plays a game in rounds on the family tablet, often with a friend online | `p2-m1-l1`, `p2-m1-l2`, `p2-m1-l3`, `p2-m3-l3`, `p2-m4-l2`, `p2-m4-l3` (named) |
 
-People without a name: Maya's friend (online, `p2-m1-l1`), Leo's cousin (the phone's first owner, `p2-m2-l1`), Leo's friend (online, `p2-m2-l3`).
+People without a name: Maya's friend (online, `p2-m1-l1`), Leo's cousin (the phone's first owner, `p2-m2-l1`), Leo's friend (online, `p2-m2-l3`; in `p2-m3-l2` he has training and comes online at about 18.00, after Leo's four matches).
 
 Facts about this family that later lessons must keep:
 
@@ -23,14 +23,18 @@ Facts about this family that later lessons must keep:
 - The check-in is weekly, ten minutes, with a timer.
 - Lina can see the location of Leo's phone. She opens it only when he is late and does not answer, and she tells him afterwards. She does not see his chats or photos. This is to be talked about again at a check-in.
 - Leo's own limit on his football game: four matches a day, about forty-five minutes, moved by five minutes on day 3. He kept it on four days of seven. He wants six matches on days without school and takes that to the family check-in (not yet decided).
+- Modules 3 and 4 (stage 2): the ending lines for Maya are "The last round starts by 18.15. Then you put the cups on the table." "Calm" means: nobody shouts, and the cups are on the table by 18.30. Lina counted three calm endings of the last seven from memory, Maya five; after the week both counted five, with six days of the four steps. From then on the two lines hang beside the tablet.
+- Leo's talk (`p2-m3-l2`): he keeps two of his four matches for when his friend comes online at about 18.00, tells his friend beforehand, and the second match starts by 18.15. Tried for a week, then to the check-in.
+- The night place (`p2-m4-l2`): the shelf beside the door in the hall, four devices (Leo's phone, the family tablet, Lina's phone, Omar's phone). Children's devices by 21.30 on school nights, one hour later before a free day; each adult's phone when that adult goes to bed. A device found in a bed is carried back by its owner. Numbers over seven mornings: 4, 4, 3, 4, 4, 4, 4. "You can wake us at any hour."
+- The review (`p2-m4-l3`): Lina's first count was 0; today 4. The check-in was held three times, stopped in the week of Leo's exams, and is restarted first. The family tablet never got profiles.
 
-### The second family (`p2-m2-l2` only)
+### The second family (`p2-m2-l2` and `p2-m3-l1`)
 
 | Name | Age | Who | Lessons |
 | --- | --- | --- | --- |
-| Ines | adult | Mother of Dani and Nour | `p2-m2-l2` |
+| Ines | adult | Mother of Dani and Nour | `p2-m2-l2`, `p2-m3-l1` |
 | Dani | 13 | Her son. Watches videos about his game on the shared tablet | `p2-m2-l2` |
-| Nour | 5 | Her daughter. Uses the same tablet | `p2-m2-l2` |
+| Nour | 5 | Her daughter. Uses the same tablet. Cries at the end of an episode, and at the playground too | `p2-m2-l2`, `p2-m3-l1` |
 
 Without a name: Ines's father, who lives with them and likes the television on all day. He agreed to one hour without it in the afternoon, not in the evening.
 
@@ -57,7 +61,12 @@ Each rule has one home, where it is said in full. Other lessons give it a few wo
 | **Nobody is left unreachable.** A phone put away keeps its sound on for calls; a night setting or a lock is tested with a call both ways | `p2-m1-l2` (Lina's rule), `p2-m2-l1` (step 3 of the exercise), `p2-m2-l3` | |
 | **App facts carry their month.** "Read in December 2026", "such settings change", no menu paths, no brand in the text | `p2-m2-l1` | `p2-m2-l2` |
 | **No number of ours.** A limit in a scene is the child's or the family's, and the text says so | `p2-m2-l3` | |
+| **Ending screen time, and the hard moment.** Say the stop and what comes next before the screen goes on; come close, no countdown; the child ends it; start the next thing at once. On "one more", repeat what comes next once and stay near. If the screen stays on, stop the app or switch it off only without touching what the child holds; otherwise let the episode end and talk tomorrow | `p2-m3-l1` | `p2-m3-l3`: "the four steps", with a link |
+| **No warning as proven.** In the one study found, a two-minute warning went with more upset; routines went with easier endings | `p2-m3-l1` (`hiniker-2016`) | `p2-m3-l3`: one sentence on routines only |
+| **A talk away from the moment.** Your child's side first, your concern in one sentence, ideas from both; an idea is chosen when it answers both concerns. Borrowed from a treatment, named as borrowed | `p2-m3-l2` | `p2-m4-l2` check question 2, `p2-m4-l3` check question 3 |
+| **Night mode and light.** The 2024 panel agreed on screen use and content before sleep, not on light; night mode is not shown to help (a trial in young adults) | `p2-m4-l1` | `p2-m4-l3` check question 4 |
+| **The night place.** Rehearse by day; test a call and an alarm from the bed with the door closed; "you can wake us at any hour"; a device in a bed is carried back by its owner, no speech, nothing taken from anyone's hands. No trial in under-18s, links only | `p2-m4-l2` | `p2-m4-l3` |
 
 ## The marks
 
-`●` kept, or stopped as written. `○` not kept, or went on. An empty box means the rule did not apply that day. Both experiment lessons so far use these two marks and no others.
+`●` kept, or stopped as written. `○` not kept, or went on. An empty box means the rule did not apply that day. `p2-m1-l3` and `p2-m2-l3` use these two marks and no others. `p2-m3-l3` uses a sticker (for a day with the four steps) and the words "calm" or "not calm"; `p2-m4-l2` uses one number each morning.

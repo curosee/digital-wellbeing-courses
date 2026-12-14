@@ -15,8 +15,8 @@ goals:
   - Hold a ten-minute check-in every week
   - Complete six settings on your child's device, with your child
   - Give each child a profile on a shared device
-  - End screen time in the same way every day
-  - Charge every device outside bedrooms for seven nights
+  - End screen time in the same four steps every day, and count the calm endings before and after
+  - Charge every device that takes part in one place away from the beds for seven nights
   - Count how many of six set-ups are in place, at the start and again at the end
 modules:
   - id: p2-m1
@@ -57,7 +57,7 @@ modules:
     title: Ending screen time
     summary: One way to end screen time every day, and a calm talk for a conflict that repeats.
     free: false
-    minutes: 17
+    minutes: 18
     lessons:
       - p2-m3-l1
       - p2-m3-l2
@@ -69,12 +69,12 @@ modules:
     challenge:
       id: p2-m3-ch1
       title: Seven calm endings
-      description: End screen time with the same routine every day for seven days, and mark each ending as calm or not.
+      description: End screen time with the same four steps for seven days. Your child puts a sticker on each day with the steps, and you write calm or not calm under it.
   - id: p2-m4
     title: Sleep
-    summary: What is known about screens and sleep, and seven nights with devices outside bedrooms.
+    summary: What a 2024 panel agreed on about screens and sleep, and seven nights with devices away from the beds.
     free: false
-    minutes: 17
+    minutes: 18
     lessons:
       - p2-m4-l1
       - p2-m4-l2
@@ -82,8 +82,8 @@ modules:
     badge:
       code: p2-m4-nights
       title: Quiet nights
-      description: Devices stayed outside bedrooms for seven nights.
+      description: Devices spent seven nights in one place away from the beds.
     challenge:
       id: p2-m4-ch1
       title: Seven nights with devices outside bedrooms
-      description: Charge every device, yours too, in one place outside bedrooms for seven nights.
+      description: Charge every device that takes part, yours too, in one place away from the beds for seven nights, and write one number each morning.
