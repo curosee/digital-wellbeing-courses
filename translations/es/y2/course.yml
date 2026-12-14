@@ -1,0 +1,50 @@
+source_hash: 656b793ec08014c5
+title: Configura tu móvil, tus noches y tus reglas
+subtitle: Notificaciones, chats de grupo, noches, semanas de exámenes, tu lista sin fin y una regla en casa
+description: Un segundo curso para adolescentes de 13 a 17 años. Configuras tu móvil como tú elijas. Decides cuándo te llegan las notificaciones, qué les dices a tus amigos en un chat de grupo, dónde pasa la noche el móvil, cómo estudias en las semanas de exámenes, qué te muestra tu lista sin fin y una regla en casa. La mayoría de estos ajustes solo se han puesto a prueba con adultos, y cada lección lo dice. La lectura lleva más o menos una hora. Las tareas duran cuatro semanas, un módulo por semana. Cada módulo tiene dos tareas cortas, y una tercera que pone en marcha lo que configuraste durante cinco a siete días de esa misma semana.
+goals:
+  - Fijar tres horas al día para que te lleguen las notificaciones, y comprobar que una llamada de casa sigue llegándote
+  - Silenciar un chat de grupo, y decirles a tus amigos cuándo contestas
+  - Mantener un ajuste durante siete días, y decidir si lo mantienes, lo ajustas o lo dejas
+  - Darle a tu móvil una hora, un lugar y algo que lo sustituya por la noche
+  - Hacer un bloque de estudio con el móvil en silencio y fuera de tu alcance
+  - Decirle a tu lista sin fin qué quieres ver, y escribir tres reglas para los chatbots de IA
+  - Pedirle a tu madre, a tu padre o a quien te cuida que cambie una regla, con un motivo, una prueba y una fecha
+  - Escribir tu número de notificaciones y la hora en que dejas el móvil al principio, y otra vez al final
+modules:
+  - id: y2-m1
+    title: Notificaciones y chats de grupo
+    summary: Cuándo puede interrumpirte el móvil. Tres horas de entrega al día, un chat de grupo silenciado con una frase para tus amigos, y un ajuste que pones a prueba durante siete días.
+    badge:
+      title: Horario propio
+      description: Tus notificaciones llegan a las horas que elegiste.
+    challenge:
+      title: Un ajuste durante siete días
+      description: Mantén un ajuste durante siete días. Elige tres horas de entrega, un límite diario en una aplicación o la pantalla en gris. Escribe un número del registro de tu móvil antes y después.
+  - id: y2-m2
+    title: Noches y semanas de exámenes
+    summary: Un lugar para tu móvil por la noche, una sesión de estudio para las semanas de exámenes, y cinco noches con clase al día siguiente con tu propio plan.
+    badge:
+      title: Noches con plan
+      description: Seguiste tu propio plan durante cinco noches con clase al día siguiente.
+    challenge:
+      title: Cinco noches con clase al día siguiente
+      description: En cinco noches con clase al día siguiente, deja el móvil en su sitio 30 minutos antes de la hora a la que quieres dormirte. Anota la hora, y puntúa tu mañana de 0 a 10.
+  - id: y2-m3
+    title: Tu lista sin fin y los chatbots de IA
+    summary: Dile a tu lista sin fin qué quieres ver, decide para qué sirve un chatbot de IA, y edita tu lista sin fin durante siete días.
+    badge:
+      title: Edición de tu lista
+      description: Editaste tu lista sin fin durante siete días.
+    challenge:
+      title: Siete días editando tu lista sin fin
+      description: Cada día durante siete días, quita tres cosas de tu lista sin fin, añade una cosa que quieras ver y anota tu ánimo.
+  - id: y2-m4
+    title: Reglas que haces tú y reglas en casa
+    summary: Pídele a tu madre, a tu padre o a quien te cuida que cambie una regla, mantén una regla durante siete días y vuelve a tomar tus dos números.
+    badge:
+      title: Negociación justa
+      description: Propusiste una regla, la pusiste a prueba y la revisaste.
+    challenge:
+      title: Siete días con una regla
+      description: Mantén una regla durante siete días. Puede ser tu propia regla para juegos o series, o la prueba que acordaste en casa.
