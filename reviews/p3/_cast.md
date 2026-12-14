@@ -1,5 +1,11 @@
 # p3: cast and standing rules
 
+> **Renamed in revision round 1** (`_revision-r1.md`, Cast): every name below was used in p1 or p2
+> for another person, so in the lessons Nour is Rosa, Maya is Mila, Ines is Lea, Omar is Ali, Adam
+> is Noah, Lina is Amina, Dani is David, Leo is Luca, Sara is Elena and Sam is Laila. The
+> grandmother stays unnamed. Ages, families and facts are unchanged. The tables below keep the
+> writers' names.
+
 One cast for the whole course. A name has one age and one family. Add a person here before using them in a lesson. The cast of `p3` is separate from the cast of `p1` and `p2`: the same names appear there with other ages.
 
 ## Cast

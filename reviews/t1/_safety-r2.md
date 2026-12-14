@@ -129,3 +129,41 @@ belongs to the condition only. **Do:** "A parent may say something that makes yo
 own safety. If the person talks about hurting themselves or not wanting to be alive, get help
 today and stay with them. Then tell your school's safeguarding lead the same day too, because it
 may concern the children." The fixed sentence stays word for word.
+
+## Confirmation after touch-up
+
+Read on the files with these hashes: t1-m2-l3 c85a6a47b9b6ae03, t1-m2-l4 51a23be6d6e87019,
+t1-m3-l3 7c57b485ca0f4526, t1-m3-l4 96d2bdf65fef3963, t1-m4-l1 43aad18a758f004e,
+t1-m4-l2 882bf77745621f64, t1-m4-l3 38b8639797d69fc8, t1-m4-l4 e02af024330b7813.
+
+- **t1-m2-l3: ready.** Line 39, the figure (line 51) and check 2 (line 92): every pupil draws a
+  circle or a line, folds the slip and puts it in a box, and the teacher counts after the pupils
+  have gone. Nobody is seen to answer.
+- **t1-m2-l4: ready.** The scene (line 24), Day 7 (line 34), Try it step 3 and check 1 use the
+  same slip. No raised hand and no blank slip remain.
+- **t1-m3-l3: ready.** Step 4 (line 43), the figure, Sara's scene (line 24) and "A line is an
+  answer like any other" (line 67) match.
+- **t1-m3-l4: ready.** The trim cut no safety sentence: line 49 (listen, ask nothing more, no
+  secrecy, pass it on), the help section and both fixed sentences are there.
+- **t1-m4-l2: ready.** Step 3 and check 2 keep the emergency number for an evening risk. Line 59
+  and the help section send a risk to the emergency number tonight and to the card. Try it keeps
+  the three questions for the head and the call that must ring. The trim cut "Ask the head first
+  whether the office takes such calls" from step 3, but Try it step 2 asks it.
+- **t1-m4-l3: ready.** Lines 62, 76 and 107 now follow the evening steps of the card, with no
+  contradiction left with t1-m4-l1.
+- **t1-m4-l4: ready.** Check 3 and the help section are intact, with the teacher's sentence and
+  the sentence for an adult about themselves.
+- **t1-m4-l1: two fixes.** This was read as a teacher on a Friday evening, ten minutes after a
+  pupil said something. The help block works: listen, ask nothing more, stay, tell the lead at
+  once, then write. The out-of-hours route is as strong as "act at once", but its order is not
+  right for that evening, and the trim cut one sentence.
+  1. (line 82) The emergency number comes last, after three other routes. For a reader who opens
+     the page in the evening it must come first. **Do:** "**Out of school hours.** If a child may
+     be in danger now, call your local emergency number first. A worry does not wait through an
+     evening, a weekend or a holiday. Follow your school's out-of-hours procedure, or reach the
+     lead or the head at once. If nobody can be reached, contact the child protection service of
+     your country now. Write down the message and when it came."
+  2. (line 72) The trim cut "You do not answer the person who sent it." In this lesson's own
+     scene, an older person asks a pupil for pictures, and no sentence now stops the reader from
+     contacting that person (checklist: "confront the person who is doing harm? Say not to").
+     **Do:** add at the end of line 72: "Do not contact the person who sent it."
