@@ -42,3 +42,15 @@ pathway and checked by a second agent before any lesson uses them.
 | A teenager, about themselves (`y` courses) | If you think about hurting yourself or about not wanting to be alive, tell an adult you trust today. |
 | A teenager, about a friend (`y` courses) | If a friend talks about hurting themselves or not wanting to be alive, tell an adult you trust today, even if they asked you to keep it secret. |
 | A teacher, about a pupil (`t` courses) | If a pupil talks about hurting themselves or not wanting to be alive, do not leave them alone, and tell your school's safeguarding lead at once. |
+
+### Which sentences a `## Get help` section holds
+
+- **Always** the danger sentence (top table, or its teen form).
+- **The sentence for the reader** (the table above; for a parent, the second column of the top
+  table) whenever the lesson touches low mood, worry, lost sleep, distress, self-harm, danger,
+  abuse, blackmail, bullying or control by another person, and **at least once in every free
+  module**, so that a reader who never signs in has met it. In other lessons the danger sentence
+  is enough.
+- A lesson never writes its own version of either sentence, and never puts a condition of
+  frequency ("on most days", "often", "for two weeks") before asking a doctor: a cost to sleep,
+  work or school, relationships or mood is enough.
