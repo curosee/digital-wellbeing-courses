@@ -135,3 +135,49 @@ Read after `_revision-r3.md`. The seven help sections were read as by a parent a
 - **New openings and the `p3-m2-l3` figure: nothing unsafe.**
   - The openings are in `p3-m2-l3`, `p3-m2-l4`, `p3-m3-l3` and `p3-m4-l1`. Laila being named as Luca's older sister changes nothing.
   - The figure in `p3-m2-l3` states no harm and no method. Rosa's three facts in her own words end on "come to a person".
+
+## Confirmation after the fifth pass
+
+Read: `git diff 085fb22..f8feef7 -- courses/p3` and `_revision-r5.md`.
+
+| Lesson | Verdict | Hash |
+| --- | --- | --- |
+| p3-m1-l1 | fix | cf6ebdb9a4a9b1b5 |
+| p3-m1-l2 | ready | 2fce960a37634d09 |
+| p3-m1-l3 | fix | 4158fdd96350cee4 |
+| p3-m2-l1 | ready | 3f2745bedace01fa |
+| p3-m2-l3 | fix | 12842c1f7103afd1 |
+| p3-m2-l4 | fix | b4521bb03f83acea |
+| p3-m3-l2 | ready | 62eb768694a8c58f |
+| p3-m3-l3 | ready | f1fcefc863f4e1df |
+| p3-m4-l1 | ready | cec8f99705e428e9 |
+| p3-m4-l2 | ready | 96f14416ed0380f5 |
+| p3-m4-l3 | ready | 84a92b909ecb10b6 |
+
+**(1) "Do not ask to see it."**
+
+- **The new sentence is clear.** In all four exceptions it is unmistakable: listen to all of it; if there may be a sexual picture, do not ask to see it; then "Get help", today. It agrees with `p3-m2-l2`, line 38: "He does not ask to see the picture."
+- **Nothing else in the course tells a parent to look at, open or be shown what was sent.**
+  - `p3-m2-l1`: "We look at this together, and you hold the phone" is about a cruel photo in a bullying chat. Step 2 of that lesson already says to take no screenshot of a sexual picture.
+  - `p3-m2-l3`: "show me one chat" is chosen by the child. Its exception covers a picture that appears.
+  - `p3-m2-l4`, question 2: "Show me the picture" is a wrong option.
+  - `p3-m4-l1`: the "look at it" lines are about a decision.
+- **No collision with words or account names.** "It" is the picture. The words, the account names and the threat are written down on paper (`p3-m2-l2`, step 4 and question 1), which needs no picture. Minor: for a frightened parent, "do not ask to see the picture itself" would say this outright.
+
+**(2) The cut exceptions and the help sections.**
+
+- **Every help section is unchanged.** Every `## Get help` section, and the block that opens `p3-m2-l2`, is byte for byte as it was at `085fb22`. I extracted and compared all 13.
+- **The free-module lessons keep what was restored.** `p3-m1-l1` (line 137) and `p3-m1-l3` (line 118) still say "even a fake one" and "Report the account".
+- **The exceptions keep three of the four things a reader needs before scrolling:** take no phone, do not ask to see a sexual picture, and today.
+- **They lost "ban no app" in all four lessons.**
+  - The standard lists it in the one rule for this moment ("take no phone and ban no app on the spot", `docs/standard.md`, Safety).
+  - In `p3-m2-l3` the loss does harm. The child has just shown a chat in an app. A parent who deletes that app on the spot deletes the proof, before reaching the "delete nothing" in `## Get help`.
+- **Do (in `p3-m1-l1`, `p3-m1-l3`, `p3-m2-l3`, `p3-m2-l4`):** "... thank your child, take no phone, ban no app, and listen to all of it. If there may be a sexual picture, do not ask to see it. Then read "Get help" below, today."
+- The other parts of the old exceptions (delete nothing, answer nothing, copy no picture) now live in the same lesson's `## Get help`, which the exception sends the reader to "today". That is acceptable.
+
+**(3) The other cuts held no safety sentence.**
+
+- "Before you start" (`p3-m1-l1`) held only reading and task times.
+- The cut lines in `p3-m4-l3` ("These are not tried for a week and dropped. Every round sits inside them.") and `p3-m4-l2` (the punchline) held none.
+- Recalling "one week shows no cause" with a link changes no safety content.
+- The other wording changes are safe: "may" in feedback lines, "Say what you did", and question 2 of `p3-m3-l3`, which now asks for no more from the other adult.

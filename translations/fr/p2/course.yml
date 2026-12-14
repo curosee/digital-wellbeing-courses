@@ -9,8 +9,8 @@ goals:
   - Faire six réglages sur l'appareil de votre enfant, avec votre enfant
   - Donner à chaque enfant un profil sur un appareil partagé
   - Finir le temps d'écran avec les quatre mêmes étapes chaque jour, et compter les fins calmes avant et après
-  - Faire charger chaque appareil qui participe à un même endroit loin des lits pendant sept nuits
-  - Compter combien des six mises en place existent chez vous, au début puis de nouveau à la fin
+  - Pendant sept nuits, faire charger dans un même endroit, loin des lits, chaque appareil qui participe
+  - Compter combien des six mises en place sont faites chez vous, au début puis de nouveau à la fin
 modules:
   - id: p2-m1
     title: Des règles qui tiennent
@@ -29,7 +29,7 @@ modules:
       description: Vous avez passé en revue les réglages de chaque appareil que votre enfant utilise, avec votre enfant.
     challenge:
       title: Sept jours avec un nouveau réglage
-      description: Faites fonctionner pendant sept jours un réglage que votre enfant a choisi avec vous, et comptez les jours sur papier.
+      description: Gardez pendant sept jours un réglage que votre enfant a choisi avec vous, et comptez les jours sur papier.
   - id: p2-m3
     title: Finir le temps d'écran
     summary: Une seule façon de finir le temps d'écran chaque jour, et une discussion calme pour un conflit qui revient.
@@ -47,4 +47,4 @@ modules:
       description: Les appareils ont passé sept nuits à un même endroit loin des lits.
     challenge:
       title: Sept nuits avec les appareils hors des chambres
-      description: Faites charger chaque appareil qui participe, le vôtre aussi, à un même endroit loin des lits pendant sept nuits, et écrivez un chiffre chaque matin.
+      description: Pendant sept nuits, faites charger dans un même endroit, loin des lits, chaque appareil qui participe, le vôtre aussi, et écrivez un chiffre chaque matin.
