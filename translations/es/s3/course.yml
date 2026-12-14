@@ -10,7 +10,7 @@ goals:
   - Decidir qué llevas a una persona, y no solo a un chatbot
   - Probar tres opciones para un mismo sentimiento, y que una de ellas sea una persona
   - Nombrar el pensamiento que sigue a un tropiezo, y contar lo que pasó en tres frases
-  - Proponer una regla para el móvil en un tiempo compartido, y probarla en común
+  - Proponer una regla para el móvil en un tiempo compartido, y ponerla a prueba en común
 modules:
   - id: s3-m1
     title: Por qué los cambios se desgastan
@@ -41,7 +41,7 @@ modules:
       description: Escribe una versión completa, una reducida y una de reinicio de un mismo cambio. Durante siete días, escribe cada día qué versión mantuviste.
   - id: s3-m4
     title: Las demás personas y el largo plazo
-    summary: Las palabras para proponer una regla para el móvil en un tiempo compartido, cinco ratos compartidos para probarla, y tus primeros números tomados otra vez.
+    summary: Las palabras para proponer una regla para el móvil en un tiempo compartido, cinco ratos compartidos para ponerla a prueba, y vuelves a tomar tus primeros números.
     badge:
       title: Tiempo compartido
       description: Mantuviste cinco ratos compartidos sin móviles.
