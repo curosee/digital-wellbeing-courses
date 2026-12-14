@@ -80,6 +80,12 @@ Reading takes 6 minutes at most. The exercise is the offline step and may take a
   or the abstract. A card opened as an abstract supports only what the abstract states.
 - Primary studies, systematic reviews and official guidance, from the last ten years where they
   exist. A book is opinion: "X argues", never "X shows".
+- A footnote names the document that was read. If only a news release, a summary page or an
+  accepted manuscript was opened, the card's citation says so, and so does the sentence ("in a
+  news release", "in its guide for parents").
+- The label fits the action the lesson teaches, in the people it teaches it to. A trial in adults
+  does not make a lesson about a parent and a child a `trial` lesson. Questions, cut-offs and
+  rules of thumb of our own make the lesson a `view`, even when a guideline is quoted beside them.
 - Every number, percentage or count in a lesson has a footnote in the same paragraph.
 - A handful of people is given as its number: "in a study of 30 students".
 - Reassurance is a claim too. "Very unlikely to harm" needs a source. "No evidence that" needs a
@@ -153,6 +159,24 @@ product is recommended by brand; examples are named as examples.
 - No fear, no shame, no "before it is too late".
 - No exercise asks a child or teenager to share a password, a location or a private message with
   anyone other than a parent or carer, and none asks an adult to read another adult's device.
+- **One rule for when to ask for help, in every lesson:** a cost to sleep, school, friends or mood
+  is enough to ask a doctor. No lesson makes a number of signs, or a time ("for months"), the
+  condition for asking. The twelve months of a diagnosis are not a waiting time.
+- **An exercise that says "watch, change nothing" carries the exception** in the same place: if
+  anything is unsafe or frightening, on the screen or in the room, step in at once.
+- **A child is never punished for showing or telling.** An exercise that asks a child or teenager
+  to show an app or to say something about a screen tells the adult what to do if something unsafe
+  appears: thank them, look at it together today, take no phone and ban no app on the spot.
+- **Notes about a child are kept openly** from about the age of 10: the child is told, and may
+  read them. Notes that leave the home (a doctor, a school) are announced to the child first.
+- **An adult's "no" is final.** A household exercise never lists, tracks or decides about another
+  adult's own device against their will.
+- **No exercise leaves the reader unreachable, or a small child unattended.** A lesson that
+  silences or delays notifications has the reader test that urgent calls still arrive.
+- **The lesson shows the allowed move for the hard moment**, not only the wrong one: what the
+  adult does when the child ignores the agreed stop, without pulling a device from a child's hands.
+- **App settings and laws move.** The body says when the fact was read and that it changes; a
+  sentence about a law sends readers to the rules of their own country.
 
 **Fixed help wording** (English; the other four languages are in `docs/help-wording.md`):
 
