@@ -55,3 +55,9 @@ Checks answered: `_safety-r2.md`, `_sources-r2.md`, `_design-r2.md`, within the 
 
 - `_cast.md`: Ines counts nine circles, and the slip rule now says circle or line.
 - No card changed or added.
+
+## After the safety confirmation
+
+- t1-m4-l1 (line 82) fixed as worded: the emergency number now comes first in "Out of school hours".
+- t1-m4-l1 (line 72) fixed: "Do not contact the person who sent it." is restored.
+- Length: to stay at 1,200 reading words, I cut "Later, the pupil stays behind." It is scene glue, not a safety step. The lesson now has 600 lesson words and 1,200 reading words.
