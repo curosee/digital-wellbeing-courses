@@ -1,6 +1,6 @@
 id: aep-2025-plan-digital-familiar
 type: guideline
-citation: "Salmerón-Ruiz MA, García de Ribera C, Sebastián Barberán V, Eddy Ives L, Álvarez-Pitti J (2025). Impact of digital media on development and physical health. Anales de Pediatría (English Edition), 102(6), 503876."
+citation: "Salmerón-Ruiz MA, García de Ribera C, Sebastián Barberán V, Eddy Ives L, Álvarez-Pitti J; Comité de Promoción de la Salud, Asociación Española de Pediatría (2025). Impact of digital media on development and physical health. Anales de Pediatría (English Edition), 102(6), 503876."
 url: https://doi.org/10.1016/j.anpede.2025.503876
 opened: full
 opened_on: 2026-12-14
@@ -18,4 +18,4 @@ supports:
   - "The AEP (2025) advises less than one hour for ages 7 to 12 and less than two hours for ages 13 to 16, with school work and homework counted."
   - "The AEP (2025) prefers phones without internet access for ages 13 to 16."
   - "National bodies disagree: the AEP (2025) advises no screens before 6, while WHO (2019) allows up to one hour a day from age 2."
-notes: "Spanish language area. Matches the `es-aep-2025` entry of content/guidelines/screen-time.yml (the Spanish wording there comes from the AEP's family site https://plandigitalfamiliar.aeped.es/ , not reopened for this card; this card quotes the English edition of the journal article). The article does not say 'per day' in the quoted table lines; the lesson should quote them as written. Journal page: https://www.analesdepediatria.org/en-impact-digital-media-on-development-articulo-S2341287925001528"
+notes: "Spanish language area. Matches the `es-aep-2025` entry of content/guidelines/screen-time.yml (the Spanish wording there comes from the AEP's family site https://plandigitalfamiliar.aeped.es/ , not reopened for this card; this card quotes the English edition of the journal article). The article does not say 'per day' in the quoted table lines; the lesson should quote them as written. Journal page: https://www.analesdepediatria.org/en-impact-digital-media-on-development-articulo-S2341287925001528 . Sources check of p1, round 1: the same lines stand on the association's own site on 14 December 2026 ('Menos de una hora (incluyendo el tiempo escolar y los deberes)'), and the article's conclusions call them 'proposed revisions'."
