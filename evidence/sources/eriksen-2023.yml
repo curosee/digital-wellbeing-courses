@@ -1,0 +1,20 @@
+id: eriksen-2023
+type: review
+citation: "Eriksen JW, Fiskaali A, Zachariae R, Wellnitz KB, Oernboel E, Stenbro AW, Marcussen T, Petersen MW. (2023). Psychological intervention for gambling disorder: A systematic review and meta-analysis. Journal of Behavioral Addictions, 12(3), 613-630."
+url: https://doi.org/10.1556/2006.2023.00034
+opened: full
+opened_on: 2026-12-14
+population: "Pre-registered systematic review and meta-analysis of randomised trials of psychological treatment for gambling disorder in adults, searched to 3 February 2023. 29 trials (3083 participants analysed, by the abstract) in the main analysis. Trials from Canada, the USA, Australia, Sweden, Norway, New Zealand, France, Germany, Japan and China; mean ages 20 to 52; about 40% women. Treatments: cognitive-behavioural therapy (CBT), motivational interviewing (MI), combinations and others, delivered face to face or remotely (phone, internet, self-help, text message). Comparisons: wait-list, assessment only, usual care, attention control or personalised feedback. Funded by the Danish Ministry of Health."
+finding: "At the end of treatment, psychological treatment reduced gambling severity by a medium amount (Hedges' g = -0.71, 95% CI -1.03 to -0.39, 28 comparisons); without two outliers g = -0.59 (-0.87 to -0.30). CBT: g = -0.85 (-1.36 to -0.34, 18). MI alone: no significant effect (g = 0.08, -0.15 to 0.32, 3). Face to face: g = -1.03 (-1.54 to -0.53, 16). Remote: g = -0.36 (-0.65 to -0.06, 13); internet programmes alone and unguided remote formats were not significant. Remission was more likely with treatment (odds ratio 0.47, 95% CI 0.25 to 0.88, 12 comparisons). The prediction interval for the main effect crossed zero (-2.34 to 0.92) and heterogeneity was very high (I² 89.6%). Effects at follow-up were generally small or not significant. The authors rated the certainty of the evidence low to very low, depending on the outcome, using GRADE."
+limits: "Risk of bias was high in 24 of 30 trials, mostly from self-reported outcomes; no face-to-face trial was published after 2016. Long-term effects remain unclear. Gambling frequency and money spent were not outcomes of this review. 4848 people were randomised and about 3100 analysed; drop-out by trial was not visible in the text read. The pooled follow-up numbers and per-outcome GRADE tables are in a supplement that was not opened. The full text was read through the Europe PMC open-access copy; the last part (references) was not read."
+extracts:
+  - "corresponded to a medium effect on gambling severity (g = −0.71)"
+  - "The results indicate that psychological intervention is efficacious in treating GD"
+  - "Generally, risk of bias was high, particularly amongst early face-to-face interventions studies."
+  - "rated as low to very low dependent on the outcome assessed with the GRADE system"
+  - "Importantly, there is a lack of reliable data on long-term effects."
+supports:
+  - "A 2023 review of 29 randomised trials found that talking therapies, mostly cognitive-behavioural therapy, reduced the severity of gambling problems by the end of treatment."
+  - "Face-to-face therapy showed a larger effect than therapy by internet, phone or self-help."
+  - "The reviewers rated the certainty of this evidence low to very low, and said reliable data on long-term effects are lacking."
+notes: "Confirms cowlishaw-2012 with twice as many trials: short-term benefit, unknown durability, low certainty. Motivational interviewing on its own showed no effect on severity here (3 trials), which tempers who-2024-gambling; see also nice-2025-gambling, which recommends MI only to build commitment to change."

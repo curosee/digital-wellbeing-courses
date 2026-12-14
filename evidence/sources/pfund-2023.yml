@@ -1,0 +1,19 @@
+id: pfund-2023
+type: review
+citation: "Pfund RA, Forman DP, Whalen SK, Zech JM, Ginley MK, Peter SC, McAfee NW, Whelan JP. (2023). Effect of cognitive-behavioral techniques for problem gambling and gambling disorder: A systematic review and meta-analysis. Addiction, 118(9), 1661-1674. Read as the abstract."
+url: https://doi.org/10.1111/add.16221
+opened: abstract
+opened_on: 2026-12-14
+population: "Systematic review and meta-analysis of published and unpublished randomised trials comparing cognitive-behavioural techniques with minimal or no-treatment controls for problem gambling or gambling disorder. 29 studies, 3991 participants. Countries and ages are not in the abstract. Read as the abstract (Europe PMC record)."
+finding: "At the end of treatment, compared with control, cognitive-behavioural techniques reduced gambling disorder severity (g = -1.14, 95% CI -1.68 to -0.60; 95% prediction interval -2.97 to 0.69), gambling frequency (g = -0.54, 95% CI -0.80 to -0.27; PI -1.48 to 0.40) and gambling intensity (g = -0.32, 95% CI -0.51 to -0.13; PI -0.76 to 0.12). They had no significant effect on follow-up outcomes. The analyses showed publication bias and high heterogeneity. The authors call the techniques promising, but say the post-treatment effect on severity is overestimated and that they may not work reliably for everyone who seeks treatment."
+limits: "Read as the abstract. All prediction intervals cross zero: in a new setting the effect could be none. Comparisons were with minimal or no treatment only. The abstract does not give the follow-up length, risk-of-bias ratings, drop-out, countries or ages. 'Gambling intensity' is not defined in the abstract."
+extracts:
+  - "Twenty-nine studies representing 3991 participants were identified."
+  - "CBTs had no significant effect on follow-up outcomes."
+  - "Analyses supported the presence of publication bias and high heterogeneity in effect size estimates."
+  - "cognitive-behavioral techniques may not be reliably efficacious for all individuals seeking treatment"
+supports:
+  - "A 2023 review of 29 randomised trials found that cognitive-behavioural therapy reduced gambling severity and how often people gambled by the end of treatment."
+  - "In the same review the effect was no longer significant at follow-up."
+  - "The reviewers said the benefit is probably overestimated and that the therapy may not work for everyone."
+notes: "Agrees with cowlishaw-2012 and eriksen-2023: clear short-term benefit, no shown lasting benefit, overestimation likely. The same group's umbrella review (pfund-2023-umbrella) reports post-treatment effects only."

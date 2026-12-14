@@ -1,0 +1,20 @@
+id: chen-2023
+type: review
+citation: "Chen Y, Lu J, Wang L, Gao X. (2023). Effective interventions for gaming disorder: A systematic review of randomized control trials. Frontiers in Psychiatry, 14, 1098922."
+url: https://doi.org/10.3389/fpsyt.2023.1098922
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review of randomised controlled trials of interventions for gaming disorder, searched in six English and Chinese databases from their start to 31 December 2021. 7 trials, 332 participants in all (24 to 143 per trial), from China (4), Korea (1), Spain (1) and Germany (1). Every trial compared the intervention with an inactive control. Ages were mixed: three trials did not report age; two recruited middle-school students."
+finding: "Group counselling (3 trials), a craving behavioural intervention, an acceptance and cognitive restructuring programme, and short-term cognitive-behavioural therapy each reduced gaming-disorder severity in their trials. A brain-stimulation treatment (tDCS) had no significant effect. Two interventions reduced hours spent gaming; other secondary outcomes improved in some studies only. All seven trials were rated at medium to high risk of bias in the randomisation process. The authors did not pool the results, because the trials differed too much. They note that there are as yet no authoritative guidelines on what makes an effective intervention for gaming disorder."
+limits: "Seven small trials, mostly from China, three with under 30 people, two with men only. No pooled effect, no certainty rating. The review says little about follow-up: one trial's post-test was one month after treatment. The abstract mentions a random-effects model, but the text says no quantitative analysis was done. Search ended in December 2021. Read in full on the publisher's open-access page; the risk-of-bias figures were images and were not read."
+extracts:
+  - "Seven studies met the inclusion criteria."
+  - "The seven included studies tested a total of 332 participants."
+  - "the included studies had a medium to high risk in the randomization process"
+  - "IGC and CBI significantly reduced the number of hours spent gaming for the GD group"
+  - "as yet there are no authoritative guidelines for what makes an effective GD intervention"
+supports:
+  - "A 2023 review found only seven randomised trials of treatment for gaming disorder up to 2021, with 332 people in all."
+  - "In that review, group counselling and short courses of cognitive-behavioural therapy reduced gaming-disorder symptoms in their trials, but every trial had a medium to high risk of bias."
+  - "The trials were too different to combine into one result."
+notes: "The critical counterweight to kim-2022-treatment and harpas-2025. Its 'four interventions are effective' conclusion rests on single small trials at medium to high risk of bias; a lesson should not repeat it as a finding."

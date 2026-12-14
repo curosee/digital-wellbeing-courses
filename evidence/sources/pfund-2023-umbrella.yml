@@ -1,0 +1,16 @@
+id: pfund-2023-umbrella
+type: review
+citation: "Pfund RA, Ginley MK, Kim HS, Boness CL, Horn TL, Whelan JP. (2023). Cognitive-behavioral treatment for gambling harm: Umbrella review and meta-analysis. Clinical Psychology Review, 105, 102336. Read as the abstract."
+url: https://doi.org/10.1016/j.cpr.2023.102336
+opened: abstract
+opened_on: 2026-12-14
+population: "Umbrella review of meta-analyses of cognitive-behavioural treatment (CBT) for gambling harm in adults aged 18 and over: five meta-analyses, 56 unique studies, 5389 participants. A new meta-analysis then used only the moderate- and high-quality meta-analyses. Read as the abstract (Europe PMC record)."
+finding: "The rigour of the five meta-analyses was rated high for one, moderate for two and critically low for two. Using the moderate- to high-quality ones, CBT reduced gambling disorder severity (g = -0.91), gambling frequency (g = -0.52) and gambling intensity (g = -0.32) compared with minimal or no-treatment controls at the end of treatment. The authors estimate that 65% to 82% of people receiving CBT will show greater reductions than controls, and conclude that there is strong evidence for CBT in reducing gambling harm and gambling behaviour."
+limits: "Read as the abstract. Post-treatment results only: the abstract says nothing about follow-up or how long the gains last. No confidence intervals in the abstract. It pools other reviews, which share many of the same trials. Its 'strong evidence' wording is more confident than pfund-2023 (same lead author), eriksen-2023 and cowlishaw-2012, which rate the evidence low or warn of overestimation."
+extracts:
+  - "The search yielded five meta-analyses that met inclusion criteria, representing 56 unique studies and 5389 participants."
+  - "The methodological rigor for one meta-analyses was rated high, two were moderate, and two were critically low."
+  - "gambling disorder severity (g = -0.91), gambling frequency (g = -0.52), and gambling intensity (g = -0.32)"
+supports:
+  - "A 2023 review of earlier reviews, covering 56 studies, found that cognitive-behavioural therapy reduced gambling severity and frequency by the end of treatment, compared with little or no treatment."
+notes: "Use for the size of the short-term effect across the whole field, never for durability. Pair with pfund-2023 or eriksen-2023 for what happens later."
