@@ -81,7 +81,7 @@ modules:
       - y1-m4-l3
     badge:
       code: y1-m4-chooser
-      title: Own chooser
+      title: Your own choice
       description: You decided what to keep.
     challenge:
       id: y1-m4-ch1
