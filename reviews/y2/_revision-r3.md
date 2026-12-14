@@ -55,3 +55,17 @@ None removed a fact with its footnote, a safety step or a decision rule:
   - y2-m3-l1: the alt says "Three of the steps name a move you can make."
   - y2-m4-l1: "I will be careful, I promise." in the figure, "One secondary result", and ", a weak measure".
 - `fitz-2019`: the qualifier asked for in round 2 is already in `finding` and supports line 3. It was not changed again.
+
+## After scorer B, round 2 (`_score-r2-b.md`, "The ten changes")
+
+- (1) y2-m2-l3, he-2020: "Compared with how they slept before, they fell asleep about 12 minutes sooner and slept about 18 minutes longer, by their own sleep diaries. The other group got no instructions, and we did not read how much it changed." This matches the card: within-group changes, and the tables of group means were not read.
+- (2) y2-m2-l1: "Not everyone agrees. The researchers of the bedtime study, in New Zealand, wrote in their own conclusion that ...". The remark is now named as one team's.
+- (3) y2-m4-l1: the evidence paragraph is split into three (bradshaw, geurts, moreno) with plainer words ("put together", "But involvement was one question to parents, a weak measure", "One other result, not the main one, did change"). Every qualifier is kept. "Accepted manuscript" stays in the sentence, because `docs/standard.md` asks the sentence to say so.
+- (4) y2-m1-l3: "This result is less sure. It showed up when two of the groups were compared. But the study ran many tests, and across all four groups the result fell just short." This is plainer, and it keeps both qualifiers from `fitz-2019`.
+- Skipped:
+  - (5) The quoted search words: replacing them costs clarity, and translators localise menu words already.
+  - (6) and (7) Replacing the figures in y2-m4-l1 and y2-m2-l2: this restructures. The design check confirmed both figures as they stand.
+  - (8) Splitting the first step and the Android paragraph in y2-m1-l1: this restructures the Try it.
+  - (9) The other half of stoilova-2023: it would push y2-m4-l1 `## Lesson` over 600 words (597 now).
+  - (10) The move/remove point and a slip line in the y2-m4-l2 figure: this restructures.
+- No `## Get help` section, help block, safety step or fixed sentence was touched. Check: 0 errors, 0 warnings. Reading words are at most 1,198.

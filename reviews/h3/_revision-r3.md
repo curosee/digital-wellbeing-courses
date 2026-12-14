@@ -32,3 +32,16 @@ The ten changes of the score, with the lead's decisions, and a pass over every s
 - The per-lesson remarks outside the ten (h3-m1-l3's one-to-one finding, the FTC naming in h3-m2-l2, the scale points of h3-m4-l3): not among the ten, and the lead asked for nothing else.
 
 `_cast.md`: the rules "How long the course takes" and "No taking sides against the person" updated.
+
+## After the sources confirmation (`_sources-r2.md`, "Confirmation after the third pass")
+
+- [sources] h3-m1-l1 (summary) fixed: "in studies, many of them without a comparison group."
+- [sources] h3-m2-l1 (line 64) fixed: "in one bank, 36% of the block users who gamble switched it off at least once."
+- [sources] h3-m2-l1 (line 30) fixed: "We found no trial of them."
+- [sources] h3-m2-l1 (line 64) fixed: "A 2024 review looked at 12 studies of it. It found positive outcomes for some gamblers, and breaches were common."
+- [sources] h3-m3-l1 (caption) fixed: "Ask, stay, get help and stay in touch follow public guidance from WHO and the US National Institute of Mental Health. Deciding nothing about money tonight, asking again, and the calm day are our view."
+- [sources] h3-m3-l1 (guess) fixed: "He is afraid that the question could push Noah to act on it."; first option "Asking can push a person to act, so it is better to hint."
+- [sources] h3-m4-l1 (line 50) fixed: "In both trials a draw decided who cut first. The adults in the first trial had agreed to block mobile internet. The students in the second were given a limit of two hours a day." (split in three for the sentence-length check)
+- h3-m2-l1 kept at 600 lesson words with two shorter phrasings ("from the New South Wales Government's gambling help service in Australia", "She knows Omar bets through an app", "protects her side and does not take over Omar's").
+- Minor points not taken (the lead asked for no other change): figure item "after advice" (h3-m2-l1), caption "agreed to block" (h3-m4-l1).
+- Check: 0 errors, 0 warnings; every lesson at or under 1,200 reading words.
