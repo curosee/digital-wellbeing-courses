@@ -1,6 +1,6 @@
 # Curriculum: Self
 
-A field left out of a lesson block means "none". An experiment lesson's content and exercise are its module challenge.
+A field left out of a lesson block means "none". An experiment lesson's content and exercise are its module challenge. A "sources" line lists the cards in `evidence/sources/` that the lesson cites. Every lesson of s1, s2 and s3 carries `## Get help`; a "safety" line names the risk a lesson touches, and "help first" means `## Get help` stands at the top of the lesson.
 
 ## Pathway in one paragraph
 
@@ -20,7 +20,7 @@ The reader is an adult from 18 working on their own screen use: a student in a s
 - level: foundations
 - promise: You can say from your log what you use, what holds you and why.
 - first measure: guess yesterday's phone time, then read the log; the review compares the two gaps.
-- hours: 3
+- hours: 1
 
 ### Module s1-m1: What you do  (free: yes)
 
@@ -30,29 +30,28 @@ challenge: s1-m1-ch1|Five evenings with the log|Each evening copy total and top 
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s1-m1-l1|Guess your screen time, then read the log|see|Count yesterday's phone time|Memory misjudges use, both ways|guideline|
-|s1-m1-l2|Sort your use: worth it, neutral, worse|see|Sort your top five apps|Minutes do not say which use is good|view|
-|s1-m1-l3|Five evenings with the log|experiment|Record and decide|A record shows what one day hides|trial|
+|s1-m1-l1|Guess your screen time, then read the log|see|Count yesterday's phone time from the report and write it beside your guess|A guess can be wrong in either direction; write it first, then read the log|view|
+|s1-m1-l2|Sort your use: worth it, neutral, worse after|see|Sort your top five apps with three questions|Minutes do not say which use is good|view|
+|s1-m1-l3|Five evenings with the log|experiment|Copy total and top app on five evenings, sort it, decide|What repeats over five evenings is the place to look first|view|
 
 **s1-m1-l1**
-- content: Sara guesses two hours, the log says four; some guess too high; one report read aloud.
-- try it: Guess, then copy yesterday's total.
+- content: Sara, 34, home from a hospital shift, guesses two hours, the log says 4 hours 10; Dani guessed too high; guesses and logs match only moderately, in either direction; the three lines (guess, log, gap) are the first measure.
+- try it: Guess, copy yesterday's total, write the gap.
   If: no report.
   Then: tally pickups one evening.
   If that fails: ask someone at home.
-- figure: compare (memory, the log)
-- needs sourcing: self-report against log (Parry 2021)
+- figure: bars (guess above, below, within 5% of the log)
+- sources: `parry-2021`
 - reuse: old s1-m1-l2 exercise (L53)
-- links: /tools/screen-time
 
 **s1-m1-l2**
-- content: Maya's video app: an hour of her sister's clips, an hour she cannot recall; three questions: chosen, ended when meant, how I felt.
+- content: Maya, 22, a student in a shared flat: an hour of her sister's clips, an hour she cannot recall; three questions: chosen, ended when meant, how I felt; the sort is ours, untested.
 - try it: Sort your top five apps.
   If: all are "neutral".
-  Then: use the third question.
+  Then: use the third question alone.
   If that fails: sort yesterday evening.
 - figure: scale ("worse after" to "worth it")
-- needs sourcing: kind of use against time in adults (none in notes)
+- sources: `parry-2021`, `panova-2018`
 - reuse: old s1-m1-l3 (L59-85)
 
 **s1-m1-l3**
@@ -60,87 +59,87 @@ challenge: s1-m1-ch1|Five evenings with the log|Each evening copy total and top 
   If: you miss an evening.
   Then: copy two days next time.
   If that fails: use the weekly report.
-- needs sourcing: progress on paper (Harkin 2016)
+- sources: `loid-2020`, `harkin-2016`
 
 ### Module s1-m2: What the apps do  (free: no)
 
-summary: Find missing stops; name the pull.
+summary: Find missing stops; describe use by control and cost; test a stop of your own.
 badge: s1-m2-spotter|Feature spotter|You found the missing stops.
 challenge: s1-m2-ch1|Five days with your own stop|Before one feed, set a stop (ten posts, a timer); note whether you stopped.
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s1-m2-l1|The feed has no last page|see|Name where three apps have no stop|A feed has no end, so you bring the stop|view|
-|s1-m2-l2|Phone addiction: what is and is not a diagnosis|verdict|Describe your use by control and cost|No manual lists it; watch control and cost|guideline|
-|s1-m2-l3|Five days with your own stop|experiment|Test and decide|You feel a missing stop when you bring one|view|
+|s1-m2-l1|The feed has no last page|see|Name where three apps stop by themselves and where they have no stop|A feed has no end, so you bring the stop|view|
+|s1-m2-l2|"Phone addiction" is not a diagnosis: look at control and cost|verdict|Describe your use in two lines: what is hard to control, what it costs|No manual lists it; describe control and cost, and ask a doctor at the first cost|view|
+|s1-m2-l3|Five days with your own stop|experiment|Set your stop before one feed on five days, mark it, decide|Name your stop before you open the app; a stop at the next clip end counts|view|
 
 **s1-m2-l1**
-- content: Omar misses his bus stop over one clip; endless feed, next video by itself, short video with no switch; never makers' intent.
-- try it: In three apps, find where content ends.
-  If: no end.
-  Then: write "no stop".
-  If that fails: time one session.
-- figure: compare (has an end, has none)
-- needs sourcing: autoplay off (2024 preprint); endless scroll (no study found)
+- content: Omar, 27, opens one clip from a friend on the bus, and the clips that follow carry him past his stop; endless feed, next video by itself; never makers' intent; one autoplay trial; people stop feeds for reasons outside the app.
+- try it: With a timer, look in three apps for where content ends.
+  If: no end after two minutes.
+  Then: write "no stop", close at the ring.
+  If that fails: time one session tomorrow.
+- figure: timeline (Omar's bus ride)
+- sources: `netflix-2026-autoplay-help`, `youtube-2026-autoplay-help`, `schaffner-2025`, `rixen-2023`
 - reuse: "feel the pull" exercise, old p1-m1-l1
 
 **s1-m2-l2**
-- content: Lina asks if she is addicted; ICD-11 and DSM-5-TR list no phone addiction; gaming disorder named, never applied; signs of problematic use.
-- try it: Write what is hard to control and its cost.
+- content: Lina, 19, at 1.10 at night in exam week, gets "severe addiction" from a quiz; ICD-11 and DSM-5 list no phone addiction; gaming disorder named, never applied; gambling disorder is a diagnosis; two lines, control and cost; one cost is enough to ask a doctor.
+- try it: Write what is hard to control and its cost; underline each cost.
   If: you reach for a label.
-  Then: write what happens.
+  Then: write what happened.
   If that fails: write to a friend.
-- needs sourcing: ICD-11 and DSM status; Wegmann 2026; Allcott 2022
+- sources: `who-2020-gaming-disorder`, `who-2024-gambling`, `elhai-2020`, `panova-2018`, `wegmann-2026`, `yu-2020`
 - safety: loss of control, gambling, low mood: `## Get help`
 
 **s1-m2-l3**
 - try it:
   If: you pass the stop.
   Then: close at the next clip end.
-  If that fails: set an outside timer.
+  If that fails: a timer outside the app, where you must stand up.
+- sources: `allcott-2022`
 
 ### Module s1-m3: What it does for you  (free: no)
 
 summary: Draw one loop; find the need.
 badge: s1-m3-loop|Loop finder|You drew one loop.
-challenge: s1-m3-ch1|Five days of a one-minute wait|Before one chosen app, wait a minute; note the urge and what you did.
+challenge: s1-m3-ch1|Five days of a one-minute wait|Before one chosen app, wait a minute; mark what you did after each wait.
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s1-m3-l1|Draw one loop from cue to result|see|Draw one loop with its cue|Checks return because results are sometimes good|link|
-|s1-m3-l2|Ask what the app gives you|skill|Name the need behind one loop|Screens meet real needs; meet the need another way|link|
-|s1-m3-l3|Five days of a one-minute wait|experiment|Test and decide|A short wait returns the choice|trial|
+|s1-m3-l1|Draw one loop from cue to result|see|Draw one loop with its cue|A pickup often starts before the phone makes a sound|view|
+|s1-m3-l2|Ask what the app gives you|skill|Name the need behind one loop and one other way to meet it at the same cue|Screens meet real needs; meet the need another way|view|
+|s1-m3-l3|Five days of a one-minute wait|experiment|Test and decide|A short wait and a clear question return the choice|view|
 
 **s1-m3-l1**
-- content: Adam's phone is out before the lift doors close; cue, urge, open, result; reward learning, no brain chemistry.
+- content: Adam, 24, has his phone out before the lift doors close, with no alert; cue, urge, open, result; most filmed pickups were started by the person; a week with notifications off did not change pickups.
 - try it: Catch one check and draw it.
   If: you notice afterwards.
   Then: draw back from the result.
-  If that fails: draw your last alert.
+  If that fails: draw your last pickup, even one an alert started.
 - figure: loop (cue, urge, open, result)
-- needs sourcing: social rewards and returning (Lindström 2021)
+- sources: `heitmayer-2021`, `dekker-2025`. Dropped: social rewards and returning (Lindström 2021), because that posting study measured neither checking nor opening an app.
 - reuse: old s1-m3-l1, s1-m3-l2
 
 **s1-m3-l2**
-- content: dialogue: Maya scrolls until one at night; bad turn: "just delete it"; repair: "what does it give you?"; moves: ask, name the need, find another way.
-- try it: Ask the three questions of your loop.
+- content: dialogue: Maya is in her video app until nearly one, looking for her sister's clips; bad turn: Adam says "Then delete the app"; repair: "What does the app give you at that hour?"; moves: ask what it gives, name the need, find another way at the same cue.
+- try it: Ask what your loop gives you; write two other ways.
   If: the answer is "nothing".
   Then: ask what you would miss.
   If that fails: ask a friend.
-- needs sourcing: screens used to cope with low mood (none in notes)
+- sources: `mostyn-sullivan-2023`
 - reuse: old s1-m3-l3 (L342-360)
 - safety: loneliness, low mood: `## Get help`
 - links: /printables/micro-alternatives
 
 **s1-m3-l3**
-- content: the trial's pause was on screen; by hand is our view.
+- content: the tested pause ran in an app; a wait by hand is our view; one app you do not need for reaching people, and calls and messages are never part of the test.
 - try it:
   If: the app is open.
   Then: close it, wait from there.
-  If that fails: phone face down.
-- needs sourcing: pause with option to stop (Grüning 2023)
+  If that fails: phone face down on a table, one cue only.
+- sources: `gruning-2023`
 - reuse: old s1-m3-l4 (L364-384)
-- links: /printables/urge-surfing
 
 ### Module s1-m4: A first change  (free: no)
 
@@ -150,37 +149,37 @@ challenge: s1-m4-ch1|Seven days of one swap|Write "If [cue], then [other way to 
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s1-m4-l1|Ask one person what they notice|skill|Ask one question; say your experiment|Someone near you sees what the log cannot|view|
-|s1-m4-l2|Seven days of one swap|experiment|Test and decide|An if-then plan ties a new action to an old cue|trial|
-|s1-m4-l3|What you now see|review|Repeat the measure; choose a next step|A smaller gap means you see more|view|
+|s1-m4-l1|Ask one person what they notice|skill|Ask one question; say what you will try and when you report back|Someone near you sees what the log cannot|view|
+|s1-m4-l2|Seven days of one swap|experiment|Test and decide|An if-then line decides in advance; a week is a test, not a habit|view|
+|s1-m4-l3|Guess again, read the log again, and compare the two gaps|review|Write the three lines again; compare the gaps; choose one line for the next course|Take the line that repeats on most of your papers into the next course|view|
 
 **s1-m4-l1**
-- content: dialogue: Adam asks his flatmate when he is on the phone most; bad turn: he defends himself; repair: "Fair. Say more."; moves: one question, thanks, your plan.
+- content: dialogue: at dinner Adam asks his flatmate Maya when he is on the phone most; bad turn: "That is not true… you too"; repair: "Fair. Say more."; moves: one question, thanks and one fact, your plan and a day to report back.
 - try it: Ask one person today.
   If: they criticise.
   Then: thank them, keep one fact.
   If that fails: ask someone else.
 - figure: compare (the log, a person)
-- needs sourcing: progress told to others (Harkin 2016)
-- links: /printables/conversation-starters
+- sources: `harkin-2016`
 
 **s1-m4-l2**
-- content: nine sample swaps; a week is a test, habits take months.
-- try it:
+- content: Adam's line: at meals the phone goes on the shelf, and he asks about the other person's day; five sample swaps, some keep the screen; if-then plans helped a little on average, and one trial found no drop in phone time; a week is a test, habits took about two months.
+- try it: Name who must reach you first.
   If: the cue does not come.
-  Then: tie the swap to a meal.
-  If that fails: halve the swap.
+  Then: do the swap at a meal.
+  If that fails: do the smaller version.
 - figure: steps (If, Then, If that fails)
-- needs sourcing: if-then plans (Sheeran 2024); habit time (Singh 2024)
+- sources: `brockmeier-2025`, `sheeran-2024`, `singh-2024`
 - reuse: old s1-m4-l3 (L510-536), s1-m4-l4 (L546-566)
-- links: /print/sticker-chart-7
 
 **s1-m4-l3**
-- content: recall: log, stops, loop, need; next: s2.
+- content: Sara and Dani, four weeks later; recall: the papers of each module; the same three lines; next: s2.
 - try it: Take the measure; write what changed.
-  If: the total rose.
-  Then: read the top app.
+  If: the gap did not shrink, or the total rose.
+  Then: sort the top app with the three questions.
   If that fails: repeat s1-m1-l3.
+- figure: scale (two guesses then, two tonight)
+- sources: `parry-2021`
 
 ## Course s2: Set up your phone, your night and your messages
 
@@ -188,7 +187,7 @@ challenge: s1-m4-ch1|Seven days of one swap|Write "If [cue], then [other way to 
 - level: intermediate
 - promise: Your notifications, one hard app, your night and your evening messages each follow a rule you chose.
 - first measure: notifications and pickups per day from the report; a 0 to 10 rating "my phone is set up as I want"; repeated in the review.
-- hours: 3
+- hours: 1
 
 ### Module s2-m1: Fewer interruptions  (free: yes)
 
@@ -198,70 +197,77 @@ challenge: s2-m1-ch1|Seven days of three batches|Notifications arrive three time
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s2-m1-l1|Move your notifications to three set times|setup|Set three batches a day|Batches cut interruptions; all off adds worry|trial|
-|s2-m1-l2|Tell family and friends when you answer|skill|Say when you answer and the urgent route|Slow replies are accepted when the rhythm is known|view|
-|s2-m1-l3|Seven days of three batches|experiment|Test and decide|The week shows which alerts you needed|trial|
+|s2-m1-l1|Move your notifications to three set times|setup|Set three batches a day and test that a call still rings|Batches lowered stress in one trial; all off added worry; test that a call reaches you|trial|
+|s2-m1-l2|Tell family and friends when you answer|skill|Say when you answer and the urgent route|Slow replies are accepted when the rhythm is known and the call is tested|view|
+|s2-m1-l3|Seven days of three batches|experiment|Test and decide|The week shows which alerts you needed|view|
 
 **s2-m1-l1**
-- content: Lina's phone lights up through a lecture; steps: count, let calls and one person through, schedule the rest; no summary feature: three alarms.
-- try it: Batch your five loudest apps.
+- content: Lina, 19, a biology student, sees her phone light up six times in a lecture; steps: count, name who must reach you, choose three times, set it; with no summary feature, Silent and three alarms; calls keep ringing; test with a real call.
+- try it: Take the first measure; batch your five loudest apps.
   If: you fear missing something.
   Then: let one person through.
   If that fails: batch one app.
-- figure: timeline (scattered alerts, three batches)
-- needs sourcing: batches against usual and none (Fitz 2019); menu names
+- figure: timeline (Lina's first day with three batches)
+- sources: `fitz-2019`, `dekker-2025`, `apple-2026-scheduled-summary-help`, `google-2026-android-notifications-help`
 
 **s2-m1-l2**
-- content: dialogue: Omar's mother worries when the family group gets no answer; bad turn: he goes silent, then snaps; repair: his times and "call if urgent".
+- content: dialogue: Omar, 27, a warehouse worker; his mother Nour worries when the family group gets no answer; bad turn: he stays silent, then snaps; repair: his times, "call if urgent", and a test call.
 - try it: Say your two sentences to one person.
   If: someone is hurt.
   Then: repeat the urgent route.
   If that fails: leave that person unbatched.
+- sources: `olson-2022`, `unwomen-2026-signs-relationship-abuse`
 - reuse: old s2-m2-l5 sentences (L281)
+- safety: a partner who demands instant answers, or anyone you fear: no announcement to them; `## Get help`
 
 **s2-m1-l3**
 - try it:
   If: you check between batches.
   Then: add a fourth batch.
   If that fails: batch one app.
+- sources: `fitz-2019`
+- links: /printables/notice-sheet
 
 ### Module s2-m2: Apps that are hard to close  (free: no)
 
 summary: Slow one app; bring a stop to feeds.
 badge: s2-m2-friction|Friction builder|You made one app harder to open.
-challenge: s2-m2-ch1|Seven days of one friction|Choose a grey screen, a limit or a pause; copy that app's daily minutes.
+challenge: s2-m2-ch1|Seven days of one friction|Keep one step of friction on one app, or a grey screen; copy the minutes each day.
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s2-m2-l1|Put a pause or a limit on one app|setup|Set a pause or limit|Friction is a scale; choose the lowest step that works|trial|
-|s2-m2-l2|Bring a stop to short-video feeds and autoplay|setup|Switch autoplay off or set an outside stop|No autoplay switch there, so the stop comes from outside|view|
-|s2-m2-l3|Seven days of one friction|experiment|Test and decide|Friction cuts use; mood may not change|trial|
+|s2-m2-l1|Put a pause or a limit on one app|setup|Set one step of friction on the app hardest to close|Friction is a scale; start low and go one step up only when a step does not hold|view|
+|s2-m2-l2|Bring a stop to short-video feeds and autoplay|setup|Switch autoplay off or set an outside stop|Where there is no switch, the stop comes from outside|view|
+|s2-m2-l3|Seven days of one friction|experiment|Test and decide|Friction cuts time in that app; mood may not change|view|
 
 **s2-m2-l1**
-- content: Leo taps "ignore" on his limit screen; scale: off the first screen, logged out, pause, limit, grey screen, removed.
-- try it: Set one on your chosen app.
+- content: Leo, 31, a supermarket worker, taps past his own limit screen at 22.40; scale: off the first screen, logged out, pause, limit, removed; a grey screen is of another kind and belongs to the module's test.
+- try it: Copy three days of "before" minutes; set one step.
   If: the limit screen appears.
-  Then: do your swap (s1-m4-l2).
+  Then: do your action, or your swap (s1-m4-l2).
   If that fails: go one step up.
-- figure: scale ("one tap" to "removed")
-- needs sourcing: limits (Allcott 2022); pause (Grüning 2023); grey screen (Zimmermann 2023)
+- figure: scale ("one tap away" to "removed")
+- sources: `allcott-2022`, `gruning-2023`, `olson-2022`
 - reuse: old s2-m3-l1 (L319-347)
 
 **s2-m2-l2**
-- content: Sara means to watch one clip; switches where they exist; where none: an outside timer, the limit, a sent link, logging out.
+- content: Sara, home from a late shift, means to watch one episode; switches where they exist; where none, outside stops, weakest first: a timer off the phone, logged out, the daily limit; a clip someone sends needs no timer.
 - try it: Switch off one autoplay; set one outside stop.
   If: the timer sounds mid-clip.
   Then: finish the clip, stand up.
-  If that fails: use the limit.
+  If that fails: log out after each use.
 - figure: steps (three outside stops, weakest first)
-- needs sourcing: which apps have an autoplay switch (help pages, dated)
+- sources: `netflix-2026-autoplay-help`, `youtube-2026-autoplay-help`, `schaffner-2025`
 
 **s2-m2-l3**
-- content: promise only less time on that app.
+- content: Leo's three "before" numbers; a grey-screen week and one trial with a comparison group; promise only less time on that app.
 - try it:
   If: you switch it off.
   Then: write why, switch it on.
-  If that fails: try a lower step.
+  If that fails: go one step down.
+- figure: bars (a week before, a week with a grey screen)
+- sources: `dekker-2024`, `zimmermann-2023`
+- links: /printables/notice-sheet
 
 ### Module s2-m3: The night  (free: no)
 
@@ -271,76 +277,79 @@ challenge: s2-m3-ch1|Seven nights out of reach|Phone in its place 30 minutes bef
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s2-m3-l1|Phones and sleep: what is known|verdict|Say which sleep claim is supported|What you do in bed matters more than light; adult evidence is unsettled|guideline|
-|s2-m3-l2|Give the phone a place for the night|setup|Choose its place and what wakes you|Out of reach is worth testing, even in one room|link|
-|s2-m3-l3|Seven nights out of reach|experiment|Test and decide|Your seven mornings are your evidence|trial|
+|s2-m3-l1|Phones and sleep: what is known|verdict|Say which sleep claim has support; note three nights|Night mode did not help in one trial; look at what you do in bed|link|
+|s2-m3-l2|Give the phone a place for the night|setup|Choose its place and what wakes you; test the alarm and a call|No study compared places; out of reach is our view, yours to test|view|
+|s2-m3-l3|Seven nights out of reach|experiment|Test and decide|Your seven mornings are your evidence|view|
 
 **s2-m3-l1**
-- content: claim: blue light blocks sleep, night mode fixes it; 2024 panel agreed for children, not adults, not on light; night-mode trial: no gain; a phone-free half hour helped poor sleepers.
-- try it: Note your last phone action each night.
+- content: Leo in bed at 23.50 with night mode on, reading match reports; 2024 panel agreed for children, not on light, and on nothing for adults; night-mode trial: no difference; surveys link screens in bed with less sleep, and cannot say which came first.
+- try it: Note three nights: the phone's place, the last action, waking, rest from 0 to 10.
   If: you fall asleep with it.
   Then: note it next morning.
   If that fails: note where it was.
-- figure: compare (claims heard, claims supported)
-- needs sourcing: National Sleep Foundation 2024 on adults; Duraccio 2021; He 2020
+- figure: compare (one link in a survey, two possible stories)
+- sources: `hartstein-2024`, `duraccio-2021`, `hjetland-2025`, `zhong-2025`
 - reuse: old s2-m4-l1, l2 (L473-515)
-- safety: weeks of poor sleep: `## Get help`
-- links: /tools/sleep-risk-calculator
+- safety: poor sleep is a cost, and a cost is enough to ask a doctor: `## Get help`
 
 **s2-m3-l2**
-- content: Adam's one room is bedroom, desk and kitchen; a place beyond reach, what wakes you, who can reach you; on call, shared room.
+- content: Adam's one room is bedroom, desk and half a kitchen, and his phone charges on the pillow; a place beyond reach, what wakes you, who can reach you; on call, the phone stays loud; test a call and the alarm first.
 - try it: Set the place tonight.
   If: you fetch it.
   Then: note the time, put it back.
   If that fails: across the room.
-- figure: timeline (last message to alarm)
-- needs sourcing: device where adults sleep (none in notes)
+- figure: timeline (Adam's first night with the phone on the shelf)
+- sources: `exelmans-2016`, `hughes-2018`, `google-2026-android-modes-help`, `apple-2026-scheduled-summary-help`
 - reuse: old s2-m1-l4 objections (L97-125)
-- safety: sleep: `## Get help`
-- links: /print/bedtime-chart-blank
+- safety: sleep; a phone kept close because you do not feel safe: `## Get help`
 
 **s2-m3-l3**
-- content: no sleep promise.
+- content: no sleep promise; a pilot with poor sleepers had a phone lock and nightly calls, and in the night-mode trial an hour without the phone made no difference; one look on morning four, the decision on morning eight.
 - try it:
   If: a night goes wrong.
   Then: mark it, continue.
   If that fails: shorten to ten minutes.
-- needs sourcing: pre-bed pilot (He 2020)
+- sources: `he-2020`, `duraccio-2021`
 - safety: sleep: `## Get help`
+- links: /printables/screen-map
 
 ### Module s2-m4: Evening work and study messages  (free: no)
 
 summary: Agree a cut-off; test; measure again.
 badge: s2-m4-evening|Evening keeper|You tested an evening cut-off.
-challenge: s2-m4-ch1|Five evenings with a cut-off|After your set time, messages wait; note what could not.
+challenge: s2-m4-ch1|Five evenings with a cut-off|After the time you agreed, messages wait; note what could not.
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
 |s2-m4-l1|Agree when work and study messages stop|skill|Propose a cut-off and an urgent route|Ask what is expected, then propose|view|
-|s2-m4-l2|Five evenings with a cut-off|experiment|Test and decide|The test shows which messages cannot wait|view|
-|s2-m4-l3|Your set-up, measured again|review|Repeat the measures; choose what stays|A setting outlasts a daily decision|view|
+|s2-m4-l2|Five evenings with a cut-off|experiment|Test and decide with the other person|The test shows which messages cannot wait|view|
+|s2-m4-l3|Your set-up, measured again|review|Repeat the measures; choose what stays|A setting that is off is information; choose which stay on|view|
 
 **s2-m4-l1**
-- content: dialogue: Maya, first job, answers her manager at 22.30 (study-group variant); bad turn: "I no longer answer after six"; repair: asks what is expected, proposes "after eight I answer next morning"; shifts: off-duty hours.
+- content: dialogue: Maya, 22, a student with a first job in a clothes shop, answers her manager Sam at 22.30; bad turn: "I no longer answer messages after six"; repair: asks when he needs an answer, proposes "after nine, the next morning", a call for shift changes; shifts: by shift; a study group: ask the group.
 - try it: Say your proposal to one person.
   If: the answer is no.
   Then: ask which hours are free.
-  If that fails: mute the group.
-- figure: compare (rule announced, rule proposed)
-- needs sourcing: after-hours availability and strain (none in notes)
+  If that fails: in a study group, mute it and say a call reaches you; in a job, mute nothing without agreement.
+- figure: scale (who decides when messages stop)
+- sources: `kuhner-2023`, `geldof-2026`, `eurofound-2021-right-to-disconnect`
 
 **s2-m4-l2**
 - try it:
   If: something urgent arrives.
   Then: answer and note it.
-  If that fails: move the cut-off.
+  If that fails: ask for a later time.
+- sources: `geldof-2026`
+- links: /printables/notice-sheet
 
 **s2-m4-l3**
-- content: recall: batches, scale, outside stop, night place; next: s3.
+- content: Lina's three numbers again; batches barely move the notification count, so tally what lights up outside batch times; recall: batches, friction, night place, agreed time; next: s3.
 - try it: Take the measures.
   If: one is off.
   Then: note when it went.
   If that fails: restart at s2-m1-l1.
+- figure: loop (what happens to a setting over the weeks)
+- sources: `fitz-2019`, `dekker-2025`
 
 ## Course s3: Keep your changes going
 
@@ -348,7 +357,7 @@ challenge: s2-m4-ch1|Five evenings with a cut-off|After your set time, messages 
 - level: advanced
 - promise: You can restart after a slip, cope in more than one way and agree a phone rule with others.
 - first measure: count your changes that still stand; rate 0 to 10 "I can start again"; repeated in the review.
-- hours: 3
+- hours: 1
 
 ### Module s3-m1: Why changes fade  (free: yes)
 
@@ -358,77 +367,76 @@ challenge: s3-m1-ch1|Seven days of ticks on paper|Tick the changes that held; af
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s3-m1-l1|Count which of your changes still stand|see|Count your standing changes|Use drifts back unless a setting or routine stays|trial|
-|s3-m1-l2|A full break or a lasting cut: the evidence|verdict|Choose one, with a reason|A break does no better than a cut; both fade|guideline|
-|s3-m1-l3|Seven days of ticks on paper|experiment|Test and decide|A record with a way back keeps you going|trial|
+|s3-m1-l1|Count which of your changes still stand|see|Count your standing changes; rate "I can start again"|Use rose again after a programme ended; count what is still in place|view|
+|s3-m1-l2|A full break or a lasting cut: what trials found|verdict|Choose one, with a reason|A break did not do reliably better than a cut; any gain was small|guideline|
+|s3-m1-l3|Seven days of ticks on paper|experiment|Test and decide|After a missed day, the next tick counts|view|
 
 **s3-m1-l1**
-- content: Leo's spring limit was off by summer; in trials use fell, then rose within weeks; habits take about two months.
+- content: Leo's March limit is off in July; in two trials use rose again after the programme ended; where a limit tool stayed, use stayed lower; new habits took about two months, with a wide range; a change stands if the setting is on today or the routine held on four of the last seven days.
 - try it: List your changes, count, rate.
   If: none stands.
   Then: write which lasted longest.
   If that fails: start s2-m1-l1.
 - figure: bars (minutes before, during, after a block)
-- needs sourcing: rebound (Castelo 2025; Pieh 2025); habit time (Singh 2024)
-- links: /tools/screen-time
+- sources: `castelo-2025`, `pieh-2025`, `allcott-2022`, `singh-2024`
 
 **s3-m1-l2**
-- content: claim: "a month without social media and you feel better"; pooled trials: no to small gain; break no better than limit.
+- content: Nadia, 34, a colleague of Leo, says "a month without social media and you feel better"; pooled trials: no gain to a small one; a break no better than a cut; Leo chooses the cut, Nadia keeps her month; stay reachable either way.
 - try it: Write your choice and what stays.
   If: you want the break.
   Then: set its end date.
   If that fails: return to the limit.
 - figure: compare (full break, lasting cut)
-- needs sourcing: Lemahieu 2025; Burnell 2025; Liu 2025
-- links: /printables/screen-free-week
+- sources: `lemahieu-2025`, `burnell-2025`, `liu-2025`, `may-2025`, `brailovskaia-2023`
 
 **s3-m1-l3**
-- content: no streak.
+- content: no streak; after a missed day, "back" and the next tick.
 - try it:
   If: you miss two days.
   Then: write "back", tick today.
   If that fails: tick one change only.
-- needs sourcing: Harkin 2016; Milkman 2021
+- sources: `harkin-2016`, `lally-2010`, `milkman-2021`, `brockmeier-2025`
 
 ### Module s3-m2: When the screen covers something else  (free: no)
 
 summary: Notice the feeling; weigh chatbots; widen options.
 badge: s3-m2-options|More than one way|You tried three options.
-challenge: s3-m2-ch1|Seven days, one feeling, three options|Write three options, one a person; note your choice and how you felt.
+challenge: s3-m2-ch1|Seven days, one feeling, three options|Write three options, one a person; note your choice and how you felt half an hour later.
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s3-m2-l1|Notice when the screen covers a feeling|see|Name the feeling under one session|Fair coping is chosen, ended, one of several|link|
-|s3-m2-l2|Chatbots as company: what is known|verdict|Decide what you take to a person|Heavy use is linked with loneliness; it does not replace care|link|
+|s3-m2-l1|Notice when the screen covers a feeling|see|Name the feeling under one session|Fair coping is chosen, ended, one of several|view|
+|s3-m2-l2|Chatbots as company: what is known|verdict|Decide what you take to a person|A chatbot can ease loneliness for a moment; it does not replace a person or care|view|
 |s3-m2-l3|Seven days, one feeling, three options|experiment|Test and decide|With options, the screen is a choice|view|
 
 **s3-m2-l1**
-- content: Sara, new in a city, holds the phone seconds after a hard call; the three-part test; lasting low mood is a reason to seek help.
+- content: Hana, 24, new in a city for her first job, holds the phone seconds after a hard call with her mother; the research on coping with media is split; problematic use is linked with low mood, direction unknown; the three-part test; low mood, worry or loneliness that costs you something is enough to ask a doctor.
 - try it: Note the feeling before your longest session.
   If: you cannot name it.
   Then: choose: tired, lonely, bored, worried, sad.
   If that fails: note hour and place.
-- figure: compare (fair way to cope, cover)
-- needs sourcing: problematic use and low mood in adults (none in notes)
+- figure: compare (two evenings, the same phone)
+- sources: `wolfers-2021`, `mostyn-sullivan-2023`, `augner-2023`
 - reuse: old s3-m3-l1 (L335-351), l5 (L439-467)
 - safety: low mood, loneliness, self-harm: `## Get help`
-- links: /printables/connection-first
 
 **s3-m2-l2**
-- content: Omar talks to a companion app most nights; four-week trial, 1,000 adults: more use, more loneliness; one supervised therapy-chatbot trial found gains; meanwhile: a purpose, an end, a person who knows.
+- content: Karim, 38, home from a late shift, talks to a companion app most nights; a short chat eased loneliness for the moment; in a four-week trial with 981 adults, more chosen use went with more loneliness, cause unknown; APA advisory 2025; meanwhile: a person who knows, care with what you type, an end.
 - try it: Write one subject you take to a person.
   If: only the chatbot knows.
   Then: tell one person one sentence.
   If that fails: follow `## Get help`.
-- needs sourcing: OpenAI and MIT 2025 trial; APA advisory 2025; companion apps and adult loneliness
+- figure: timeline (what was measured, and how long after)
+- sources: `de-freitas-2025`, `fang-2025`, `zhang-2026`, `apa-2025-chatbots-wellness-apps`. Dropped: the supervised therapy-chatbot trial, because it was a second idea that no exercise used, read through a news release.
 - safety: loneliness, reliance, self-harm: `## Get help`
 
 **s3-m2-l3**
-- content: the screen may be one option; no crisis skills.
+- content: Hana's card for "lonely": one episode, a walk, a message to Ines, and "none of the three"; the screen may be one option; no crisis skills.
 - try it:
   If: you always choose the screen.
   Then: do the shortest other option first.
   If that fails: ask one person to meet.
+- sources: `fam-2025`
 - reuse: old s3-m3 challenge
 - safety: low mood: `## Get help`
 - links: /printables/micro-alternatives
@@ -437,39 +445,40 @@ challenge: s3-m2-ch1|Seven days, one feeling, three options|Write three options,
 
 summary: Slip or return; say it; plan small.
 badge: s3-m3-restart|Restarter|No blank day for a week.
-challenge: s3-m3-ch1|Seven days with no blank day|Write full, reduced and restart versions; mark each day F, R or S.
+challenge: s3-m3-ch1|Seven days with no blank day|Write full, reduced and restart versions; write each day which version you kept.
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s3-m3-l1|Tell a slip from a return to the old pattern|see|Name the thought after your slip|A slip grows when "I have failed" follows it|view|
+|s3-m3-l1|Tell a slip from a return to the old pattern|see|Name the thought after your slip|A slip grows when a thought that gives up follows it|view|
 |s3-m3-l2|Say you slipped and name the next step|skill|Say three sentences about a slip|A slip told without blame is information|view|
-|s3-m3-l3|Seven days with no blank day|experiment|Test and decide|A reduced day counts|view|
+|s3-m3-l3|Seven days with no blank day|experiment|Test and decide|A hard day still gets a word|view|
 
 **s3-m3-l1**
-- content: Adam lifts his limit "for one evening", then ten days; patterns: a hard week, a changed routine; the "why stop now" thought, named as borrowed from addiction treatment.
+- content: Adam, 24, lifts his limit "for one evening" in a late week at work, and ten days later it is still off; a slip is one time, a return is a change that no longer stands; the thought after a slip, borrowed from relapse research on binge eating and smoking.
 - try it: Write your last slip: cue, thought, action.
   If: you blame yourself.
   Then: write as for a friend.
   If that fails: write the cue only.
-- figure: loop (slip, "I have failed", more use)
-- needs sourcing: source of the "abstinence violation" idea (none in notes)
+- figure: loop (how one evening became ten days)
+- sources: `grilo-1994`, `shiffman-1996`, `kirchner-2012`
 - reuse: old s3-m4-l2 (L529-549)
 
 **s3-m3-l2**
-- content: dialogue: Lina tells Maya she is back to two hours of clips a night; bad turn: "I knew it"; repair: what happened, the cue, the next step.
+- content: dialogue: Lina, 19, tells Maya, 22, she is back to two hours of clips a night since the exams; bad turn: "I knew it"; repair: "What happened?"; three sentences: what happened, what started it, the next step.
 - try it: Say the three sentences.
   If: the listener advises.
   Then: "I have a next step."
   If that fails: write them down.
+- sources: `harkin-2016`
 - reuse: old s2-m4-l4 (L547-573), s3-m4-l4 (L577-599)
 
 **s3-m3-l3**
-- content: two warning signs.
+- content: Adam's card in three versions; two signs of a hard day; a reduced or a restart day is not one of the four days that make a change stand.
 - try it:
-  If: a day is blank.
-  Then: restart version before bed.
-  If that fails: mark S next morning.
-- figure: scale (restart, reduced, full)
+  If: today's line is empty at bedtime.
+  Then: do the restart version now.
+  If that fails: restart first thing next morning.
+- sources: `brockmeier-2025`, `shiffman-1996`, `dai-2014`
 - reuse: old s2-m5-l2 (L636-660)
 
 ### Module s3-m4: Other people and the long run  (free: no)
@@ -480,61 +489,65 @@ challenge: s3-m4-ch1|Five shared times without phones|Five meals or walks phone-
 
 |Lesson|Title|Format|Goal|The one idea|Evidence|
 |---|---|---|---|---|---|
-|s3-m4-l1|Propose one phone rule for shared time|skill|Propose one rule to someone you live with|Adults propose and test rules, never impose|link|
-|s3-m4-l2|Five shared times without phones|experiment|Test and decide together|Both people test a shared rule|view|
+|s3-m4-l1|Propose one phone rule for shared time|skill|Propose one rule to someone you share time with|Adults propose and test rules, include themselves, and take a no|view|
+|s3-m4-l2|Five shared times without phones|experiment|Test and decide together|Each person notes only their own experience|view|
 |s3-m4-l3|What still stands, and the next two months|review|Repeat the measure; set two dates|Changes last when someone looks again|view|
 
 **s3-m4-l1**
-- content: dialogue: three flatmates eat, each on a phone; bad turn: "you two are always on your phones"; repair: "Could we try phones on the shelf this week?"; nobody checks another adult's phone.
+- content: dialogue: flatmates Maya, Adam and Ali, 27, eat, each on a phone; bad turn: "You two are always on your phones"; repair: "I am part of the problem… phones on the shelf, mine too, until Sunday"; Ali says no and keeps his phone face down, with the sound on; nobody checks another adult's phone.
 - try it: Propose one rule to one person.
   If: they say no.
-  Then: ask what they would try.
+  Then: ask once what they would try.
   If that fails: keep it yourself.
-- figure: compare (rule imposed, rule proposed)
-- needs sourcing: partner phone use and satisfaction (Ni 2025)
-- safety: a partner who controls your phone: `## Get help`
-- links: /printables/activity-cards-together
+- figure: steps (four moves for a rule among adults)
+- sources: `ni-2025`, `unwomen-2026-signs-relationship-abuse`
+- safety: a partner who controls your phone, or a person you fear: help first
 
 **s3-m4-l2**
 - try it:
   If: a phone comes out.
   Then: name the rule once.
   If that fails: shorten the time.
-- links: /printables/activities
+- sources: `ni-2025`
 
 **s3-m4-l3**
-- content: recall: drift, slip loop, three versions; dates at 30 and 60 days.
+- content: recall: drift, coping, slip and return, three versions, the shared rule; dates at 30 and 60 days.
 - try it: Take the measure; write both dates.
   If: fewer changes stand.
   Then: restart one, reduced.
   If that fails: return to s3-m3-l3.
+- sources: `singh-2024`, `castelo-2025`, `lemahieu-2025`, `de-freitas-2025`, `fang-2025`
 
 ## Ideas I claim and ideas I borrow
 
 |Idea|Home here|Others likely to need it|
 |---|---|---|
-|Memory misjudges use; read the log|s1-m1-l1|all|
-|No stopping point|s1-m2-l1, or borrowed from p1-m1-l1|p, y, t|
-|Phone addiction is not a diagnosis|s1-m2-l2|p, y, h|
-|Loop; need behind the screen|s1-m3|y, h, p|
-|If-then plan|s1-m4-l2|all|
-|Notification batches|s2-m1-l1|y, p, t|
-|Friction scale, pause, limit, grey screen|s2-m2-l1|y, p|
+|A guess about use can be wrong either way; read the log|s1-m1-l1|all|
+|A record over days; keep, adjust or drop|s1-m1-l3|all|
+|No stopping point|s1-m2-l1|p, y, t|
+|Phone addiction is not a diagnosis; one cost is enough to ask a doctor|s1-m2-l2 (s2 and s3 lessons give the rule in s2-m1-l1 and s3-m1-l1)|p, y, h|
+|Self-set limits trial|s1-m2-l3|p, y|
+|Loop; need behind the screen|s1-m3-l1, s1-m3-l2|y, h, p|
+|If-then plan; time to form a habit|s1-m4-l2|all|
+|Notification batches; the test call|s2-m1-l1|y, p, t|
+|Friction scale, pause, limit|s2-m2-l1 (grey screen: s2-m2-l3)|y, p|
 |Outside stop for short video|s2-m2-l2|p, y|
 |Phones and sleep, adults|s2-m3-l1|p, y|
 |Evening work messages|s2-m4-l1|h|
-|Drift back; break against cut|s3-m1|y, h|
+|Drift back; what counts as standing|s3-m1-l1 (break against cut: s3-m1-l2)|y, h|
 |Screen as coping; chatbots, adults|s3-m2|h, y, p|
-|Slip against return; three versions|s3-m3|y, h, p|
+|Slip against return; three versions|s3-m3-l1, s3-m3-l3|y, h, p|
 |A rule proposed among adults|s3-m4-l1|h, p|
 
 ## Evidence wanted
 
+This was the list before the lessons were written. The cards each lesson cites now are in its `sources` line.
+
 Most important first.
 
-- Sleep. Must have: an adult study of the phone's place at night (none in notes); National Sleep Foundation 2024 on adults; Duraccio 2021; He 2020.
-- Chatbots and mood. Must have: a reviewed study of companion apps in adults; OpenAI and MIT trial; APA advisory 2025; an adult review of problematic use and low mood. Nice to have: Therabot trial; Ni 2025.
+- Sleep. Must have: an adult study of the phone's place at night (none found; s2-m3-l2 says so); National Sleep Foundation 2024 on adults; Duraccio 2021; He 2020.
+- Chatbots and mood. Must have: a reviewed study of companion apps in adults; OpenAI and MIT trial; APA advisory 2025; an adult review of problematic use and low mood. Nice to have: Therabot trial (cut from s3-m2-l2); Ni 2025.
 - Work messages. Must have: a review on after-hours availability and strain (none in notes). Nice to have: right-to-disconnect laws.
 - Settings. Must have: Fitz 2019 in full; Grüning 2023; Zimmermann 2023; Dekker 2024; a dated check of autoplay switches.
 - Keeping going. Must have: Castelo 2025; Pieh 2025; Lemahieu 2025; Burnell 2025; Singh 2024; a source for the "I have failed" effect. Nice to have: Lally 2010; Milkman 2021.
-- Diagnosis and use. Must have: ICD-11 and DSM-5-TR; Wegmann 2026; Allcott 2022; Parry 2021; Harkin 2016. Nice to have: Lindström 2021.
+- Diagnosis and use. Must have: ICD-11 and DSM-5-TR; Wegmann 2026; Allcott 2022; Parry 2021; Harkin 2016. Nice to have: Lindström 2021 (cut from s1-m3-l1).
