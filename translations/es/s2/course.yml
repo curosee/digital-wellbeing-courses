@@ -1,0 +1,49 @@
+source_hash: cb9914be405be014
+title: Configura tu móvil, tu noche y tus mensajes
+subtitle: Reglas que eliges tú para los avisos, una aplicación difícil de cerrar, la noche y los mensajes de la noche
+description: Un segundo curso para personas adultas que quieren que su móvil siga unas reglas que eligieron ellas. Pasas tus notificaciones a tres horas fijas, frenas una aplicación que te cuesta cerrar, le das al móvil un lugar para la noche y propones una hora a partir de la cual paran los mensajes del trabajo o de los estudios. Cada lección dice qué se probó, con quién, y qué es solo nuestra opinión. La lectura lleva más o menos una hora. Las tareas en casa llevan cuatro semanas, una semana por módulo, y las dos tareas del primer módulo caben en la misma semana.
+goals:
+  - Pasar tus notificaciones a tres horas fijas al día, con las llamadas sonando
+  - Decir a las personas de tu entorno cuándo respondes, y cómo localizarte rápido
+  - Poner un escalón de fricción en la aplicación que más te cuesta cerrar
+  - Desactivar la reproducción automática donde una aplicación lo permite, y poner un punto de parada desde fuera donde no lo permite
+  - Elegir un lugar para tu móvil por la noche, y qué te despierta
+  - Proponer una hora a partir de la cual paran los mensajes del trabajo o de los estudios, con una vía para lo urgente
+  - Contar tus notificaciones y las veces que tomas el móvil, y valorar tu configuración, al principio y otra vez al final
+modules:
+  - id: s2-m1
+    title: Menos interrupciones
+    summary: Notificaciones a tres horas fijas al día, las palabras para decir a la gente cuándo respondes, y una semana para probar las dos cosas.
+    badge:
+      title: Móvil más tranquilo
+      description: Mantuviste una semana de tres tandas.
+    challenge:
+      title: Siete días con tres tandas
+      description: Deja que tus notificaciones lleguen tres veces al día durante siete días, y valora en papel la tensión de cada día de 0 a 10.
+  - id: s2-m2
+    title: Aplicaciones que cuesta cerrar
+    summary: Un escalón de fricción en una aplicación, un punto de parada desde fuera para las listas sin fin y las series, y una semana para contar qué cambió.
+    badge:
+      title: Fricción añadida
+      description: Hiciste que una aplicación costara más de abrir.
+    challenge:
+      title: Siete días con una fricción
+      description: Mantén un escalón de fricción en una aplicación, o la pantalla en gris, durante siete días, y copia los minutos de cada día.
+  - id: s2-m3
+    title: La noche
+    summary: Lo que se sabe sobre los móviles y el sueño de los adultos, un lugar para el móvil por la noche, y siete noches para probarlo.
+    badge:
+      title: Noches en orden
+      description: El móvil tuvo un lugar durante siete noches.
+    challenge:
+      title: Siete noches fuera de tu alcance
+      description: Pon el móvil en su lugar 30 minutos antes de apagar la luz durante siete noches, y anota a qué hora te acuestas y cuánto sientes que has descansado, de 0 a 10.
+  - id: s2-m4
+    title: Mensajes del trabajo y de los estudios por la noche
+    summary: Las palabras para proponer una hora a partir de la cual paran los mensajes, cinco noches para probarla, y tus primeros números tomados otra vez.
+    badge:
+      title: Noches propias
+      description: Probaste una hora de corte por la noche.
+    challenge:
+      title: Cinco noches con una hora de corte
+      description: Durante cinco noches, deja que los mensajes del trabajo o de los estudios esperen después de la hora que acordaste, y anota cada mensaje que no podía esperar.
