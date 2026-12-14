@@ -17,6 +17,6 @@ extracts:
 supports:
   - "In a 2020 US survey by the non-profit Thorn, 29% of 9 to 17 year olds who had a potentially harmful experience online told a parent, caregiver or other trusted adult; 66% blocked the person."
   - "In the same survey, about one in four of those young people turned to no one."
-  - "Of those who told no one, 62% said it did not feel like a big deal, 23% felt embarrassed or feared being judged, 19% worried about being in trouble with their family, and 15% worried about not being allowed to use a platform."
+  - "Of those who told no one, 62% said it did not feel like a big deal, 24% worried the report would not be anonymous, 23% felt embarrassed or feared being judged, 19% worried about being in trouble with their family, and 15% worried about not being allowed to use a platform."
   - "In the Thorn survey, 68% of minors said they would tell a caregiver or a friend about a harmful online experience, but only 41% of those who had one had done so."
 notes: "Best opened source for the second half of 8.14 (reasons). It supports 'some children stay silent because they fear trouble at home or losing access to a platform' as a reported reason given by a minority (19% and 15%), with 'not a big deal' far ahead. It does not support 'children hide trouble because telling costs the device' as the main reason. See also unicef-2026-sextortion (expert statement, no numbers)."

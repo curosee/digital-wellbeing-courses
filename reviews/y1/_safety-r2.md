@@ -66,3 +66,37 @@ The 30-second reader of y1-m4-l1 gets every step before the guess. The new paper
 
 Minor:
 - (line 121) "[...] Never screenshot or forward a sexual picture of anyone under eighteen, yourself included. Tell an adult you trust today, even if you were told to keep it secret." The youth checklist puts "tell an adult today" first, right after "not your fault". y1-m4-l1 does that, and this paragraph puts it last. It also lacks "show" and the fake or AI-made picture that y1-m4-l1 has. Possible wording: "If something on your phone frightens you, or someone threatens you or asks you for pictures or money, it is not your fault. Tell an adult you trust today, even if you were told to keep it secret. Do not answer the person, do not pay, send nothing more, and delete nothing. Never screenshot, forward or show a sexual picture of anyone under eighteen, yourself included, even if it is fake."
+
+## Confirmation after touch-up
+
+I reread the three lessons in full after `_revision-r2.md`. I read y1-m1-l1 and y1-m4-l1 first as a frightened 14-year-old who stops after 30 seconds.
+
+| Lesson | Verdict | Hash | Result |
+| --- | --- | --- | --- |
+| y1-m1-l1 | fix | d1bc0fbb7bd4c256 | Two labels in `## Get help` make a step read as optional |
+| y1-m4-l1 | fix | cec0977035efc6ec | "Our own rule:" in the help-first block |
+| y1-m4-l3 | ready | 211e32804879b976 | The cuts removed no safety sentence; check 4 and `## Get help` are intact |
+
+Every step is still there in both lessons, in the right order:
+- not your fault;
+- tell an adult today, even if told to keep it secret;
+- do not answer, do not pay, send nothing more, delete nothing;
+- never screenshot, forward or show the picture;
+- the same steps for a fake or AI-made picture (y1-m4-l1 body, y1-m1-l1 help).
+
+The second adult and "I need help, not a punishment" are still in y1-m1-l1. No cut removed a safety sentence. The y1-m4-l1 guess explanation lost "You do not have to decide alone", but line 63 still says it. The body's own imperative "Do not pay, and send nothing more" is gone. The help-first block still gives both as orders, so nothing is lost.
+
+The problem is the source marks inside the help sections. A frightened reader takes "We add:" and "Our own rule:" as softer than the steps around them. The source marks belong in `## Lesson`. Both lessons already carry them there: y1-m1-l1 line 68 and y1-m4-l1 line 69, "Our own rules add two steps".
+
+### y1-m1-l1
+
+- (line 123) "If the first adult does not help, go to a second adult, such as a teacher, a school nurse or a doctor. We add: do it the same day." "The same day" reads as an optional extra. **Do:** "If the first adult does not help, go to a second adult the same day, such as a teacher, a school nurse or a doctor."
+- (line 125) "Our own rule adds: never screenshot, forward or show a sexual picture of anyone under eighteen, yourself included, even as proof, and take the same steps if the picture is fake or made with AI." **Do:** "Never screenshot, forward or show a sexual picture of anyone under eighteen, yourself included, even as proof. Take the same steps if the picture is fake or made with AI."
+- (line 68) "Two steps are our own rules, and they say so." Once the labels leave `## Get help`, the body has to name the two steps. **Do:** "Two steps are our own rules: never screenshot, forward or show the picture, and go to a second adult the same day."
+
+Minor:
+- `## Get help` could end its blackmail paragraph with a link to the free help-first lesson: "[The first hour, step by step](/courses/hard-moments-other-people-long-run/lessons/y3-m1-l1)." A reader who stops early on this lesson never reaches its help section. y3-m1-l1 is the free page built for that moment.
+
+### y1-m4-l1
+
+- (line 14) "Our own rule: never screenshot, forward or show a sexual picture of anyone under eighteen, yourself included." **Do:** "Never screenshot, forward or show a sexual picture of anyone under eighteen, yourself included." Line 69 already marks it as our rule.
