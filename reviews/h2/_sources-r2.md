@@ -45,3 +45,41 @@ Read as new, and kept: line 37 ("health workers, mostly doctors and nurses", bec
 **Does `archer-2020` as it stands support every sentence that cites it in h2?** Yes. "14 studies with 691 relatives": extract 1. "About twice as many people entered treatment as in the comparison groups": extract 2. "12 of the 14 studies were rated weak": extract 5. "For gambling, CRAFT did no better than the comparison groups": extract 4. "Entry was reported by the relative" and "individual or group sessions, or works through a book": the card's finding and limits, and the abstract confirms both (opened in round 1). "Which we read in the authors' accepted manuscript": the citation. The card still lists two `supports` lines that no extract backs ("In the randomized comparisons ...", "attending at least one session"), and one about "eight to 12 sessions". h2 no longer uses any of them. They stay open for h1 and h3 until a researcher who can open the manuscript adds the extracts.
 
 Minor (card, not blocking): the `supports` line of `zhu-2024` still says "raised physical activity a little". The lesson no longer uses "a little", and the card's own finding (SMD 0.45, 1,323 steps a day) argues against it.
+
+## Confirmation after the third pass
+
+Read against `_score-r1-b.md` (dimensions 1 and 2; changes 1, 2, 5, 6 and 8) and `_revision-r3.md`. One web call, the Cochrane evidence page for CD004492, which shows the pub4 version with "The latest search was in August 2010". All 15 footnote definitions are again equal, character for character, to their card's `citation` plus `url`, and every mark has its definition. Every lesson is `view`.
+
+| Lesson | Verdict | Hash | Worst problem |
+| --- | --- | --- | --- |
+| h2-m1-l1 | pass | 1f4413b72f166bca | None. "Can go wrong", "We think ... obey or refuse", and "Everything at once" everywhere ("flood" appears nowhere in h2) |
+| h2-m1-l2 | fail | ea360ad2a69e3485 | The summary, the guess and the figure still state as fact what line 57 calls our view |
+| h2-m1-l3 | pass | fc44f9f64fe908fb | None. Links to h2-m4-l1 |
+| h2-m2-l1 | pass | 0dcc2c51a1119073 | None. Frost is told whole and matches the card |
+| h2-m2-l2 | pass | 4e0bf43ffd17fb4a | None |
+| h2-m2-l3 | pass | 646a3a64535304ba | None |
+| h2-m3-l1 | pass | 63d441d426f62c08 | None. Links to h2-m4-l1 |
+| h2-m3-l2 | pass | 0a4d69512ba435f5 | None. Links to h2-m4-l1 |
+| h2-m3-l3 | pass | beb3ba03201e24ae | None. Links to h2-m4-l1 |
+| h2-m4-l1 | fail | 0499fb758b40c9be | The new limit sentence says no test of "the shared moment" was found between relatives about screens, but moreno-2021 is one; cahill-2010 given with no age |
+| h2-m4-l2 | pass | ea5db2c9aad71568 | None. Links to h2-m4-l1 |
+| h2-m4-l3 | pass | c55c317d3d2ebdb7 | None. The scale figure is gone; check 4 says "I know of no study ... between relatives about screens" |
+
+**Confirmed against the cards.** h2-m2-l1 line 75 tells the Frost review whole and matches `frost-2018`: 11 of 155 comparisons with moderate-quality evidence of a small benefit, for drinking, drug use and physical activity, mostly within six months; most of the evidence low or very low; "no study between relatives and none about screens". h2-m1-l2 line 57 reads "We found no study of what such a sentence does in real talks between two adults about screens". That is narrow enough to stand beside the written-scenario studies the scorer names. The other lessons now say "our view" and link to h2-m4-l1. In h2-m4-l1, no sentence or check rests on the three details removed from `archer-2020`: "twice", "one session" and "eight to 12" appear nowhere in h2. The new compare figure in h2-m1-l2 has a dated fact, a feeling word and a question that allows "no". The figure in h2-m4-l3 is removed.
+
+### Must fix
+
+- **h2-m4-l1 (line 39)** "Nor did we find one for the other moves of this course: the opening line, practice on small subjects, the limit, the shared moment, the timed talk." "One" means a test between relatives about screens. `moreno-2021`, which h2-m3-l2 cites, is such a test for a written family plan between parents and teenagers, and it found no effect. An examiner who reads both lessons sees the sentence contradicted. **Do:** "Nor did we find one for the other moves of this course: the opening line, practice on small subjects, the limit, the timed talk, or a shared moment between two adults. All are our view."
+- **h2-m4-l1 (line 51)** "A Cochrane review of 41 trials on stopping smoking found ... We read its abstract." The lesson gives no age. The review's latest search was in August 2010 (abstract and Cochrane page), and pub4 is still the current version. **Do:** "A Cochrane review of 41 trials on stopping smoking, last searched in 2010, found no clear advantage when the same help was matched to a stage. Only four of the trials compared this directly. Its authors add that help should not be kept from people who seem not ready. We read its abstract, and we found no newer version.[^cahill-2010]" The card must change to match (below).
+- **h2-m4-l1 (line 37)** "The review in module 2 found small, mostly short benefits." This is the shape the scorer marked down in h2-m2-l1: it drops "in a few comparisons, on moderate evidence". **Do:** "The review in module 2 found small, mostly short benefits in only a few of its comparisons, and most of its evidence was weak."
+- **h2-m1-l2**, the central device stated as fact outside line 57. (line 4, summary) "A first sentence with "you always" starts a defence." **Do:** "We think a first sentence with "you always" starts a defence." (line 14, guess) "Which first sentence is most likely to get an answer?" No study backs a likelihood. **Do:** "Which first sentence leaves her friend the most room to answer?" (line 42, figure caption) "Each line on the right repairs the line beside it." The column title "Starts a defence" is a claim. **Do:** "Our own examples, not a study. Each line on the right repairs the line beside it."
+
+### Minor (an examiner may mark these, but the scorers' rule does not)
+
+- **h2-m4-l1 (line 45)** "For alcohol and drugs, between 40% and 86% of people entered treatment." The card lists this under `supports` and in its finding, but no extract carries it, and the abstract does not state it. Its status is the same as the three details that were removed. "Entered treatment" also goes undefined. **Do**, if the lead wants every archer sentence on an extract: "Taken together, the studies found CRAFT twice as effective as the comparison groups at getting the person into treatment, as the relative reported it." Extract 2 holds this word for word, and the abstract says entry was "reported by CSOs". The card's notes would then have to stop forbidding "twice", see below.
+- **h2-m1-l1 (line 59)** "They answer the word "always" and not the bill." **h2-m1-l1 (line 24)** and **h2-m3-l2 (line 14)** "the best chance". Each is the course's view, said as fact. **Do:** "They may answer the word "always" and not the bill."; leave the guess stems or write "the most room".
+
+### Cards to correct
+
+- `cahill-2010`: in `limits`, replace "whether a newer version exists was not checked" with "The Cochrane evidence page (opened 2026-12-14) shows this pub4 version, with a 2022 issue date and the latest search in August 2010; no newer version was found."
+- `archer-2020`: the `notes` forbid saying that CRAFT about doubled treatment entry, yet extract 2 says word for word "Meta-analysis found CRAFT to be twice as effective as controls/comparison groups", and the Europe PMC abstract opened in round 1 says the same. What could not be verified is only that the doubling held in the randomized comparisons. **Do:** narrow the note to "in the randomized comparisons", and add the supports line "Taken together, the review found CRAFT twice as effective as control or comparison groups at bringing the person into treatment, as the relative reported it." A researcher may add the abstract sentence as an extract: "The main outcome of IP treatment entry rate reported by CSOs up to 12 months after starting CRAFT".
