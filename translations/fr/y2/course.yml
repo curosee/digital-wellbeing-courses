@@ -1,0 +1,50 @@
+source_hash: 656b793ec08014c5
+title: Organise ton téléphone, tes nuits et tes règles
+subtitle: Notifications, discussions de groupe, nuits, semaines d'examens, ton fil d'actualité et une règle à la maison
+description: Un deuxième cours pour les jeunes de 13 à 17 ans. Tu règles ton téléphone comme tu le choisis. Tu décides quand les notifications arrivent, ce que tu dis à tes amis dans une discussion de groupe, où le téléphone passe la nuit, comment tu révises en période d'examens, ce que montre ton fil d'actualité, et une règle à la maison. La plupart de ces réglages n'ont été testés qu'avec des adultes, et chaque leçon le dit. La lecture prend environ une heure. Les tâches prennent quatre semaines, à raison d'un module par semaine. Chaque module a deux tâches courtes, et une troisième qui fait fonctionner ce que tu as mis en place pendant cinq à sept jours de la même semaine.
+goals:
+  - Régler trois heures par jour où tes notifications arrivent, et vérifier qu'un appel de la maison te parvient toujours
+  - Mettre une discussion de groupe en sourdine, et dire à tes amis quand tu réponds
+  - Tester un réglage pendant sept jours, et décider si tu le gardes, l'ajustes ou l'arrêtes
+  - Donner à ton téléphone une heure, une place et une activité de remplacement pour la nuit
+  - Faire un bloc de révision avec ton téléphone en silencieux et hors de portée
+  - Dire à ton fil d'actualité ce que tu veux voir, et écrire trois règles pour les assistants d'IA
+  - Demander à un parent ou à l'adulte qui s'occupe de toi de changer une règle, avec une raison, un essai et une date
+  - Écrire ton nombre de notifications et l'heure où tu poses ton téléphone, au début puis de nouveau à la fin
+modules:
+  - id: y2-m1
+    title: Notifications et discussions de groupe
+    summary: Quand ton téléphone a le droit de t'interrompre. Trois heures de réception par jour, une discussion de groupe en sourdine avec une phrase pour tes amis, et un réglage que tu testes pendant sept jours.
+    badge:
+      title: Ton propre horaire
+      description: Tes notifications arrivent aux heures que tu as choisies.
+    challenge:
+      title: Un réglage pendant sept jours
+      description: Teste un réglage pendant sept jours. Choisis trois heures de réception, une limite par jour sur une application ou un écran en niveaux de gris. Écris un chiffre tiré du relevé de ton téléphone, avant et après.
+  - id: y2-m2
+    title: Nuits et semaines d'examens
+    summary: Une place pour ton téléphone la nuit, une séance de révision pour les semaines d'examens, et cinq soirs d'école avec ton propre plan.
+    badge:
+      title: Nuits planifiées
+      description: Tu as suivi ton propre plan pendant cinq soirs d'école.
+    challenge:
+      title: Cinq soirs d'école
+      description: Pendant cinq soirs d'école, mets ton téléphone à sa place 30 minutes avant l'heure où tu veux dormir. Note l'heure, et donne à ton matin une note de 0 à 10.
+  - id: y2-m3
+    title: Ton fil d'actualité et les assistants d'IA
+    summary: Dis à ton fil ce que tu veux voir, décide à quoi sert un assistant d'IA, et trie ton fil pendant sept jours.
+    badge:
+      title: Fil trié
+      description: Tu as trié ton fil d'actualité pendant sept jours.
+    challenge:
+      title: Sept jours de tri de ton fil
+      description: Chaque jour pendant sept jours, mets en sourdine trois choses de ton fil, ajoute une chose que tu veux voir, et note ton humeur.
+  - id: y2-m4
+    title: Les règles que tu fais et les règles de la maison
+    summary: Demande à un parent ou à l'adulte qui s'occupe de toi de changer une règle, tiens une règle pendant sept jours, et reprends tes deux chiffres.
+    badge:
+      title: Négociation loyale
+      description: Tu as proposé une règle, tu l'as essayée et tu en as fait le bilan.
+    challenge:
+      title: Sept jours avec une règle
+      description: Tiens une règle pendant sept jours. Ce peut être ta propre règle pour les jeux ou les séries, ou l'essai que vous avez décidé à la maison.
