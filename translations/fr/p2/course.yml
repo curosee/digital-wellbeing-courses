@@ -10,7 +10,7 @@ goals:
   - Donner à chaque enfant un profil sur un appareil partagé
   - Finir le temps d'écran avec les quatre mêmes étapes chaque jour, et compter les fins calmes avant et après
   - Faire charger chaque appareil qui participe à un même endroit loin des lits pendant sept nuits
-  - Compter combien de six mises en place sont en place chez vous, au début puis de nouveau à la fin
+  - Compter combien des six mises en place existent chez vous, au début puis de nouveau à la fin
 modules:
   - id: p2-m1
     title: Des règles qui tiennent
@@ -38,7 +38,7 @@ modules:
       description: Vous avez fini le temps d'écran de la même façon pendant sept jours.
     challenge:
       title: Sept fins calmes
-      description: Finissez le temps d'écran avec les quatre mêmes étapes pendant sept jours. Votre enfant colle une gommette chaque jour où les étapes ont été faites, et vous écrivez dessous calme ou pas calme.
+      description: Finissez le temps d'écran avec les quatre mêmes étapes pendant sept jours. Votre enfant colle un autocollant chaque jour où les étapes ont été faites, et vous écrivez dessous calme ou pas calme.
   - id: p2-m4
     title: Le sommeil
     summary: Ce sur quoi un groupe d'experts s'est accordé en 2024 au sujet des écrans et du sommeil, et sept nuits avec les appareils loin des lits.
