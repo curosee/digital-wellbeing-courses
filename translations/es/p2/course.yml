@@ -1,0 +1,50 @@
+source_hash: 8d66ea6ef1e6bf9b
+title: Pon en marcha reglas, dispositivos y rutinas
+subtitle: Un acuerdo, ajustes en cada dispositivo, un final tranquilo y los dispositivos fuera de los dormitorios
+description: Un segundo curso para madres, padres y personas que cuidan de niños y adolescentes de 0 a 17 años. Pones en marcha seis cosas en casa, una cada vez. Dices una regla con su razón, escribes un acuerdo de una página, lo revisas cada semana, configuras cada dispositivo para tu hijo, construyes una manera de terminar el tiempo de pantalla y sacas los dispositivos de los dormitorios por la noche. Cada lección termina con una cosa que hacer en casa. La lectura lleva más o menos una hora. Las tareas en casa llevan unas cuatro semanas, un módulo por semana, porque cada módulo tiene siete días para probar una sola cosa. Los ajustes de los dispositivos del segundo módulo pueden compartir semana con el acuerdo.
+goals:
+  - Decir una regla sobre pantallas en tres partes, con el deseo de tu hijo, el límite y una razón
+  - Escribir un acuerdo de una página con cinco reglas como máximo, una de ellas para ti
+  - Hacer una revisión de diez minutos cada semana
+  - Completar seis ajustes en el dispositivo de tu hijo, junto con él
+  - Dar a cada hijo un perfil en un dispositivo compartido
+  - Terminar el tiempo de pantalla con los mismos cuatro pasos cada día, y contar los finales tranquilos antes y después
+  - Cargar durante siete noches todos los dispositivos que participan en un mismo lugar lejos de las camas
+  - Contar cuántas de seis cosas están en marcha, al principio y otra vez al final
+modules:
+  - id: p2-m1
+    title: Reglas que se cumplen
+    summary: Di una regla con su razón, escribe en familia un acuerdo de una página y revísalo después de siete días.
+    badge:
+      title: Acuerdo escrito
+      description: Tu familia escribió un acuerdo y lo revisó después de siete días.
+    challenge:
+      title: Siete días con el acuerdo
+      description: Mantén un acuerdo de cinco reglas como máximo durante siete días, marca cada regla cada noche y haz una revisión de diez minutos el día 7.
+  - id: p2-m2
+    title: Dispositivos configurados
+    summary: Ajustes en el dispositivo propio de un niño y en los compartidos, hechos con tu hijo y dichos abiertamente.
+    badge:
+      title: Ajustes hechos
+      description: Repasaste los ajustes de cada dispositivo que usa tu hijo, junto con él.
+    challenge:
+      title: Siete días con un ajuste nuevo
+      description: Prueba durante siete días un ajuste que tu hijo eligió contigo, y cuenta los días en papel.
+  - id: p2-m3
+    title: Terminar el tiempo de pantalla
+    summary: Una manera de terminar el tiempo de pantalla cada día, y una conversación tranquila para un conflicto que se repite.
+    badge:
+      title: Voz serena
+      description: Terminaste el tiempo de pantalla de la misma manera durante siete días.
+    challenge:
+      title: Siete finales tranquilos
+      description: Termina el tiempo de pantalla con los mismos cuatro pasos durante siete días. Tu hijo pone una pegatina en cada día con los pasos, y tú escribes debajo «tranquilo» o «no tranquilo».
+  - id: p2-m4
+    title: El sueño
+    summary: En qué se puso de acuerdo un panel en 2024 sobre las pantallas y el sueño, y siete noches con los dispositivos lejos de las camas.
+    badge:
+      title: Noches tranquilas
+      description: Los dispositivos pasaron siete noches en un mismo lugar lejos de las camas.
+    challenge:
+      title: Siete noches con los dispositivos fuera de los dormitorios
+      description: Carga durante siete noches todos los dispositivos que participan, el tuyo también, en un mismo lugar lejos de las camas, y escribe un número cada mañana.
