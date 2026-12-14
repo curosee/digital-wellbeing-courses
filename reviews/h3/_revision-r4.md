@@ -1,0 +1,37 @@
+# h3: revision, round 4 (after `_score-r2-b.md`, with `_research-treatment-2026.md`)
+
+I read the research note and all eight new cards before writing. No `## Get help` section, no help block that opens a lesson, no fear line, safety step or fixed sentence was touched. No card was changed; old cards that are now unused (`cowlishaw-2012`, `stevens-2019`, `king-2017` in h3-m1-l1; `bottel-2023`, `horita-2024` in h3-m1-l2) stay in the repository. `sync_definitions.py h3` run. `node scripts/check.mjs --course h3`: 0 errors, 0 warnings, 4 notes. Reading words at most 1,200 (h3-m4-l3 1,200, h3-m3-l2 1,190); every `## Lesson` is 450 to 600 words. `minutes` unchanged.
+
+## 1. h3-m1-l1, what therapy can promise
+
+- Gambling: now rests on `eriksen-2023` (29 randomised trials, read in full: less severe problems by the end of treatment, certainty low to very low, no reliable data on long-term effects) and `pfund-2023` (29 trials, read as its summary: no clear effect at follow-up, benefit probably overestimated). `cowlishaw-2012` is no longer needed and is gone from the lesson. The lesson does not say that the Cochrane review has not been updated, because no card says so.
+- Figure: a timeline from the 2023 reviews, `source: eriksen-2023` (during therapy; end of therapy, less severe problems; months after, smaller effects, mostly not clear; later, not known). Caption: "Two reviews of 2023, each of 29 randomised trials. The reviewers rated the evidence low to very low."
+- Motivational interviewing: the WHO sentence ("the most effective at present") is replaced. "The 2025 guideline for England offers group therapy of this kind first. It uses motivational interviewing, another talking method, to build commitment in someone who is unsure.[^nice-2025-gambling] On its own, that method showed no effect on how severe the problem was, in three trials.[^eriksen-2023]" (The WHO sentence on low uptake was cut for length; `who-2024-gambling` stays for the "six other people" sentence.)
+- Gaming: "controlled trials now exist, and they are fewer and weaker". `harpas-2025` (21 controlled trials, read as its summary: fewer symptoms and less time spent gaming, still present 90 days later); `kim-2022-treatment` (17 controlled studies, teenagers and adults, read in full: most from Korea and China, self-report questionnaires only, none past six months, results "preliminary"); `chen-2023` (read in full: only seven randomised trials up to 2021, all at medium to high risk of bias); "We found no rating of how certain this evidence is." The old "gains no longer clear" and "could not tell whether people played less" are gone.
+- Our view: "In trials it eased both problems by the end of treatment. We found no review that shows a benefit past six months, and a person may say no."
+- Agreement across the lesson: summary ("eased problems by the end of treatment, on uncertain evidence and with no lasting benefit shown"), guess ("Therapy helped by the end of treatment in trials"), check question 2 ("The trials do not show that it lasts"; explanation cites `pfund-2023`) and takeaway ("In trials, therapy eased gambling and gaming problems by the end of treatment and promises nothing beyond that").
+- Cut for length: "For camps and residential programmes, we found no controlled study." (not searched again), "She cannot make his appointment.", the WHO uptake sentence. No medication advice.
+
+## 2. Other lessons that repeat the claims
+
+- h3-m1-l2 (line 67, scorer change 6): the second telling cut to one sentence and a link: "For gambling, a 2020 review found that CRAFT got no more people into treatment than the comparison groups did,[^archer-2020] and [the second course](h2-m4-l1) gives what we found for gaming." `bottel-2023` and `horita-2024` no longer cited here. The second worked offer the scorer suggests was not added (it would restructure the lesson).
+- h3-m4-l2 (guess: "has not been shown to work for gaming") agrees with h2-m4-l1 and is unchanged. No other lesson makes a claim about therapy.
+
+## 3. h3-m4-l1
+
+- Line 50 fixed: "In both trials a draw decided who cut."
+- Line 30 fixed, from the card: "Most of them wanted to use their phone less, they were paid, and all used iPhones."
+
+## 4. From the ten changes
+
+- 3 (triplets, punchlines): h3-m1-l3 guess explanation is now "The call is about you and your sleep. It needs nobody's agreement, and you do not have to wait until things get worse."; h3-m4-l1 line 50 ends "The rest is our view: one night does not show that three weeks were not real." (the closing "Have your words ready..." cut). The triplet in h3-m1-l1 line 132 is in `## Get help` and was not touched.
+- 5 (initials): h3-m3-l3 columns "Sentence and stop", "Answered later", "Said more" in the table, the worked example, `## Try it`, question 1, summary and goal; h3-m4-l2 marks "Said" and "Written" in the table, text, `## Try it` and question 3. "Is he lost?" became "Grandma says Dad does not see us any more. Is that true?"
+- 7 (repeated case): h3-m3-l2 check question 2 is now a colleague who asks for details ("What exactly does he play, and for how long?"), answered with the form for adults.
+- 8 (unmarked views, McGovern): "In our view, it is easier to hear..." (h3-m4-l2 line 54); "In our view, a sheet that counts another adult's acts becomes a file against them." (h3-m2-l3 question 2); h3-m1-l3 adds the card's finding: "Behavioural programmes given one to one to the relative often improved the relative's psychological outcomes, in five of seven trials."
+
+## Skipped
+
+- Changes 4 (open loops for every hand-over), 9 (figures of h3-m4-l3 and h3-m3-l1 as printable cards) and 10 (sources from Arabic- or Persian-speaking countries, a debt-advice fallback, a crisis line in h3-m4-l3's `## Get help`): they restructure lessons, need new sources, or touch `## Get help`.
+- "Like a guest in his own home" (h3-m3-l2) and the triplet in h3-m1-l1's `## Get help`: not in the lead's list, or in a section not to be touched.
+
+`_cast.md`: the count rule now names the three columns in words.
