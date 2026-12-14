@@ -7,7 +7,7 @@ goals:
   - Réparer dans la journée qui suit une dispute au sujet d'un écran, et garder la règle
   - "Dire la promesse avant tout problème : votre enfant peut vous parler, et vous ne prendrez pas le téléphone en premier"
   - Lister six étapes pour la première heure après une menace liée à une image sexuelle de votre enfant
-  - Demander à voir une conversation avec un chatbot d'IA, et dire trois faits à son sujet
+  - Demander à voir une conversation avec un robot conversationnel, et dire trois faits à son sujet
   - Demander à un autre adulte de tenir une règle avec vous, et adapter une routine de fin pour un enfant qui a beaucoup plus de mal à s'arrêter
   - Confier à votre enfant une décision sur les écrans, avec une redescente prévue
   - Compter combien de fois votre enfant vous a parlé de sa vie en ligne sans qu'on le lui demande, et noter votre certitude qu'il vous parlerait d'un problème, au début puis de nouveau à la fin
@@ -23,7 +23,7 @@ modules:
       description: Posez à votre enfant une question ouverte par jour pendant sept jours, et redites une fois la réponse. Les trois premiers jours, la question porte sur tout sauf les écrans.
   - id: p3-m2
     title: Les problèmes en ligne, avant et après
-    summary: Une promesse faite avant les problèmes, la première heure après une menace liée à une image, et ce que l'on sait des compagnons IA.
+    summary: Une promesse faite avant les problèmes, la première heure après une menace liée à une image, et ce que l'on sait des compagnons virtuels.
     badge:
       title: Quelqu'un à qui parler
       description: Vous avez dit à votre enfant qu'il peut vous parler, et ce que vous ne ferez pas en premier.
