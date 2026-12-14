@@ -73,3 +73,79 @@ No new problem. The new sentence in h3-m4-l1, line 50, is right: two weeks and t
 ## Cards to correct
 - `archer-2020`: the three details taken out of `supports` still stand as facts elsewhere in the card. `finding` keeps "about twice as effective ... (rate ratio 2.04 ...)" and "eight to 12 individual sessions", and `limits` keeps "'Treatment entry' means attending at least one session". Mark them in `finding` and `limits` as not checked again, or remove them, so that no writer takes them from there. The doubling can be checked: the abstract (Europe PMC record, opened in round 1) says "Meta-analysis found CRAFT to be twice as effective as controls/comparison groups." That detail may go back to `supports` as abstract wording if the lead wants it. The same applies to "The gambling programmes were mostly workbooks" in `finding`: it is from the manuscript only, and no extract supports it.
 - `nsw-gambleaware-2026-protect-finances` (minor): `limits` still says "Quotes are short fragments returned by the page reader". Three extracts are now full sentences. **Do:** "Most quotes are short fragments returned by the page reader."
+
+## Confirmation after the third pass
+
+What was read: `_score-r1-b.md` (dimensions 1 and 2 and the ten changes), `_revision-r3.md`, and the word diff of all h3 lessons from my round 2 to commit 8898293. Every claim in the diff was checked against its card. I also searched the whole course for each design word and each "no…" claim. No web call was made: every changed sentence could be checked against card text I had already verified.
+
+Checks:
+- `node scripts/check.mjs --course h3`: 0 errors, 0 warnings, 5 notes.
+- All 31 footnote definitions are their card's `citation` plus its `url`.
+- No sentence of h3 says "twice", "at least one session" or "eight to 12 sessions" about CRAFT.
+
+**Cards.**
+- `riley-2024` and `hellum-2021` were **not** changed. Their last commit is the original 5bc0838, the working tree is clean, and `_revision-r3.md` itself says "No card changed". If a correction was meant, it was not made.
+- `archer-2020` changed once since round 2 (8c07299). It gained one `supports` line: the abstract's "twice as effective" across the three addictions together. I confirmed that line against the abstract (Europe PMC) in round 1. Its notes now keep the other two details out of `supports`. h3 cites none of these.
+- The round 2 findings are resolved: "small" and "mostly workbooks" are cut (h3-m1-l2), "we found no trial of a single call" (h3-m1-l3), and "one person you could call at night" (h3-m3-l1).
+
+| Lesson | Verdict | Hash | Worst problem |
+| --- | --- | --- | --- |
+| h3-m1-l1 | fail | affd7fb36f1e9240 | The summary's "mostly had no comparison group" is stronger than the cards |
+| h3-m1-l2 | pass | 1af895766ef63d2b | none |
+| h3-m1-l3 | pass | 7761e28542d1b675 | none |
+| h3-m2-l1 | fail | 5516b59b20434a3d | "36% of the people who gamble" names the wrong group; "No trial has tested them" |
+| h3-m2-l2 | pass | c316619adf10f032 | none |
+| h3-m2-l3 | pass | 8d76444c9752efe9 | none |
+| h3-m3-l1 | fail | 3ce5365e67b206d5 | The timeline caption credits WHO and NIMH with two items of our own; the guess answers a fear WHO does not address |
+| h3-m3-l2 | pass | e4ee84ab98c7202b | none |
+| h3-m3-l3 | pass | 2e3616ced57bd2bb | none |
+| h3-m4-l1 | fail | 52f2e39ea02afc43 | "chose the block ... were assigned" sets up a design contrast that is not real: both trials were randomised |
+| h3-m4-l2 | pass | d8b9f4e9a732f313 | none |
+| h3-m4-l3 | pass | 3232f212ade2fc9a | none |
+
+### h3-m1-l1
+- (line 4, summary) "For gaming, symptoms fell during therapy in studies that mostly had no comparison group." `king-2017` supports "many lacked random assignment and comparison groups". `stevens-2019` pooled before-and-after changes and says nothing about how many of its studies had controls. "Mostly" is not supported. **Do:** "For gaming, symptoms fell during therapy in studies, many of them without a comparison group."
+- The scorer's points are otherwise met:
+  - The before-and-after wording (line 53, "With no comparison group, it cannot show that the therapy caused the change") matches the stevens card ("do not separate the therapy's effect from natural improvement").
+  - The dates 2012, 2017 and 2019 are right.
+  - "Newer trials exist, and we did not read them" (line 30) is true to the cards. The cowlishaw `limits` say "newer trials and reviews exist and were not opened", and the king `notes` say "newer reviews of controlled trials ... could not be opened". Nothing is claimed about the newer trials.
+  - "For gambling it helped for some months in trials" (line 55) and the takeaway (line 128) fit the 0 to 3 months of `cowlishaw-2012`.
+
+### h3-m1-l2
+- No problem. CRAFT is dated ("Its developers wrote in 2011"), and the card calls it the developers' own account. The 1999 trial and the 2020 review are dated too. "We found no study showing" (line 67) and "the reviewers could not tell with confidence why they did worse" both rest on extracts. The abstract's "twice as effective" is not used, which is allowed. "Most relatives who prepared one" (line 69) fits miller-1999's 70%.
+
+### h3-m2-l1
+- (line 64) "in one bank 36% of the people who gamble switched it off at least once". In the card, the 36% is among the bank's customers who had switched the block on and who gamble, not among all the people who gamble ("Only 1% of people who do not gamble had lifted the block at least once, compared to 36% of those who gamble", in the team's study of block users at one bank). **Do:** "and in one bank, 36% of the block users who gamble switched it off at least once."
+- (line 30) "No trial has tested them." This is a "no…" claim that no review backs. **Do:** "We found no trial of them."
+- (line 64) "A 2024 review found positive outcomes for some gamblers in 12 studies of it". This can be read as all 12 studies finding positive outcomes. The card says the review covered 12 self-exclusion studies and found "positive outcomes for some gamblers". **Do:** "A 2024 review looked at 12 studies of it. It found positive outcomes for some gamblers, and breaches were common."
+- The line 46 claims are right: "There is some evidence that the block reduces gambling payments" is the card's extract ("reduces gambling transactions"), and "Some banks let a customer block card payments to gambling firms" matches the card. Line 38, "it is worth seeking professional advice", is word for word.
+
+Minor:
+- The compare figure (lines 46 to 61) has no source and states our own boundary. That is acceptable, because the lesson marks the narrowing ("We narrow this.") and the theirs/yours split as ours. But its first item drops the condition that line 38 now keeps. **Do:** "Your income, in an account in your name, after advice".
+
+### h3-m3-l1
+- (line 56, figure caption) "The first four follow public guidance from WHO and the US National Institute of Mental Health." Two parts of those four are ours. "Decide nothing about money" (item 3) is ours: the lesson says "The guidance that we read says nothing about limits". "Ask again" (item 4) is ours too: NIMH's step is "follow up", staying in touch, and no card says "ask again". **Do:** "Ask, stay, get help and stay in touch follow public guidance from WHO and the US National Institute of Mental Health. Deciding nothing about money tonight, asking again, and the calm day are our view."
+- (line 14, guess) "He is afraid that the question could put the idea in Noah's head. What does the World Health Organization say?" The right option is "Asking does not make a person act on it". The WHO card speaks of acting, not of putting the idea there, and the lesson no longer cites dazzi-2014 (thoughts). The guess pairs a fear about thoughts with an answer about acts. **Do:** "He is afraid that the question could push Noah to act on it." Then the first option becomes: "Asking can push a person to act, so it is better to hint."
+- The rest is right: "In short, WHO says..." (line 52) and the UN Women sentence (line 72) match their cards.
+
+### h3-m4-l1
+- (line 50) "The adults in the first trial chose the block, and the students in the second were assigned their limit." `castelo-2025` was also randomised: everyone agreed to block, and a draw decided who blocked first and who waited two weeks. "Chose ... assigned" suggests that one trial let people select themselves and the other did not. **Do:** "In both trials a draw decided who cut first: the adults in the first trial had agreed to block mobile internet, and the students in the second were given a limit of two hours a day."
+- The rest meets the scorer's points:
+  - What each trial measured is right: phone time before, during and two weeks after (castelo), and weekly screen time by screenshot (pieh).
+  - "assigned 111 students in Austria by lot. Half were to keep..." (line 48) is right; the split was 58 and 53.
+  - "Neither trial is about ... one bad night in a change a person keeps going" keeps the trials to what they support.
+  - The new guess (lines 14 to 20) is supported: "It rose again within about two weeks"; "though not above where it started" (castelo: 265 against 314; pieh: "approaching the initial level").
+
+Minor:
+- (line 36, caption) "467 adults, who blocked mobile internet". Only 25.5% kept the block, which line 30 says. **Do:** "467 adults, who agreed to block mobile internet on their own phones."
+
+### What a hard examiner of science accuracy would still mark down
+These are the required changes above, all one-line edits:
+1. h3-m1-l1's "mostly" (no card supports it).
+2. h3-m2-l1's 36% given for the wrong group.
+3. h3-m3-l1's caption, which credits WHO and NIMH with "ask again" and "decide nothing about money".
+4. h3-m4-l1's "chose ... assigned" contrast, when both trials were randomised.
+5. h3-m3-l1's guess, which answers a fear about thoughts with WHO's sentence about acts.
+6. "No trial has tested them" (h3-m2-l1).
+
+"We know of no study" (h3-m2-l3 line 35, h3-m3-l3 line 58, h3-m4-l2 line 32, h3-m4-l3 line 51) has the same meaning as "we found no study", and the handover asks for it. I leave it as it is.
