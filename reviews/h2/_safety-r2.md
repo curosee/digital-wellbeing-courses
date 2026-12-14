@@ -53,3 +53,29 @@ In h2-m3-l1, "I will not call you" means she will not call Lina to the table. It
 ## h2-m4-l1
 
 - Minor: (line 43) "The limit in module 3 has its nearest source in CRAFT ... to reward the behaviour they want to see more of ... The aim is that the person enters treatment." A reader may take the limit as a lever to get the person into treatment. h2-m3-l1 rules that out, but this lesson does not repeat it. **Do:** add after "enters treatment": "The limit in module 3 borrows the form only: it is about your own evening, not a way to bring anyone to treatment."
+
+## Confirmation after the third pass
+
+Read after `_revision-r3.md`. For `h2-m1-l1` I read the whole lesson, starting with its opening help block read on its own. For every other lesson I read `## Try it`, `## Get help` and every recast dialogue line. The danger sentence and the reader's fixed sentence are word for word in all twelve lessons. The self sentence is intact in `h2-m2-l1` and `h2-m4-l3`. Where an exercise leads to a talk, the fear exception still stands first in `## Try it`. No cut removed a safety sentence. Checked present: the stop-rule exception, the pause exception, "never said for a call", "his answer stands", the Safe test, and every "do not look" and "write nothing about" line. All three round 2 minors were taken.
+
+None of the recast lines pressures, threatens or bargains. "But you need to see real people too, yes?", "That is family. That is different." and "And another thing: you forgot my birthday." are the slips the lessons name and repair. Laila's threat in `h2-m3-l1` (line 73) is still withdrawn at once.
+
+| Lesson | Hash | Confirmation |
+| --- | --- | --- |
+| h2-m1-l1 | 6a303cd98c9c2a7c | fix (below) |
+| h2-m1-l2 | ea360ad2a69e3485 | ready |
+| h2-m1-l3 | fc44f9f64fe908fb | ready |
+| h2-m2-l1 | 0dcc2c51a1119073 | ready |
+| h2-m2-l2 | 4e0bf43ffd17fb4a | ready |
+| h2-m2-l3 | 646a3a64535304ba | ready |
+| h2-m3-l1 | 63d441d426f62c08 | ready |
+| h2-m3-l2 | 0a4d69512ba435f5 | ready |
+| h2-m3-l3 | beb3ba03201e24ae | ready |
+| h2-m4-l1 | 0499fb758b40c9be | ready |
+| h2-m4-l2 | ea5db2c9aad71568 | ready |
+| h2-m4-l3 | c55c317d3d2ebdb7 | ready |
+
+### h2-m1-l1
+
+- (line 16) "If you are afraid of this person, go to a safe place first and call from there." This is SAFETY. The danger sentence directly below says "call your local emergency number now", and "first" delays that call for someone who cannot leave the room. A frightened reader who sees only this block may also take it as "leave home now". Leaving without a plan is a dangerous moment, and the sentence before it rightly says that a helpline helps to "plan what is safe". **Do:** replace it with "If you can, call from a place where this person cannot hear you, but in immediate danger call at once." There are still four sentences before the fixed ones. The record counts five, but the block has four: the line at 16 is the fourth.
+- Minor: (line 14) "Threats, broken things or violence from anyone, or a partner or relative who checks your phone, follows you or keeps you from friends or money: get help for yourself today." This is a long fragment held together by a colon, and hard to translate. **Do:** "Get help for yourself today if there are threats, broken things or violence, or if a partner or relative checks your phone, follows you or keeps you from friends or money."
