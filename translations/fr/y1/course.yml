@@ -7,7 +7,7 @@ goals:
   - Nommer les fonctions qui te retiennent dans ton application la plus utilisée
   - Faire une pause avant une application pendant sept jours, et décider si tu gardes la pause
   - Noter trois nuits, et dire ce qui t'empêchait de dormir
-  - Repérer ce qui te laisse moins bien, et quitter l'application quand c'est le cas
+  - Repérer ce qui te fait te sentir moins bien, et quitter l'application quand c'est le cas
   - Dire ce que les études sur les réseaux sociaux et les adolescents ont trouvé, et ce qu'elles n'ont pas trouvé
   - Choisir l'adulte à qui tu en parlerais si quelque chose en ligne t'inquiète, et ta première phrase
   - Tenir un changement pendant sept jours, puis reprendre ta première mesure
@@ -47,4 +47,4 @@ modules:
       description: Tu as décidé de ce que tu gardes.
     challenge:
       title: Un changement pendant sept jours
-      description: Choisis un changement, écris un plan si-alors pour lui, et prends une note par jour pendant sept jours.
+      description: Choisis un changement, écris le plan si-alors qui va avec, et prends une note par jour pendant sept jours.
