@@ -8,7 +8,7 @@ goals:
   - Tester un réglage pendant sept jours, et décider si tu le gardes, l'ajustes ou l'arrêtes
   - Donner à ton téléphone une heure, une place et une activité de remplacement pour la nuit
   - Faire un bloc de révision avec ton téléphone en silencieux et hors de portée
-  - Dire à ton fil d'actualité ce que tu veux voir, et écrire trois règles pour les assistants d'IA
+  - Dire à ton fil d'actualité ce que tu veux voir, et écrire trois règles pour les robots conversationnels
   - Demander à un parent ou à l'adulte qui s'occupe de toi de changer une règle, avec une raison, un essai et une date
   - Écrire ton nombre de notifications et l'heure où tu poses ton téléphone, au début puis de nouveau à la fin
 modules:
@@ -20,7 +20,7 @@ modules:
       description: Tes notifications arrivent aux heures que tu as choisies.
     challenge:
       title: Un réglage pendant sept jours
-      description: Teste un réglage pendant sept jours. Choisis trois heures de réception, une limite par jour sur une application ou un écran en niveaux de gris. Écris un chiffre tiré du relevé de ton téléphone, avant et après.
+      description: Teste un réglage pendant sept jours. Choisis trois réceptions par jour à des heures fixes, une limite par jour sur une application ou un écran en niveaux de gris. Écris un chiffre tiré du relevé de ton téléphone, avant et après.
   - id: y2-m2
     title: Nuits et semaines d'examens
     summary: Une place pour ton téléphone la nuit, une séance de révision pour les semaines d'examens, et cinq soirs d'école avec ton propre plan.
@@ -31,8 +31,8 @@ modules:
       title: Cinq soirs d'école
       description: Pendant cinq soirs d'école, mets ton téléphone à sa place 30 minutes avant l'heure où tu veux dormir. Note l'heure, et donne à ton matin une note de 0 à 10.
   - id: y2-m3
-    title: Ton fil d'actualité et les assistants d'IA
-    summary: Dis à ton fil ce que tu veux voir, décide à quoi sert un assistant d'IA, et trie ton fil pendant sept jours.
+    title: Ton fil d'actualité et les robots conversationnels
+    summary: Dis à ton fil ce que tu veux voir, décide à quoi sert un robot conversationnel, et trie ton fil pendant sept jours.
     badge:
       title: Fil trié
       description: Tu as trié ton fil d'actualité pendant sept jours.

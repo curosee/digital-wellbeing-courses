@@ -27,3 +27,22 @@ Applied from `_language-fr-r1.md`, with the checker's wording, including its rul
 ## Not applied, and why
 
 - Nothing. Every **Write:** and every Minor point was applied as written.
+
+## Round 2
+
+From `_language-fr-r2.md`, with the checker's wording, and the catalogue-wide term for a chatbot.
+
+- course.yml: challenge « Choisis trois réceptions par jour à des heures fixes, … »; goal 6, module 3 title and summary « robots conversationnels / un robot conversationnel ».
+- y2-m1-l1: summary « … ensemble, trois fois par jour, aux heures que tu choisis. »; guess right answer « Recevoir tes notifications trois fois par jour, aux heures que tu choisis. »; line 30 « Trois réceptions par jour, aux heures que tu choisis toi-même, … »; Try it step 3 « … en laissant ces appels et ces discussions arriver tout de suite. » (my round 1 « en distribution immédiate » is withdrawn; « la distribution immédiate » in step 2 stays, where it names the iPhone option).
+- **« robot conversationnel »** for "chatbot" in the whole course, with « compagnon virtuel » for "AI companion":
+  - y2-m3-l1: « un robot conversationnel » (end of the lesson).
+  - y2-m3-l2: every « assistant(s) d'IA » → « robot(s) conversationnel(s) »; « le robot » for « l'assistant » (guess, Check yourself 3); « quatre robots conversationnels »; « ces robots » (Takeaway); « un compagnon virtuel », « une plateforme de compagnons virtuels » (as the French s3 says). The definition « un conseiller, c'est-à-dire une personne formée pour écouter et aider » is intact. Alt text: « Deux colonnes. » dropped (it is not in the English) to stay within 200 characters with the longer term.
+  - y2-m3-l3: Check yourself 3, question and option.
+  - y2-m4-l3: figure caption, Check yourself 3.
+- t1-m3-l2 (other course): « un robot conversationnel » on lines 94, 101 and 113; nothing else changed.
+
+Every pronoun was masculine before and stays so (« il », « le robot »); every right answer still follows from its lesson. Plain « l'IA » (the technology, not a chatbot) is unchanged in t1.
+
+`node scripts/check.mjs --course y2 --translations`: 0 errors, 0 warnings. `--course t1 --translations`: 0 errors, 0 warnings.
+
+Not by me: y2-m2-l3 changed while I worked (new `source_hash`, and in Try it step 2 « dans la dernière leçon » → « dans la première leçon de ce module »), apparently with a change to the English lesson.
