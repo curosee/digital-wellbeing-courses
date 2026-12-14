@@ -191,7 +191,9 @@ distress at the moment of reading ([standard.md](standard.md), Safety). The plac
 signal: there is no front matter key. The site then shows the help block directly under the
 lesson title, before the guess, and again at the end of the lesson. The printed sheet shows it
 first. The section is written once, no other section moves, and a translation keeps
-`## Get help` where the English lesson has it.
+`## Get help` where the English lesson has it. The block is shown even on a lesson the reader
+may not open yet (not signed in, or locked by order), alone, above the lock: write it so it
+stands on its own and holds nothing of the lesson but what to do now.
 
 ### `## Your guess`
 

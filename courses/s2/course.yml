@@ -22,7 +22,7 @@ modules:
     title: Fewer interruptions
     summary: Notifications at three set times a day, the words to tell people when you answer, and a week to test both.
     free: true
-    minutes: 15
+    minutes: 17
     lessons:
       - s2-m1-l1
       - s2-m1-l2
@@ -51,12 +51,12 @@ modules:
     challenge:
       id: s2-m2-ch1
       title: Seven days of one friction
-      description: Choose a pause, a limit or a grey screen for seven days, and copy that app's minutes each day.
+      description: Keep one step of friction on one app, or a grey screen, for seven days, and copy the minutes each day.
   - id: s2-m3
     title: The night
     summary: What is known about phones and adult sleep, a place for the phone at night, and seven nights to test it.
     free: false
-    minutes: 15
+    minutes: 17
     lessons:
       - s2-m3-l1
       - s2-m3-l2
@@ -73,7 +73,7 @@ modules:
     title: Evening work and study messages
     summary: The words to propose a time when messages stop, five evenings to test it, and your first numbers taken again.
     free: false
-    minutes: 16
+    minutes: 17
     lessons:
       - s2-m4-l1
       - s2-m4-l2
@@ -85,4 +85,4 @@ modules:
     challenge:
       id: s2-m4-ch1
       title: Five evenings with a cut-off
-      description: For five evenings, let work or study messages wait after the time you set, and note each message that could not wait.
+      description: For five evenings, let work or study messages wait after the time you agreed, and note each message that could not wait.
