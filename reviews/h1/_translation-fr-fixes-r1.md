@@ -23,3 +23,7 @@ Applied from `_language-fr-r1.md`, including the rulings on the translator's que
 ## Not applied as written, and why
 
 - h1-m1-l2, figure `caption`: with the checker's sentence the caption has 208 characters; the format allows 200. Written: « Un seul oui, ou un doute, suffit pour « aide aujourd'hui ». Un enfant, ou un adulte qui ne s'en sort pas seul, laissé sans personne pour s'occuper de lui relève aussi de l'aide aujourd'hui. » (189). The checker's phrase is kept word for word, the same as in h1-m3-l1; "If you are unsure, count it as a yes" is folded into the first sentence (« ou un doute »), with the same meaning as step 1 of `## Try it`.
+
+## Round 2 (from `_language-fr-r2.md`)
+
+- Applied as written: h1-m4-l3 check option « Je ne compare ces chiffres qu'à mes premiers chiffres : … »; Minor h1-m1-l3 « rien dit pendant le repas »; Minor h1-m2-l3 takeaway « ce qu'elle choisit ». Check: 0 errors, 0 warnings.
