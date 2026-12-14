@@ -149,3 +149,75 @@ These are the required changes above, all one-line edits:
 6. "No trial has tested them" (h3-m2-l1).
 
 "We know of no study" (h3-m2-l3 line 35, h3-m3-l3 line 58, h3-m4-l2 line 32, h3-m4-l3 line 51) has the same meaning as "we found no study", and the handover asks for it. I leave it as it is.
+
+## Confirmation after the fourth pass
+
+What was read: `_revision-r4.md`, `git diff 159ed6f..93e568f -- courses/h3`, the eight new cards, and the McGovern full text (Europe PMC copy from round 1). No web call was needed, because each doubt could be settled from the card's own fields or from text I had already opened.
+
+Checks:
+- `node scripts/check.mjs --course h3`: 0 errors, 0 warnings, 4 notes.
+- All 32 footnote definitions are their card's `citation` plus its `url`.
+- The third-pass fixes are in place: h3-m2-l1 (36% of the block users who gamble; "We found no trial of them"; "looked at 12 studies of it") and h3-m3-l1 (caption; "push Noah to act on it").
+
+### The eight cards
+- `eriksen-2023` (full text): the numbers come with their intervals, and `supports` stays within the extracts. **But** the lesson's motivational-interviewing sentence rests on `finding` only ("MI alone: no significant effect (g = 0.08, -0.15 to 0.32, 3)"), not on `supports`. **Do:** add to `supports`: "In that review, three trials of motivational interviewing on its own showed no clear effect on gambling severity."
+- `pfund-2023` (abstract): claims only what the abstract states, and the numbers come with their intervals. Eriksen (a Danish team) and Pfund (a US team) are **two independent reviews** that each have 29 randomised trials. No card says how far their trials overlap. Pfund compared only with minimal or no treatment, and its abstract gives no certainty rating.
+- `pfund-2023-umbrella` (abstract): this is the Pfund group's companion umbrella review, not a third review. It is not cited in h3, and that is right: it reports post-treatment results only.
+- `nice-2025-gambling`: the card was read "in full as the accepted proof deposited in the University College London repository" (`population`), but the `citation` does not say so. The standard requires the citation to name an accepted version. **Do:** add "Read as the accepted proof (University College London repository)." to the citation, then sync the footnote.
+- `harpas-2025` (abstract): `supports` repeats the abstract's own "reduced", and `limits` honestly says that the abstract does not say whether the effects compare treatment with control or before with after. Effect sizes carry p values but no intervals, which is what the abstract gives. The interventions include **medicines** (`population`), so the card is not about talking therapy alone. **Do:** first `supports` line: "...found that treatments of several kinds, medicines among them, reduced gaming-disorder symptoms and time spent gaming."
+- `kim-2022-treatment` (full text): sound. The numbers come with their intervals, and `supports` is within the extracts and `limits`.
+- `chen-2023` (full text): the second `supports` line says "every trial had a medium to high risk of bias". The extract and `finding` limit this to "the randomization process", and the other risk-of-bias domains were in images that were not read. **Do:** "...but every trial had a medium to high risk of bias in how people were assigned to groups."
+- `edgren-2022` (full text): sound and cautious. It is not cited in h3.
+
+### h3-m1-l1
+- (line 51) "The 2025 guideline for England offers group therapy of this kind first." Only the BMJ summary was read, in its accepted proof. The sentence must say so. **Do:** "The 2025 guideline for England, in its summary in the BMJ, offers group therapy of this kind first."
+- (line 51) "On its own, that method showed no effect on how severe the problem was, in three trials.[^eriksen-2023]" The card has "no significant effect", in its `finding` only, and NICE's own analysis found "some improvement with uncertainty" for this method. **Do:** "In the 2023 review, three trials of that method on its own showed no clear effect on how severe the problem was.[^eriksen-2023]" Add the `supports` line above.
+- (line 38, figure caption) "Two reviews of 2023, each of 29 randomised trials. The reviewers rated the evidence low to very low." Only Eriksen rated certainty; the Pfund abstract gives no rating. **Do:** "Two reviews of 2023, each of 29 randomised trials. The review we read in full rated the evidence low to very low."
+- (line 53) "A 2025 analysis of 21 controlled trials, read as its summary, found fewer symptoms and less time spent gaming after treatment, still present 90 days later." The pooled treatments included medicines, but the next paragraph says "In trials it [therapy] eased both problems". **Do:** "A 2025 analysis of 21 controlled trials of several kinds of treatment, medicines among them, read as its summary, found fewer symptoms and less time spent gaming after treatment, still present 90 days later."
+- (line 53) "found only seven randomised trials up to 2021, all at medium to high risk of bias." **Do:** "...all at medium to high risk of bias in how people were assigned to groups."
+- (line 4, summary, and line 128, takeaway) "with no lasting benefit shown" and "promises nothing beyond that" (that is, beyond the end of treatment). For gaming, `harpas-2025` found effects still present at 90 days and `kim-2022-treatment` at one to three months. The text at line 55 has it right: "no review that shows a benefit past six months". **Do:** summary: "...eased problems by the end of treatment, on uncertain evidence and with no benefit shown past six months." Takeaway: "In trials, therapy eased gambling and gaming problems by the end of treatment, and we found no review that shows a benefit past six months, so list every door within your reach, for them and for you."
+- These parts are right:
+  - Gaming: "most came from Korea and China" (13 of 17), the self-report questionnaires, "none followed people past six months" and "preliminary" are all on `kim-2022-treatment` (2022). "Seven randomised trials up to 2021" is on `chen-2023` (2023). Nothing is said of the 2025 analysis that only the other reviews support, or the reverse. "We found no rating of how certain this evidence is" is true of all three cards.
+  - Gambling: "less severe ... than in the comparison groups", "low to very low", "no reliable data on long-term effects" (Eriksen), and "no clear effect at follow-up" and "probably overestimated" (Pfund) are each on their own card. "Most tested cognitive behavioural therapy" is right: 18 of 28 comparisons.
+  - NICE: "uses motivational interviewing ... to build commitment in someone who is unsure" matches the extract. The lesson does not say "only".
+  - The guess, check question 2 and its explanation (`pfund-2023` supports both halves) and check questions 1 and 3 agree with the new text. No right answer has become wrong, and no wrong answer has become right. The figure's "Months after: smaller effects, mostly not clear" fits both gambling cards.
+  - `who-2024-gambling` is now cited only for "six other people", which is correct.
+
+### h3-m4-l1
+- (line 50) "In both trials a draw decided who cut." In `castelo-2025` everyone cut. The draw decided who blocked first and who waited two weeks (a waiting-list cross-over). Only in `pieh-2025` did it decide who cut. **Do:** "In both trials a draw formed the groups: in the first, who blocked at once and who waited two weeks; in the second, who kept the limit and who went on as usual."
+- (line 30) "Most of them wanted to use their phone less, they were paid, and all used iPhones." This matches the card (83% rated their motivation 5 or more out of 7; paid; iPhone only).
+
+Minor (still open from the third pass): line 36, caption: "467 adults, who agreed to block mobile internet on their own phones." Only 25.5% kept the block.
+
+### Other lessons
+- h3-m1-l3 (line 30): "Behavioural programmes given one to one to the relative often improved the relative's psychological outcomes, in five of seven trials." The McGovern text says: "Five of these trials reported improvements in the affected others' psychological wellbeing for one or more of the reported outcomes." This sits in the card's `finding`, not in `supports`. Minor. **Do:** "...reported better psychological wellbeing on at least one measure, in five of seven trials." Add this to `mcgovern-2021` `supports`.
+- h3-m1-l2 (line 67): it now cites only `archer-2020` for gambling and sends the reader to h2-m4-l1 for gaming. This agrees with h2-m4-l1 ("not shown to work for gaming or internet use").
+- h3-m4-l2: the guess ("has not been shown to work for gaming") agrees with h2-m4-l1.
+- No other lesson makes a claim about therapy or treatment.
+- The two sentences now marked as our view are fine as our view, and neither needs a card: "In our view, it is easier to hear..." (h3-m4-l2, line 54) and "In our view, a sheet that counts another adult's acts..." (h3-m2-l3).
+
+| Lesson | Verdict | Hash | Worst problem |
+| --- | --- | --- | --- |
+| h3-m1-l1 | fail | 654357028dcd113d | Motivational interviewing "showed no effect" (the card says not significant, in `finding` only); the NICE sentence does not say only the summary was read; the takeaway promises nothing past the end of treatment, against 90-day gaming results |
+| h3-m1-l2 | pass | 05a33b6f61ced19e | none |
+| h3-m1-l3 | pass | 6ea73d29e5bd2a12 | five of seven is on one or more outcomes (minor) |
+| h3-m2-l1 | pass | 9ab68394224b4b2f | none |
+| h3-m2-l2 | pass | c316619adf10f032 | none |
+| h3-m2-l3 | pass | 825e690a5b87104e | none |
+| h3-m3-l1 | pass | e9e7a36b63742397 | none |
+| h3-m3-l2 | pass | ebedbb6e068206c1 | none |
+| h3-m3-l3 | pass | 5245448630710384 | none |
+| h3-m4-l1 | fail | ff0d789ea209845e | "a draw decided who cut" is wrong for the cross-over trial |
+| h3-m4-l2 | pass | a5caf8f544a08dd5 | none |
+| h3-m4-l3 | pass | 3232f212ade2fc9a | none |
+
+### What a hard examiner of science accuracy and currency would still mark down
+1. Motivational interviewing "showed no effect" in h3-m1-l1. The card has "no significant effect" in `finding` only, and NICE's own analysis found some uncertain improvement.
+2. The takeaway and summary of h3-m1-l1 say nothing is shown past the end of treatment, but the gaming cards show effects at 90 days. Only "past six months" is supported.
+3. The gaming meta-analysis included medicines, yet the lesson credits "therapy" with the result.
+4. "All at medium to high risk of bias", when the card rates only the randomisation domain.
+5. The figure caption gives both reviews a certainty rating that only one made.
+6. The NICE sentence and the NICE card do not say that only the accepted proof of the BMJ summary was read.
+7. "A draw decided who cut" in h3-m4-l1.
+
+All seven are one-line fixes, worded above.
