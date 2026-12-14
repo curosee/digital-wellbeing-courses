@@ -1,0 +1,20 @@
+{
+  "name": "digital-wellbeing-courses",
+  "version": "2.0.0",
+  "private": true,
+  "description": "CuroSee courses, second edition: lessons, translations, source cards and the checks that guard them.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test scripts/check.test.mjs",
+    "claims": "node scripts/claims.mjs",
+    "new-lesson": "node scripts/new-lesson.mjs",
+    "hash": "node scripts/hash.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

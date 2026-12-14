@@ -1,0 +1,78 @@
+id: x1
+slug: example-course
+aliases:
+  - example-course-first-edition
+persona: parent
+level: foundations
+title: "Example course: phones at night"
+subtitle: A made-up course that shows the file format
+description: This course exists to show the file format and to test the checks. Its lessons are examples, and the study it cites is invented.
+hours: 1
+goals:
+  - Agree on one place where every phone at home stays at night
+  - Keep the agreement for one week and review it together
+modules:
+  - id: x1-m1
+    title: Agree on the place
+    summary: The words for a rule that your child helps to make, and a week to try it.
+    free: true
+    minutes: 9
+    lessons:
+      - x1-m1-l1
+      - x1-m1-l2
+      - x1-m1-l3
+    badge:
+      code: example-first-agreement
+      title: First agreement
+      description: You agreed on a place for phones at night.
+    challenge:
+      id: x1-m1-ch1
+      title: Seven nights on the shelf
+      description: Keep every phone in the agreed place for seven nights, and note each night on paper.
+  - id: x1-m2
+    title: Filler module two
+    summary: Filler lessons that give the example course its full shape.
+    free: false
+    minutes: 8
+    lessons:
+      - x1-m2-l1
+      - x1-m2-l2
+      - x1-m2-l3
+    badge:
+      code: example-second-module
+      title: Second module
+      description: You finished the second filler module.
+    challenge:
+      id: x1-m2-ch1
+      title: Filler challenge two
+      description: A filler challenge, so that the module has one.
+  - id: x1-m3
+    title: Filler module three
+    summary: More filler lessons, in other formats.
+    free: false
+    minutes: 8
+    lessons:
+      - x1-m3-l1
+      - x1-m3-l2
+      - x1-m3-l3
+    badge:
+      code: example-third-module
+      title: Third module
+      description: You finished the third filler module.
+    challenge:
+      id: x1-m3-ch1
+      title: Filler challenge three
+      description: A filler challenge, so that the module has one.
+  - id: x1-m4
+    title: Filler module four
+    summary: The last module ends with the review lesson of the course.
+    free: false
+    minutes: 9
+    lessons:
+      - x1-m4-l1
+      - x1-m4-l2
+      - x1-m4-l3
+    badge:
+      code: example-course-complete
+      title: Course complete
+      description: You finished the example course.

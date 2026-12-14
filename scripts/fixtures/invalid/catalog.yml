@@ -1,0 +1,5 @@
+# Fixture: a tree full of faults. scripts/check.test.mjs lists the rules it must raise.
+edition: 2
+locales: [en, fr]
+courses: [x2]
+removed: []
