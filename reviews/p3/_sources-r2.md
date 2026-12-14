@@ -182,3 +182,85 @@ Still to fix, exact replacements:
 Minor (a hard examiner may note it, and it does not fail the lesson):
 - **`p3-m2-l1`, summary.** "a few of those who told no one feared trouble at home or losing a platform": 19% is nearly one in five, not "a few". **Do:** "In a US survey, about one in five of those who told no one feared trouble at home, and fewer feared losing a platform."
 - **`p3-m2-l3`, figure.** `source: huang-2024` covers only the right column. The left column draws on Pew and Common Sense, cited in the paragraph above. Leave it if the format takes one source per figure.
+
+## Confirmation after the fourth pass
+
+I read `_revision-r4.md` and the diff `30088d1..0b35edb`. Nine lessons changed and no card changed. I checked each change against its card, sampled the audit, and read the changed lessons again. No web call was needed. The script finds all footnote definitions equal to their cards' citation and url. `check.mjs` reports 0 errors and 0 warnings.
+
+| Lesson | Verdict | Hash | Worst problem |
+| --- | --- | --- | --- |
+| p3-m1-l1 | pass | b1cac56844965c5f | none |
+| p3-m1-l2 | pass | b3bc9e43428744e1 | none (word swaps only) |
+| p3-m1-l3 | pass | 485005da11c2e0a1 | none |
+| p3-m2-l1 | pass | 8f0c4a5191f382de | Minor: the caption's list of reasons not shown looks complete, but three are missing |
+| p3-m2-l2 | pass | f5641980f7f55e69 | none |
+| p3-m2-l3 | pass | 9ff84c63754c19bd | Minor: in the figure, "came first" says more than "predicted" |
+| p3-m2-l4 | pass | 73d86c2cb8ed02bb | none |
+| p3-m3-l1 | fail | 82424d00c8a3a0c6 | The Elias edit turned "Rules ... did" into "went with more screen time"; the card says less |
+| p3-m3-l2 | fail | d26c5903d0bab559 | "Both links were clearer for problematic use" splits by direction, which the abstract does not do |
+| p3-m3-l3 | pass | c05ac4414778148d | none |
+| p3-m4-l1 | pass | f68e663f22db35cb | none |
+| p3-m4-l2 | pass | 42f8219f5325e906 | none |
+| p3-m4-l3 | pass | 0291c730ebd468c1 | none |
+
+**(1) Thorell (`p3-m3-l2`, line 32, and summary).**
+
+The sentence is now read as the abstract and gives both directions. "Followed by higher ADHD symptom levels" is a fair, non-causal rendering of the abstract's "digital media also have effects on later ADHD symptom levels". "Reports symptom levels" and "does not show that screens cause ADHD" are on the card.
+
+- **Fix.** "Both links were clearer for problematic use than for screen time." The abstract says "associations being more consistent for problematic use of digital media than for screen time". It speaks of the associations as a whole, not of each direction, and it says "more consistent", not "clearer". **Do:** "The links were more consistent for problematic use than for screen time."
+- **Minor.** The summary says "One review links screens and ADHD symptoms in both directions, without showing cause." The review is about digital media, meaning gaming and social media, not screens in general (it excludes nothing, but it studies no TV). **Do:** "One review links gaming and social media with ADHD symptoms in both directions, without showing cause."
+
+**(2) `p3-m2-l1`.**
+
+- Smahel: "between 2017 and 2019" and "reported for 15 of those countries" match the card's population and limits.
+- The 15% reasons are correct on the Thorn card (Fig 10): "police or law enforcement getting involved" 15% and "to blame or partly to blame" 15%.
+- "Ten were offered" is correct, and the card now lists all ten.
+- **Minor.** The caption says "Not shown are fear of police 15, feeling to blame 15." Five plus two is seven, so it reads as complete when three reasons are missing (losing friends 8%, trouble with school 5%, bullied at school 5%). **Do:** "Not shown: fear of police 15, feeling to blame 15, and three reasons at 8% or less."
+
+**(3) `p3-m2-l3`.**
+
+- Pew: "had ever used an AI chatbot" matches "say they ever use an AI chatbot" (64%, "about two in three").
+- Compare figure: the left column (how many, why, how the talks feel) rests on Pew and Common Sense, cited above it. The right column rests on Huang, plus our "no experiment that we found". The caption says so, and the alt text says "the one study we found".
+- **Minor.** The right column says "More worry or low mood came first, then heavier use of AI tools". This is a two-wave cross-lagged model. The card says anxiety and depression "predicted" later dependence, which is not an observed order of onset. **Do:** "More worry or low mood predicted heavier use of AI tools later, not the reverse."
+
+**(4) The four further corrections.**
+
+- Pew: correct.
+- Sharma: correct. "Leading" is cut; the abstract actually says "state-of-the-art", so either is fine.
+- Ophir: acceptable. The card says the findings "do not rule out the complementary hypothesis that children with ASD may prioritize screen activities to avoid social challenges".
+  - **Minor. Do:** "Its authors say their findings do not rule out that children with autism may prefer screens because these avoid social difficulties."
+- Elias: the edit introduced an error.
+  - **Fix (`p3-m3-l1`, line 44).** The text now reads "instructions from the parents went with more screen time at the grandparents' home, not less. Rules that the grandparents set themselves did." The verb "did" now refers back to "went with more screen time". The card says the opposite: "Grandparents who set strict rules of their own had grandchildren with less screen time." **Do:** "Strict rules that the grandparents set themselves went with less."
+
+**(5) `p3-m4-l3`, check question 5.**
+
+The keyed answer ("My child tells me more. I do not know why my guess fell. I count again in 30 days.") follows from the lesson: "Two numbers from one family cannot show what caused a change ... The second number is a guess about a day that has not come." Both wrong options are still wrong. The first draws a cause in both directions. The second treats a guess as true.
+
+**(6) Sample of the audit's "holds" lines.**
+
+I checked 20 lines against their cards, choosing those that state a direction, a design or a population:
+
+- Frost: 11 of 155 comparisons, professionals only.
+- Smahel: four in ten, one in five; 15 countries.
+- Thorn: 68% and 41%; bars 62, 24, 23, 19 and 15.
+- m2-l1 summary: about one in five feared trouble at home (19%).
+- NCA: "many boys aged 14 to 17" for "a large proportion of cases involve male victims aged 14-17".
+- The m2-l2 sentence on payment: NCA "will likely ask for more"; C3P "will demand more"; NCMEC "rarely stops".
+- Take It Down: fingerprint only, anywhere, not encrypted.
+- Common Sense survey: 1,060, the 67% of all asked, the caveat.
+- Huang: 3,843 in China, 2022, two waves one semester apart ("a few months later"), distress predicting dependence and not the reverse.
+- Common Sense risk test: staff, three apps, accounts of several ages.
+- UNICEF 3.0: no side on a ban.
+- APA 2025: "limited and unpredictable"; advice to parents.
+- Carter: 2011 to 2015, cross-sectional, "cannot show cause".
+- Hiniker: ages 1 to 5, news release.
+- Bradshaw: general parenting, a link, accepted manuscript.
+- Geurts: 315 aged 9 to 19, 1.5 years, under about 12 and from about 16, not a trial, involvement made "no measurable difference to how the rules worked", one question.
+- APA 2023: 10 to 14.
+- NHS autism (m4-l3): not about screens.
+
+All hold, except Elias and Thorell, above.
+
+Minor: Geurts says "stricter internet rules were linked with fewer problems with social media". The card's outcome is a lower chance of *developing* at-risk or problematic use. **Do (optional):** "were linked with a lower chance of developing problems with social media. From about 16, with a higher chance."
+
+Reading every lesson again found no other design, population or direction of effect beyond its card. No "never claim" appears, every "no …" is in the "we found" form, and both AI surveys are said to be from the US.
