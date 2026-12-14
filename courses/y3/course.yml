@@ -14,7 +14,7 @@ goals:
   - Say a short no to a request for a sexual image, and leave when you are asked again
   - Check five privacy settings in five days
   - Message one person, and not the group, after you were left out
-  - Keep proof, report, block and tell an adult when people turn on you online
+  - Keep proof, report, block and tell an adult when people turn against you online
   - Ask a friend one question before you give advice, and tell an adult the same day when a friend is in danger
   - Write your plan for after a slip, and propose one small change to a group
   - Count the adults you could tell and the situations where you know your first step, at the start and again at the end
@@ -23,7 +23,7 @@ modules:
     title: Sexual images, pressure and blackmail
     summary: The first hour after a threat, a short no, and five privacy checks.
     free: true
-    minutes: 17
+    minutes: 16
     lessons:
       - y3-m1-l1
       - y3-m1-l2
