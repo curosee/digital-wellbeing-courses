@@ -1,6 +1,9 @@
 // The lesson parser of the checks. It reads a lesson body the way the site does
 // (curosee.com, src/lib/courses/lesson-anatomy.ts), line by line, and never throws: what it cannot
 // read becomes an issue with a rule id, a line and a message that says what to do.
+//
+// Help first: "## Get help" may stand first instead of in its usual place (docs/format.md). The
+// parser says so with `helpFirst`, as the site's parser does.
 import yaml from 'js-yaml';
 
 export const HEADINGS = ['Your guess', 'Lesson', 'Try it', 'Check yourself', 'Takeaway', 'Get help', 'Sources'];
@@ -597,10 +600,14 @@ export function parseBody(rawLines, offset = 0) {
         skipping = true;
         continue;
       }
-      if (order < lastOrder) {
-        issues.push({ rule: 'lesson.heading-order', line: line.n, message: `The section "## ${name}" is out of order. The order is: ${HEADINGS.join(', ')}.` });
+      // Help first: "## Get help" may open the body. Every section after it keeps its order.
+      const opensWithHelp = name === 'Get help' && sections.length === 0;
+      if (!opensWithHelp) {
+        if (order < lastOrder) {
+          issues.push({ rule: 'lesson.heading-order', line: line.n, message: `The section "## ${name}" is out of order. The order is: ${HEADINGS.join(', ')}. Only "## Get help" may move: to the very first place, for a lesson that puts help first.` });
+        }
+        lastOrder = Math.max(lastOrder, order);
       }
-      lastOrder = Math.max(lastOrder, order);
       current = { heading: name, headingLine: line.n, lines: [] };
       sections.push(current);
       skipping = false;
@@ -635,7 +642,13 @@ export function parseBody(rawLines, offset = 0) {
     subheadings: 0,
     tableRows: 0,
     emptySections: sections.filter(empty).map((section) => section.heading),
+    /** "## Get help" is the first section, it has text, and another section follows it. */
+    helpFirst: false,
   };
+  const opening = sections[0];
+  if (opening?.heading === 'Get help' && !empty(opening)) {
+    result.helpFirst = sections.some((section) => section !== opening && section.heading !== 'Sources');
+  }
 
   // Figures: at most one, in "## Lesson".
   const sectionOfLine = (n) => sections.findLast((section) => section.headingLine < n)?.heading;

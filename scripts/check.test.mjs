@@ -298,11 +298,20 @@ cases('lesson: front matter', [
   ['minutes far from the word count', 'lesson.minutes-words', (t) => t.replace(L1, 'minutes: 4', 'minutes: 2')],
 ]);
 
+/** A lesson with its `## Get help` section moved in front of the heading `before`. */
+function moveHelp(text, before) {
+  const help = /## Get help\n[\s\S]*?(?=\n## |$)/.exec(text)?.[0].trimEnd();
+  assert.ok(help && text.includes(`${before}\n`), 'test set-up: no "## Get help" or no target heading');
+  return text.replace(/## Get help\n[\s\S]*?(?=\n## |$)/, '').replace(`${before}\n`, `${help}\n\n${before}\n`).replace(/\n{3,}/g, '\n\n').trimEnd() + '\n';
+}
+
 cases('lesson: headings and sections', [
   ['a heading that is not reserved', 'lesson.heading-unknown', (t) => t.replace(L1, '## Takeaway', '## Key takeaway')],
   ['a reserved heading in the wrong case', 'lesson.heading-unknown', (t) => t.replace(L1, '## Try it', '## Try It')],
   ['a section twice', 'lesson.heading-order', (t) => t.replace(L1, '## Takeaway', '## Your guess')],
   ['sections out of order', 'lesson.heading-order', (t) => { t.replace(L1, '## Takeaway', '## GH'); t.replace(L1, '## Get help', '## Takeaway'); t.replace(L1, '## GH', '## Get help'); }],
+  ['Get help between two other sections', 'lesson.heading-order', (t) => t.write(L1, moveHelp(t.read(L1), '## Lesson'))],
+  ['Get help first and again at the end', 'lesson.heading-order', (t) => t.replace(L1, '## Your guess', `## Get help\n\n${loadHelpWording().en[0]}\n\n## Your guess`)],
   ['a level-1 heading', 'lesson.heading-level', (t) => t.replace(L1, '## Your guess', '# The title\n\n## Your guess')],
   ['a level-4 heading', 'lesson.heading-level', (t) => t.replace(L1, '### The conversation', '#### The conversation')],
   ['a ### heading outside Lesson', 'lesson.heading-level', (t) => t.replace(L1, 'Have this conversation tonight', '### Tonight\n\nHave this conversation tonight')],
@@ -747,6 +756,49 @@ describe('the scripts', () => {
       fires(result, 'lesson.todo', { file: L2 });
     });
   }
+});
+
+// ------------------------------------------------------------------------------- help first
+
+describe('help first', () => {
+  const L3 = 'courses/x1/lessons/x1-m1-l3.md'; // an experiment lesson: no guess
+  /** Help first in the English lesson, and the translation brought up to date (or not moved). */
+  const englishFirst = (moveTranslation) => (t) => {
+    t.write(L1, moveHelp(t.read(L1), '## Your guess'));
+    if (moveTranslation) t.write(FR1, moveHelp(t.read(FR1), '## Your guess'));
+    t.replace(FR1, /source_hash: .*/, `source_hash: ${sourceHash(Buffer.from(t.read(L1)))}`);
+  };
+
+  test('"## Get help" may stand first, before "## Your guess", in the lesson and its translation', () => {
+    clean(check(englishFirst(true), { translations: true }));
+  });
+
+  test('or before "## Lesson" in a lesson without a guess', () => {
+    const result = check((t) => {
+      assert.ok(!t.read(L3).includes('## Your guess') && !t.read(L3).includes('## Get help'), 'test set-up: x1-m1-l3 has a guess or a help section');
+      t.replace(L3, '## Lesson', `## Get help\n\n${loadHelpWording().en[0]}\n\n## Lesson`);
+    });
+    clean(result);
+  });
+
+  test('every other section keeps its place', () => {
+    const result = check((t) => {
+      t.write(L1, moveHelp(t.read(L1), '## Your guess'));
+      t.replace(L1, '## Takeaway', '## TA');
+      t.replace(L1, '## Check yourself', '## Takeaway');
+      t.replace(L1, '## TA', '## Check yourself');
+    });
+    fires(result, 'lesson.heading-order', { file: L1 });
+  });
+
+  test('a translation keeps help where the English lesson has it', () => {
+    const [missed] = fires(check(englishFirst(false), { translations: true }), 'translation.headings', { file: FR1 });
+    assert.match(missed.message, /first/);
+    const added = check((t) => t.write(FR1, moveHelp(t.read(FR1), '## Your guess')), { translations: true });
+    const [moved] = fires(added, 'translation.headings', { file: FR1 });
+    assert.match(moved.message, /Takeaway/);
+    quiet(added, 'lesson.heading-order');
+  });
 });
 
 // --------------------------------------------------------------------------------- coverage

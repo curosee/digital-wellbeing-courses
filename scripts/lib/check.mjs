@@ -793,6 +793,19 @@ function checkTranslatedLesson(run, ctx, english) {
   for (const heading of body.emptySections) {
     if (heading !== 'Sources') run.add('translation.headings', file, lineOf(heading), `The section "## ${heading}" is empty. Translate the section of the English lesson.`, extra);
   }
+  // Help first is a place, not a key: the translation keeps "## Get help" where the English lesson has it.
+  const helpWritten = (parsed) => parsed.byHeading.has('Get help') && !parsed.emptySections.includes('Get help');
+  if (helpWritten(en) && helpWritten(body) && en.helpFirst !== body.helpFirst) {
+    run.add(
+      'translation.headings',
+      file,
+      lineOf('Get help'),
+      en.helpFirst
+        ? 'The English lesson puts "## Get help" first, before every other section. Move the section to the very first place here too.'
+        : 'The English lesson has "## Get help" in its usual place, after "## Takeaway". Move the section there here too.',
+      extra,
+    );
+  }
   if (body.byHeading.has('Sources')) {
     run.add('translation.sources', file, lineOf('Sources'), 'A translation carries no "## Sources": citations come from the English file. Remove the section; keep the footnote marks in the text.', extra);
   }
