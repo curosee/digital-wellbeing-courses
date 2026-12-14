@@ -40,3 +40,18 @@ None removed a fact with its footnote, a safety step or a decision rule:
 - y2-m1-l3: "for yourself", a clause in check 3, and "change".
 - y2-m2-l1: "Two more things belong here.", a shorter account of Nour telling her household, one item of the replacement list, the last sentence of the guess explanation, the step on the alarm, and the check 2 explanation.
 - y2-m3-l2: the opening claim, the frame sentence and Leo's scene were tightened. "Findings on company differ." The check 1 explanation was shortened, and so was the start of Try it.
+
+## Confirmation fixes (after the third pass)
+
+- y2-m1-l3: the batching note now uses the sources check's wording. The two-group comparison showed the result, with no correction for many tests, and across all four groups it "fell just short". Five small trims keep it at 1,199 reading words: the strength sentence, the guess explanation, "him", Dani's adjustment and "Mid-week".
+- y2-m2-l1: "archived" now carries `[^rcpch-2026-screen-time-resources]`, with its source line added. The New Zealand authors are given as writing that "advice to cut out all screens before bed seems neither achievable nor appropriate".
+- y2-m3-l2:
+  - The figure says "In tests, tended to agree with the user."
+  - The check 1 near miss is now "Then nothing it says is worth reading, because it agrees with everyone.", and its explanation ends "That is a tendency, not agreement with everything."
+  - The takeaway says "because in tests chatbots tended to agree and none replaces care". It was shortened so that it stays under 30 words.
+  - Step 6 says "Keep the paper where you will see it and others will not."
+- Minor fixes:
+  - y2-m1-l1: the figure label is "Alerts held since 19.00 the evening before arrive." (60 characters at most).
+  - y2-m3-l1: the alt says "Three of the steps name a move you can make."
+  - y2-m4-l1: "I will be careful, I promise." in the figure, "One secondary result", and ", a weak measure".
+- `fitz-2019`: the qualifier asked for in round 2 is already in `finding` and supports line 3. It was not changed again.

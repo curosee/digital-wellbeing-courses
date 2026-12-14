@@ -72,3 +72,19 @@ Minor:
 - First screen (a 14-year-old who stops after 30 seconds): the five help-first lessons now give what to do now before anything else. `y3-m1-l1`, `y3-m1-l3` and `y3-m3-l2` are complete as they stand. `y3-m1-l2` and `y3-m2-l2` need the findings above.
 - Block alone above a lock: every block stands on its own. No block refers to the lesson's scene. The links in `y3-m1-l2` and `y3-m1-l3` go to a free lesson.
 - Read as someone who wants to control or hurt the reader: nothing new can be used against a teenager. The location sentence in `y3-m1-l3` (line 52) sends tracking to an adult. "If your phone saved the picture by itself, do not open or share it" (`y3-m2-l2`, line 46) teaches no method.
+
+## Confirmation after touch-up
+
+| Lesson | Verdict | Hash |
+| --- | --- | --- |
+| y3-m1-l1 | ready | 1539c0a615b7035b |
+| y3-m1-l2 | ready | 8b252e7eb37cf1ea |
+| y3-m1-l3 | ready | 2b4c5b425750ceab |
+| y3-m2-l2 | ready | 5d43fcfcd486c1c9 |
+
+- **y3-m1-l1, screenshots: ready.** I read the passage (line 60) as a frightened 14-year-old with the chat open. It forbids any shot "when the picture is on the screen or may be in the shot" before it allows one, and it says what to do when unsure: "take none", keep the chat, write on paper. The help block forbids a screenshot of the picture, and the figure's note ("No screenshot with the picture in it") agrees with both. A screenshot holds only what the screen shows, so a reader who follows the text makes no copy of the picture. The official advice is reported fairly, and the limit is marked as ours (line 68).
+  - Minor (optional): a scrolling or long screenshot captures more than the screen shows. "May be in the shot" already covers it, but it can be said outright: "Where no picture shows, a screenshot of one screen of messages and of the account name is proof."
+- **y3-m1-l1, cut: ready.** "If you are in Omar's place, you did nothing that makes this your fault. The person threatening you is the one doing wrong." The NCMEC sentence ("even if they made a choice they regret") still covers a reader who sent the picture themselves. The non-blame message is intact. The shortened Take It Down, payment and child-protection sentences lost no instruction.
+- **y3-m1-l2, block: ready.** In four sentences, a reader who is being threatened now gets: not their fault, not in trouble for telling, stop answering, pay nothing, delete nothing, no screenshot, forward or showing, and an adult today. The block does not answer the guess.
+- **y3-m1-l3, block: ready.** "If a check shows you a threat, or someone pressures you about a picture" still covers a reader under threat outside the checks. Every instruction is kept.
+- **y3-m2-l2, block and cut: ready.** The block names adults, including one outside the home, and does not answer the guess. The cut sentence (line 40, report to the school) was not a safety sentence. The same point stands in the guess explanation, in Rana's line 75 and in check 2.

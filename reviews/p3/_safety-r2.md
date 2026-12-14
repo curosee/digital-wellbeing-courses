@@ -88,3 +88,50 @@ Read again after `_revision-r2.md`.
   6. The link to the public article.
 
   Bullying stands in its own paragraph before it, with "ask for help the same day". The "ours" sentence is in the lesson text (`p3-m1-l1` line 80, `p3-m1-l3` line 65), not in the help section, so no step there reads as optional. The exceptions in the exercises still say to copy no picture (`p3-m1-l1` line 100, `p3-m1-l3` line 79).
+
+## Confirmation after the third pass
+
+Read after `_revision-r3.md`. The seven help sections were read as by a parent at night who stops after 30 seconds.
+
+**Is the one-line form enough?** Mostly yes. The link opens `p3-m2-l2`, and the site shows its help block first, even above a lock. So one click puts every do-no-harm step in front of the reader, before anything else. There are two gaps:
+
+- The two free-module lessons dropped "even if fake" from the copy rule.
+- In two lessons, the one line covers only "a threat over a picture". The same paragraph, or the lesson, names a sexual picture with no threat, or an adult who asks for pictures. The reader in those cases gets no police step and no reason to follow the link.
+
+| Lesson | Verdict | Hash |
+| --- | --- | --- |
+| p3-m1-l1 | fix | 713a4feb0d75d557 |
+| p3-m1-l3 | fix | fd3690fe9403cfc2 |
+| p3-m2-l1 | fix | e3cc42ea8c62680f |
+| p3-m2-l2 | ready | 72d1a920d35d0d23 |
+| p3-m2-l3 | ready | c68d710317b51d40 |
+| p3-m2-l4 | ready (Minor below) | 447cb611b67a11b3 |
+| p3-m3-l3 | ready | c05ac4414778148d |
+| p3-m4-l1 | ready | df9d6778da3f4195 |
+| p3-m4-l2 | fix | 3244ee9ff38cff0d |
+| p3-m4-l3 | ready (Minor below) | 849be1d0bcbc1d5e |
+
+- **`p3-m1-l1` and `p3-m1-l3`**, `## Get help`, second sentence of the threat paragraph: "Nobody answers the person, pays, deletes anything, or screenshots, copies, forwards or shows the picture; go to the police or the child-protection service of your country today."
+  - The rule on fakes is gone. A parent who thinks the picture is fake may forward it "to show it is not real". "Report the account" is gone too.
+  - These are the lessons a reader who never signs in meets.
+  - **Do:** "Nobody answers the person, pays or deletes anything, and nobody screenshots, copies, forwards or shows the picture, even a fake one. Report the account, and go to the police or the child-protection service of your country today."
+  - With the "stay with your child" sentence before it, that is every step, in order.
+- **`p3-m2-l1`**, `## Get help`: "For a threat over a picture, take [the six steps](...) today."
+  - This is the bullying lesson. Step 2 of the lesson names a sexual picture on the screen. A sexual picture posted by classmates, with no threat, gets no police step and no reason to follow the link.
+  - **Do:** "For a threat over a picture, a sexual picture of a child, or an adult who asks for pictures or secrets, take [the six steps](/courses/keep-going-with-screens/lessons/p3-m2-l2) today."
+- **`p3-m4-l2`**, `## Get help`: the same paragraph names "a person who asks for pictures or secrets", then sends only "a threat over a picture" to the steps.
+  - The exception in this exercise does not cover requests for pictures.
+  - **Do:** "For a threat over a picture, a sexual picture of a child, or an adult who asks for pictures or secrets, take [the six steps](/courses/keep-going-with-screens/lessons/p3-m2-l2) today."
+- **`p3-m2-l4`**, Minor: the exception in the exercise already covers an adult who asks for pictures. For one wording across the course, use the same line in `## Get help`.
+- **`p3-m4-l3`**, Minor: use the same line in `## Get help`. Question 2 already teaches the case, police included.
+- **`p3-m2-l2`: ready.**
+  - The help block (line 14) is unchanged and exact. The fixed sentences and the article link follow it.
+  - "None gives figures on what happens after paying; they say more demands are likely" (line 63) supports "do not pay". It does not weaken it.
+  - "With a young child, do it together, without looking at the picture" (Take It Down) is right.
+- **`p3-m4-l3`: no safety sentence was lost with the trial.**
+  - The cut passage took its own guards with it: "everyone stays reachable", "never a punishment" and "a teenager who says no is not forced". They guarded an exercise that no longer exists.
+  - The new "What does not change" list states three standing rules correctly: never punished for telling, no device taken from a child's hands, another adult's "no" is final.
+  - The new step 4 tells a child of about 10 or older what the parent practises.
+- **New openings and the `p3-m2-l3` figure: nothing unsafe.**
+  - The openings are in `p3-m2-l3`, `p3-m2-l4`, `p3-m3-l3` and `p3-m4-l1`. Laila being named as Luca's older sister changes nothing.
+  - The figure in `p3-m2-l3` states no harm and no method. Rosa's three facts in her own words end on "come to a person".
