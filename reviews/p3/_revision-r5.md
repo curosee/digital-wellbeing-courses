@@ -78,3 +78,28 @@ design), the new exception sentences (asked for), the notice sheet's column name
 and the first sentence where they are recalled. Changed: "We found no study of a week like this
 one" in `p3-m2-l4` ("As for the daily question, we found no study.") and `p3-m3-l3` ("Here too we
 found no study.").
+
+## After the fourth score
+
+From `_score-r4-b.md`, "The ten changes". Check: 0 errors, 0 warnings; every lesson at or under
+1,200 reading words (`p3-m2-l3` and `p3-m4-l1` at 1,200); no `## Get help`, help block, safety step,
+fixed sentence or Try-it exception touched (the four exceptions keep "take no phone, ban no app"
+and "do not ask to see it").
+
+- 2: `p3-m1-l2` Try it: "If there is none, rehearse today: write the five lines for Ali's night, or
+  for the last time you raised your voice about anything, and say them aloud once, alone." (156
+  words.)
+- 3: `p3-m2-l3` figure: "not the reverse" is replaced by two items, "Worry or low mood predicted
+  heavier use of AI tools later" and "In this one study, heavier use did not predict more worry
+  later" (card `huang-2024`: one cross-lagged study).
+- 4: `p3-m2-l1`: the Thorn footnote stands after "each given by 15%".
+- 5: `p3-m4-l1`: "The findings on it are mixed." → "Three nearby findings point in different
+  directions."; the Bradshaw limit from its card: "Most of those studies asked once, so the link may
+  run both ways."; the paragraph is split before the Dutch study. Paid for by "as the promise says"
+  (question 3) and "can go well or badly at a small price" → "costs little if it fails" (guess,
+  which also drops an idiom); "in her own words" → "in her words" (`p3-m2-l3`).
+- Skipped: 1 (the threat paragraph in `## Get help` of `p3-m1-l1` and `p3-m1-l3` stays, as the
+  safety check requires); 6 (new figure in `p3-m3-l1`: no room in the word limit and a restructure);
+  7 (module 3 as one skill: changes `course.yml` and the lesson's frame); 8 (openings and "our view"
+  sentences: voice, not fact); 9 (shrinking `p3-m2-l2`: it is at 599 lesson words and is the home of
+  the steps); 10 (a printable "next round" card: the site has none, and the loop is not wrong).
