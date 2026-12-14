@@ -7,6 +7,7 @@
 //   <format>     see | skill | setup | verdict | experiment | review
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { TOOL_ROOT } from './lib/check.mjs';
 import { FORMATS, REQUIRED_SECTIONS } from './lib/lesson.mjs';
@@ -81,7 +82,7 @@ ${sections.join('\n\n')}
 `;
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const { values: args, positionals } = parseArgs({ options: { root: { type: 'string' } }, allowPositionals: true });
   const [lessonId, format] = positionals;
   const match = /^([a-z][0-9])-m[1-9][0-9]?-l[1-9][0-9]?$/.exec(lessonId ?? '');

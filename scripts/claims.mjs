@@ -15,6 +15,7 @@
 //           number and no mark of its own
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { TOOL_ROOT, checkRepo } from './lib/check.mjs';
 import { figureTexts, unitsOf } from './lib/lesson.mjs';
@@ -62,7 +63,7 @@ export function claimsOf(course, cards) {
 
 export const toCsv = (rows) => [HEADER, ...rows].map((row) => row.map(cell).join(',')).join('\n') + '\n';
 
-if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const { values: args } = parseArgs({
     options: { course: { type: 'string' }, write: { type: 'boolean', default: false }, root: { type: 'string' } },
   });

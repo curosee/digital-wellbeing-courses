@@ -12,6 +12,7 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, write
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, describe, test } from 'node:test';
+import { fileURLToPath } from 'node:url';
 import { checkRepo, loadHelpWording, sourceHash } from './lib/check.mjs';
 import { figureProblems } from './lib/lesson.mjs';
 import { RULES, rulesTable } from './lib/rules.mjs';
@@ -19,7 +20,7 @@ import { claimNumbers, countWords, splitSentences } from './lib/text.mjs';
 import { skeleton } from './new-lesson.mjs';
 import yaml from 'js-yaml';
 
-const HERE = import.meta.dirname;
+const HERE = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(HERE, '..');
 const VALID = path.join(HERE, 'fixtures', 'valid');
 const INVALID = path.join(HERE, 'fixtures', 'invalid');
@@ -619,6 +620,7 @@ cases('translations', [
   ['the English course.yml changed', 'translation.hash', (t) => t.replace(COURSE, 'hours: 1', 'hours: 2'), on],
   ['a section is missing', 'translation.headings', (t) => t.replace(FR1, /## Get help[\s\S]*$/, ''), on],
   ['a section the English lesson does not have', 'translation.headings', (t) => t.write(FR2, `${t.read(FR2)}\n## Get help\n\n${loadHelpWording().fr[0]}\n`), on],
+  ['a section left empty', 'translation.headings', (t) => t.replace(FR1, /(## Takeaway\n\n)[^\n]+\n/, '$1'), on],
   ['a Sources section', 'translation.sources', (t) => t.write(FR1, `${t.read(FR1)}\n## Sources\n\n[^example-2020]: Exemple. https://example.org/example-2020\n`), on],
   ['a footnote definition in the text', 'translation.sources', (t) => t.replace(FR1, '## Try it', '[^example-2020]: Exemple. https://example.org/example-2020\n\n## Try it'), on],
   ['a guess option fewer', 'translation.guess', (t) => t.replace(FR1, '- [ ] Expliquer une fois de plus pourquoi le sommeil compte.\n', ''), on],

@@ -3,6 +3,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import {
   EVIDENCE,
@@ -24,7 +25,7 @@ import { bool, date, lineOfPath, list, mapping, number, oneOf, pathText, text } 
 import { claimNumbers, countWords, firstEmoji, normalize, splitSentences, withoutMarks, withoutQuotations, withoutUrls } from './text.mjs';
 
 /** The repository this script belongs to (two folders up from scripts/lib). */
-export const TOOL_ROOT = path.resolve(import.meta.dirname, '..', '..');
+export const TOOL_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 
 export const PERSONAS = ['parent', 'self', 'youth', 'supporter', 'teacher'];
 export const LEVELS = ['foundations', 'intermediate', 'advanced'];
@@ -788,6 +789,9 @@ function checkTranslatedLesson(run, ctx, english) {
     if (!en.byHeading.has(heading) && body.byHeading.has(heading)) {
       run.add('translation.headings', file, lineOf(heading), `The section "## ${heading}" is not in the English lesson. Remove it.`, extra);
     }
+  }
+  for (const heading of body.emptySections) {
+    if (heading !== 'Sources') run.add('translation.headings', file, lineOf(heading), `The section "## ${heading}" is empty. Translate the section of the English lesson.`, extra);
   }
   if (body.byHeading.has('Sources')) {
     run.add('translation.sources', file, lineOf('Sources'), 'A translation carries no "## Sources": citations come from the English file. Remove the section; keep the footnote marks in the text.', extra);
