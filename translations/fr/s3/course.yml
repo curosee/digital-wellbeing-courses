@@ -1,0 +1,50 @@
+source_hash: eac3e31ffaafa532
+title: Faire durer vos changements
+subtitle: Repartir après un écart, faire face de plus d'une façon, et convenir d'une règle de téléphone avec d'autres
+description: Un troisième cours pour les adultes qui ont déjà changé quelque chose dans leur propre usage des écrans. Les changements s'effacent. Vous comptez ceux de vos changements qui tiennent encore, vous choisissez entre une pause complète et une réduction durable, vous regardez ce qu'une longue séance devant l'écran recouvre quand vous avez le moral bas ou que vous vous sentez seul ou seule, vous repartez après un écart, et vous proposez une règle de téléphone à une personne avec qui vous partagez du temps. La lecture prend environ une heure. Les tâches à la maison prennent quatre à cinq semaines, à raison d'environ un module par semaine. Dans chaque module, les deux premières tâches prennent quelques minutes et tiennent dans la semaine de sa tâche de sept jours.
+goals:
+  - Compter ceux de vos changements qui tiennent encore et noter votre confiance dans votre capacité à repartir, au début puis de nouveau à la fin
+  - Choisir entre une pause complète et une réduction durable, avec une raison
+  - Cocher vos changements sur papier pendant sept jours, avec un moyen de reprendre après un jour manqué
+  - Nommer le sentiment qui se trouve sous une longue séance devant l'écran
+  - Décider de ce que vous confiez à une personne, et pas seulement à un robot conversationnel
+  - Essayer trois options pour un même sentiment, dont une personne
+  - Nommer la pensée qui suit un écart, et dire ce qui s'est passé en trois phrases
+  - Proposer une règle de téléphone pour un moment partagé, et la tester ensemble
+modules:
+  - id: s3-m1
+    title: Pourquoi les changements s'effacent
+    summary: Ceux de vos changements qui tiennent encore, ce que des essais ont trouvé sur une pause complète et une réduction durable, et sept jours de coches avec un moyen de reprendre.
+    badge:
+      title: Toujours debout
+      description: Vous avez noté vos changements pendant sept jours.
+    challenge:
+      title: Sept jours de coches sur papier
+      description: Chaque soir pendant sept jours, cochez les changements qui ont tenu. Après un jour manqué, écrivez « reprise » sur la ligne suivante et continuez.
+  - id: s3-m2
+    title: Quand l'écran recouvre autre chose
+    summary: Le sentiment qui se trouve sous une longue séance, ce que l'on sait des robots conversationnels pour se tenir compagnie, et sept jours avec plus d'une façon de faire face.
+    badge:
+      title: Plus d'une façon
+      description: Vous avez essayé trois options pour un même sentiment.
+    challenge:
+      title: Sept jours, un sentiment, trois options
+      description: Écrivez trois options pour un même sentiment, dont une personne. Pendant sept jours, marquez celle que vous avez choisie et comment vous vous sentiez une demi-heure plus tard.
+  - id: s3-m3
+    title: Faire un écart et repartir
+    summary: La différence entre un écart et un retour à l'ancienne habitude, trois phrases pour dire ce qui s'est passé, et une petite version de chaque changement pour les jours difficiles.
+    badge:
+      title: Nouveau départ
+      description: Vous avez tenu sept jours sans journée vide.
+    challenge:
+      title: Sept jours sans journée vide
+      description: Écrivez une version complète, une version réduite et une version nouveau départ d'un même changement. Pendant sept jours, écrivez chaque jour la version que vous avez tenue.
+  - id: s3-m4
+    title: Les autres, et la durée
+    summary: Les mots pour proposer une règle de téléphone pour un moment partagé, cinq moments partagés pour la tester, et vos premiers chiffres relevés de nouveau.
+    badge:
+      title: Temps partagé
+      description: Vous avez tenu cinq moments partagés sans téléphone.
+    challenge:
+      title: Cinq moments partagés sans téléphone
+      description: Passez cinq repas ou cinq promenades sans téléphone, avec une personne qui a accepté. Si vous vivez seul ou seule, prévoyez cinq rencontres avec quelqu'un.
