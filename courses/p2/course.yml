@@ -40,7 +40,7 @@ modules:
     title: Devices set up
     summary: Settings on a child's own device and on shared ones, done with your child and said openly.
     free: false
-    minutes: 17
+    minutes: 18
     lessons:
       - p2-m2-l1
       - p2-m2-l2
