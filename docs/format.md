@@ -193,7 +193,10 @@ lesson title, before the guess, and again at the end of the lesson. The printed 
 first. The section is written once, no other section moves, and a translation keeps
 `## Get help` where the English lesson has it. The block is shown even on a lesson the reader
 may not open yet (not signed in, or locked by order), alone, above the lock: write it so it
-stands on its own and holds nothing of the lesson but what to do now.
+stands on its own and holds nothing of the lesson but what to do now. It carries no footnote mark (the
+sources are not shown with it; the check refuses one), and the site shows it only when the whole
+body reads cleanly: a heading indented, under a `-` or `=` line, or inside a blockquote or a list
+is an error.
 
 ### `## Your guess`
 
@@ -757,7 +760,7 @@ for the source checker and is never a fault. Rule IDs are stable, so a record ca
 | `lesson.minutes-words` | warning | `minutes` fits the words to read at 200 words a minute (within 15%, or the nearest whole minute) |
 | `lesson.heading-unknown` | error | Every `##` heading is one of the seven reserved headings, spelled exactly |
 | `lesson.heading-order` | error | Reserved headings come in the fixed order, each once. `## Get help` may stand first instead (help first) |
-| `lesson.heading-level` | error | No `#` heading, no `####` or deeper, `###` only inside `## Lesson`, no `---` or `===` line, no text before the first heading |
+| `lesson.heading-level` | error | No `#` heading, no `####` or deeper, `###` only inside `## Lesson`, no `---` or `===` line and no `-` or `=` line under text, no heading indented or inside a blockquote or a list, no text before the first heading |
 | `lesson.section-required` | error | The sections the format requires are there and not empty |
 | `lesson.sources-required` | error | `## Sources` is there when the body has a footnote mark or `evidence` is not `view` |
 | `lesson.words` | error | `## Lesson` has 350 to 650 words |
@@ -813,6 +816,7 @@ for the source checker and is never a fault. Rule IDs are stable, so a record ca
 | **Help** | | |
 | `help.number` | error | No digits in `## Get help` and no phone or help-line number anywhere in a lesson |
 | `help.wording` | error | `## Get help` holds the fixed sentence of its language from `docs/help-wording.md` |
+| `help.footnote` | error | A `## Get help` that comes first (help first) carries no footnote mark |
 | **Translations** | | |
 | `translation.missing` | error | Every English `course.yml` and lesson has a file in each locale of `catalog.yml` |
 | `translation.orphan` | error | Every translation file has an English file, in a locale of `catalog.yml` |
