@@ -1,0 +1,49 @@
+source_hash: 2122a0fde65c4e62
+title: Parler avec un adulte de son usage des écrans
+subtitle: Une phrase d'ouverture, deux façons d'écouter, une limite qui vous appartient et un moment partagé
+description: "Un deuxième cours pour un adulte qui s'inquiète pour un autre adulte : un ou une partenaire, un enfant devenu grand, un parent, un frère, une sœur, un ami ou une amie. Vous vous exercez à une phrase d'ouverture avec un fait et un sentiment, à deux façons d'écouter sans donner de conseil, à une limite qui porte sur vos propres actes, et à un moment partagé sans écrans qui vous engage tous les deux. L'autre personne est adulte et décide de son propre écran. Si vous avez peur de cette personne, la première leçon vous oriente vers de l'aide pour vous-même. La lecture prend environ une heure. La pratique à la maison prend quatre à cinq semaines, et les modules 1 et 2 peuvent partager une semaine."
+goals:
+  - Nommer ce qui n'a pas marché dans votre dernière discussion, et choisir un objectif qu'une seule discussion peut atteindre
+  - Ouvrir une discussion avec un fait, un sentiment qui vous appartient et une question
+  - Reformuler ce que vous avez entendu et poser une question ouverte, pendant deux tours, sans conseil
+  - Énoncer une limite qui porte sur vos propres actes, sans menace
+  - Convenir d'un moment partagé sans écrans qui vous engage vous aussi
+  - Dire pour quoi ces savoir-faire ont été testés, et ce qu'ils ne peuvent pas promettre
+  - Compter comment vos trois dernières discussions se sont terminées et noter à quel point vous vous sentez prêt ou prête, au début puis de nouveau à la fin
+modules:
+  - id: h2-m1
+    title: Avant de parler
+    summary: Quatre façons dont une discussion sur les écrans tourne mal, et une première phrase qui contient un fait, un sentiment et une question.
+    badge:
+      title: Première phrase
+      description: Vous avez une phrase d'ouverture avec un fait et un sentiment.
+    challenge:
+      title: Une phrase d'ouverture par jour
+      description: Pendant cinq jours, dites une phrase d'ouverture par jour sur un petit sujet, et notez vos propres mots sur papier.
+  - id: h2-m2
+    title: Écouter d'abord
+    summary: Deux gestes qui laissent l'autre personne parler. Vous reformulez ce que vous avez entendu, et vous posez une question à laquelle vous ne pouvez pas répondre vous-même.
+    badge:
+      title: Écoute
+      description: Vous avez écouté pendant cinq minutes sans donner de conseil.
+    challenge:
+      title: Cinq minutes d'écoute
+      description: Cinq jours, écoutez quelqu'un pendant cinq minutes. Vous ne faites que reformuler et demander, et ensuite vous comptez les moments où vous avez donné un conseil.
+  - id: h2-m3
+    title: Une limite et un moment partagé
+    summary: Une limite qui porte sur vos propres actes, et un moment partagé sans écrans qui vous engage tous les deux.
+    badge:
+      title: Limite claire
+      description: Vous avez énoncé une limite qui porte sur vos propres actes.
+    challenge:
+      title: Une limite ou un moment partagé
+      description: Pendant sept jours, tenez une limite qui porte sur vos propres actes, ou gardez un moment partagé sans écrans. Vous notez ce que vous avez fait, et non ce que l'autre personne a fait.
+  - id: h2-m4
+    title: Ce que ces savoir-faire peuvent promettre
+    summary: Ce pour quoi les savoir-faire d'écoute ont été testés, une discussion prévue de dix minutes, et un retour en arrière.
+    badge:
+      title: Une discussion calme
+      description: Vous avez tenu une discussion prévue et vous l'avez arrêtée à l'heure prévue.
+    challenge:
+      title: Une discussion de dix minutes avec une règle d'arrêt
+      description: Dans les sept jours, tenez une discussion prévue de dix minutes. Vous dites votre phrase d'ouverture, vous écoutez pendant deux tours, et vous vous arrêtez à l'heure prévue.
