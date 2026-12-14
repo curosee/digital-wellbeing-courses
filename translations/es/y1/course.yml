@@ -1,0 +1,50 @@
+source_hash: ac8c9022700c409c
+title: Mira qué hace tu móvil
+subtitle: Qué te mantiene en tus aplicaciones, qué te quita y una cosa que vale la pena cambiar
+description: Un primer curso para adolescentes de 13 a 17 años. Primero miras, antes de cambiar nada. Lees tus propios números, nombras las funciones que mantienen en marcha las listas sin fin y los juegos, y anotas tus noches y tu ánimo. Lees lo que los estudios pueden decir y lo que no, y eliges un cambio propio. Cada decisión de este curso es tuya. La lectura lleva más o menos una hora. Las tareas son notas breves en papel durante cuatro o cinco semanas, más o menos un módulo por semana, y las tareas de las dos primeras lecciones caben en una tarde.
+goals:
+  - Escribir tu cálculo y después las cifras del registro de tu móvil, y puntuar cuánto de tu uso elegiste tú
+  - Nombrar las funciones que mantienen en marcha tu aplicación más usada
+  - Hacer una pausa antes de una aplicación durante siete días, y decidir si la mantienes
+  - Anotar tres noches, y decir qué te quitó el sueño
+  - Marcar lo que te deja peor, y cerrar la aplicación cuando pase
+  - Decir qué encontraron los estudios sobre las redes sociales y los adolescentes, y qué no encontraron
+  - Elegir al adulto al que se lo contarías cuando algo en internet te preocupe, y tu primera frase
+  - Probar un cambio durante siete días, y después volver a tomar tu primera medida
+modules:
+  - id: y1-m1
+    title: Qué te mantiene en una aplicación
+    summary: Tus propios números del registro, seis funciones que mantienen en marcha las listas sin fin y los juegos, y una pausa antes de una aplicación.
+    badge:
+      title: Funciones a la vista
+      description: Nombraste las funciones de tu aplicación más usada.
+    challenge:
+      title: Una pausa antes de una aplicación
+      description: Durante siete días, cuenta hasta diez antes de abrir tu aplicación más usada. Marca en papel cada vez si la abriste o no la abriste.
+  - id: y1-m2
+    title: Tu noche y tu ánimo
+    summary: Qué te quita el sueño por la noche, y cómo te sientes después de deslizar.
+    badge:
+      title: Observación atenta
+      description: Anotaste tu ánimo después de deslizar durante una semana.
+    challenge:
+      title: Mejor o peor después de 15 minutos
+      description: Durante siete días, en una aplicación, pregúntate a los 15 minutos si te sientes mejor o peor que cuando la abriste. Marca la respuesta en papel, y cierra la aplicación si es peor.
+  - id: y1-m3
+    title: Qué dicen los estudios, y qué dices tú
+    summary: Qué encontraron los estudios sobre las redes sociales y los adolescentes, y tus propias palabras para un adulto que se queja de tu móvil.
+    badge:
+      title: Lectura de los estudios
+      description: Sabes decir qué encontraron los estudios, y qué no encontraron.
+    challenge:
+      title: Un propósito al día
+      description: Durante cinco días de clase, escribe por la mañana un propósito para tu móvil. Por la noche, marca si lo cumpliste.
+  - id: y1-m4
+    title: Tu decisión, y un adulto de tu lado
+    summary: El adulto al que se lo contarías, un cambio propio y tu primera medida, otra vez.
+    badge:
+      title: Decisión propia
+      description: Decidiste qué mantener.
+    challenge:
+      title: Un cambio durante siete días
+      description: Elige un cambio, escribe para él un plan «si… entonces» y haz una nota al día durante siete días.
