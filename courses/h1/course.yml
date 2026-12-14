@@ -23,7 +23,7 @@ modules:
     title: What you see, and what cannot wait
     summary: A plain description in place of a label, four questions that tell an emergency from a slow worry, and a week of notes about your own reactions.
     free: true
-    minutes: 18
+    minutes: 17
     lessons:
       - h1-m1-l1
       - h1-m1-l2
