@@ -163,8 +163,8 @@ misstated is the takeaway (fail above).
 
 **(4) The doctor rule.** «لطمه به خواب، کار یا درس، رابطه با دوستان یا حال روحی» reads
 naturally: «لطمه به کار یا درس» is harm to one's work or studies, with none of the "harm to the
-school" problem of p1. The list is word for word the same in all 15 places where the English
-gives it, in all 12 lessons (s1-m2-l2 twice; s1-m1-l1, m2-l1, m2-l3 and m3-l3 in the form
+school" problem of p1. The list is word for word the same in all 14 places where the English
+gives it, in all 12 lessons (s1-m2-l2 and s1-m3-l3 twice; s1-m1-l1, m2-l1, m2-l3 and m3-l3 in the form
 «اگر … به خواب، کار یا درس، رابطه با دوستان یا حال روحی‌تان لطمه می‌زند، همین کافی است تا
 با پزشک مشورت کنید», as the English "If … costs you …"). The English itself is not one sentence
 in all 12 lessons (s1-m4-l3 also has "one cost is enough"; s1-m3-l2 ties it to Maya's nights),

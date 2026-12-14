@@ -123,3 +123,62 @@ No problem. The Danish trial passage is unchanged and correct. The short forms a
 ## Cards to correct
 
 None needed. See the minor point on `hiniker-2016` `opened` above.
+
+## Confirmation after the third pass
+
+I read `_score-r1-b.md` (dimensions 1 and 2, changes 1, 3, 4, 5 and 9) and `_revision-r3.md`, and checked every changed sentence against its card and the pages I opened in round 1. No web call was needed.
+
+| Lesson | Verdict | Hash | Worst problem |
+| --- | --- | --- | --- |
+| p3-m1-l1 | pass | 713a4feb0d75d557 | The help block now links the one home of the steps (`p3-m2-l2`) |
+| p3-m1-l2 | pass | ffa158e9db31b0a2 | No cited claim |
+| p3-m1-l3 | pass | fd3690fe9403cfc2 | As p3-m1-l1 |
+| p3-m2-l1 | fail | e3cc42ea8c62680f | The caption says "eight reasons we read"; Fig 10 of the Thorn report lists ten, and the card left two out |
+| p3-m2-l2 | fail | 72d1a920d35d0d23 | "they say more demands are likely" also covers e-Enfance, whose sheet says nothing about it |
+| p3-m2-l3 | fail | c68d710317b51d40 | The figure's alt text says "the one study that followed teenagers", not "the one study we found" |
+| p3-m2-l4 | pass | 447cb611b67a11b3 | Thorn 68% and 41% are unchanged |
+| p3-m3-l1 | pass | 67928af8d17510e6 | The Carter dates (2011 to 2015) match the card |
+| p3-m3-l2 | pass | b24c937f78c0215a | Hiniker: "aged 1 to 5", "news release"; round 2 finding resolved |
+| p3-m3-l3 | pass | c05ac4414778148d | No cited claim |
+| p3-m4-l1 | fail | df9d6778da3f4195 | The Geurts null says "made no difference" without saying to what |
+| p3-m4-l2 | pass | 3244ee9ff38cff0d | No cited claim |
+| p3-m4-l3 | pass | 849be1d0bcbc1d5e | The trial is gone; only the NHS card is cited, correctly |
+
+Each "fail" below is a single-line edit.
+
+Checked and correct:
+- **Footnotes.** All footnote definitions are their cards' `citation` and `url`, and every footnote used is defined (script). `p3-m1-l3`, `p3-m3-l3` and `p3-m4-l2` cite nothing.
+- **`schmidt-persson-2024` and `pedersen-2022`.** Neither is cited, and no sentence in `courses/p3/` still uses either trial: no "Danish", "45 minutes", "three hours a week", "fewer emotional", or two-week family cut, including in `course.yml`.
+- **"No …" claims.** Every one is in the "we found" form: m1-l1, m1-l2, m1-l3, m2-l3, m2-l4, m3-l1, m3-l2 ("No review that we read"), m3-l3, m4-l1, m4-l2. The only exception is the m2-l3 alt text, below.
+- **Designs and populations.**
+  - m1-l1: "tested mainly with trained health workers and adult patients"; 11 of 155 comparisons.
+  - m2-l1: European survey of 25,101 aged 9 to 16; US survey of 2020, not peer reviewed.
+  - m2-l3: Pew 1,458 aged 13 to 17; Common Sense 1,060, "advocacy group"; Huang 3,843 in China in 2022, AI tools in general; Sharma "preprint ... abstract".
+  - m3-l1: Elias survey of 356 grandparents, by news release.
+  - m3-l2: Thorell "looked at 28 studies that followed children over time"; Ophir 46 studies.
+  - m4-l1: Bradshaw "analysis of 238 studies ... accepted manuscript"; Geurts "not a trial".
+- **`p3-m2-l2`.**
+  - The steps, their four sources and what is ours are said once, at line 63: "the first hour", "the same day", the copy rule with fakes included, the new-accounts item and the no-threat item. The free-module help blocks now only state the rule and link here ("say how, and where each one comes from"). For the lead: module 2 is not free, so a reader of `p3-m1-l1` may not reach the sources. The evidence itself is fine.
+  - Take It Down: "the picture stays on the device, and only a digital fingerprint of it is sent. No name is given." This matches the card (the hash goes to NCMEC; anonymous).
+  - The AI-made picture is now cited only for the warning. The extension of the copy rule stands alone and is said to be ours.
+- **`p3-m2-l1` summary.** Each number keeps its own survey.
+- **`p3-m2-l3`, figure and model line.**
+  - The right column matches Huang ("anxiety and depression ... predicted more AI dependence"; China, 2022, AI in general) and "we found no experiment".
+  - The left column describes what the two surveys measured, cited just above.
+  - The model line matches the three cited facts: UNICEF, "not real or capable of human emotion"; Sharma, agreeing with the user; APA, "limited and unpredictable" in a crisis.
+- **Dates and reading.** `carter-2016`: "studies published from 2011 to 2015" matches the card's search window (1 January 2011 to 15 June 2015). `hiniker-2016`: "we read it as a news release", with the ages and "small", as in its corrected citation.
+
+Still to fix, exact replacements:
+
+1. **`p3-m2-l1`, figure caption.** "Of the eight reasons we read, five are shown." is wrong. Fig 10 of the Thorn report (opened in round 1, PDF text) lists ten reasons. The card's `finding` lists only eight, which is why the scorer could not trace "ten". It leaves out "You worried about being in trouble with your school" (5%) and "You worried about getting bullied at school" (5%).
+   **Do:** in the card, add to the list of reasons in `finding`: "worried about being in trouble with their school 5%; worried about getting bullied at school 5%". Add to `notes`: "Fig 10 lists ten reasons." In the lesson caption, write: "Ten reasons were offered; five are shown."
+2. **`p3-m2-l2`, line 63.** "None gives figures on what happens after paying; they say more demands are likely." The e-Enfance card's limits say the sheet "does not say what happens after a victim pays". NCMEC says paying "rarely stops the blackmail", not that demands grow.
+   **Do:** "None gives figures on what happens after paying. The UK and Canadian bodies say more demands are likely, and the US one says paying rarely stops the blackmail."
+3. **`p3-m2-l3`, figure `alt`.** "Right, the one study that followed teenagers, and no experiment."
+   **Do:** "Right, the one study we found that followed teenagers, and no experiment that we found."
+4. **`p3-m4-l1`, line 77.** "In the same study, whether parents involved the teenager in setting the rules made no difference, measured by one question to parents." The card's null is about the effect of the rules (OR 1.02), not about outcomes in general.
+   **Do:** "In the same study, whether parents involved the teenager in setting the rules made no measurable difference to how the rules worked. It was measured by one question to parents."
+
+Minor (a hard examiner may note it, and it does not fail the lesson):
+- **`p3-m2-l1`, summary.** "a few of those who told no one feared trouble at home or losing a platform": 19% is nearly one in five, not "a few". **Do:** "In a US survey, about one in five of those who told no one feared trouble at home, and fewer feared losing a platform."
+- **`p3-m2-l3`, figure.** `source: huang-2024` covers only the right column. The left column draws on Pew and Common Sense, cited in the paragraph above. Leave it if the format takes one source per figure.
