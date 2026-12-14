@@ -35,3 +35,18 @@ I read the research note and all eight new cards before writing. No `## Get help
 - "Like a guest in his own home" (h3-m3-l2) and the triplet in h3-m1-l1's `## Get help`: not in the lead's list, or in a section not to be touched.
 
 `_cast.md`: the count rule now names the three columns in words.
+
+## After the sources confirmation (`_sources-r2.md`, "Confirmation after the fourth pass")
+
+- [sources] h3-m1-l1: "The 2025 guideline for England, in its summary in the BMJ, offers group therapy of this kind first."
+- [sources] h3-m1-l1: "In the 2023 review, three trials of that method on its own showed no clear effect on how severe the problem was."
+- [sources] h3-m1-l1 caption: "The review we read in full rated the evidence low to very low."
+- [sources] h3-m1-l1: "A 2025 analysis, read as its summary, pooled 21 controlled trials of several kinds of treatment, medicines among them. It found fewer symptoms..." (two sentences, for the sentence-length check). No advice on medicines.
+- [sources] h3-m1-l1: "...all at medium to high risk of bias in how people were assigned to groups."
+- [sources] h3-m1-l1 summary: "with no benefit shown past six months"; takeaway: "Therapy eased gambling and gaming problems in trials, with no benefit shown past six months, so list every door within your reach, for them and for you." (one sentence, under 30 words).
+- Length of h3-m1-l1 kept at 600 by cutting "In trials it eased both problems by the end of treatment." (the takeaway and summary carry it), "with teenagers and adults", and two shorter phrasings. Guess, check questions 1 to 3 and explanations re-read: they agree with the text.
+- [sources] h3-m4-l1: "In both trials a draw formed the groups. In the first, it decided who blocked at once and who waited two weeks. In the second, it decided who kept the limit." The two sentences that repeated the trials' designs were cut for length (581 words).
+- [sources] Minor h3-m1-l3: "...reported better psychological wellbeing on at least one measure, in five of seven trials."
+- Cards, as the check words them: `eriksen-2023` `supports` adds the motivational-interviewing line; `nice-2025-gambling` citation adds "Read as the accepted proof (University College London repository)." (footnote synced); `harpas-2025` first `supports` line names "treatments of several kinds, medicines among them"; `chen-2023` second `supports` line adds "in how people were assigned to groups"; `mcgovern-2021` `supports` adds the five-of-seven line.
+- Not taken: the minor caption of h3-m4-l1 ("who agreed to block").
+- Check: 0 errors, 0 warnings; every lesson at most 1,200 reading words; every `## Lesson` 450 to 600.
