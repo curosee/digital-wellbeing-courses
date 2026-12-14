@@ -38,3 +38,27 @@ I read it as a reader whose partner may pick up the phone.
 The minor point the editor left must be fixed after all. The help-first move made it necessary. The editor's reason ("no card supports it") does not hold for a safety step: the danger sentence carries no card either. The card already cited also leans this way: unwomen-2026 advises "a safe way to keep in touch" and acting "if you believe it is safe to do so".
 
 - (line 14) "A cost to sleep, work or study, relationships or mood is enough to ask a doctor, as [the first lesson](/courses/keep-your-changes-going/lessons/s3-m1-l1) says." **Do:** replace this fourth sentence with "If your partner checks your phone, look for help from a phone or computer they do not check, such as a friend's, when it is safe." The block keeps four sentences of its own, then the two fixed sentences, unchanged. The danger sentence that follows still says "now", so the new sentence delays nothing in an emergency. The doctor rule is already in s3-m4-l2 and in the course's first lesson. If the editor wants it in this lesson too, put it after the last sentence of "When it is not a phone rule" (line 78), not in the block.
+
+## Confirmation after touch-up
+
+| Lesson | Verdict | Hash |
+| --- | --- | --- |
+| s3-m4-l1 | fix needed | 40bcc19be7306b5c |
+| s3-m4-l2 | ready | 830699ee7e83eb68 |
+| s3-m3-l3 | ready | 771be1d3a3c6e5ed |
+
+**s3-m4-l1.** I read it as a reader whose partner may pick up the phone, and as a reader who sees only the help block above the lock.
+
+- **The block stands alone, and every step is still there.** It holds four sentences about what to do now: the signs of control, fear as a reason, do not propose a rule and seek help for yourself, and the safe-device sentence. The two fixed sentences follow, word for word. It has no footnote and no label, and with the title above it, it needs nothing from the lesson.
+- **The cut removed an exception the reader needs.** The old line 78 told a reader who recognised the signs not to start the exercise ("If that is your situation ... do not start with this exercise"). Now two things are wrong:
+  - The section that lists UN Women's signs ends with the doctor rule. A reader who recognises the signs there is sent to a doctor, not to the help for control.
+  - The only exception left, the first line of `## Try it`, covers a reader who is afraid. It does not cover a reader whose partner controls the phone but who does not call it fear. That reader, skimming, goes on and proposes a rule to that partner.
+
+Two fixes:
+
+- (line 78) After "... keeps you from friends and family.[^unwomen-2026-signs-relationship-abuse]", insert: "If that is your situation, do not start with this exercise. Start with "Get help" at the top of this lesson." The doctor sentence stays where it is, after the inserted sentences.
+- (line 84) **Do:** "If a partner controls your phone, or you are afraid of how the person will react, do not do this exercise: get help for yourself first, as "Get help" at the top of this lesson says."
+
+**s3-m4-l2.** Ready. Each note is about the writer's own meal, and nobody writes for another. The "Stop if it frightens you" rule and the reachability rule are intact.
+
+**s3-m3-l3.** Ready. The two-sentence reason only explains the count. "Calls stay on in all three" is intact, and nothing in the touch-up frames a slip as failure.
