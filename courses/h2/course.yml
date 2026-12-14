@@ -22,7 +22,7 @@ modules:
     title: Before you speak
     summary: Four ways a talk about screens goes wrong, and a first sentence that holds a fact, a feeling and a question.
     free: true
-    minutes: 16
+    minutes: 17
     lessons:
       - h2-m1-l1
       - h2-m1-l2
@@ -34,7 +34,7 @@ modules:
     challenge:
       id: h2-m1-ch1
       title: One opening line a day
-      description: For five days, say one opening line a day on a small subject, and note your own words on the notice sheet or on paper.
+      description: For five days, say one opening line a day on a small subject, and note your own words on paper.
   - id: h2-m2
     title: Listen first
     summary: Two moves that keep the other person talking. You say back what you heard, and you ask a question that you cannot answer yourself.
@@ -56,7 +56,7 @@ modules:
     title: Limits and agreements
     summary: A limit on your own actions, and one rule that binds you both.
     free: false
-    minutes: 17
+    minutes: 18
     lessons:
       - h2-m3-l1
       - h2-m3-l2
@@ -73,7 +73,7 @@ modules:
     title: What these skills can promise
     summary: What the listening skills were tested for, one planned talk of ten minutes, and a look back.
     free: false
-    minutes: 16
+    minutes: 17
     lessons:
       - h2-m4-l1
       - h2-m4-l2
