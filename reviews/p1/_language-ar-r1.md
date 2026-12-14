@@ -20,7 +20,7 @@ marks, «أسبوع من العلامات», «شيء واحد لاحظته», �
 
 The fails come mostly from one sentence that repeats across the course. One pass fixes it:
 
-- **«أيّ ثمن يُدفع من النوم أو المدرسة أو الأصدقاء أو المزاج»** (9 lessons). The rule reads as
+- **«أيّ ثمن يُدفع من النوم أو المدرسة أو الأصدقاء أو المزاج»** (8 lessons). The rule reads as
   a price "paid out of" school and out of friends. Arabic says «دفع الثمن من صحته», so the image
   can stay, but only when the price belongs to the child, and "school" here means schoolwork
   («دراسته»), not the building. The rule sentence becomes: «إذا تضرّر نوم طفلكم أو دراسته أو
