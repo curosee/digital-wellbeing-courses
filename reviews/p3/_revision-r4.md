@@ -76,3 +76,21 @@ forms, the safety steps and the fixed sentences are untouched.
 | m4-l1 | Geurts: 315 aged 9 to 19, a year and a half, under about 12 / from about 16, not a trial; involvement made no measurable difference to how the rules worked, one question to parents | holds |
 | m4-l1 | APA 2023: adult monitoring about 10 to 14, autonomy grows with age and skills | holds |
 | m4-l3 | NHS autism: tell a change as soon as you can; not about screens | holds |
+
+## After the sources confirmation of the fourth pass
+
+- [sources] `p3-m3-l1` (Elias): "Strict rules that the grandparents set themselves went with less."
+- [sources] `p3-m3-l2` (Thorell): "The links were more consistent for problematic use than for screen
+  time." Minor: summary "One review links gaming and social media with ADHD symptoms in both
+  directions, without showing cause."
+- [sources] Minor `p3-m2-l1` caption, shortened to fit 200 characters: "US, 2020, ages 9 to 17 who
+  told no one about a potentially harmful experience online; several reasons allowed. Of ten, not
+  shown: fear of police 15, feeling to blame 15, and three at 8% or less."
+- [sources] Minor `p3-m2-l3` figure: "More worry or low mood predicted heavier use of AI tools later,
+  not the reverse".
+- [sources] Minor `p3-m3-l2` (Ophir): "Its authors say their findings do not rule out that children
+  with autism may prefer screens because these avoid social difficulties."
+- [sources] Minor `p3-m4-l1` (Geurts): "linked with a lower chance of developing problems with
+  social media. From about 16, with a higher chance." Paid for by "In the same study," →
+  "There," (1,198 words).
+- Check: 0 errors, 0 warnings. Every lesson at or under 1,200 reading words.
