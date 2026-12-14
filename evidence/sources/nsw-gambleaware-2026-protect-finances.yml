@@ -5,7 +5,7 @@ url: https://www.gambleaware.nsw.gov.au/i-need-support/i-am-affected-by-someone-
 opened: full
 opened_on: 2026-12-14
 population: "Not a study. A public advice page of GambleAware, the gambling help service run by the New South Wales Government's Office of Responsible Gambling, Australia, written for partners and relatives of a person who gambles."
-finding: "The page advises relatives to: arrange shared access to bank accounts so both can see income and spending, and, if both agree, look at credit files and statements together; consider temporarily separating finances if they think shared funds are being gambled in secret, doing so sensitively and with professional advice; keep any weekly living allowance realistic and not a punishment; note that experts do not normally recommend a gambling allowance; think carefully before handing over money, and if a bailout is needed to avoid a crisis, try to pay the money directly to the financial institution owed, not to the person; use free, confidential financial counsellors, who can negotiate overdue bills and payment schedules; seek legal advice if no agreement is possible. It warns that taking control of the family finances may raise the risk of intimate partner violence: talk to a counsellor first and have a safety plan in place."
+finding: "The page advises relatives to: arrange shared access to bank accounts so both can see income and spending, and, if both agree, look at credit files and statements together; consider temporarily separating finances if they think shared funds are being gambled in secret, adding \"But it’s important to be sensitive in how you do this.\" and \"It’s worth seeking professional advice.\"; keep any weekly living allowance realistic and not a punishment; note that experts do not normally recommend a gambling allowance; think carefully before handing over money, and if a bailout is needed to avoid a crisis, try to pay the money directly to the financial institution owed, not to the person; use free, confidential financial counsellors, who can negotiate overdue bills and payment schedules; seek legal advice if no agreement is possible. It warns that taking control of the family finances may raise the risk of intimate partner violence: talk to a counsellor first and have a safety plan in place. The page also says: \"Stay in control of your gambling by using the protection tools available on all licensed betting apps.\""
 limits: "Advice from one state gambling service in Australia; the services it names are local. No review date shown. It is guidance based on practice, not a test of whether these steps reduce harm. It does not give a flat rule against paying a relative's gambling debts; it says to think carefully and to pay the creditor directly if a bailout cannot be avoided. Quotes are short fragments returned by the page reader."
 extracts:
   - "You might consider temporarily separating finances"
@@ -14,6 +14,9 @@ extracts:
   - "Experts don’t normally recommend a gambling allowance."
   - "try to pay the money directly to the financial institution"
   - "Talk to a counsellor first and have a safety plan in place."
+  - "But it’s important to be sensitive in how you do this."
+  - "It’s worth seeking professional advice."
+  - "Stay in control of your gambling by using the protection tools available on all licensed betting apps."
 supports:
   - "The gambling help service of the New South Wales Government advises relatives to arrange shared sight of bank accounts, and to consider separating finances for a time if shared money is being gambled in secret."
   - "The same service says that if a relative decides to pay to avoid a crisis, the money should go directly to the bank or lender, not to the person who gambles."

@@ -57,7 +57,7 @@ modules:
     title: Slipping back and starting again
     summary: The difference between a slip and a return to the old pattern, three sentences to say what happened, and a small version of each change for hard days.
     free: false
-    minutes: 16
+    minutes: 17
     lessons:
       - s3-m3-l1
       - s3-m3-l2
@@ -69,12 +69,12 @@ modules:
     challenge:
       id: s3-m3-ch1
       title: Seven days with no blank day
-      description: Write a full, a reduced and a restart version of one change. Mark each day F, R or S for seven days.
+      description: Write a full, a reduced and a restart version of one change. For seven days, write each day which version you kept.
   - id: s3-m4
     title: Other people and the long run
     summary: The words to propose one phone rule for shared time, five shared times to test it, and your first numbers taken again.
     free: false
-    minutes: 16
+    minutes: 17
     lessons:
       - s3-m4-l1
       - s3-m4-l2

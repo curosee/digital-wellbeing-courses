@@ -1,6 +1,6 @@
 id: spicer-2021
 type: review
-citation: "Spicer SG, Nicklin LL, Uther M, Lloyd J, Lloyd H, Close J. (2021). Loot boxes, problem gambling and problem video gaming: A systematic review and meta-synthesis. New Media & Society, 24(4), 1001-1022."
+citation: "Spicer SG, Nicklin LL, Uther M, Lloyd J, Lloyd H, Close J. (2022; online 2021). Loot boxes, problem gambling and problem video gaming: A systematic review and meta-synthesis. New Media & Society, 24(4), 1001-1022. Read in the authors' accepted manuscript (Birmingham City University repository)."
 url: https://doi.org/10.1177/14614448211027175
 opened: full
 opened_on: 2026-12-14
@@ -20,4 +20,4 @@ supports:
   - "At the time of that review, the idea that loot boxes are a gateway to gambling was, in the reviewers' words, entirely hypothetical."
   - "The reviewers argued that rules on loot boxes may reduce harm whichever way the cause runs."
   - "Replications include younger adolescents, older adolescents and adults, and in one survey of adolescents the link was more than twice as strong as with adults."
-notes: "Answers 9.11 with garea-2021 and palmer-2025. 'Loot boxes lead to gambling' is not supported; 'spending on loot boxes is linked with gambling problems, and nobody has shown which causes which' is. The journal volume is dated 2022; the record gives 2021 (published online 17 July 2021)."
+notes: "Answers 9.11 with garea-2021 and palmer-2025. 'Loot boxes lead to gambling' is not supported; 'spending on loot boxes is linked with gambling problems, and nobody has shown which causes which' is. The journal volume is dated 2022; the record gives 2021 (published online 17 July 2021). The manuscript that was read is at https://www.open-access.bcu.ac.uk/14466/1/Spicer_Loot_Boxes_Problem_Gambling_2021.pdf (it says \"This is the author's accepted manuscript version\"). The `url` stays the DOI for now because y1-m1-l2 also cites this card; moving it would break that lesson's source line until its course is synced."
