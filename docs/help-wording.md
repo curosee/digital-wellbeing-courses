@@ -1,6 +1,6 @@
 # Help wording
 
-Copy these sentences as they are into `## When to get help`. Never type a help-line or emergency number: they change, and differ by country.
+Copy these sentences as they are into `## Get help` (course lessons) or `## When to get help` (articles of the content repository). Never type a help-line or emergency number: they change, and differ by country.
 
 Both, in this order, when the subject touches danger, abuse, blackmail or distress.
 
@@ -27,3 +27,18 @@ For an article written to one young person (`my-parents-are-always-on-phones`, `
 | `fa` | اگر کسی در خطر فوری است، همین حالا با شمارهٔ اورژانس محلی تماس بگیر. در [Find A Helpline](https://findahelpline.com) دنبال یک خط کمک رایگان بگرد. اگر برای کشورت خطی نبود، به پزشک، بیمارستان یا فرد بزرگسالی که به او اعتماد داری مراجعه کن. |
 
 The "If a child talks of hurting themselves" sentence speaks to a parent, so it has no teen form. In a teen-voiced article, either put it under a label for parents, as `phone-away-for-exams` does (**Pour les parents.**), or speak to the young reader as the line above says, naming an adult to tell today.
+
+## Course lessons: who the reader is
+
+The table at the top is written to a parent. A course lesson for another reader takes the danger
+sentence from the top table (or its teen form) and one of the sentences below, copied as it is.
+`en` is the source; the other languages are added by the translators of the first course of each
+pathway and checked by a second agent before any lesson uses them.
+
+| Reader | `en` |
+| --- | --- |
+| An adult, about themselves (`s` courses) | If you think about hurting yourself or about not wanting to be alive, get help today. Tell someone you trust, and do not stay alone with it. |
+| An adult, about another adult (`h` courses) | If the person talks about hurting themselves or not wanting to be alive, get help today and stay with them. |
+| A teenager, about themselves (`y` courses) | If you think about hurting yourself or about not wanting to be alive, tell an adult you trust today. |
+| A teenager, about a friend (`y` courses) | If a friend talks about hurting themselves or not wanting to be alive, tell an adult you trust today, even if they asked you to keep it secret. |
+| A teacher, about a pupil (`t` courses) | If a pupil talks about hurting themselves or not wanting to be alive, do not leave them alone, and tell your school's safeguarding lead at once. |
