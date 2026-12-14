@@ -59,3 +59,24 @@ First reading, as a 14-year-old who is afraid at home and stops after 30 seconds
 ## y2-m4-l3
 
 The new scene (line 24, a passenger on the bus reading her second delivery, then the phone goes into her bag) opens no gap: calls from home ring all day (figure, line 37). Check 1 (lines 105 and 107) keeps the exception for the app home and school use.
+
+## Confirmation after touch-up
+
+I read the record `_revision-r2.md`. I read `y2-m1-l1`, `y2-m2-l2` and `y2-m4-l1` again in full, and searched all twelve lessons for the fixed sentences, the reachability steps and the safety sentences.
+
+| Lesson | Hash | Result |
+| --- | --- | --- |
+| y2-m1-l1 | b8f68d6e85e28ca6 | ready. Try it step 2 names who must reach you and has the reader save every number they may call from, before step 3 turns the setting on. Step 4 tests a call and a message while the setting is on, and adds "If nobody can call now, test it before you rely on it". The Android step adds "In the mode, allow alarms, or your alarm may stay silent". The fallback (line 92) and check 1 (line 98) keep the exception for the app home or school use. The danger sentence and the teen sentence are there |
+| y2-m1-l2 | 3446f7ae88f87513 | ready (unchanged since round 2) |
+| y2-m1-l3 | 33cff724046cabfb | ready. Step 3 switches the setting on, then tests the call. Step 2 keeps the exception for the app home or school use. The danger sentence and the teen sentence are there |
+| y2-m2-l1 | 260732f1e7d44bd6 | ready (unchanged) |
+| y2-m2-l2 | 01a306175bc9e092 | ready. Try it step 2 names who must reach you. Step 3 has the test call at Silence, before the Block starts. The lesson's step 2 keeps the warning about the side switch. The fallback keeps the sound on for calls from home. The danger sentence and the teen sentence are there |
+| y2-m2-l3 | 979778f49e7f75c3 | ready (unchanged) |
+| y2-m3-l1 | 06e762a30c2c7387 | ready. The trims touched no safety sentence: "Do not search for posts ...", the self-harm and eating posts paragraph, "worry you", the line about pictures, and both fixed sentences are all there |
+| y2-m3-l2 | 6a818ae62e297da1 | ready. The rule "What I keep for people", Try it step 5 ("keep it, and show it to an adult you trust today"), check 3, "do not delete it" in Get help, and both fixed sentences are all there |
+| y2-m3-l3 | d5e6429dacb7329a | ready (unchanged) |
+| y2-m4-l1 | 4a68a4c5a8a8da47 | ready. A 14-year-old who is afraid at home and stops after 30 seconds reads the help block first: skip the exercise, tell another adult today (five examples), even if told to keep it secret, not in trouble, then the danger sentence and the teen sentence. The gate opens Try it. The guess explanation now separates telling a grandparent about fear from asking for a yes |
+| y2-m4-l2 | baeddee3ed1f3c63 | ready (unchanged) |
+| y2-m4-l3 | de805e9eb4d6ea52 | ready. The scene and the figure now agree, which opens no gap. Check 1 keeps "if home and school do not use it". The danger sentence and the teen sentence are there |
+
+Every lesson has the danger sentence and the teen sentence word for word. y2-m1-l2 and y2-m2-l1 also have the friend sentence. No condition of frequency is left before asking for help.

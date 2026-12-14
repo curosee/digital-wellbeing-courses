@@ -5,8 +5,8 @@ aliases:
 persona: supporter
 level: intermediate
 title: Talk with an adult about their screen use
-subtitle: An opening line, two ways to listen, a limit of your own and one shared rule
-description: A second course for an adult who is worried about another adult, such as a partner, a grown child, a parent, a sibling or a friend. You practise an opening line with a fact and a feeling, two ways to listen without advice, a limit on your own actions, and one rule that binds you both. The other person is an adult and decides about their own screen. If you are afraid of this person, the first lesson sends you to help for yourself. The reading takes about an hour. The practice at home takes four to five weeks, and modules 1 and 2 can share a week.
+subtitle: An opening line, two ways to listen, a limit of your own and one shared moment
+description: A second course for an adult who is worried about another adult, such as a partner, a grown child, a parent, a sibling or a friend. You practise an opening line with a fact and a feeling, two ways to listen without advice, a limit on your own actions, and one shared moment without screens that binds you both. The other person is an adult and decides about their own screen. If you are afraid of this person, the first lesson sends you to help for yourself. The reading takes about an hour. The practice at home takes four to five weeks, and modules 1 and 2 can share a week.
 hours: 1
 draft: true
 goals:
@@ -53,8 +53,8 @@ modules:
       title: Five minutes of listening
       description: On five days, listen to someone for five minutes. You only say back and ask, and afterwards you count where you advised.
   - id: h2-m3
-    title: Limits and agreements
-    summary: A limit on your own actions, and one rule that binds you both.
+    title: A limit and a shared moment
+    summary: A limit on your own actions, and one shared moment without screens that binds you both.
     free: false
     minutes: 18
     lessons:
@@ -68,7 +68,7 @@ modules:
     challenge:
       id: h2-m3-ch1
       title: One limit or one shared moment
-      description: For seven days, hold one limit on your own actions, or keep one agreed moment without screens. You note what you did, not what the other person did.
+      description: For seven days, hold one limit on your own actions, or keep one shared moment without screens. You note what you did, not what the other person did.
   - id: h2-m4
     title: What these skills can promise
     summary: What the listening skills were tested for, one planned talk of ten minutes, and a look back.
