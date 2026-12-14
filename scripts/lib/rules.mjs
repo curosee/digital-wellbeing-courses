@@ -101,6 +101,7 @@ export const RULES = [
   { id: 'help.number', severity: 'error', group: 'Help', text: 'No digits in `## Get help` and no phone or help-line number anywhere in a lesson' },
   { id: 'help.wording', severity: 'error', group: 'Help', text: '`## Get help` holds the fixed sentence of its language from `docs/help-wording.md`' },
   { id: 'help.footnote', severity: 'error', group: 'Help', text: 'A `## Get help` that comes first (help first) carries no footnote mark' },
+  { id: 'help.first-shape', severity: 'error', group: 'Help', text: 'A `## Get help` that comes first holds paragraphs, plain lists and inline text only: no heading, blockquote, task list, table, code, image, rule, hard break, nested list or indented line' },
 
   // ---------------------------------------------------------------------------- translations
   { id: 'translation.missing', severity: 'error', group: 'Translations', text: 'Every English `course.yml` and lesson has a file in each locale of `catalog.yml`' },

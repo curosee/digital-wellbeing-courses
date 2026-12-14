@@ -49,6 +49,38 @@ export const SPEAKER_RE = /^\*\*([^*\n]{1,40}):\*\*[ \t]+(\S.*)$/;
  * @returns {{ data?: any, error?: string, errorLine?: number, frontMatter: string[], bodyLines: string[], bodyOffset: number }}
  *   `bodyOffset` is the number of file lines before the first body line.
  */
+/**
+ * What a help block that comes first may not hold, line by line: [{ line, what }]. The site shows
+ * that block alone above the lock of a lesson the reader may not open yet, so its shape is an
+ * allowlist (as on the site, src/lib/courses/lesson-anatomy.ts): paragraphs, and plain lists whose
+ * items are one line of text, with bold, italic, links and inline code. Every line starts at the
+ * left edge: an indented line could be code, a nested list or a hidden heading.
+ */
+export function helpFirstShapeProblems(lines) {
+  const problems = [];
+  const add = (line, what) => problems.push({ line: line.n, what });
+  let previousText = false;
+  for (const line of lines) {
+    const text = line.text;
+    if (text.trim() === '' && !/[  -​﻿]/.test(text)) {
+      previousText = false;
+      continue;
+    }
+    if (line.code || /^ {0,3}(?:`{3,}|~{3,})/.test(text)) add(line, 'a code block');
+    else if (/^[\s  -​﻿]*#/.test(text)) add(line, 'a line starting with #');
+    else if (/^[\s  -​﻿]/.test(text)) add(line, 'an indented line (code, a nested list or a hidden heading)');
+    else if (/^>/.test(text)) add(line, 'a blockquote');
+    else if (/^\|/.test(text) || /^:?-+:?(?:\s*\|\s*:?-+:?)+\s*\|?\s*$/.test(text)) add(line, 'a table');
+    else if (/^(?:[-*_][ \t]*){3,}$/.test(text) || (previousText && /^(?:=+|-+)[ \t]*$/.test(text))) add(line, 'a rule or a heading underline');
+    else if (/^(?:[-*+]|\d{1,9}[.)])(?:[ \t]+|$)\[[ xX]\]/.test(text)) add(line, 'a task list');
+    else if (/^(?:[-*+]|\d{1,9}[.)])[ \t]+(?:[-*+>#|`~]|\d{1,9}[.)])/.test(text) || /^(?:[-*+]|\d{1,9}[.)])[ \t]{5,}/.test(text)) add(line, 'a list inside a list item, or a block in it');
+    else if (/!\[/.test(text)) add(line, 'an image');
+    else if (/(?: {2,}|\\)$/.test(text)) add(line, 'a hard line break');
+    previousText = true;
+  }
+  return problems;
+}
+
 export function splitFrontMatter(source) {
   const raw = source.replace(/^\uFEFF/, '').split(/\r?\n/);
   if (raw[0].trim() !== '---') {

@@ -796,6 +796,46 @@ describe('help first', () => {
     fires(result, 'lesson.heading-order', { file: L1 });
   });
 
+  /** x1-m1-l3 (an experiment lesson: no guess) with `help` as its first section, the fixed sentence last. */
+  const helpFirstL3 = (help) => (t) => t.replace(L3, '## Lesson', `## Get help\n\n${help}\n\n${loadHelpWording().en[0]}\n\n## Lesson`);
+
+  test('a help block that comes first may hold paragraphs, plain lists, links, bold and inline code', () => {
+    clean(check(helpFirstL3('Stop **now**, and keep the `messages`.\n\n- Stop answering.\n- Tell an adult today.\n- Read [the guide](https://curosee.com/en/articles/x).')));
+  });
+
+  const GUESS = 'Which is right?\n\n- [ ] A\n- [x] B\n\n> The answer.';
+  for (const [name, help] of [
+    ['a heading in a list item at the content indent', `1.  Call.\n\n    ## Your guess\n\n${GUESS}`],
+    ['a heading in a list in a blockquote', `Call.\n\n> - ## Your guess`],
+    ['a heading in a blockquote in a list', `Call.\n\n- > ## Your guess`],
+    ['a heading in a list in a list', `Call.\n\n- - ## Your guess`],
+    ['a tab before ##', `Call.\n\n\t## Your guess`],
+    ['a no-break space before ##', `Call.\n\n ## Your guess`],
+    ['an em space before ##', `Call.\n\n ## Your guess`],
+    ['a zero-width space before ##', `Call.\n\n​## Your guess`],
+    ['a byte order mark before ##', `Call.\n\n﻿## Your guess`],
+    ['a guess with no heading at all', `Call someone.\n\n${GUESS}`],
+    ['a blockquote', 'Call.\n\n> A quote.'],
+    ['a table', 'Call.\n\n| a | b |\n| --- | --- |\n| one | two |'],
+    ['an indented code block', 'Call.\n\n    code'],
+    ['an image', 'Call. ![A phone](https://example.org/x.png)'],
+    ['a ### heading', 'Call.\n\n### More'],
+    ['a nested list', 'Call.\n\n- One\n  - Two'],
+    ['a hard line break', 'Call.\\\nMore.'],
+  ]) {
+    test(`a help block that comes first holds no ${name}`, () => {
+      fires(check(helpFirstL3(help)), 'help.first-shape', { file: L3 });
+    });
+  }
+
+  test('a rule in a help block that comes first is refused too (as a --- line anywhere)', () => {
+    fires(check(helpFirstL3('Call.\n\n***\n\nMore.')), 'lesson.heading-level', { file: L3 });
+  });
+
+  test('the same shapes in help at its usual place are not this rule', () => {
+    quiet(check((t) => t.replace(L1, /(## Get help\n\n)/, `$1Call.\n\n> A quote.\n\n`)), 'help.first-shape');
+  });
+
   test('a help block that comes first carries no footnote mark', () => {
     const result = check((t) => {
       t.write(L1, moveHelp(t.read(L1), '## Your guess'));

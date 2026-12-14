@@ -14,6 +14,7 @@ import {
   blocksOf,
   figureShape,
   figureTexts,
+  helpFirstShapeProblems,
   keyLine,
   keyPaths,
   parseBody,
@@ -362,6 +363,12 @@ function checkBodyCommon(run, ctx, split) {
     // Help first: the site also shows this block alone, above the lock of a lesson the reader may not
     // open yet, without the sources. A mark there would lead nowhere.
     if (body.helpFirst) {
+      const shown = new Set();
+      for (const problem of helpFirstShapeProblems(help.lines)) {
+        if (shown.has(problem.what)) continue;
+        shown.add(problem.what);
+        run.add('help.first-shape', file, problem.line, `A "## Get help" that comes first holds paragraphs, plain lists and inline text only (found ${problem.what}). It is shown alone above the lock of a lesson the reader may not open yet. Write it as plain paragraphs or a plain list, every line at the left edge.`, extra);
+      }
       for (const mark of body.marks.filter((entry) => entry.section === 'Get help')) {
         run.add('help.footnote', file, mark.line, `A "## Get help" that comes first carries no footnote mark ([^${mark.id}]): it is shown alone, without the sources, on a locked lesson. Remove the mark; cite the source in "## Lesson".`, extra);
       }
