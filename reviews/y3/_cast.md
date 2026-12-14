@@ -5,31 +5,29 @@ a new person. All ten names of the brief are now in use, so modules 3 and 4 reus
 
 ## Cast
 
+Revision round 1: aligned with `reviews/y1/_cast.md` and `reviews/y2/_cast.md`, so that a name is one person across the youth pathway. Changes: Sara (14 in y1 and y2) is no longer Lina's mother, who is now Rana; Nour is 17; Ines is Maya's cousin (24 in y1), not her aunt; Leo is 13; Adam lives with his parents and his grandmother; the boy who asks Maya for a picture is Jonas (Dani is a sympathetic 16-year-old in y1 and y2). Rana and Jonas are used nowhere else in the repository.
+
 | Name | Age | Family or role | Appears in |
 | --- | --- | --- | --- |
-| Omar | 15 | Lives with his father. Was threatened over a picture; told his father; they went to the police | y3-m1-l1 (scene), y3-m1-l3 (his page of five checks, a week later), y3-m4-l2 (proposes the phone box at his team's lunches; plays in one team with Leo and Adam) |
+| Omar | 15 | Lives with his father (as in y1). Was threatened over a picture; told his father | y3-m1-l1 (scene), y3-m1-l3 (his page of five checks, a week later), y3-m4-l2 (proposes the phone box at his team's lunches; plays in one team with Leo and Adam) |
 | Omar's father | adult | Unnamed. Does not take the phone, says "You did right to wake me" | y3-m1-l1, y3-m1-l3 (mentioned) |
-| Omar's cousin | not given | Unnamed girl; could not see his posts after day two | y3-m1-l3 (table) |
-| Maya | 16 | Niece of Ines. Likes Dani; said a short no | y3-m1-l2, y3-m3-l2 (Nour's secret; takes her promise back), y3-m4-l3 (her counts) |
-| Dani | 17 | Goes to Maya's school. Asked Maya for a picture, and asked again after her no. He has one quoted line in the whole course | y3-m1-l2 |
-| Nour | 16 | Maya's friend. First judges Dani, then asks questions | y3-m1-l2 (dialogue), y3-m3-l2 (tells Maya she has been hurting herself; angry when Maya says she will tell) |
-| Ines | adult | Maya's aunt, and Maya's trusted adult | y3-m1-l2, y3-m3-l2 ("From here it is my job"), y3-m4-l3 |
-| Adam | 14 | Lives with his mother. Left out of an evening; friend of Leo; has a cousin and a classmate from last year | y3-m2-l1 (scene and dialogue), y3-m2-l3 (his week), y3-m3-l1 (plays online until one; "Not today"), y3-m3-l3 (dialogue on day five), y3-m4-l2 (keeps his phone for his mother's call at lunch) |
-| Leo | 14 | Adam's friend, same sports training | y3-m2-l1 (dialogue), y3-m2-l3 (table), y3-m3-l1 (lectures Adam, then asks), y3-m3-l3 (his card of five days), y3-m4-l2 ("Four lunches. Not one more.") |
-| Lina | 15 | Daughter of Sara. A class chat was renamed to mock her | y3-m2-l2 (scene and dialogue). The curriculum names her nowhere else |
-| Sara | adult | Lina's mother. First wants to take the phone, then goes to the school with Lina | y3-m2-l2 (dialogue) |
-| Sam | 15 | Lina's classmate and friend. Wrote nothing in the chat, then wrote to Lina alone. Keeps his phone on the shelf in the hall at night; slipped before an exam | y3-m2-l2, y3-m4-l1 (his slip in week three, and his four lines) |
-| Leo's sister | not given | Unnamed. Answers "Fine" | y3-m3-l3 (Leo's card, day two) |
+| Omar's cousin | not given | Unnamed girl; could not see his posts on day two | y3-m1-l3 (table) |
+| Maya | 16 | Lives with her parents (y1). Her cousin Ines is her trusted adult. Likes Jonas; said a short no | y3-m1-l2, y3-m3-l2 (Nour's secret; takes her promise back), y3-m4-l3 (her counts) |
+| Jonas | 17 | Goes to Maya's school. Asked Maya for a picture, and asked again after her no. One quoted line in the whole course. Not a sympathetic character: never give his name to anyone else | y3-m1-l2, y3-m3-l1 (recalled) |
+| Nour | 17 | Maya's friend (in y1 and y2: exam year, shares a room with her younger sister). First judges Jonas, then asks questions | y3-m1-l2 (dialogue), y3-m3-l2 (tells Maya she has been hurting herself; angry when Maya says she will tell) |
+| Ines | 24 | Maya's cousin, an adult (as in y1), and Maya's trusted adult | y3-m1-l2, y3-m3-l2 ("From here it is my job"), y3-m4-l3 |
+| Adam | 14 | Lives with his parents and his grandmother (y1). Left out of an evening; friend of Leo; has a cousin and a classmate from last year | y3-m2-l1 (scene and dialogue), y3-m2-l3 (his week), y3-m3-l1 (plays online until one; "Not today"), y3-m3-l3 (dialogue on day five), y3-m4-l2 (keeps his phone for his mother's call at lunch) |
+| Leo | 13 | Lives with his father and his older sister (y1); plays in a team with a coach (y2). Adam's friend, same training | y3-m2-l1 (dialogue), y3-m2-l3 (table), y3-m3-l1 (lectures Adam, then asks), y3-m3-l3 (his card of five days), y3-m4-l2 ("Four lunches. Not one more.") |
+| Lina | 15 | Lives with her mother Rana and her younger brother (y1). A class chat was renamed to mock her | y3-m2-l2 (scene and dialogue) |
+| Rana | adult | Lina's mother. First wants to take the phone, then goes to the school with Lina | y3-m2-l2 (dialogue) |
+| Sam | 15 | Lina's classmate and friend. Wrote nothing in the chat, then wrote to Lina alone. Keeps his phone on the shelf in the hall at night (the place he chose in y2-m2-l1); slipped before an exam. Not used in y1 or y2 | y3-m2-l2, y3-m4-l1 |
+| Leo's sister | not given | Unnamed (older, as in y1). Answers "Fine" | y3-m3-l3 (Leo's card, day two) |
 | Leo's grandfather | adult | Unnamed. Cannot use his new phone; asks Leo's view | y3-m3-l3 (Leo's card, day four) |
 | Omar's coach | adult | Unnamed. The adult in charge of the team; says yes; his own phone stays on for calls from parents | y3-m4-l2 |
 | Maya's mother | adult | Unnamed. One of Maya's three adults at the end | y3-m4-l3 |
 | Maya's school counsellor | adult | Unnamed. Added to Maya's paper after Nour's message | y3-m4-l3 |
 
-Not used as a person: Lina's teacher (unnamed, "your teacher"), Adam's mother (unnamed; she calls him at lunch in y3-m4-l2). In check questions only, never as cast: the reader's brother (`y3-m3-l3`), the reader's older cousin (`y3-m4-l3`).
-
-Modules 3 and 4 used: Leo and Adam (`y3-m3-l1`, `y3-m3-l3`), Nour writing to Maya (`y3-m3-l2`), Sam
-(`y3-m4-l1`), Omar with Leo and Adam in one team (`y3-m4-l2`), Maya (`y3-m4-l3`). Ages and families
-are unchanged. Omar is 15 and Leo and Adam 14: the team mixes ages.
+Not used as a person: Lina's teacher (unnamed), Adam's mother (unnamed; she calls him at lunch in y3-m4-l2). In check questions only, never as cast: the reader's brother (`y3-m3-l3`), the reader's older cousin (`y3-m4-l3`). Sara and Dani do not appear in this course.
 
 ## Standing rules
 
