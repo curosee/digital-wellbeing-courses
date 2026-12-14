@@ -6,7 +6,7 @@ persona: supporter
 level: advanced
 title: Hard cases and the long run
 subtitle: Outside help, shared money, an older relative, a threat, a setback, and when you have done enough
-description: A third course for adults who worry about another adult's screen use, gaming or betting. That person is an adult and decides. You decide about your own words, your own money and your own help. You offer outside help once, protect shared money without reading anyone's account, agree a pact against scams with an older relative, plan for a threat, answer a setback, and say when you have done enough. The reading takes about an hour. The tasks at home take about four weeks, one module a week, and in each module the seven-day task can share a week with the two shorter tasks.
+description: A third course for adults who worry about another adult's screen use, gaming or betting. That person is an adult and decides. You decide about your own words, your own money and your own help. You offer outside help once, protect shared money without reading the other person's phone or accounts, agree a pact against scams with an older relative, plan for a threat, answer a setback, and say when you have done enough. The reading takes about an hour. The tasks at home take about four weeks, one module a week, and in each module the seven-day task can share a week with the two shorter tasks.
 hours: 1
 draft: true
 goals:
@@ -23,7 +23,7 @@ modules:
     title: Outside help
     summary: What help exists and what it can promise, how to offer it once, and one door you open for yourself.
     free: true
-    minutes: 15
+    minutes: 17
     lessons:
       - h3-m1-l1
       - h3-m1-l2
@@ -40,7 +40,7 @@ modules:
     title: Money, and an older relative
     summary: Protections that everyone knows about, set on your own side of the money or agreed with an older relative.
     free: false
-    minutes: 15
+    minutes: 16
     lessons:
       - h3-m2-l1
       - h3-m2-l2
