@@ -799,6 +799,10 @@ describe('help first', () => {
   /** x1-m1-l3 (an experiment lesson: no guess) with `help` as its first section, the fixed sentence last. */
   const helpFirstL3 = (help) => (t) => t.replace(L3, '## Lesson', `## Get help\n\n${help}\n\n${loadHelpWording().en[0]}\n\n## Lesson`);
 
+  test('a help block that comes first may start a line with a hashtag: #helpline is text', () => {
+    quiet(check(helpFirstL3('#helpline is open all night.')), 'help.first-shape');
+  });
+
   test('a help block that comes first may hold paragraphs, plain lists, links, bold and inline code', () => {
     clean(check(helpFirstL3('Stop **now**, and keep the `messages`.\n\n- Stop answering.\n- Tell an adult today.\n- Read [the guide](https://curosee.com/en/articles/x).')));
   });
@@ -810,10 +814,12 @@ describe('help first', () => {
     ['a heading in a blockquote in a list', `Call.\n\n- > ## Your guess`],
     ['a heading in a list in a list', `Call.\n\n- - ## Your guess`],
     ['a tab before ##', `Call.\n\n\t## Your guess`],
-    ['a no-break space before ##', `Call.\n\n ## Your guess`],
-    ['an em space before ##', `Call.\n\n ## Your guess`],
-    ['a zero-width space before ##', `Call.\n\n​## Your guess`],
-    ['a byte order mark before ##', `Call.\n\n﻿## Your guess`],
+    ['a no-break space before ##', `Call.\n\n\u00A0## Your guess`],
+    ['an em space before ##', `Call.\n\n\u2003## Your guess`],
+    ['a zero-width space before ##', `Call.\n\n\u200B## Your guess`],
+    ['a byte order mark before ##', `Call.\n\n\uFEFF## Your guess`],
+    ['a bare ## at the end of a line, after a tab', 'Call.\n\n\t##'],
+    ['six # after a tab', 'Call.\n\n\t###### Your guess'],
     ['a guess with no heading at all', `Call someone.\n\n${GUESS}`],
     ['a blockquote', 'Call.\n\n> A quote.'],
     ['a table', 'Call.\n\n| a | b |\n| --- | --- |\n| one | two |'],

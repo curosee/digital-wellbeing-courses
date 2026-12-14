@@ -62,13 +62,14 @@ export function helpFirstShapeProblems(lines) {
   let previousText = false;
   for (const line of lines) {
     const text = line.text;
-    if (text.trim() === '' && !/[  -​﻿]/.test(text)) {
+    if (text.trim() === '' && !/[\u00A0\u2000-\u200B\uFEFF]/.test(text)) {
       previousText = false;
       continue;
     }
     if (line.code || /^ {0,3}(?:`{3,}|~{3,})/.test(text)) add(line, 'a code block');
-    else if (/^[\s  -​﻿]*#/.test(text)) add(line, 'a line starting with #');
-    else if (/^[\s  -​﻿]/.test(text)) add(line, 'an indented line (code, a nested list or a hidden heading)');
+    // A heading mark (one to six #, then a space or the end of the line); `#helpline` is text.
+    else if (/^[\s\u00A0\u2000-\u200B\uFEFF]*#{1,6}(?:[\s\u00A0\u2000-\u200B\uFEFF]|$)/.test(text)) add(line, 'a line starting with a heading mark');
+    else if (/^[\s\u00A0\u2000-\u200B\uFEFF]/.test(text)) add(line, 'an indented line (code, a nested list or a hidden heading)');
     else if (/^>/.test(text)) add(line, 'a blockquote');
     else if (/^\|/.test(text) || /^:?-+:?(?:\s*\|\s*:?-+:?)+\s*\|?\s*$/.test(text)) add(line, 'a table');
     else if (/^(?:[-*_][ \t]*){3,}$/.test(text) || (previousText && /^(?:=+|-+)[ \t]*$/.test(text))) add(line, 'a rule or a heading underline');
