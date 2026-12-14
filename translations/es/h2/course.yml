@@ -1,7 +1,7 @@
 source_hash: 2122a0fde65c4e62
 title: Habla con otra persona adulta sobre su uso de las pantallas
 subtitle: Una frase de apertura, dos formas de escuchar, un límite propio y un momento compartido
-description: Un segundo curso para una persona adulta a la que le preocupa otra persona adulta, como tu pareja, un hijo o una hija ya mayor, tu padre o tu madre, un hermano, una hermana o una amistad. Practicas una frase de apertura con un hecho y un sentimiento, dos formas de escuchar sin dar consejos, un límite sobre tus propios actos y un momento compartido sin pantallas que compromete a las dos personas. La otra persona es adulta y decide sobre su propia pantalla. Si tienes miedo de esta persona, la primera lección te lleva a buscar ayuda para ti. La lectura lleva más o menos una hora. La práctica en casa lleva de cuatro a cinco semanas, y los módulos 1 y 2 pueden compartir una semana.
+description: "Un segundo curso para ti, si te preocupa otra persona adulta: tu pareja, un hijo o una hija ya mayor, tu padre o tu madre, un hermano, una hermana o una amistad. Practicas una frase de apertura con un hecho y un sentimiento, dos formas de escuchar sin dar consejos, un límite sobre tus propios actos y un momento compartido sin pantallas que compromete a las dos personas. La otra persona es adulta y decide sobre su propia pantalla. Si tienes miedo de esta persona, la primera lección te lleva a buscar ayuda para ti. La lectura lleva más o menos una hora. La práctica en casa lleva de cuatro a cinco semanas, y los módulos 1 y 2 pueden compartir una semana."
 goals:
   - Nombrar qué falló en tu última conversación, y elegir un objetivo que una sola conversación pueda alcanzar
   - Abrir una conversación con un hecho, un sentimiento tuyo y una pregunta
@@ -28,7 +28,7 @@ modules:
       description: Escuchaste durante cinco minutos y no diste ningún consejo.
     challenge:
       title: Cinco minutos de escucha
-      description: Durante cinco días, escucha a alguien cinco minutos. Solo devuelves y preguntas, y después cuentas dónde diste consejos.
+      description: En cinco días, escucha a alguien cinco minutos. Solo devuelves lo que oyes y preguntas, y después cuentas dónde diste consejos.
   - id: h2-m3
     title: Un límite y un momento compartido
     summary: Un límite sobre tus propios actos, y un momento compartido sin pantallas que compromete a las dos personas.
