@@ -25,3 +25,8 @@ Done on 14 December 2026, from `_safety-r2.md`, `_sources-r2.md`, `_design-r2.md
 - s3-m2-l2 (line 54) fixed: "we found no study that tested any of them for loneliness".
 - s3-m3-l2 (line 40) fixed: "Maya takes her line back with a question, and Lina starts again with a fact."
 - s3-m4-l3 (line 53) fixed: "This time he knows the cue, and he can adjust the change for it."
+
+## After the safety confirmation (s3-m4-l1)
+- [safety] (line 78) fixed: inserted the checker's text after the UN Women sentence: "If that is your situation, do not start with this exercise. Start with "Get help" at the top of this lesson." The doctor sentence follows it.
+- [safety] (line 84) fixed: the checker's wording, "If a partner controls your phone, or you are afraid of how the person will react, do not do this exercise. Get help for yourself first, as "Get help" at the top of this lesson says." The colon is now a full stop, because the 36-word sentence raised `wording.long-sentence`. The words are unchanged.
+- Length: cut "The proposal is the same sentence." (not a safety step). `## Lesson` has 597 words; 1,179 reading words. Check: 0 errors, 0 warnings.
