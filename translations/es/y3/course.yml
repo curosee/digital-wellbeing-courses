@@ -8,7 +8,7 @@ goals:
   - Comprobar cinco ajustes de privacidad en cinco días
   - Escribir a una persona, y no al grupo, después de que te dejaran fuera
   - Guardar pruebas, denunciar, bloquear y contárselo a un adulto cuando la gente se vuelve contra ti en internet
-  - Hacerle una pregunta a un amigo o una amiga antes de darle un consejo, y contárselo a un adulto ese mismo día cuando está en peligro
+  - Hacerle una pregunta a un amigo o una amiga antes de darle un consejo, y contárselo a un adulto ese mismo día cuando tu amigo o tu amiga está en peligro
   - Escribir tu plan para después de un tropiezo, y proponerle un pequeño cambio a un grupo
   - Contar los adultos a los que podrías contárselo y las situaciones en las que sabes tu primer paso, al principio y otra vez al final
 modules:
@@ -22,7 +22,7 @@ modules:
       title: Cinco días, cinco comprobaciones de privacidad
       description: Comprueba un ajuste al día durante cinco días. Los cinco son quién puede escribirte, quién ve tus publicaciones, la ubicación, los seguidores y la verificación en dos pasos.
   - id: y3-m2
-    title: Cuando te dejan fuera o te atacan
+    title: Cuando te dejan fuera o se meten contigo
     summary: Qué hacer cuando un grupo te deja fuera, o se vuelve contra ti.
     badge:
       title: Mano tendida
@@ -47,4 +47,4 @@ modules:
       description: Un grupo probó tu propuesta.
     challenge:
       title: Un grupo prueba una cosa
-      description: Una clase, un equipo o una familia acuerda una regla sobre el móvil durante cinco a siete días, y después decide en conjunto qué hacer con ella.
+      description: Una clase, un equipo o una familia acuerda una regla sobre el móvil para entre cinco y siete días, y después decide en conjunto qué hacer con ella.
