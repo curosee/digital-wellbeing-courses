@@ -1,5 +1,7 @@
 # h2: handover to the writer of modules 3 and 4
 
+**Revision round 1 (names and sheets):** Omar is now Sam (Nour's brother, no age), Nour has no age, Adam is "Sara's father" with no name, and Dani's husband Sam has no name (label "Husband"). The notice sheet, the screen map, the family agreement and "When tempers rise" are no longer linked; the conversation-starters sheet stays. Read the names below in that light; `_cast.md` is current.
+
 Read `_cast.md` first (cast, standing rules, terms). Then the six lessons of modules 1 and 2.
 
 ## The first measure, in its exact words
@@ -49,7 +51,7 @@ To vary the experiment lessons: h2-m3-l3 (seven days, one limit or one shared mo
 | h2-m1-l3 | "Every practice week in this course ends with the same decision" (keep, adjust or drop) | h2-m3-l3 and h2-m4-l2 end with it and link to h2-m1-l3 |
 | `course.yml` | Goals, badge and challenge texts for modules 3 and 4; `minutes: 16` for each is an estimate | Set the real sums. `hours` stays 1 unless the reading passes 75 minutes |
 
-Open threads in the cast, free to use: Maya promised to write to Ines on Monday. Sara now knows that Lina's days feel "empty". Omar's Saturday talk happened: Nour "talked for a long time". Dani knows that Leo talks to nobody but his four team-mates.
+Open threads in the cast, free to use: Maya promised to write to Ines on Monday. Sara now knows that Lina's days feel "empty". Sam's Saturday talk happened: Nour "talked for a long time". Dani knows that Leo talks to nobody but his four team-mates.
 
 Evidence already told, so that h2-m4-l1 recalls it in a sentence and does not tell it twice: `frost-2018` (104 reviews; small benefits, mostly within six months, for drinking, drug use and physical activity; evidence mostly low or very low; nothing between relatives or about screens) is in h2-m2-l1. `beck-2023` is used in h2-m2-l3 for one finding only (58 studies; delivery by health workers ranged from minimal to proficient). Its effect sizes (0.19 up to six months, 0.09 after) are not used yet. `mint-2019-understanding-mi` gives the two definitions (h2-m2-l1, h2-m2-l2) and "not a way to get people to change". Not used yet: `zhu-2024`, `archer-2020`, `miller-1999`, `roozen-2010`, `meyers-2011`, `hellum-2021`, `bottel-2023`, `horita-2024`, `cahill-2010`, `mcgovern-2021`.
 
