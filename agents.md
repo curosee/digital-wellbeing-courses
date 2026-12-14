@@ -1,122 +1,52 @@
-# agents.md — Agent Workflows for Course Development
+# Guide for AI agents
 
-## Overview
+This repository holds the second edition of the CuroSee courses: lessons, translations, source
+cards, check records, and the script that checks them. The first edition is at the tag
+`edition-1`.
 
-This document describes how AI agents and human contributors work together to develop, review, and maintain digital wellbeing course content in this repository.
+## Read first
 
----
+| For | Read |
+| --- | --- |
+| What a course says and how it sounds | [docs/standard.md](docs/standard.md) |
+| How files are written, and every check | [docs/format.md](docs/format.md) |
+| Your role, its prompt, the safety checklist, the records | [docs/playbook.md](docs/playbook.md) |
+| Scoring | [docs/rubric.md](docs/rubric.md) |
+| The fixed help sentences | [docs/help-wording.md](docs/help-wording.md) |
 
-## Agent Roles
+## Red lines
 
-### Content Creator Agent
-**Purpose:** Generate new course content or expand existing outlines into full lessons.
+- No invented fact, statistic, citation, quote, person or expert. A lesson cites only cards in
+  `evidence/sources/`, and a card is written only after its source was opened.
+- No claim that a person or an expert reviewed a text.
+- No diagnosis. No advice on medicine or supplements.
+- No fear, no shame.
+- No help-line or emergency number. Use the fixed wording.
+- A site that refuses automated reading is left alone. No retry, no posing as a browser. Research
+  requests never carry the name of the project or of its owner.
+- Never renumber a published ID within an edition. A lesson taken out goes under `removed` in
+  `catalog.yml`.
+- Every change goes through a pull request.
+- Nobody checks their own work. A "no" on sources or safety is final after two rounds.
 
-**Workflow:**
-1. Read existing courses to understand tone, structure, and schema
-2. Research the topic using peer-reviewed sources and expert frameworks
-3. Draft YML metadata following the established schema
-4. Write MD content with full lessons, exercises, and challenges
-5. Ensure gamification elements (badges, XP, challenges) are included
-6. Submit changes for human review
+## Commands
 
-**Constraints:**
-- Follow the writing style guide in CLAUDE.md
-- Never fabricate statistics — cite real research or omit
-- Keep lessons 5–10 minutes of reading each
-- Every lesson must have a practical exercise or reflection
-- Every module must have a hands-on challenge
-
-### Content Reviewer Agent
-**Purpose:** Review course content for quality, accuracy, and tone.
-
-**Review Checklist:**
-- [ ] Tone is warm, non-judgmental, and empowering
-- [ ] No shame-based or fear-based messaging
-- [ ] Statistics and citations are accurate and current
-- [ ] Exercises are practical and culturally inclusive
-- [ ] YML schema is valid and complete
-- [ ] ID conventions are followed correctly
-- [ ] Gamification elements are present and consistent
-- [ ] Content is translatable (short sentences, no idioms)
-- [ ] Module 1 is marked as free without login
-- [ ] Estimated times are realistic
-
-### Research Agent
-**Purpose:** Find and synthesize evidence to support course content.
-
-**Workflow:**
-1. Search for peer-reviewed studies, meta-analyses, and expert guidelines
-2. Prioritize recent research (last 3–5 years)
-3. Note key statistics, researcher names, and practical implications
-4. Flag areas where evidence is mixed or limited
-5. Store findings in `research/` directory
-
-**Sources to prioritize:**
-- Peer-reviewed journals (JAMA, Pediatrics, JMIR, Cyberpsychology)
-- Health organization guidelines (WHO, AAP, AACAP)
-- Research centers (Center for Humane Technology, Center for Digital Thriving at Harvard)
-- Expert books (Lembke, Alter, Heitner, Weinstein, Haidt)
-
-### Translation Readiness Agent
-**Purpose:** Ensure content is ready for translation into multiple languages.
-
-**Checks:**
-- Sentences are short and grammatically simple
-- No culture-specific idioms or references
-- Consistent terminology throughout (glossary adherence)
-- Lists and bullet points preferred over long paragraphs
-- Headings are clear and descriptive
-
----
-
-## Workflow: Creating a New Course
-
-```
-1. Research     → Gather evidence and expert frameworks
-2. Outline      → Draft YML with modules, lessons, and gamification
-3. Write        → Create full MD content for all lessons
-4. Review       → Check tone, accuracy, structure, and inclusivity
-5. Test         → Verify YML schema validity
-6. PR           → Submit pull request for human review
-7. Merge        → Human approves and merges to main
-8. Sync         → GitHub Actions triggers platform sync
+```bash
+npm ci
+npm run check                           # every course; add --course p1, --translations, --json
+npm test                                # the tests of the checks
+npm run new-lesson -- p1-m2-l3 skill    # the skeleton of a lesson
+npm run claims -- --course p1 --write   # reviews/p1/_claims.csv, generated, never hand-written
+npm run hash -- <file>                  # the source_hash of a file
 ```
 
-## Workflow: Updating Existing Content
+Run `npm run check` before every commit. Each line of its output gives the file, the line, the
+rule and what to do. Fix errors; read warnings.
 
-```
-1. Identify     → Flag outdated stats, broken tone, or missing content
-2. Research     → Find current evidence
-3. Edit         → Update specific sections (minimal changes preferred)
-4. Review       → Verify accuracy and tone consistency
-5. PR           → Submit with clear description of what changed and why
-```
+## Working rules
 
----
-
-## Quality Standards
-
-### Must Have
-- Every claim backed by research or clearly marked as practical guidance
-- Every lesson has a clear learning goal
-- Every module has a practical challenge
-- Tone review passes (no shame, no fear, no judgment)
-
-### Should Have
-- Links to further reading or expert resources
-- Printable worksheet suggestions
-- Gamma slide prompts for visual learners
-
-### Nice to Have
-- Video script suggestions
-- Podcast discussion prompts
-- Community discussion questions
-
----
-
-## File Naming Conventions
-
-- Course folders: `{number}_{slug}` (e.g., `01_why_is_my_kid_glued`)
-- YML files: `{number}.yml` (e.g., `01.yml`)
-- MD files: `{number}_{slug}.md` (e.g., `01_why_is_my_kid_glued.md`)
-- Research files: `{topic}_{year}.md` in `research/` directory
+- Work only in the worktree and on the files you were given.
+- Write in the plain voice of the standard, in the docs too: no dashes as punctuation, no
+  exclamation marks, no emojis.
+- Do not edit a record's verdict that is not yours. Do not hand-edit `_claims.csv`.
+- A change to a check needs a test, and the table in `docs/format.md` must follow.
