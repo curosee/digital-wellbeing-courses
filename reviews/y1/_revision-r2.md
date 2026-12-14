@@ -31,3 +31,11 @@ Cut to 1,200 reading words or under, repeats only; no safety step, fixed sentenc
 - y1-m4-l1 (1,191): the guess explanation's last sentence (the lesson says it); the hand-over line to y1-m4-l2; check 2 "If it does not work, your second adult is on your paper" (check 3 tests it).
 - y1-m4-l3 (1,194): the first paper read out in the scene (the table gives it); "Lina reads the lines one by one"; the sentence on the feed and the home rule in the pointer to y2; "and read them line by line" (the Then line says it).
 - Every lesson is now at or under 1,200 reading words (highest 1,197). Check: 0 errors, 0 warnings.
+
+## Safety confirmation (labels in the help sections)
+
+- y1-m1-l1 `## Get help`: "go to a second adult the same day, such as a teacher, a school nurse or a doctor."; "Never screenshot, forward or show a sexual picture of anyone under eighteen, yourself included, even as proof. Take the same steps if the picture is fake or made with AI." No label left.
+- y1-m1-l1 `## Lesson` (line 68): "Two steps are our own rules: never screenshot, forward or show the picture, and go to a second adult the same day." To stay at 1,200 words: "Today is not finished, so its total says little." cut, "The first steps" became "The steps", and the log's definition was put in one sentence. Now 1,196 reading words, `## Lesson` 598.
+- y1-m4-l1 help-first block: "Never screenshot, forward or show a sexual picture of anyone under eighteen, yourself included." Line 69 still marks it as our rule. 1,191 words.
+- Minor (link to y3-m1-l1 in y1-m1-l1 `## Get help`) not changed: the coordinator asked for no other change.
+- Check: 0 errors, 0 warnings.
