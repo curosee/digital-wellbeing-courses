@@ -109,3 +109,49 @@ Read `docs/curriculum/evidence-answers/cluster-01.md`, `-04`, `-06`, `-07`, `-09
 - The curriculum gives `hours: 2`. Reading time is about an hour, so `course.yml` says 1, as the task asked.
 - Links to y1 work now that its files exist, for example `/courses/see-what-your-phone-does/lessons/y1-m1-l3` (the pause) and `/courses/see-what-your-phone-does/lessons/y1-m2-l1` (what keeps you awake). `y2-m1-l2` links to `/courses/hard-moments-other-people-long-run/lessons/y3-m2-l2`.
 - Source lines for cards opened as an abstract end in "Read as the abstract.", as the brief asks. Copy the citation from the card as it stands: during my run the cards' `citation` gained those words (I did not edit any card), and the check now compares without a warning.
+
+## Stage 2: modules 3 and 4, for the editor
+
+Written on 2026-12-14. The first writer of stage 2 wrote y2-m3-l1, y2-m3-l2, y2-m3-l3 and y2-m4-l1 and was cut off before the record of y2-m4-l1. The second writer checked those four, fixed what is listed in their records under "Last pass", wrote y2-m4-l2, y2-m4-l3 and the three missing records, and set `course.yml`.
+
+### What each lesson of the second half teaches
+
+| Lesson | Format, label | What it teaches | Figure | Shape of the exercise |
+| --- | --- | --- | --- | --- |
+| y2-m3-l1 | setup, `view` | A control for each kind of post: unfollow or mute for followed accounts, "not interested" for suggested posts, one thing added | `loop` | Ten minutes of editing, "Out" and "In" on paper |
+| y2-m3-l2 | verdict, `view` (plan: `guideline`) | Three chatbot rules: what I ask it, what I keep for people, what I never type | `compare` | Three rules written on paper |
+| y2-m3-l3 | experiment, `view` | Two minutes a day for seven days, three out and one in, one mood mark; the first ten posts counted by kind on day 1 and day 7 | none (Maya's count as a table) | A daily two-minute edit and a before and after count of the feed |
+| y2-m4-l1 | skill, `view` (plan: `link`) | A request in four parts (reason, offer, trial, date) and one question after a no | none | Four parts written, one request made |
+| y2-m4-l2 | experiment, `view` | A rule with an end point and a first move, chosen before you start; or the home trial | `steps` | A rule written before the first evening, a line only when it breaks, a reading on the review date (with the parent for a home trial) |
+| y2-m4-l3 | review, `view` (plan: `trial`) | The first measure again, word for word; keep one setting, change one thing; a third look in thirty days; y3 | `timeline` (Lina's day, set up) | The two lines again, side by side with the first paper |
+
+Hours: the twelve lessons add up to 69 minutes, so `hours` stays 1. Module minutes are 17, 16, 18 and 18.
+
+### Promises kept
+
+- The first measure is repeated in y2-m4-l3 in the exact words of y2-m1-l1, with both ways of filling in the count (log or paper tally). The review says that delivery times move notifications and do not remove them.
+- y2-m3-l3 and y2-m4-l2 end with keep, adjust or drop and link to y2-m1-l3, with no second full explanation.
+- y2-m4-l1 is the lesson that y2-m2-l1 promised ("the last module shows how to ask for a change").
+- The course.yml goals on the feed, the chatbot rules, the request and the two numbers are met by y2-m3-l1, y2-m3-l2, y2-m4-l1 and y2-m4-l3.
+- Links to y3 work: y2-m4-l2 links to y3-m4-l1 (the home of what to do after a slip), and y2-m4-l3 links to the course page of `hard-moments-other-people-long-run`.
+
+### What stage 1 lessons still need (not edited by stage 2)
+
+- **The fixed sentence for a teenager about themselves is missing from all six lessons of modules 1 and 2.** `docs/help-wording.md` now asks for it under `## Get help`, copied as it is: "If you think about hurting yourself or about not wanting to be alive, tell an adult you trust today." It is most needed in y2-m2-l2 ("you feel that you cannot go on"), y2-m2-l1 and y2-m2-l3 ("the night is when you feel low, worried or afraid"), and y2-m1-l1, the home of the help rule, which names mood. Every lesson of modules 3 and 4 has it.
+- **y2-m2-l1 wrote its own sentence about a friend** ("A friend's safety is too much for one person to carry. Tell an adult you trust today, even if your friend asked you to keep it secret."). The fixed sentence for a teenager about a friend should replace or follow it: "If a friend talks about hurting themselves or not wanting to be alive, tell an adult you trust today, even if they asked you to keep it secret."
+- Nothing in modules 1 and 2 had to be contradicted by the second half.
+
+### Labels that differ from the plan in the second half
+
+`y2-m3-l2` `guideline` to `view` (our frame of three rules; see its record), `y2-m4-l1` `link` to `view` (no study of a dated trial, answer 6.5), `y2-m4-l3` `trial` to `view` (a review teaches no trialled action). `y2-m3-l1`, `y2-m3-l3` and `y2-m4-l2` are `view`, as planned.
+
+### Sources the second half needed and did not have
+
+- An independent test of feed controls ("not interested", mute, reset). The Mozilla Foundation audit of YouTube's controls has no card.
+- A dated help page for "mute" on any feed app (y2-m3-l1 describes mute without a card, with "where the app has it").
+- Any study that compares an end point with a clock time for stopping a game or a series (y2-m4-l2 says so).
+- Any study of a teenager's request to change a home rule (y2-m4-l1 says so).
+
+### Help first
+
+No lesson of this course puts `## Get help` first. The course sets things up on ordinary days. The lessons a reader in distress is most likely to open are y2-m3-l2 (a chatbot at night) and y2-m4-l1 (fear at home); both keep `## Get help` at the end, with both fixed sentences, and y2-m4-l1's help section opens with "This lesson is for a home where asking is safe" and sends the reader to another adult today. An editor who expects readers in danger to land on y2-m4-l1 could move its help section first.

@@ -57,7 +57,7 @@ modules:
     title: Your feed and AI chatbots
     summary: Tell your feed what you want to see, decide what an AI chatbot is for, and edit your feed for seven days.
     free: false
-    minutes: 17
+    minutes: 18
     lessons:
       - y2-m3-l1
       - y2-m3-l2
@@ -74,7 +74,7 @@ modules:
     title: Rules you make and rules at home
     summary: Ask a parent or carer to change a rule, run one rule for seven days, and take your two numbers again.
     free: false
-    minutes: 17
+    minutes: 18
     lessons:
       - y2-m4-l1
       - y2-m4-l2

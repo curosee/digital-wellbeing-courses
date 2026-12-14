@@ -1,4 +1,4 @@
-# Handover: s3, modules 1 and 2 written, modules 3 and 4 to write
+# Handover: s3, modules 1 and 2 (stage 1) and modules 3 and 4 (stage 2)
 
 For the writer of s3-m3 and s3-m4. Read `_cast.md` first: it holds the cast and the home of each
 standing rule.
@@ -177,3 +177,54 @@ explains it as bringing a change back when it stops. s3-m3-l1 introduces "slip".
   `docs/help-wording.md`, in this order: the danger sentence, then the sentence for an adult
   about themselves ("If you think about hurting yourself or about not wanting to be alive, get
   help today. Tell someone you trust, and do not stay alone with it."). No digit in that section.
+
+## Stage 2: modules 3 and 4 (notes for the editor)
+
+The first writer of modules 3 and 4 wrote all six lessons and was cut off before the records, the
+cast and this section. A second writer checked each lesson, fixed what is listed below, wrote the
+six records and updated `_cast.md`. `node scripts/check.mjs --course s3`: 0 errors, 0 warnings.
+
+### What stage 2 changed in modules 3 and 4
+
+- The third flatmate was Sam; now Ali (s3-m3-l1, s3-m4-l1, s3-m4-l2). Sam is Maya's manager in
+  s2-m4-l1 and s2-m4-l2.
+- s3-m3-l1: the "I have failed" idea is now named as borrowed from research on relapse; evidence
+  passage trimmed.
+- s3-m3-l2: the harkin-2016 passage cut to one sentence and a link to its home, s1-m4-l1.
+- s3-m3-l3: Adam now tells Maya his three sentences before he switches the limit back on (the old
+  opening referred to a talk that no lesson showed); shiffman-1996 "comes near" a same-day restart.
+- s3-m4-l3: reading time cut from about 6.7 to 6.0 minutes; one closing line rewritten.
+
+### Labels against the plan
+
+- s3-m4-l1 `link` to `view` (no trial of a rule agreed between adults; ni-2025 is about couples).
+- s3-m3-l1, s3-m3-l2, s3-m3-l3, s3-m4-l2, s3-m4-l3 stay `view`, as planned.
+
+### Promises of this file, kept
+
+- The first measure is repeated word for word in s3-m4-l3, with the same cut-off. s3-m3-l3 adds "a
+  reduced day counts as a day kept", and the review repeats it: the cut-off is the same, but the
+  second count is a little easier. Decide whether to keep it.
+- A "gone" change is used in s3-m3-l1 and s3-m3-l3; "three days are a fact" is the reduced version
+  of s3-m3-l3. Tasks of s3-m3-l1, s3-m3-l2 and s3-m4-l1 take five, two and a few minutes.
+- Every `## Get help` of modules 3 and 4 gives the help rule in one sentence with the link to
+  s3-m1-l1, then the two fixed sentences. No lesson of modules 3 and 4 puts help first; s3-m4-l1
+  (control by a partner) was the nearest case and sends that reader to `## Get help` before the
+  exercise.
+- Leo's limit date (s3-m1-l2) and Nour's last day are picked up in the review.
+
+### Stage 1 lessons: what they still need
+
+- **Names across the pathway.** s1 and s2 were not compared when modules 1 and 2 were written.
+  Four names are two people: Sara (s1, s2: 34, hospital shifts, married to Dani; s3-m2: 24, new in
+  a city, lives alone), Omar (s1, s2: 27; s3-m2-l2: 38, family abroad), Dani (s1: Sara's husband;
+  s3-m2-l2: 40, Omar's friend from work), Nour (s2-m1-l2: Omar's mother; s3-m1-l2 and the review:
+  Leo's colleague, 34). Ines (s3: Sara's cousin) fits s1, where Sara has an unnamed cousin, only if
+  Sara is the same person. Modules 3 and 4 use Leo, Nour (check question 1 of the review), Adam,
+  Maya, Lina and Ali, all consistent with s1 and s2 except Nour. The fix belongs in stage 1 (rename
+  the s3 Sara, Ines, Omar, Dani and Nour, and Nour in s3-m4-l3 with them).
+- s3-m2-l3, `## Get help`: "Leave the card for that day." is appended to the paragraph of the fixed
+  sentence for an adult about themselves. The fixed words are intact; move the added sentence to
+  its own paragraph if the fixed sentence must stand alone.
+- s3-m1-l1 reads at about 6.1 minutes (1,213 words), just over six.
+- The help sentences of modules 1 and 2 are the fixed ones; nothing to change there.

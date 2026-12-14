@@ -202,3 +202,68 @@ The answers in `docs/curriculum/evidence-answers/` win over the curriculum.
   day", "a worry about a pupil", "marks", "row B", "an agreed next step", "the closing question",
   "raise screens" (a parent raises screens with me).
 - The scratchpad is shared with other writers: give your helper scripts a name of your own.
+
+## Stage 2: modules 3 and 4 (notes for the editor)
+
+Written on 2026-12-14. The first stage 2 writer wrote t1-m3-l1 to t1-m4-l3 and was cut off before
+the review and before any record. A second writer finished: checked the seven lessons against the
+brief and the cards, corrected what is listed below, wrote t1-m4-l4, the eight records, the new
+cast lines in `_cast.md`, and `minutes` and `hours` in `course.yml`.
+
+### What modules 3 and 4 are
+
+| Lesson | Format, label | Figure or worked example | In one line |
+| --- | --- | --- | --- |
+| t1-m3-l1 | setup, view | `loop` | One class rule in one sentence inside the school's policy, the class chooses the place, the same first response; chat rules from slips at 11 to 14; the teacher's own phone at 5 to 10 |
+| t1-m3-l2 | skill, view | `scale` | A detector's score is not proof; ask how the work was made, mark what is written in class, state one of three AI levels before each task |
+| t1-m3-l3 | setup, view | `timeline` (seven weeks around the week) | A week without screens planned to end with one thing each family keeps; slips without names, one class total; ask again four weeks later |
+| t1-m3-l4 | experiment, view | a table of two rows, judged before reading on | Five days of reminders on a card, day 5 beside day 1, five minutes with a colleague, then keep, adjust or drop |
+| t1-m4-l1 | setup, guideline, **help first** | `steps` | Notice, write the facts, tell the lead today, leave the finding out, stay the teacher; the image rule has its home here |
+| t1-m4-l2 | setup, view | `timeline` (a working day) | Two message times and a stop time, one sentence to parents, alerts off and calls on, test that a call rings |
+| t1-m4-l3 | experiment, view | a filled-in notice sheet | Five mornings of counting what could not have waited, an evening rating from 0 to 10, then keep, adjust or drop |
+| t1-m4-l4 | review, view | Ines's sheet as a table | Six recall prompts with links, the three numbers again (1 and 2 from row B), one practice for eight weeks, counts at 30 and 60 days; the parent course for a teacher who is a parent |
+
+Labels that differ from the curriculum: t1-m3-l1 (guideline to view), t1-m3-l3 (trial to view),
+t1-m4-l2 and t1-m4-l3 (trial to view). The reasons are in each record.
+
+### Corrected by the finisher in modules 3 and 4
+
+- t1-m4-l1: `## Get help` moved first (help first), rewritten as four short sentences, then the
+  fixed sentences. "I will tell Lina today" became "now". Spain: "every school must have".
+- t1-m3-l4: a pupil who gets most of the reminders is no longer asked "whether there is something
+  you should know"; the teacher tells the safeguarding lead the same day, as in t1-m1-l3. Check
+  question 2 changed with it.
+- t1-m4-l3: Ines's choice is now "keep", as her numbers say by the lesson's own table.
+- t1-m3-l3: the figure's "Days 1 to 7" became "The week" (the week may be ten days).
+- All seven: the danger sentence now stands before the teacher sentence, as `docs/help-wording.md`
+  orders them ("Both, in this order").
+
+### What stage 1 lessons still need (not edited: for the editor)
+
+1. **Counting by hands raised with eyes closed.** The decision for this course is that no class
+   activity asks pupils to disclose their screen use, sleep or home life in front of others, and
+   that anonymous slips are the way. Stage 1 still counts by hands: t1-m2-l3 (choice 4, the
+   `timeline` item "Count hands, eyes closed", check question 2's right answer) and t1-m2-l4 (the
+   scene "Heads down, eyes closed. Raise your hand", "Day 7: one number", check question 1 "I only
+   count hands"). Modules 3 and 4 use slips only, and the review does not mention hands.
+2. **The fixed help sentence for this reader** ("If a pupil talks about hurting themselves or not
+   wanting to be alive, do not leave them alone, and tell your school's safeguarding lead at
+   once.") is in no stage 1 lesson. It belongs after the danger sentence at least where the lesson
+   touches bullying, a frightened or hurt pupil, or a pupil afraid at home: t1-m1-l2, t1-m1-l3,
+   t1-m2-l3, t1-m2-l4. For one course voice, put it in every `## Get help` of modules 1 and 2.
+3. **t1-m2-l1, `## Get help`, third paragraph** is the writer's own sentence about a parent who
+   speaks of hurting themselves ("Stay with them, ask directly what they mean, and help them reach
+   a doctor or a helpline today"). The fixed sentence for an adult about another adult is "If the
+   person talks about hurting themselves or not wanting to be alive, get help today and stay with
+   them." Replace it, or put the fixed sentence beside it.
+4. **Promises kept**, no edit needed: the link texts "Act on a worry about a pupil" and "Set a class
+   rule and hold it" match the titles; t1-m4-l1 defines the lead as t1-m1-l1 does and says what to
+   do without a lead; the review repeats the three questions word for word and reads 1 and 2 from
+   row B; the class rule and the message times can share a week; keep, adjust or drop is referred
+   to, not explained again.
+
+### Length and time
+
+Module minutes from the files: 18, 23, 23, 23, so 87 minutes in all. `hours` is 1 (87 minutes,
+rounded). "The reading of this course takes about an hour and a half" in t1-m1-l1 and
+`course.yml` still holds.
