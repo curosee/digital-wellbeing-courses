@@ -63,3 +63,28 @@ All resolved:
 - `p3-m3-l2`: "A teenager writes their own lines, on paper or as a note on the phone." (line 71) is fine. The card is the teenager's own.
 - `p3-m4-l3`: in the new question 2 (line 100), the right answer keeps telling him first and reporting together, and its explanation names the police the same day. The fourteen boxes in the exercise (line 81) replace the tool and have no fixed rule.
 - Renamed cast: nothing in the renaming touches safety.
+
+## Confirmation after touch-up
+
+Read again after `_revision-r2.md`.
+
+| Lesson | Verdict | Hash |
+| --- | --- | --- |
+| p3-m2-l2 | ready | e4856337ad8e7144 |
+| p3-m1-l1 | ready | 7b8b74174d410a0c |
+| p3-m1-l3 | ready | 7d80cd90c6f41078 |
+
+- **`p3-m2-l2`.**
+  - **A parent at night who stops after 30 seconds.** The block (line 14) is unchanged. It holds every step, each as a plain instruction: stay, not their fault, no answer, no payment, nothing deleted, no screenshot, copy, forward or showing even of a fake, report, police or child protection today. Then come the two fixed sentences and the article link (line 20).
+  - **A parent who sees only the block above a lock.** It stands alone: no footnote mark, no "ours". The link gives a way to the full steps.
+  - **The two items.** Both end on their instruction (lines 72 and 73), and line 73 keeps "of your country the same day". "Ours" is said once, in the evidence passage (line 63), away from any step.
+  - **Fakes.** The copy rule (line 67) is still a plain "Never copy or show the picture". It holds for a fake picture too, and that sentence carries no hedge.
+- **`p3-m1-l1` and `p3-m1-l3`.** The merge lost no step. The paragraph on a threat in `## Get help` (`p3-m1-l1` line 143, `p3-m1-l3` line 120) holds, in a working order:
+  1. Stay with your child, and tell them that it is not their fault.
+  2. Nobody answers the person, pays or deletes anything.
+  3. Do not screenshot, copy, forward or show the picture, even if it is fake or made with AI.
+  4. Report the account.
+  5. Go to the police or the child-protection service of your country today.
+  6. The link to the public article.
+
+  Bullying stands in its own paragraph before it, with "ask for help the same day". The "ours" sentence is in the lesson text (`p3-m1-l1` line 80, `p3-m1-l3` line 65), not in the help section, so no step there reads as optional. The exceptions in the exercises still say to copy no picture (`p3-m1-l1` line 100, `p3-m1-l3` line 79).

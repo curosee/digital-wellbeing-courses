@@ -563,7 +563,24 @@ export function parseBody(rawLines, offset = 0) {
       previousText = false;
       continue;
     }
+    // A shorter underline under text is a setext heading too ("Title" over "-" or "==").
+    if (previousText && /^ {0,3}(?:=+|-+)[ \t]*$/.test(line.text)) {
+      issues.push({ rule: 'lesson.heading-level', line: line.n, message: 'A line of - or = under text makes a heading. Remove it; sections start with the reserved ## headings.' });
+      previousText = false;
+      continue;
+    }
     previousText = line.text.trim() !== '';
+
+    // Headings the site renders but its section split (column zero only) would not see: they could
+    // pull the next section into the one before, for example into a help block shown first.
+    if (/^ {1,3}#{1,2}(?:[ \t]|$)/.test(line.text)) {
+      issues.push({ rule: 'lesson.heading-level', line: line.n, message: 'A heading must start at the beginning of the line, with no space before the #. Remove the spaces.' });
+      continue;
+    }
+    if (/^ {0,3}(?:(?:>[ \t]*)+|(?:[-*+]|\d{1,9}[.)])[ \t]+)#{1,2}(?:[ \t]|$)/.test(line.text)) {
+      issues.push({ rule: 'lesson.heading-level', line: line.n, message: 'A # or ## heading inside a blockquote or a list is not allowed. Use bold text, or a reserved ## heading at the start of the line.' });
+      continue;
+    }
 
     if (/^#[ \t]/.test(line.text)) {
       issues.push({ rule: 'lesson.heading-level', line: line.n, message: 'A level-1 heading is not allowed: the title is in the front matter. Remove this line.' });

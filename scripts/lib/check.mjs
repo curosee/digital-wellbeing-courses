@@ -359,6 +359,13 @@ function checkBodyCommon(run, ctx, split) {
         run.add('help.number', file, line.n, 'A digit in "## Get help". Never type a help-line or emergency number: they change and differ by country. Write any other number as a word.', extra);
       }
     }
+    // Help first: the site also shows this block alone, above the lock of a lesson the reader may not
+    // open yet, without the sources. A mark there would lead nowhere.
+    if (body.helpFirst) {
+      for (const mark of body.marks.filter((entry) => entry.section === 'Get help')) {
+        run.add('help.footnote', file, mark.line, `A "## Get help" that comes first carries no footnote mark ([^${mark.id}]): it is shown alone, without the sources, on a locked lesson. Remove the mark; cite the source in "## Lesson".`, extra);
+      }
+    }
   }
   for (const section of body.sections) {
     if (section.heading === 'Sources' || section.heading === 'Get help') continue;

@@ -2,7 +2,7 @@
 
 Second-agent check of the twenty reader sentences in `docs/help-wording.md` ("Course lessons: who the reader is"). Each back-translation below was written from the sentence alone, before reading `reviews/_help-wording-translation.md`. Checked against the English source, the top table and teen table of the same file, and `docs/standard.md` ("Registers", "Safety", "Written to be translated").
 
-Result: **19 pass, 1 fail** (`fr`, adult about themselves).
+Result: **19 pass, 1 fail** (`fr`, adult about themselves). The row added later (adult, about a child who is not their own) is checked at the end: all 4 pass, so **23 pass, 1 fail** in all.
 
 Mechanical checks: the `fa` cells contain no Arabic-only letters (no ي, ك, ى, ة). They use ZWNJ in می‌کنید، می‌زند، می‌کنی، دانش‌آموزی، بی‌درنگ and مدرسه‌تان, the Persian comma ، and the standard spelling مسئول. They need no ezafe mark (no ezafe after a final ه). In the `ar` cells, the diacritics are correct and sparse: the shadda in فكّر and تحدّث, tanwin on شخصًا، بالغًا، فورًا، سرًّا (fathatan before shadda, as خطًّا in the top table), and تُبقي. The wording for self-harm and not wanting to be alive matches the top table in each language: fr _se faire du mal / ne plus vouloir vivre_, es _hacerse daño / no querer vivir_, ar _إيذاء نفسه / عدم رغبته في الحياة_, fa _آسیب زدن به خود / نخواستن زندگی_.
 
@@ -64,3 +64,29 @@ Reason: _ne gardez pas cela pour vous_ ("do not keep it to yourself") repeats _p
    - Adding "or the principal or counsellor" in fa alone would add to the source and break the rule that all five languages say the same thing.
    - The gap is real in every language: many schools in Arabic-, Spanish- and French-speaking countries have no designated lead either. If a fallback is wanted ("…or, if there is none, the head of your school"), add it to the `en` source and to all five languages together, then check them again.
    - _کودکان_ covers pupils up to 18 in the same legal sense as fr _l'enfance_ and ar _الطفل_, so no change is needed there.
+
+## Added row: an adult, about a child who is not their own
+
+Source: "If a child talks about hurting themselves or not wanting to be alive, get help today, stay with them, and tell their parent or carer." Back-translations were written from each sentence before reading the translator's notes. Mechanical checks are clean. The fa cell has no Arabic-only letters and has ZWNJ in می‌زند and می‌کند. The ar cell has a correct shadda in تحدّث. The wording for self-harm and not wanting to be alive matches the top table in each language.
+
+| Reader | Language | Verdict | Back-translation (literal) |
+| --- | --- | --- | --- |
+| Adult, a child not their own | `fr` | pass | If a child talks of doing himself harm or of no longer wanting to live, ask for help today, stay with him and alert his parents or the person who looks after him. |
+| Adult, a child not their own | `es` | pass | If a child (m.) talks of doing himself harm or of not wanting to live, look for help today, stay with him and notify his mother, his father or whoever looks after him. |
+| Adult, a child not their own | `ar` | pass | If a child talks about harming himself or about his not wanting life, then ask (pl.) for help today, and stay (pl.) with him, and tell (pl.) one of his two parents or whoever looks after him. |
+| Adult, a child not their own | `fa` | pass | If a child talks about harming oneself or not wanting life, get help this very day, stay beside them, and inform their father or mother or someone who takes care of them. |
+
+Each sentence keeps "today", "get help", "stay with them" and "tell":
+
+- `fr`: _prévenez_ ("alert") is as strong as the _prévenez_ in the teacher row.
+- `es`: _avisa_ ("notify").
+- `ar`: أخبروا ("tell").
+- `fa`: خبر دهید ("inform").
+
+Every reader is addressed as an adult (fr _vous_, es _tú_, ar plural, fa شما). The child takes the generic masculine in fr, es and ar, as ruled for the pupil above.
+
+Rulings on the translator's doubts:
+
+1. **`fr` _ses parents_ for "their parent": accepted.** _Prévenir ses parents_ is the ordinary French way to say "tell the child's family". A reader whose grandchild or niece lives with one parent tells that parent and does not feel excluded. _Ou la personne qui s'occupe de lui_ covers a child in someone else's care, so the "or carer" case is kept. _Son parent_ would be rare and ambiguous ("relative"), and _l'un de ses parents_ would wrongly suggest telling only one of two.
+2. **`es` _a su madre, a su padre o a quien lo cuide_: accepted.** It is natural and repeats _a_ correctly before each person. It fits one-parent families better than _sus padres_, and _quien lo cuide_ covers any carer.
+3. **`fa`, two «یا» in a row: accepted.** _پدر یا مادرش یا کسی که…_ is normal spoken and written Persian for a list of alternatives, and nobody would find it foreign. A comma (_پدر یا مادرش، یا کسی که…_) is optional, not needed. _والدینش_ would be more formal and assume two parents, so the translator was right not to use it.

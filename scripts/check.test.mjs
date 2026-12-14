@@ -317,6 +317,11 @@ cases('lesson: headings and sections', [
   ['a ### heading outside Lesson', 'lesson.heading-level', (t) => t.replace(L1, 'Have this conversation tonight', '### Tonight\n\nHave this conversation tonight')],
   ['a --- line', 'lesson.heading-level', (t) => t.replace(L1, '## Try it', '---\n\n## Try it')],
   ['a setext heading', 'lesson.heading-level', (t) => t.say(L1, 'A heading under text\n=====')],
+  ['a short setext underline', 'lesson.heading-level', (t) => t.say(L1, 'A heading under text\n-')],
+  ['an indented ## heading', 'lesson.heading-level', (t) => t.replace(L1, '## Try it', ' ## Try it')],
+  ['an indented # heading', 'lesson.heading-level', (t) => t.say(L1, '   # A title')],
+  ['a ## heading in a blockquote', 'lesson.heading-level', (t) => t.say(L1, '> ## Your guess')],
+  ['a ## heading in a list item', 'lesson.heading-level', (t) => t.say(L1, '- ## Your guess')],
   ['text before the first heading', 'lesson.heading-level', (t) => t.replace(L1, '## Your guess', 'A few words first.\n\n## Your guess')],
   ['a required section is missing', 'lesson.section-required', (t) => t.replace(L1, /## Takeaway\n\n[^\n]+\n\n/, '')],
   ['a section is empty', 'lesson.section-required', (t) => t.replace(L1, /(## Takeaway\n\n)[^\n]+\n/, '$1')],
@@ -789,6 +794,32 @@ describe('help first', () => {
       t.replace(L1, '## TA', '## Check yourself');
     });
     fires(result, 'lesson.heading-order', { file: L1 });
+  });
+
+  test('a help block that comes first carries no footnote mark', () => {
+    const result = check((t) => {
+      t.write(L1, moveHelp(t.read(L1), '## Your guess'));
+      const id = /\[\^([^\]\s]+)\]/.exec(t.read(L1).split('## Lesson')[1])[1];
+      t.replace(L1, /(## Get help\n\n[^\n]*?)(\.?)\n/, `$1$2[^${id}]\n`);
+    });
+    const [mark] = fires(result, 'help.footnote', { file: L1 });
+    assert.match(mark.message, /locked lesson/);
+  });
+
+  test('a footnote mark in help at its usual place is not this rule', () => {
+    const result = check((t) => {
+      const id = /\[\^([^\]\s]+)\]/.exec(t.read(L1).split('## Lesson')[1])[1];
+      t.replace(L1, /(## Get help\n\n[^\n]*?)(\.?)\n/, `$1$2[^${id}]\n`);
+    });
+    quiet(result, 'help.footnote');
+  });
+
+  test('a heading hidden after help first is an error', () => {
+    const hidden = check((t) => {
+      t.write(L1, moveHelp(t.read(L1), '## Your guess'));
+      t.replace(L1, '## Your guess', ' ## Your guess');
+    });
+    fires(hidden, 'lesson.heading-level', { file: L1 });
   });
 
   test('a translation keeps help where the English lesson has it', () => {

@@ -10,6 +10,7 @@
 - (3, as the coordinator limited it) y1-m1-l1: the section "If someone threatens you" is gone from the middle of the lesson. Two sentences now stand at the end of `## Lesson`. They keep all three footnotes and name both of our own rules.
 - (2, first half) y1-m1-l2: "We sort them in two groups."
 - (6) y1-m1-l3: tally marks "under Opened or under Left" (pause step 5, the paragraph after it, the Then line, check 1). In `course.yml` the badge is renamed "Your own choice". In y1-m4-l1, "made her aunt stop and listen".
+- (10) The `spicer-2021` footnote in y1-m1-l2 copies its card, which another editor had corrected (2022; online 2021; read in the authors' accepted manuscript). The sync script applied it. This record listed it as skipped by mistake.
 - (10, first half) y1-m2-l1: "They also agreed that changes in habits may soften the effect of screens on sleep." This is the card's third point of consensus (`hartstein-2024`).
 
 ## Skipped
@@ -18,4 +19,8 @@
 - (7) The reader's sentence in y1-m1-l2 and y1-m1-l3: it would touch `## Get help`. y1-m1-l1 already carries it for the free module.
 - (8) Cutting the evidence passages and varying the openings: this restructures the lessons. Every lesson is already at or under 1,200 words, and `minutes` is right.
 - (9) New visuals for y1-m4-l3 and y1-m1-l3: restructuring.
-- (10, second half) The citation of `spicer-2021` (2022, online 2021, accepted manuscript): the footnote copies the card, and other courses cite that card. A card change needs a sources check.
+
+## Final verification (`_final-verification.md`)
+
+- y1-m4-l1: the help-first block now reads, still in four sentences: "If something online frightens you now, or someone threatens you or asks for pictures or money, it is not your fault. Tell an adult you trust today, such as a parent, a relative, a teacher or a school nurse, even if you were told to keep it secret. If the first adult does not help, go to a second adult the same day. Do not answer, do not pay, send nothing more, delete nothing, and never screenshot, forward or show a sexual picture of anyone under eighteen, yourself included."
+- y1-m4-l3 check 3: the first wrong option is now "Most reviews called the link strong. Cause is not shown." `[x]` and the explanation are unchanged; its first sentence (most reviews: weak or inconsistent) refutes the option.

@@ -41,7 +41,7 @@ export const RULES = [
   { id: 'lesson.minutes-words', severity: 'warning', group: 'Lesson', text: '`minutes` fits the words to read at 200 words a minute (within 15%, or the nearest whole minute)' },
   { id: 'lesson.heading-unknown', severity: 'error', group: 'Lesson', text: 'Every `##` heading is one of the seven reserved headings, spelled exactly' },
   { id: 'lesson.heading-order', severity: 'error', group: 'Lesson', text: 'Reserved headings come in the fixed order, each once. `## Get help` may stand first instead (help first)' },
-  { id: 'lesson.heading-level', severity: 'error', group: 'Lesson', text: 'No `#` heading, no `####` or deeper, `###` only inside `## Lesson`, no `---` or `===` line, no text before the first heading' },
+  { id: 'lesson.heading-level', severity: 'error', group: 'Lesson', text: 'No `#` heading, no `####` or deeper, `###` only inside `## Lesson`, no `---` or `===` line and no `-` or `=` line under text, no heading indented or inside a blockquote or a list, no text before the first heading' },
   { id: 'lesson.section-required', severity: 'error', group: 'Lesson', text: 'The sections the format requires are there and not empty' },
   { id: 'lesson.sources-required', severity: 'error', group: 'Lesson', text: '`## Sources` is there when the body has a footnote mark or `evidence` is not `view`' },
   { id: 'lesson.words', severity: 'error', group: 'Lesson', text: '`## Lesson` has 350 to 650 words' },
@@ -100,6 +100,7 @@ export const RULES = [
   // ------------------------------------------------------------------------------------ help
   { id: 'help.number', severity: 'error', group: 'Help', text: 'No digits in `## Get help` and no phone or help-line number anywhere in a lesson' },
   { id: 'help.wording', severity: 'error', group: 'Help', text: '`## Get help` holds the fixed sentence of its language from `docs/help-wording.md`' },
+  { id: 'help.footnote', severity: 'error', group: 'Help', text: 'A `## Get help` that comes first (help first) carries no footnote mark' },
 
   // ---------------------------------------------------------------------------- translations
   { id: 'translation.missing', severity: 'error', group: 'Translations', text: 'Every English `course.yml` and lesson has a file in each locale of `catalog.yml`' },

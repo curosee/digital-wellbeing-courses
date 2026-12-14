@@ -37,3 +37,11 @@ Dialogue: recast where a line read like writing, with no contractions (the stand
 Also: h2-m4-l1 "Of the 14 studies, 12 were rated weak." now stands alone, after the alcohol-and-drugs sentence (scorer, dimension 1). Length in h2-m4-l1 paid by "Here is what was tested.", "It is taught in individual or group sessions, or through a book.", ", and that is our view" and a shorter frost sentence; in h2-m4-l3 by two short trims in the text and question 5.
 
 Not done: change 9's printables (site work, as decided).
+
+## Confirmation fixes (after `_sources-r2.md`, "Confirmation after the third pass")
+
+- h2-m4-l1: the limit now reads "Nor did we find one for this course's other moves: the opening line, practice on small subjects, the limit, the timed talk, or a shared moment between two adults. All are our view." (moreno-2021 tested a plan between parents and teenagers). The links in the other lessons ("our view", "module 4 says what was tested") agree with it.
+- h2-m4-l1: Cahill "last searched in 2010", "We read its abstract, and we found no newer version."; card `cahill-2010` `limits` corrected as the check gives it.
+- h2-m4-l1: Frost recall "found small, mostly short benefits in only a few of its comparisons, and most of its evidence was weak."
+- h2-m1-l2: summary "We think a first sentence ..."; guess "Which first sentence leaves her friend the most room to answer?"; caption "Our own examples, not a study. ...". The goal claims nothing.
+- Length in h2-m4-l1: the first sentence of the evidence section folded into the Frost sentence, "By that measure Sofia's month gave her something." cut, "Did you learn one thing?", "what you can check yourself". Lesson 599, reading 1,195.
