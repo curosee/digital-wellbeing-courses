@@ -22,3 +22,12 @@ Touch-up before scoring, 2026-12-14. Check: 0 errors, 0 warnings (14 notes, `car
 - Not changed, as instructed (change nothing else): sources minors in y1-m2-l1 ("lead author") and y1-m2-l2 ("time of day"), and the cards to correct (`hartstein-2024` limits, `spicer-2021` extracts).
 
 Reading time: `minutes` is 6 or less in every lesson. Word estimates: y1-m1-l1 6.2 (new sourcing paragraph, `## Lesson` 599 words), y1-m4-l1 6.2, y1-m4-l3 6.2 (unchanged), all within the check's tolerance.
+
+## Reading time (coordinator, after round 2)
+
+Cut to 1,200 reading words or under, repeats only; no safety step, fixed sentence, "our own rule" mark, decision rule or footnoted fact cut.
+
+- y1-m1-l1 (1,197): check 1 "Once you have seen the figure ..."; check 2 "The code belongs to the adult who set it" (said in the lesson); check 3 "It is a starting point and not a verdict" (line 60 says it); "The next lesson starts from the first app on your list" (the lesson's last line says it); "That is my first measure" in the fallback, which now matches y1-m4-l3 word for word.
+- y1-m4-l1 (1,191): the guess explanation's last sentence (the lesson says it); the hand-over line to y1-m4-l2; check 2 "If it does not work, your second adult is on your paper" (check 3 tests it).
+- y1-m4-l3 (1,194): the first paper read out in the scene (the table gives it); "Lina reads the lines one by one"; the sentence on the feed and the home rule in the pointer to y2; "and read them line by line" (the Then line says it).
+- Every lesson is now at or under 1,200 reading words (highest 1,197). Check: 0 errors, 0 warnings.
