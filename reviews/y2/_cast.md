@@ -15,11 +15,13 @@ Lina, Maya and Nour keep the age and the family they have in `reviews/y1/_cast.m
 | Nour's sister | 11 | Not named. Sleeps in the same room | y2-m2-l1, y2-m2-l3 |
 | Nour's mother | adult | Works some nights. Calls once to test that the phone rings from the shelf | y2-m2-l1 |
 | Leo | 13 (as in y1) | Lives with his father and his older sister (y1). Plays in a team with a coach. At 1.00 tells a chatbot about an argument with a friend who left him out of the team; tells his father at breakfast | y2-m3-l2 |
-| Sara | 14 (as in y1, where she tells her aunt) | Lives with her mother. Every phone goes on the kitchen shelf at 21.00. Asks for 22.00 on school nights; her mother says no, with a condition: the phone on the shelf at nine until the 15th, without being asked | y2-m4-l1 |
+| Sara | 14 (as in y1, where she tells her aunt) | Lives with her parents (y1); in y2 she asks her mother, who made the rule. Every phone goes on the kitchen shelf at 21.00. Asks for 22.00 on school nights; her mother says no, with a condition: the phone on the shelf at nine until the 15th, without being asked | y2-m4-l1 |
 | Sara's mother | adult | Not named. Made the rule of 21.00. "Ask me then. I promise nothing." | y2-m4-l1 |
 | Omar | 15 (as in y1) | Lives with his father (y1). Plays an online football game with two friends from his class. Rule "until 21.00" broke in the middle of a match; new rule, two matches, said to his friends before the first | y2-m4-l2 |
 
 Names from the brief's list that are still free in this course: Adam, Ines, Sam. In y1, Ines is Maya's adult cousin, aged 24.
+
+Day counting (revision round 1): "day 1" is the first day of every experiment in y2; the reading before a setting is "before" (y2-m1-l3), not "day 0".
 
 ## Standing rules
 
@@ -27,12 +29,12 @@ Each rule is stated in full in one lesson, its home. Every other lesson gives it
 
 | Rule | Home | In full |
 | --- | --- | --- |
-| The help rule | y2-m1-l1, `## Get help` | If your phone, or something that arrives on it, costs you sleep, school, friends or your mood, that is enough to tell an adult you trust and to ask a doctor. No second sign, no waiting. The adult can be a parent or a carer, an aunt or an uncle, a grandparent, a teacher or a school nurse. Later lessons write "the rule from the first lesson holds" with a link, and name one or two adults again |
+| The help rule | y1-m1-l1 (first course, free), `## Get help`; recalled in y2-m1-l1 (revision round 1) | One cost to sleep, school, friends or mood is enough to tell an adult you trust and to ask a doctor. No second sign, no waiting, no frequency word. The second adult and "I need help, not a punishment" are also at home in y1-m1-l1; y2-m1-l1 recalls them in one sentence and names the adult chosen in y1-m4-l1. Every other y2 lesson writes "the help rule of the first course holds" with a link to y1-m1-l1 |
 | Tell an adult today | y2-m1-l1, `## Get help` | If something on your phone frightens you, or someone threatens you, tell that adult today, even if you were asked to keep it secret. Do not answer the message, do not delete it. You are not in trouble for telling. Every lesson that touches risk repeats the short form |
 | The first measure | y2-m1-l1, `## Try it` | Two fixed lines, repeated word for word in y2-m4-l3 (see `_handover.md`) |
-| Reachable | y2-m1-l1, `## Lesson` step 3 and 4 | Calls from the people you live with stay immediate, and so does any chat where school or family send things that cannot wait. Every lesson that silences, mutes, limits or moves the phone has the reader test that a call from home still arrives |
+| Reachable | y2-m1-l1, `## Lesson` step 3 and 4, and `## Try it` steps 2 to 4 | Calls from the people you live with stay immediate, and so does any chat where school or family send things that cannot wait; what was not allowed waits (a number not saved). Every exercise that silences, batches, mutes, limits or moves the phone first names who must reach the reader and has them test it (y2-m1-l1, y2-m1-l2, y2-m1-l3, y2-m2-l1, y2-m2-l2, y2-m2-l3). No fallback silences the app through which family or school reach the reader |
 | Settings move | y2-m1-l1, `## Lesson` step 2 | An app fact is cited to a dated help-page card, with "we read these pages in December 2026" and "names and menus differ by phone and by language, and they change". Where no card exists, the lesson gives no menu path and says so (y2-m1-l3) |
-| Keep, adjust or drop | y2-m1-l3, `## Lesson` | Keep: the number moved the way you wanted, or the week was easier. Adjust: you lifted the setting on most days, or it got in your way; change one part and run one more week. Drop: nothing moved, or it cost you something; switch it off and write one line about why. All three are results, and the reader judges. Later experiments link to this lesson |
+| Keep, adjust or drop | y1-m1-l3 (first course) | y2-m1-l3 recalls it in one sentence with a link and adds two signs for a setting (lifted on most evenings: adjust; cost a message from home: drop). y2-m2-l3, y2-m3-l3, y2-m4-l2 and y2-m4-l3 link to y1-m1-l3 |
 | The answer sentence | y2-m1-l2 | Three parts: when you are away, when you answer, the urgent route ("I mute the chat during homework. I answer at seven. Call me if it is urgent.") |
 | The night plan | y2-m2-l1 | Three choices: a time, a place out of reach of the bed, a replacement. Then tell the people you live with |
 | A home rule stands | y2-m2-l1, `## Lesson` | If the home already has a rule for phones at night, that rule stands. How to ask for a change is y2-m4-l1 |
