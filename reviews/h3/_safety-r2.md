@@ -54,3 +54,19 @@ Minor: (line 80) "talk to a helpline for violence at home before you set it, and
 ## h3-m3-l2
 
 Minor, for the lead. The round-1 fix opened a small gap. (line 122) "**If you are the child's parent.**" A grandparent, an aunt or a brother is sent to the child's parent for a cost (line 114). But no fixed sentence covers them if the child talks of hurting themselves, and the label tells them to skip this one. help-wording.md has no sentence for an adult about a child who is not theirs. **Do (lead):** add one to help-wording.md, for example: "If a child talks about hurting themselves or not wanting to be alive, get help today, stay with them, and tell their parent or carer." Then use it here in place of the labelled parent sentence. The lesson cannot write it itself, because that would be its own version.
+
+## Confirmation after touch-up
+
+I read the lessons again after `_revision-r2.md`.
+
+| Lesson | Hash | Result |
+| --- | --- | --- |
+| h3-m2-l1 | b821e32df13c43ff | fix, one sentence |
+| h3-m2-l3 | 09a8d13bc86e2dea | ready |
+| h3-m3-l1 | 7d0aafd9b09eb7bc | ready |
+| h3-m3-l2 | 40aa3ade802b915e | ready |
+
+- **h3-m2-l1.** Most of the lesson is now limited: the scene (lines 24 and 26), "If the person objects" (line 54) and check question 1 all speak of the balance and the bills. One sentence still describes an unbounded reading. A controlling partner could point to it: (line 39) "Lina says that she reads the joint account." **Do:** "Lina says that she looks at the balance and the bills of the joint account." The rest of protection 2 is safe. The bank messages are only asked for, and they are dropped if Omar objects (line 54).
+- **h3-m2-l3.** Ready. Every mention of the joint account is limited to the balance and the bills. The look stops if the other person objects (lines 30 and 76). `## Get help` now says where the reader gets help for themselves (line 107).
+- **h3-m3-l1.** Ready. Read alone, above a lock, the block still says what to do now. It is unchanged from round 2, and it has no footnote mark and no label. The new guess asks what WHO says about asking. The block neither answers it nor depends on it.
+- **h3-m3-l2.** Ready. The danger sentence comes first, then the `h` sentence. After them come the parent sentence, under "If you are the child's parent.", and the new sixth sentence, under "If you are not the child's parent.". Both match `docs/help-wording.md` word for word. For a grandparent every step is there: a cost to the child means telling the parent or carer the same day (line 114). Harm, a threat, or a small child left without care means child protection today, and fear of the person means help for themselves (line 116). Talk of self-harm is covered by the sixth sentence. No change opened a gap.
