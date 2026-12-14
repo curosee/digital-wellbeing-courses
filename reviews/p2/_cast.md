@@ -1,5 +1,7 @@
 # p2: cast and standing rules
 
+> **Renamed in revision round 1** (`_revision-r1.md`, Cast): every name below was used in p1 for another person, so in the lessons Lina is Hana, Omar is Karim, Leo is Elias, Maya is Sofia, Ines is Nadia, Dani is Rami and Nour is Yara. Ages, families and facts are unchanged. The tables below keep the writers' names.
+
 One cast for the whole course. A name has one age and one family here. The names come from the standard's pool, and p1 used the same pool for other people: in p2 nobody continues from p1 (the curriculum names Maya, 9, and Leo, 12, and does not say that Sara's family goes on). Check questions use "your son" and "your daughter" with no name.
 
 ## Cast
