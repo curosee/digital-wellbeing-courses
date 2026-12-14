@@ -20,7 +20,7 @@ modules:
       description: Vous avez décrit ce que vous avez vu avec des mots simples, et vous savez ce qui ne peut pas attendre.
     challenge:
       title: Une ligne par jour
-      description: Pendant sept soirs, écrivez une ligne sur le moment où l'inquiétude a été la plus forte, et sur ce que vous avez fait. Pendant les trois derniers, essayez une réaction différente de votre part.
+      description: Pendant sept soirs, écrivez une ligne sur le moment où l'inquiétude a été la plus forte, et sur ce que vous avez fait. Pendant les trois derniers, essayez une autre façon de réagir.
   - id: h1-m2
     title: Ce qui se passe peut-être
     summary: Ce qu'un écran apporte peut-être à la personne, quels problèmes d'écran sont des diagnostics, et cinq jours pour lui demander de vous montrer.
@@ -34,7 +34,7 @@ modules:
     title: Votre part et la sienne
     summary: Ce qui relève de vous, ce qui relève de l'autre, et une invitation facile à refuser.
     badge:
-      title: Pied ferme
+      title: Constance
       description: Vous avez fait trois gestes qui vous appartiennent.
     challenge:
       title: Trois petits gestes
