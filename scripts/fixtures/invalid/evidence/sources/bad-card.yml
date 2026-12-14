@@ -1,0 +1,12 @@
+id: another-id
+type: blog
+citation: A card with faults.
+url: http://example.org/not-https
+opened: full
+opened_on: 2026-12-14
+population: Nobody.
+limits: Everything.
+extracts:
+  - "A short quote."
+supports:
+  - Nothing.

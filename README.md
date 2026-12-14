@@ -1,111 +1,87 @@
-# Digital Wellbeing Courses
+# CuroSee courses
 
-**Open-source, evidence-based courses helping people build healthier relationships with screens.**
+Open courses that help people live well with screens: short lessons, each ending in one thing to
+try at home this week, each honest about what research can and cannot say.
 
-Built for [CuroSee](https://curosee.com) and open to contributions from anyone who cares about digital wellness.
+They are published on [CuroSee](https://curosee.com) in English, French, Spanish, Arabic and
+Persian. This repository is the source: the lessons, their translations, the sources they cite and
+the checks that guard them.
 
----
+This is the **second edition**. The first edition lives at the tag `edition-1`.
 
-## Who Is This For?
+## Five pathways
 
-We all struggle with screens — whether it's our own doomscrolling at 2 AM, our kid who won't put the tablet down, or a friend who seems to have disappeared into their phone. These courses meet you where you are.
+| Pathway | Reader | Courses |
+| --- | --- | --- |
+| Parent | A parent or carer of a child aged 0 to 17 | `p1` `p2` `p3` |
+| Self | An adult, from 18 | `s1` `s2` `s3` |
+| Youth | A teenager, 13 to 17 | `y1` `y2` `y3` |
+| Supporter | An adult worried about another adult | `h1` `h2` `h3` |
+| Teacher | A school teacher of pupils aged 5 to 18 | `t1` |
 
-### Four Pathways
+Each pathway goes in three steps: see it, set it up, keep going. A course has 4 modules of 3 or
+4 lessons. A lesson takes 6 minutes to read at most; its exercise may take a week.
 
-| Pathway | Who It's For | Courses |
-|---------|-------------|---------|
-| **Parent** | Parents helping children build healthy screen habits | 3 levels |
-| **Self** | Adults working on their own digital habits | 3 levels |
-| **Youth** | Young people (13–25) taking charge of their screen life | 3 levels |
-| **Supporter** | Anyone worried about someone else's screen use | 3 levels |
+`catalog.yml` lists the courses that are published. A course appears there once it has passed
+every check below.
 
-Each pathway has three levels: **Foundations → Skills → Mastery**.
+## Who writes the lessons
 
----
+Lessons are written and checked by AI agents, under the rules of
+[docs/standard.md](docs/standard.md). The site says so on every lesson. **No lesson has been
+reviewed by a person or an expert, and none claims to be.** Nothing here is medical advice.
 
-## Course Catalog
+## How a lesson is made and checked
 
-### Parent Pathway
+1. A curriculum designer lists the lessons of a pathway: the goal, the one idea, the evidence
+   wanted.
+2. Researchers open each source and write a source card in `evidence/sources/`. A card says what
+   was opened, who was studied, what was found and what the source cannot show.
+3. A writer writes the lesson and cites cards only. Every number carries a footnote.
+4. A script checks structure, sourcing and wording: `npm run check`.
+5. Three other agents check the sources, the safety and the learning design. A "no" on sources or
+   safety is final after two rounds.
+6. Two scorers on different models score the course against [docs/rubric.md](docs/rubric.md). A
+   course is published at 85 of 100 or more, with evidence, science and safety at 4.5 of 5. A
+   course under the bar is held back.
+7. A translator adapts it into each language, and a second agent on another model compares the
+   translation with the English.
 
-| # | Course | Level | Duration | Folder |
-|---|--------|-------|----------|--------|
-| 1 | **Why Is My Kid Glued to That Screen?** | Foundations | ~3h | [01_why_is_my_kid_glued](courses/01_why_is_my_kid_glued/) |
-| 2 | **Screen-Smart Families** | Skills | ~3.5h | [02_screen_smart_families](courses/02_screen_smart_families/) |
-| 3 | **Raising Humans in a Digital World** | Mastery | ~4h | [03_raising_humans_digital_world](courses/03_raising_humans_digital_world/) |
+The records of these checks are in `reviews/`. The whole process is in
+[docs/playbook.md](docs/playbook.md).
 
-### Self Pathway
+## Report an error
 
-| # | Course | Level | Duration | Folder |
-|---|--------|-------|----------|--------|
-| 4 | **Reclaim Your Attention** | Foundations | ~3h | [04_reclaim_your_attention](courses/04_reclaim_your_attention/) |
-| 5 | **Rewire Your Day** | Skills | ~3.5h | [05_rewire_your_day](courses/05_rewire_your_day/) |
-| 6 | **The Attention Architect** | Mastery | ~4h | [06_the_attention_architect](courses/06_the_attention_architect/) |
+A wrong fact, a source that does not say what a lesson says, an unsafe piece of advice, a poor
+translation: please tell us.
 
-### Youth Pathway
+- Open an issue in this repository. Give the lesson ID (for example `p1-m2-l3`), the language,
+  the sentence, and the source that says otherwise if you have one.
+- Or write through the contact page of [curosee.com](https://curosee.com).
 
-| # | Course | Level | Duration | Folder |
-|---|--------|-------|----------|--------|
-| 7 | **Your Phone Is Not Your Boss** | Foundations | ~2.5h | [07_your_phone_not_your_boss](courses/07_your_phone_not_your_boss/) |
-| 8 | **Level Up IRL** | Skills | ~3h | [08_level_up_irl](courses/08_level_up_irl/) |
-| 9 | **Be the Change** | Mastery | ~3h | [09_be_the_change](courses/09_be_the_change/) |
+If a lesson could harm someone, say so in the title of the issue. A harmful lesson is taken down
+first and discussed after.
 
-### Supporter Pathway
+## What is in this repository
 
-| # | Course | Level | Duration | Folder |
-|---|--------|-------|----------|--------|
-| 10 | **Someone I Love Is Lost in Screens** | Foundations | ~2.5h | [10_someone_i_love_lost_in_screens](courses/10_someone_i_love_lost_in_screens/) |
-| 11 | **Words That Open Doors** | Skills | ~3h | [11_words_that_open_doors](courses/11_words_that_open_doors/) |
-| 12 | **The Wise Ally** | Mastery | ~3h | [12_the_wise_ally](courses/12_the_wise_ally/) |
+```text
+catalog.yml          edition, languages, published courses
+courses/             one folder per course: course.yml and lessons/
+translations/        the same, per language
+evidence/sources/    source cards
+reviews/             check records and scores
+docs/                standard, format, playbook, rubric, help wording
+scripts/             the checks and their tests
+```
 
----
+```bash
+npm ci
+npm test          # the tests of the checks
+npm run check     # check every course
+```
 
-## How Courses Are Built
-
-Each course folder contains:
-
-- **`*.yml`** — Course metadata: title, goals, modules, lessons, gamification, and slide prompts.
-- **`*.md`** — Full course content in Markdown: lesson text, exercises, challenges, and resources.
-
-### Evidence-Based Approach
-
-Every course is informed by peer-reviewed research, clinical guidelines, and expert frameworks:
-
-- **AAP / WHO / AACAP** screen time guidelines and the 5 C's framework
-- **Neuroscience** of dopamine, attention, and habit formation (Lembke, Alter)
-- **Behavioral science** of habit change (Eyal, Fogg, Clear)
-- **Digital parenting** research (Uhls, Heitner, Weinstein)
-- **Center for Humane Technology** insights on persuasive design
-- **Motivational Interviewing** and **Collaborative Problem-Solving** (Greene)
-
-We never shame. We never fearmonger. We always offer the nuanced view.
-
-### Gamification
-
-- **Badges** for each module completed
-- **XP** for reading, exercises, and challenges
-- **Practical challenges** that bridge learning and real life
-
-### Tone & Writing Style
-
-- Warm, direct, and personal — like a wise friend who's been there
-- Short sentences, translatable across languages
-- Non-judgmental — screens aren't the enemy; imbalance is
-- Empowering — you already have what it takes
-- Evidence-informed, never preachy
-
----
-
-## Contributing
-
-We believe digital wellness knowledge should be free and accessible to everyone. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help improve these courses.
-
----
-
-## Tech Integration
-
-Courses sync automatically to the CuroSee platform via GitHub Actions when pushed to `main` or `master`. See `.github/workflows/trigger-sync.yml`.
-
----
+The file format is in [docs/format.md](docs/format.md). To propose a change, read
+[CONTRIBUTING.md](CONTRIBUTING.md). Pushes to `master` are synced to the site.
 
 ## License
 

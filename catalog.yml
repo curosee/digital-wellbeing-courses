@@ -1,0 +1,5 @@
+# The catalogue of the second edition. Format: docs/format.md.
+edition: 2
+locales: [en, fr, es, ar, fa]
+courses: []
+removed: []

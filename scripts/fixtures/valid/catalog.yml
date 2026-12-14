@@ -1,0 +1,5 @@
+# Fixture: a complete example catalogue. It must pass with no error and no warning.
+edition: 2
+locales: [en, fr]
+courses: [x1]
+removed: []
