@@ -28,7 +28,7 @@ modules:
       description: Escuchaste durante cinco minutos y no diste ningún consejo.
     challenge:
       title: Cinco minutos de escucha
-      description: En cinco días, escucha a alguien cinco minutos. Solo devuelves lo que oyes y preguntas, y después cuentas dónde diste consejos.
+      description: En cinco días distintos, escucha a alguien cinco minutos. Solo devuelves lo que oyes y preguntas, y después cuentas dónde diste consejos.
   - id: h2-m3
     title: Un límite y un momento compartido
     summary: Un límite sobre tus propios actos, y un momento compartido sin pantallas que compromete a las dos personas.
