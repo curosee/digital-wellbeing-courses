@@ -54,9 +54,9 @@ modules:
       description: On five days, set a stop before you open one feed, such as ten posts or a timer, and mark whether you stopped there.
   - id: s1-m3
     title: What it does for you
-    summary: Draw one loop from cue to result, and name what the app gives you.
+    summary: Draw one loop from cue to result, name what the app gives you, and test a wait of one minute before one app.
     free: false
-    minutes: 15
+    minutes: 18
     lessons:
       - s1-m3-l1
       - s1-m3-l2
@@ -73,7 +73,7 @@ modules:
     title: A first change
     summary: Ask one person what they notice, test one swap for a week, and take the first measure again.
     free: false
-    minutes: 15
+    minutes: 17
     lessons:
       - s1-m4-l1
       - s1-m4-l2

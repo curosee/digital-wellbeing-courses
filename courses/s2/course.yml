@@ -56,7 +56,7 @@ modules:
     title: The night
     summary: What is known about phones and adult sleep, a place for the phone at night, and seven nights to test it.
     free: false
-    minutes: 16
+    minutes: 15
     lessons:
       - s2-m3-l1
       - s2-m3-l2

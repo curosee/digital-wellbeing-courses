@@ -1,0 +1,48 @@
+source_hash: 828c46ea96171143
+title: Mira qué hacen las pantallas en tu familia
+subtitle: Por qué cuesta parar, cuándo preocuparse y por dónde empezar
+description: Un primer curso para madres, padres y personas que cuidan de niños y adolescentes de 0 a 17 años. Primero miras, antes de cambiar nada. Ves qué mantiene a tu hijo delante de una pantalla, qué aconsejan los organismos oficiales, qué ve tu hijo de tu propio móvil y cómo se usan las pantallas en tu hogar. Cada lección termina con una cosa pequeña para probar en casa. La lectura lleva más o menos una hora y cuarto. Las tareas en casa son notas breves en papel durante cuatro o cinco semanas, más o menos un módulo por semana, y las tres primeras tareas caben en la misma semana.
+goals:
+  - Nombrar lo que mantiene a tu hijo delante de una pantalla, y añadir un punto de parada
+  - Distinguir un uso intenso de un problema que necesita ayuda, con tres preguntas
+  - Decir qué aconseja un organismo oficial para la edad de tu hijo
+  - Mantener una rutina diaria sin tu propio móvil
+  - Dibujar las pantallas de tu hogar en una página, y elegir un momento en el que trabajar
+  - Contar los días con una discusión al apagar una pantalla, y poner una nota a tu preocupación, al principio y otra vez al final
+modules:
+  - id: p1-m1
+    title: Por qué cuesta parar
+    summary: Qué mantiene a un niño en una aplicación, qué obtiene tu hijo de ella y cuándo preocuparse.
+    badge:
+      title: Mirada atenta
+      description: Nombraste lo que mantiene a tu hijo delante de una pantalla.
+    challenge:
+      title: Cinco días de observación
+      description: Anota un momento de pantalla al día durante cinco días, en la hoja de observación o en papel, sin intervenir.
+  - id: p1-m2
+    title: Qué dicen las recomendaciones y los estudios
+    summary: Las recomendaciones por edad de los organismos oficiales, lo que se sabe sobre las redes sociales y los adolescentes, y cinco preguntas para cualquier actividad con pantallas.
+    badge:
+      title: Lectura atenta
+      description: Describiste un momento de pantalla con cinco preguntas.
+    challenge:
+      title: Cinco preguntas en una sola sentada
+      description: "Siéntate una vez con tu hijo y responde con él a cinco preguntas sobre el momento de pantalla que se repitió en tu hoja de observación. Las cinco son: tu hijo, el contenido, la calma, lo que la pantalla desplaza y la comunicación."
+  - id: p1-m3
+    title: Tu propio móvil
+    summary: Lo que ve tu hijo cuando usas el móvil, y una rutina diaria sin él.
+    badge:
+      title: Presente
+      description: Mantuviste una rutina diaria sin tu móvil.
+    challenge:
+      title: Una rutina sin tu móvil
+      description: Mantén una rutina diaria con tu hijo sin tu móvil durante cinco días. El móvil se queda en un lugar fuera de tu alcance.
+  - id: p1-m4
+    title: Tu hogar en una página
+    summary: Quién usa qué pantalla, dónde y cuándo, en cada casa donde tu hijo pasa tiempo.
+    badge:
+      title: Mapa trazado
+      description: Dibujaste las pantallas de tu hogar en una página.
+    challenge:
+      title: Siete días en el mapa
+      description: Marca las pantallas en el mapa de tu hogar cada noche durante siete días, y rodea dos momentos con un círculo.

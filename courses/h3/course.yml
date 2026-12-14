@@ -57,7 +57,7 @@ modules:
     title: Threats, and other people
     summary: What you say and do after a threat, and one plain sentence for the children and relatives who ask.
     free: false
-    minutes: 15
+    minutes: 17
     lessons:
       - h3-m3-l1
       - h3-m3-l2
@@ -72,9 +72,9 @@ modules:
       description: For seven days, use one sentence you agreed with another adult whenever a child or a relative asks.
   - id: h3-m4
     title: Setbacks and the long run
-    summary: Words for a setback, a week of noting what went right, and your own line for when it is enough.
+    summary: Words for a setback, a week of noting what went right, and three lines of your own about what is enough.
     free: false
-    minutes: 15
+    minutes: 16
     lessons:
       - h3-m4-l1
       - h3-m4-l2
@@ -86,4 +86,4 @@ modules:
     challenge:
       id: h3-m4-ch1
       title: Seven days of what went right
-      description: Each day for seven days, note one thing that went well, and say one of them aloud with no "but".
+      description: Each day for seven days, write one thing that went well, and say it to the person in one sentence with no "but".

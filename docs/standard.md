@@ -184,6 +184,11 @@ product is recommended by brand; examples are named as examples.
 > helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go
 > to a doctor, a hospital or an adult you trust.
 
+**Help first.** A lesson puts `## Get help` first, before the guess, when a reader may be in
+danger or in acute distress at the moment of reading. The block then holds what to do now, in at
+most four short sentences, and after them the fixed sentences. The site shows it under the lesson
+title and again at the end ([format.md](format.md)).
+
 ## Written to be translated
 
 - Short sentences, subject first. No phrasal verb where a plain verb exists.

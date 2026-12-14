@@ -89,3 +89,34 @@ Read `docs/curriculum/evidence-answers/cluster-11.md` and `cluster-13.md` before
 - The plan's "not eating or sleeping" as a "help today" sign (h1-m1-l2) is not in the lesson: no card gives it as a sign that stands alone.
 - No share of gaming problems that ease untreated (answer 9.7), and no prevalence number. h1-m2-l2 says only, with WHO, "a small proportion of people who play".
 - Offering outside help is not taught. h1-m2-l2 says once, in `## Get help`: "You may tell the person once what you see, and that a doctor could help. The decision is theirs." Its home is h3-m1-l2.
+
+## Stage 2: notes for the editor (modules 3 and 4, written 2026-12-14)
+
+Modules 3 and 4 are written. `_cast.md` holds the new people (Maya, Leo, Nour, Omar's mother) and the homes of the new standing rules.
+
+**What each lesson taught, in one line**
+
+| Lesson | Format, label | What it taught |
+| --- | --- | --- |
+| h1-m3-l1 | see, view | One question ("whose is this to decide?") and three piles. Acts that fit no pile. Shared money is "ours"; alone you decide only your own share. Danger is in nobody's pile. |
+| h1-m3-l2 | skill, view | An invitation names one small thing that you will do anyway, has no screen in it, and a "no" costs nothing. CRAFT named as borrowed, not shown to work for gaming or internet use. |
+| h1-m3-l3 | experiment, view | A plan of three moves on one page, filled in over seven days, with one if-then plan for the old reaction. |
+| h1-m4-l1 | skill, view | Ask one person only to listen, then say what happens and what it costs you. |
+| h1-m4-l2 | experiment, view | One thing you used to do, three set hours, told to one person; ten minutes when guilt comes; a count before and after. |
+| h1-m4-l3 | review, view | Recall from memory, the two numbers again in the words of h1-m1-l1, one next step, and the next course by its slug. |
+
+**Figures and shapes used in modules 3 and 4.** compare (h1-m3-l1: the same worry on their side and on mine), steps (h1-m4-l1: four moves for being listened to), timeline (h1-m4-l2: a week with three hours and the ten-minute fallback), scale (h1-m4-l3: Lina's two marks on her own worry line). No figure in h1-m3-l2 and h1-m3-l3. `bars` is unused in the course: no card gives a few numbers that a reader could use. Worked pages as tables: the three piles (h1-m3-l1), Maya's plan on day eight (h1-m3-l3), the recall table (h1-m4-l3). Dialogues: h1-m3-l2 (two repairs, the first fails, the answer stays "not now") and h1-m4-l1 (the listener makes the bad turns, the reader repairs twice).
+
+**The two plan conflicts, as decided.** The review has no threshold on the worry line and asks five questions (see the record of h1-m4-l3).
+
+**Labels.** h1-m4-l1 is `view`, where the plan says `link` (see its record).
+
+**For the editor: fixed help sentences in modules 1 and 2.** `docs/help-wording.md` gained the section "Course lessons: who the reader is" after stage 1 was written. The six lessons of modules 1 and 2 carry the danger sentence, and none carries the fixed sentence for an adult about another adult ("If the person talks about hurting themselves or not wanting to be alive, get help today and stay with them."). h1-m1-l2, h1-m1-l3, h1-m2-l1, h1-m2-l2 and h1-m2-l3 speak of talk of dying in their own words in `## Get help`. I did not edit them. Modules 3 and 4 carry both fixed sentences in every `## Get help`, and h1-m4-l1, h1-m4-l2 and h1-m4-l3 also carry the sentence for an adult about themselves, because those lessons are about the reader's own mood.
+
+**One mechanical edit in modules 1 and 2.** The cards `dazzi-2014`, `wolfers-2021`, `fam-2025` and `yu-2020` gained "Read as the abstract." in their `citation` after stage 1 finished, and the check warned (`source.definition-citation`). I added those three words to the four lines under `## Sources` in h1-m1-l2, h1-m2-l1 and h1-m2-l2. Nothing else in those files was touched.
+
+**Nothing in modules 1 and 2 had to be contradicted.** Two small points of fit: h1-m1-l1 says that "the tasks of this lesson and the next fit into one day"; modules 3 and 4 each fit one week (the invitation and the sort of h1-m3-l1 and h1-m3-l2 are done before the week of three moves starts, or in its first days; the talk with a listener can fall in the same week as the three hours). Lina's first two numbers are not stated in h1-m1-l1; the review gives them (seven, and one).
+
+**Promises my lessons make about course h2.** Only one: the review describes h2 by the curriculum's promise (an opening sentence without blame, two turns of listening, a limit of your own, one shared rule) and tells the reader to take their first page and their sorted list along. h1-m3-l2 says that CRAFT is borrowed, and gives no link to h2-m4-l1, which does not exist yet.
+
+**Links out of the course.** `/courses/talking-with-an-adult-about-screens` (h1-m4-l3), `/printables/connection-first` (h1-m3-l2; the set on the site is written for parents, and the lesson says so).

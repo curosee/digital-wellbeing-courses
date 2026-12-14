@@ -185,6 +185,14 @@ No other `##` heading is allowed, no `#` heading, and nothing stands before the 
 `## Sources` is required in every format when the lesson has a footnote mark, a figure with a
 `source`, or an `evidence` other than `view`.
 
+**Help first.** `## Get help` may stand first instead: before `## Your guess`, or before
+`## Lesson` in a lesson without a guess. Put it there when a reader may be in danger or in acute
+distress at the moment of reading ([standard.md](standard.md), Safety). The place is the whole
+signal: there is no front matter key. The site then shows the help block directly under the
+lesson title, before the guess, and again at the end of the lesson. The printed sheet shows it
+first. The section is written once, no other section moves, and a translation keeps
+`## Get help` where the English lesson has it.
+
 ### `## Your guess`
 
 A question, a task list, a blockquote. Mark the right option with `[x]`.
@@ -280,6 +288,20 @@ blackmail or control by a partner. The section holds the fixed sentence of its l
 [help-wording.md](help-wording.md), copied as it is, with its link. Other sentences may stand
 around it. **No digit is allowed in this section**, and no phone or help-line number anywhere in
 a lesson.
+
+In a lesson that puts help first (see [Sections](#sections)), the section opens the body. It says
+what to do now in at most four short sentences, then gives the fixed sentences. In this sketch the
+first paragraph stands for the lesson's own sentences:
+
+```markdown
+## Get help
+
+What to do now, in at most four short sentences.
+
+If someone is in immediate danger, call your local emergency number now. Look for a free helpline at [Find A Helpline](https://findahelpline.com). If there is none for your country, go to a doctor, a hospital or an adult you trust.
+
+## Your guess
+```
 
 ### `## Sources`
 
@@ -628,7 +650,8 @@ In the body of a translated lesson:
   `[x]` in the same place. Keep the options in the English order.
 - The figure keeps its type, its number of entries, its numbers and its `source`.
 - `## Lesson` keeps its number of `###` headings, table rows and dialogue lines.
-- `## Get help` holds the fixed sentence of the translation's language.
+- `## Get help` holds the fixed sentence of the translation's language, and stands where the
+  English lesson has it: first, or after `## Takeaway`.
 - Names in scenes may change. Numbers and facts do not.
 
 The start of the translated example course, and of the translated example lesson:
@@ -731,7 +754,7 @@ for the source checker and is never a fault. Rule IDs are stable, so a record ca
 | `lesson.minutes` | error | `minutes` is a whole number from 2 to 6 |
 | `lesson.minutes-words` | warning | `minutes` fits the words to read at 200 words a minute (within 15%, or the nearest whole minute) |
 | `lesson.heading-unknown` | error | Every `##` heading is one of the seven reserved headings, spelled exactly |
-| `lesson.heading-order` | error | Reserved headings come in the fixed order, each once |
+| `lesson.heading-order` | error | Reserved headings come in the fixed order, each once. `## Get help` may stand first instead (help first) |
 | `lesson.heading-level` | error | No `#` heading, no `####` or deeper, `###` only inside `## Lesson`, no `---` or `===` line, no text before the first heading |
 | `lesson.section-required` | error | The sections the format requires are there and not empty |
 | `lesson.sources-required` | error | `## Sources` is there when the body has a footnote mark or `evidence` is not `view` |
@@ -794,7 +817,7 @@ for the source checker and is never a fault. Rule IDs are stable, so a record ca
 | `translation.schema` | error | A translated lesson has front matter `id`, `title`, `summary`, `goal`, `source_hash`, `translated`, and no other key |
 | `translation.course` | error | A translated `course.yml` holds the text fields and `source_hash` only, with the same modules, goals, badges and challenges |
 | `translation.hash` | error | `source_hash` is the hash of the English file as it is now |
-| `translation.headings` | error | The same reserved headings as the English lesson, `## Sources` apart |
+| `translation.headings` | error | The same reserved headings as the English lesson, `## Sources` apart, and `## Get help` in the same place (first, or after `## Takeaway`) |
 | `translation.sources` | error | No `## Sources` section and no footnote definition |
 | `translation.guess` | error | The same number of guess options, with `[x]` in the same place |
 | `translation.check` | error | The same number of check questions and options, with `[x]` in the same places |

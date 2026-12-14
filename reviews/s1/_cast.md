@@ -6,14 +6,14 @@ One cast for the whole course. A name has one age and one life in every lesson. 
 
 | Name | Age | Life | Appears in |
 | --- | --- | --- | --- |
-| Sara | 34 | Works shifts in a hospital, often late. Lives with her husband, Dani. Her mother, an aunt and a cousin live elsewhere. Her log: 4 h 10 min on the first day; short videos in bed after a late shift are her circled line. | s1-m1-l1 (scene, report), s1-m1-l3 (her five evenings) |
-| Dani | 36 (not stated in a lesson yet) | Sara's husband. Guessed five hours, his log said 3 h 20 min. Plays a game for an hour after work, and counts it as worth it. | s1-m1-l1 (scene), s1-m1-l2 (check question 2) |
-| Maya | 22 | A student who shares a flat. Her older sister moved abroad last year and sends clips of her small son. One video app holds both her "worth it" hour and her "worse after" hour (22.40 to 23.50). | s1-m1-l2 (scene, scale). The curriculum uses her again in s1-m3-l2 |
+| Sara | 34 | Works shifts in a hospital, often late. Lives with her husband, Dani. Her mother, an aunt and a cousin live elsewhere. Her log: 4 h 10 min on the first day; short videos in bed after a late shift are her circled line. | s1-m1-l1 (scene, report), s1-m1-l3 (her five evenings), s1-m4-l3 (second measure: guess 3 h 30 min, log 3 h 50 min, gap 20 minutes, too low; her line for the next course is short videos in bed after a late shift) |
+| Dani | 36 (not stated in a lesson yet) | Sara's husband. Guessed five hours, his log said 3 h 20 min. Plays a game for an hour after work, and counts it as worth it. | s1-m1-l1 (scene), s1-m1-l2 (check question 2), s1-m4-l3 (second measure: guess 3 h, log 4 h 50 min, so his gap changed sides and grew; his game ran for almost three hours on a day off) |
+| Maya | 22 | A student who shares a flat. Her older sister moved abroad last year and sends clips of her small son. One video app holds both her "worth it" hour and her "worse after" hour (22.40 to 23.50). | s1-m1-l2 (scene, scale), s1-m3-l2 (her loop: in bed, the flat quiet, one look for a clip from her sister, a feed of strangers until nearly one; her need is company; her other way is a voice message to her sister before the light goes off), s1-m4-l1 (she answers Adam's question, and has an exam that week) |
 | Omar | 27 | Rides the bus to work every morning. Missed his stop over a feed of short videos. Keeps a ten-minute timer on his watch for the bus. | s1-m2-l1 (scene, timeline), s1-m2-l3 (his five mornings) |
 | Lina | 19 | First-year university student, lives with her parents. Short videos in bed past 1.00 in exam week; a cost to sleep and study; has asked for an appointment at the student health service. | s1-m2-l1 (check question 1, a news app), s1-m2-l2 (scene, two lines) |
-| Adam | not yet used | The curriculum places him in s1-m3-l1 (the lift) and s1-m4-l1 (he asks his flatmate). Suggestion: 24, Maya's flatmate, so that the flatmate in s1-m4-l1 can be Maya. | none yet |
+| Adam | 24 | Maya's flatmate, on the sixth floor. Goes to work at 8.50 by lift and bus. His loop: the lift doors close, a hand at the pocket, messages then videos, mostly nothing new. A second loop at the front door (the bus time), which he keeps. His mother calls him. His friend's home is where he forgot his swap. | s1-m3-l1 (scene, loop), s1-m3-l2 (he says "delete the app", then asks), s1-m3-l3 (his page of waits: 26 openings on the Friday before, 11 on the second Friday, 28 of 66 waits ended in "left it"), s1-m4-l1 (he asks Maya; the phone lies next to his plate), s1-m4-l2 (his line for meals; five ticks, one half tick, one empty box; he tells Maya on Sunday) |
 
-Unused names from the brief's list: Leo, Nour, Ines, Sam.
+Unused names from the brief's list: Leo, Nour, Ines, Sam. Unnamed people: Maya's older sister abroad and her small son (Maya's nephew), Adam's mother, Adam's friend, Sara's mother, aunt and cousin.
 
 ## Standing rules
 
@@ -28,4 +28,9 @@ Each rule is stated in full once. Other lessons give it a few words and a link.
 | **Describe the screen, never the makers.** "This describes what the screen does. What its makers intend is something we cannot see." | s1-m2-l1 | Not repeated. Later lessons simply describe features |
 | **A label is replaced by what happened.** No "addicted", "weak", "lazy": a day, a time, what happened. | s1-m2-l2, plan lines | Not repeated yet |
 | **The first measure.** Three fixed lines, in `## Try it` of s1-m1-l1 (exact words in `_handover.md`). | s1-m1-l1 | The review, s1-m4-l3, repeats the three lines word for word |
+| **The loop.** Four parts: cue, urge, open, result. "The four words are ours, and no study tested the drawing." Most pickups in the one filmed study were started by the person. | s1-m3-l1 | "the loop you drew" (s1-m3-l2), "the cue from your loop" (s1-m4-l2), "a pickup with no alert" (s1-m4-l3, check question 4) |
+| **What the app gives you.** Three questions on paper: what does it give me (if "nothing": what would I miss), the need in plain words, another way at the same cue. The app may stay. | s1-m3-l2 | "the other way that you circled in the lesson on what the app gives you" (s1-m4-l1, s1-m4-l2) |
+| **The wait and its question.** One minute, then "Open, or leave?" Opening after the wait counts. | s1-m3-l3 | Not repeated |
+| **Asking a person.** One question about what they see, thanks and one fact, your plan and a day. Nobody looks into a phone. | s1-m4-l1 | "the person from the last lesson" (s1-m4-l2) |
+| **The if-then line.** A way to decide in advance, never a proven method for phone time. A tick, a half tick or an empty box. A week is a test. | s1-m4-l2 | "your swap", "a chart of seven boxes" (s1-m4-l3) |
 | **Honest length.** About an hour of reading in twelve lessons; about four weeks of tasks, one module a week. | s1-m1-l1 (`### What this course asks of you`) and `course.yml` | Not repeated |

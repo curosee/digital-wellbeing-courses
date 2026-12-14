@@ -81,3 +81,26 @@ So `h3-m3-l3` and `h3-m4-l2` should not be a third and a fourth sheet of rows. S
 - Seven source lines in modules 1 and 2 add "Read as the abstract." or "Read as the authors' accepted manuscript." after the card's citation, as the writer's brief asks. The check answers with `source.definition-citation` (warning) for each, because the cards' `citation` fields do not carry these words: `cowlishaw-2012`, `stevens-2019`, `king-2017`, `miller-1999`, `archer-2020`, `garea-2021`, `spicer-2021`. If the lead adds the words to the cards, the warnings go.
 - Links to the other two courses of the pathway that are in use: `h1-m1-l2` (what cannot wait), `h2-m3-l1` (a limit on your own actions), `h2-m4-l1` (what CRAFT was tested for).
 - Nour's father has no name on purpose: a daughter does not call her father by his first name, and the free names collide with the first course.
+
+## Added by the writer of modules 3 and 4 (for the editor)
+
+**What the second half taught.**
+
+| Lesson | Format, label | In one line |
+| --- | --- | --- |
+| `h3-m3-l1` | skill, guideline | A limit is answered with "Then I might as well be dead": ask directly, stay, get help today, ask again the next day; nothing is decided about the limit that night; a threat against the reader means going to a safe place first; a plan paper of four lines. |
+| `h3-m3-l2` | skill, view | What a child hears (what is true, not because of you, you can ask me; borrowed from alcohol work), and one sentence agreed with one other adult, which the person is told. |
+| `h3-m3-l3` | experiment, view | Seven days with the agreed sentence, two sittings of five minutes, and a count of the reader's own answers under S, T and M. |
+| `h3-m4-l1` | skill, view | Phone use rose again in two trials of adults who chose a change; three sentences for a setback (own part with no "but", two facts, the choice handed back). |
+| `h3-m4-l2` | experiment, view | One good thing a day, written and said with nothing after it; borrowed from CRAFT with a changed aim; seven lines with S or W. |
+| `h3-m4-l3` | review, view | Recall, the two lines again, three lines about what is enough, two dates in 30 and 60 days. |
+
+**Figures in the second half.** `steps` (`h3-m3-l1`), `bars` from `castelo-2025` (`h3-m4-l1`), `compare` (`h3-m4-l2`), `scale` (`h3-m4-l3`). Only `loop` is unused in the course. `h3-m3-l2` and `h3-m3-l3` have tables and no figure.
+
+**Fixed help sentences.** `docs/help-wording.md` now has a fixed sentence for this reader: "If the person talks about hurting themselves or not wanting to be alive, get help today and stay with them." The lessons of modules 1 and 2 were written before it and use their own wording in `## Get help` ("stay with them, ask directly what they mean, and get help today": `h3-m1-l2`, `h3-m2-l1`, `h3-m2-l2`, `h3-m2-l3`; `h3-m1-l3` speaks of the reader's own thoughts in its own words). I did not edit them. `h3-m3-l1`, `h3-m4-l1` and `h3-m4-l3` carry the fixed sentence. `h3-m3-l2` is about children and carries the fixed sentence written to a parent.
+
+**Two source lines of the first half were changed, and nothing else in those files.** In `h3-m1-l2` (`archer-2020`) and `h3-m2-l1` (`spicer-2021`) the words "Read as the authors' accepted manuscript." were removed from the source line, because the cards' `citation` fields do not carry them and the check warned. Both lesson sentences still say that the authors' manuscript was read. The other five source lines now match their cards, which carry "Read as the abstract."
+
+**Links to the other two courses in the second half.** `h1-m1-l2` (the question and the warning signs; from `h3-m3-l1`), `h2-m3-l1` (a limit on your own actions; from `h3-m3-l1`), `h1-m4-l2` (one thing for you; from the plan line of `h3-m4-l1`), `h2-m4-l1` (what CRAFT was tested for; from `h3-m4-l2`), `h1-m4-l1` (one person who only listens; from the plan line of `h3-m4-l3`). All five files existed when the links were made. `h2-m4-l2` links to `h3-m4-l1` for the repair by message, and that lesson has it.
+
+**Nothing in modules 1 and 2 had to be contradicted.**

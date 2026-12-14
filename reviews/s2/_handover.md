@@ -111,3 +111,14 @@ The evidence answers win. Cards named here are in `evidence/sources/`; read each
 - A help-page card for any short-video feed's autoplay setting (evidence answer 1.11 could confirm none).
 - A help-page card for the grey-screen setting. The lesson says to search the settings for "grey" or "colour".
 - Any study of telling people when you answer. olson-2022 has it only as one of ten changes.
+
+## Added by the writer of modules 3 and 4 (for the editor)
+
+- **The fixed sentence for an adult about themselves** ("If you think about hurting yourself or about not wanting to be alive, get help today. Tell someone you trust, and do not stay alone with it.") stands in every `## Get help` of modules 3 and 4. The six lessons of modules 1 and 2 were written before `docs/help-wording.md` had it. They did not write a version of their own; they have the danger sentence only. An editor should add the sentence to s2-m1-l1 to s2-m2-l3.
+- **One line of a first-half lesson was changed:** the source line of `zimmermann-2023` in s2-m2-l3. The card's citation gained "Read as the abstract." after the lesson was written, and the check warned. The line was copied again from the card. Nothing else in modules 1 and 2 was touched.
+- **Labels changed from the curriculum:** s2-m3-l1 is `link` (planned `guideline`), s2-m3-l2 is `view` (planned `link`), s2-m3-l3 is `view` (planned `trial`). Reasons in each record.
+- **Two links named by the plan were left out:** `/tools/sleep-risk-calculator` (it asks about a night-mode or blue-light filter and gives a "sleep impact score", against the verdict of s2-m3-l1) and `/print/bedtime-chart-blank` (a child's bedtime chart).
+- **Figures and shapes of the second half:** s2-m3-l1 `compare` (one survey link, two stories), s2-m3-l2 `timeline` (a night), s2-m3-l3 a table of three nights on the screen map's week grid, s2-m4-l1 `scale` (who decides when messages stop), s2-m4-l2 a table of two rows on the notice sheet and a dialogue, s2-m4-l3 two tables and a `loop`. Every figure type is now used once or twice in the course.
+- **Minutes:** module 3 is 15, module 4 is 16; the course is 61 minutes, `hours: 1`.
+- **Nothing in modules 1 and 2 had to be contradicted.**
+

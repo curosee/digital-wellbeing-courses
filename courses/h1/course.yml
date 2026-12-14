@@ -57,7 +57,7 @@ modules:
     title: Your part and their part
     summary: What is yours to decide, what is theirs, and an invitation that is easy to refuse.
     free: false
-    minutes: 16
+    minutes: 18
     lessons:
       - h1-m3-l1
       - h1-m3-l2

@@ -77,3 +77,12 @@ Two smaller points:
 
 - `loid-2020` and `harkin-2016` carry the "what a record can and cannot do" passage in s1-m1-l3. If s1-m4-l2 marks days on a chart, refer to that lesson in one sentence.
 - `allcott-2022` is used in s1-m2-l3 (limits set would have saved 53 minutes, 22 were saved, because people gave themselves extra time). The curriculum's s1-m2-l2 named this card; I moved it, see the record of s1-m2-l2.
+
+## Added by the writer of modules 3 and 4, for the editor
+
+- **The self-harm sentence in `## Get help` of s1-m2-l2 is the first writer's own** ("If you have thoughts of hurting yourself, or of not wanting to be alive, tell someone you trust today, and contact a doctor or a helpline today."). Replace it with the fixed sentence for an adult about themselves from `docs/help-wording.md`: "If you think about hurting yourself or about not wanting to be alive, get help today. Tell someone you trust, and do not stay alone with it." s1-m3-l2 and s1-m4-l3 already use the fixed sentence. I did not edit the lesson's text.
+- **Two source lines of the first half were brought in line with their cards**, because the cards gained "Read as the abstract." after the lessons were written and the check warned: `rixen-2023` in s1-m2-l1 and `yu-2020` in s1-m2-l2. Only the footnote definitions under `## Sources` changed.
+- **One warning stays**: `wording.addiction` in s1-m2-l2, where the word is the reader's own question and a source's word. It is a flag for a checker.
+- **Figures in modules 3 and 4**: `loop` (s1-m3-l1), `compare` (s1-m4-l1), `steps` (s1-m4-l2), `scale` (s1-m4-l3). s1-m3-l2 and s1-m3-l3 have a worked page as a table and no figure. The course now uses all six figure types.
+- **Exercise shapes in modules 3 and 4**: one drawing made at the moment of a pickup (s1-m3-l1); three questions on paper under that drawing (s1-m3-l2); a count on the day before, then five days of tally marks in three columns (s1-m3-l3); one question asked of a person, face to face (s1-m4-l1); a chart of seven boxes on the wall and a telling on day seven (s1-m4-l2); the first measure again (s1-m4-l3). The notice sheet is not used in the second half.
+- **Minutes**: module 3 is 18, module 4 is 17, the course is 69 minutes of reading, so `hours: 1` stays.
