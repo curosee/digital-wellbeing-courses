@@ -31,7 +31,7 @@ The "If a child talks of hurting themselves" sentence speaks to a parent, so it 
 ## Course lessons: who the reader is
 
 The table at the top is written to a parent. A course lesson for another reader takes the danger
-sentence from the top table (or its teen form) and one of the sentences below, copied as it is.
+sentence from the top table (or its teen form) and the sentence below that fits who the lesson is about, copied as it is (two of them where a lesson is about both: for example a supporter lesson about the reader's own wellbeing also takes the sentence for an adult about themselves).
 `en` is the source; the other languages are added by the translators of the first course of each
 pathway and checked by a second agent before any lesson uses them.
 
