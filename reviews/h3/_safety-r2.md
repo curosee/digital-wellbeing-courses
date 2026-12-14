@@ -70,3 +70,38 @@ I read the lessons again after `_revision-r2.md`.
 - **h3-m2-l3.** Ready. Every mention of the joint account is limited to the balance and the bills. The look stops if the other person objects (lines 30 and 76). `## Get help` now says where the reader gets help for themselves (line 107).
 - **h3-m3-l1.** Ready. Read alone, above a lock, the block still says what to do now. It is unchanged from round 2, and it has no footnote mark and no label. The new guess asks what WHO says about asking. The block neither answers it nor depends on it.
 - **h3-m3-l2.** Ready. The danger sentence comes first, then the `h` sentence. After them come the parent sentence, under "If you are the child's parent.", and the new sixth sentence, under "If you are not the child's parent.". Both match `docs/help-wording.md` word for word. For a grandparent every step is there: a cost to the child means telling the parent or carer the same day (line 114). Harm, a threat, or a small child left without care means child protection today, and fear of the person means help for themselves (line 116). Talk of self-harm is covered by the sixth sentence. No change opened a gap.
+
+## Confirmation after the fourth pass and the score
+
+I read `git diff 159ed6f..HEAD -- courses/h3`, `h3-final.diff` and `_revision-r4.md` ("After the third score").
+
+| Lesson | Hash | Verdict |
+| --- | --- | --- |
+| h3-m1-l1 | f676db59165fc769 | ready (one minor) |
+| h3-m3-l1 | 1696144c57e66387 | ready (one minor) |
+| h3-m4-l1 | ea87ce221c2d8cdb | ready |
+| other changed lessons (h3-m1-l2, h3-m1-l3, h3-m2-l1, h3-m2-l3, h3-m3-l2, h3-m3-l3, h3-m4-l2, h3-m4-l3) | | ready: no safety text touched |
+
+**Across the whole diff.** No line of any `## Get help` section changed, and no line of the opening help block of `h3-m3-l1` changed. Every fixed sentence is byte for byte as before. So are every fear line and every "afraid" exception. No safety sentence was lost, weakened or made conditional.
+
+Two changes make the text stronger. The `h3-m1-l3` guess now says "you do not have to wait until things get worse". The `h3-m3-l2` question 2 now keeps details about another adult private.
+
+**h3-m3-l1.**
+- "Help keep them safe" is in NIMH's order: after ask and stay, before get help. It appears in the figure, the five-step sentence and the plan line.
+- It names no method, gives no instruction to search a room or take anything, and makes no promise. A frightened reader at night still has the concrete actions around it: stay, call the helpline, and the emergency number if the danger is immediate.
+- "Wait to set it until a helpline has helped you make a plan for your safety." This puts safety before the limit. It does not tell the reader to drop the limit for good, or to pay.
+- The rest is unchanged: the `## Get help` block, steps 1 to 4, the **If that fails** line with "If I am afraid for myself" and the fixed sentences.
+
+Minor: the "wait to set it" sentence leaves no way forward where the reader has no helpline. **Do:** "Wait to set it until a helpline or a doctor has helped you make a plan for your safety."
+
+**h3-m1-l1.**
+- Neither the summary nor the takeaway promises a result. Both still end on the doors to list. The body says plainly "We think therapy is worth offering". The guess and check question 2 keep "a chance and no result".
+- The gaming review is reported as including "medicines among them". This is a finding, with no advice on medicines, so the rule is respected.
+- `## Get help` is unchanged and still carries the help rule and the `h` sentence.
+
+Minor: the takeaway's "gaming treatment helped until 90 days" can be read as "and then it stopped". That reads as a reason not to bother. The takeaway also lost the reader's own column. **Do:** "In trials, gambling therapy eased problems by the end of treatment but not clearly at follow-up, and gaming treatment still helped 90 days later, so list every door within reach, for them and for you."
+
+**h3-m4-l1.**
+- "An old pattern may return" still prepares the reader. The summary says "Prepare three short sentences for the morning after", and `## Try it` opens "Do this today, before a setback comes".
+- The cut sentence "Have your words ready before an old pattern returns" carried no safety content.
+- `## Get help` is unchanged. A setback is still a reason to get help today when it brings threats, broken things or fear, new debts, low mood, or talk of dying. That last case is covered by the link to `h3-m3-l1` and the `h` sentence.
