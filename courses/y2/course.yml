@@ -1,0 +1,89 @@
+id: y2
+slug: set-up-your-phone-nights-and-rules
+aliases:
+  - level-up-irl
+persona: youth
+level: intermediate
+title: Set up your phone, your nights and your rules
+subtitle: Notifications, group chats, nights, exam weeks, your feed and one rule at home
+description: A second course for teenagers aged 13 to 17. You set up your phone the way you choose. You decide when notifications arrive, what you tell friends in a group chat, where the phone spends the night, how you study in exam weeks, what your feed shows, and one rule at home. Most of these settings were tested with adults only, and each lesson says so. The reading takes about an hour. The tasks take four weeks, one module a week. Each module has two short tasks, and a third that runs what you set up for five to seven days of the same week.
+hours: 1
+draft: true
+goals:
+  - Set three times a day when your notifications arrive, and test that a call from home still reaches you
+  - Mute one group chat, and tell your friends when you answer
+  - Run one setting for seven days, and decide whether to keep it, adjust it or drop it
+  - Give your phone a time, a place and a replacement for the night
+  - Run one study block with your phone silent and out of reach
+  - Tell your feed what you want to see, and write three rules for AI chatbots
+  - Ask a parent or carer to change one rule, with a reason, a trial and a date
+  - Write your notification count and your phone-down time at the start, and again at the end
+modules:
+  - id: y2-m1
+    title: Notifications and group chats
+    summary: When your phone may interrupt you. Three delivery times a day, one muted group chat with a sentence for your friends, and one setting that you test for seven days.
+    free: true
+    minutes: 17
+    lessons:
+      - y2-m1-l1
+      - y2-m1-l2
+      - y2-m1-l3
+    badge:
+      code: y2-m1-scheduler
+      title: Own schedule
+      description: Your notifications arrive at the times you chose.
+    challenge:
+      id: y2-m1-ch1
+      title: One setting for seven days
+      description: Run one setting for seven days. Choose three delivery times, a daily limit on one app or a grey screen. Write one number from your phone's log before and after.
+  - id: y2-m2
+    title: Nights and exam weeks
+    summary: A place for your phone at night, a study session for exam weeks, and five school nights on your own plan.
+    free: false
+    minutes: 16
+    lessons:
+      - y2-m2-l1
+      - y2-m2-l2
+      - y2-m2-l3
+    badge:
+      code: y2-m2-planner
+      title: Night planner
+      description: You ran five school nights on your own plan.
+    challenge:
+      id: y2-m2-ch1
+      title: Five school nights
+      description: On five school nights, put your phone in its place 30 minutes before you want to sleep. Note the time, and rate your morning from 0 to 10.
+  - id: y2-m3
+    title: Your feed and AI chatbots
+    summary: Tell your feed what you want to see, decide what an AI chatbot is for, and edit your feed for seven days.
+    free: false
+    minutes: 17
+    lessons:
+      - y2-m3-l1
+      - y2-m3-l2
+      - y2-m3-l3
+    badge:
+      code: y2-m3-editor
+      title: Feed editor
+      description: You edited your feed for seven days.
+    challenge:
+      id: y2-m3-ch1
+      title: Seven days of editing your feed
+      description: Each day for seven days, mute three things in your feed, add one thing you want to see, and note your mood.
+  - id: y2-m4
+    title: Rules you make and rules at home
+    summary: Ask a parent or carer to change a rule, run one rule for seven days, and take your two numbers again.
+    free: false
+    minutes: 17
+    lessons:
+      - y2-m4-l1
+      - y2-m4-l2
+      - y2-m4-l3
+    badge:
+      code: y2-m4-negotiator
+      title: Fair negotiator
+      description: You proposed a rule, tried it and reviewed it.
+    challenge:
+      id: y2-m4-ch1
+      title: Seven days with one rule
+      description: Keep one rule for seven days. It can be your own rule for games or series, or the trial you agreed on at home.

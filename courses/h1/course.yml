@@ -1,0 +1,89 @@
+id: h1
+slug: worried-about-an-adults-screen-use
+aliases:
+  - someone-i-love-lost-in-screens
+persona: supporter
+level: foundations
+title: "Worried about another adult's screen use: see it clearly"
+subtitle: Say what you see, know what cannot wait, and make three moves of your own
+description: A first course for an adult who is worried about another adult's screen use. That adult may be a partner, a grown child, a parent, a sibling or a friend. They decide for themselves, so no lesson asks you to watch them or to check their device. You describe what you see without labels, you tell what needs help today from a slow worry, you ask what the screen gives them, and you look after your own week. The reading takes about an hour. The tasks at home are short and take about four weeks, one module a week. The tasks of the first two lessons fit into one day.
+hours: 1
+draft: true
+goals:
+  - Write what you see as plain facts, with a day and a time and no label
+  - Tell what needs help today from a slow worry, and keep three ways to get help on paper
+  - Note your own reactions for seven evenings, and try one different reaction
+  - Hold your guess about the person as a question, and ask to be shown what they like
+  - Say which screen problems are diagnoses, and who can assess one
+  - Sort what is yours to decide and what is theirs, and make three small moves of your own
+  - Tell one person what this costs you, and keep one thing in your week for yourself
+  - Rate your worry and count your good days together, at the start and again at the end
+modules:
+  - id: h1-m1
+    title: What you see, and what cannot wait
+    summary: A plain description in place of a label, four questions that tell an emergency from a slow worry, and a week of notes about your own reactions.
+    free: true
+    minutes: 17
+    lessons:
+      - h1-m1-l1
+      - h1-m1-l2
+      - h1-m1-l3
+    badge:
+      code: h1-m1-clear
+      title: Clear view
+      description: You described what you saw in plain words, and you know what cannot wait.
+    challenge:
+      id: h1-m1-ch1
+      title: One line a day
+      description: On seven evenings, write one line about the moment you felt the worry most and what you did. On the last three, try one different reaction of your own.
+  - id: h1-m2
+    title: What may be going on
+    summary: What a screen may give the person, which screen problems are diagnoses, and five days of asking to be shown.
+    free: false
+    minutes: 15
+    lessons:
+      - h1-m2-l1
+      - h1-m2-l2
+      - h1-m2-l3
+    badge:
+      code: h1-m2-curious
+      title: Curious
+      description: You asked to be shown, and you accepted the answer.
+    challenge:
+      id: h1-m2-ch1
+      title: Ask to be shown
+      description: On five days, ask the person to show you one thing they like on their screen. Accept every "not now", and note what you learn.
+  - id: h1-m3
+    title: Your part and their part
+    summary: What is yours to decide, what is theirs, and an invitation that is easy to refuse.
+    free: false
+    minutes: 16
+    lessons:
+      - h1-m3-l1
+      - h1-m3-l2
+      - h1-m3-l3
+    badge:
+      code: h1-m3-steady
+      title: Steady
+      description: You made three moves of your own.
+    challenge:
+      id: h1-m3-ch1
+      title: Three small moves
+      description: Over seven days, make one invitation, stop one thing you do, and do one thing for yourself.
+  - id: h1-m4
+    title: Your own week
+    summary: What this costs you, one person who listens, and one thing you keep for yourself.
+    free: false
+    minutes: 16
+    lessons:
+      - h1-m4-l1
+      - h1-m4-l2
+      - h1-m4-l3
+    badge:
+      code: h1-m4-own
+      title: Your own week
+      description: You kept one thing in your week for yourself.
+    challenge:
+      id: h1-m4-ch1
+      title: One thing for you
+      description: On three of seven days, at an hour you set, do one thing you used to do.

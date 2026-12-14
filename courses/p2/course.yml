@@ -1,0 +1,89 @@
+id: p2
+slug: set-up-screens-at-home
+aliases:
+  - screen-smart-families
+persona: parent
+level: intermediate
+title: Set up rules, devices and routines
+subtitle: An agreement, settings on every device, a calm ending and devices outside bedrooms
+description: A second course for parents and carers of children aged 0 to 17. You set up six things at home, one at a time. You say a rule with its reason, write a one-page agreement, check it every week, set each device for your child, build one way to end screen time, and move devices out of bedrooms at night. Each lesson ends in one thing to do at home. The reading takes about an hour. The tasks at home take about four weeks, one module a week, because each module has seven days of trying one set-up. The device settings of the second module can share a week with the agreement.
+hours: 1
+draft: true
+goals:
+  - Say one screen rule in three parts, with your child's wish, the limit and one reason
+  - Write a one-page agreement with five rules at most, one of them for you
+  - Hold a ten-minute check-in every week
+  - Complete six settings on your child's device, with your child
+  - Give each child a profile on a shared device
+  - End screen time in the same way every day
+  - Charge every device outside bedrooms for seven nights
+  - Count how many of six set-ups are in place, at the start and again at the end
+modules:
+  - id: p2-m1
+    title: Rules that hold
+    summary: Say a rule with its reason, write a one-page agreement together, and check it after seven days.
+    free: true
+    minutes: 18
+    lessons:
+      - p2-m1-l1
+      - p2-m1-l2
+      - p2-m1-l3
+    badge:
+      code: p2-m1-agreement
+      title: Agreement writer
+      description: Your family wrote an agreement and checked it after seven days.
+    challenge:
+      id: p2-m1-ch1
+      title: Seven days with the agreement
+      description: Keep an agreement of five rules at most for seven days, mark each rule every evening, and hold a ten-minute check-in on day 7.
+  - id: p2-m2
+    title: Devices set up
+    summary: Settings on a child's own device and on shared ones, done with your child and said openly.
+    free: false
+    minutes: 17
+    lessons:
+      - p2-m2-l1
+      - p2-m2-l2
+      - p2-m2-l3
+    badge:
+      code: p2-m2-settings
+      title: Settings done
+      description: You went through the settings of every device your child uses, with your child.
+    challenge:
+      id: p2-m2-ch1
+      title: Seven days with one new setting
+      description: Run one setting that your child chose with you for seven days, and count the days on paper.
+  - id: p2-m3
+    title: Ending screen time
+    summary: One way to end screen time every day, and a calm talk for a conflict that repeats.
+    free: false
+    minutes: 17
+    lessons:
+      - p2-m3-l1
+      - p2-m3-l2
+      - p2-m3-l3
+    badge:
+      code: p2-m3-steady
+      title: Steady voice
+      description: You ended screen time in the same way for seven days.
+    challenge:
+      id: p2-m3-ch1
+      title: Seven calm endings
+      description: End screen time with the same routine every day for seven days, and mark each ending as calm or not.
+  - id: p2-m4
+    title: Sleep
+    summary: What is known about screens and sleep, and seven nights with devices outside bedrooms.
+    free: false
+    minutes: 17
+    lessons:
+      - p2-m4-l1
+      - p2-m4-l2
+      - p2-m4-l3
+    badge:
+      code: p2-m4-nights
+      title: Quiet nights
+      description: Devices stayed outside bedrooms for seven nights.
+    challenge:
+      id: p2-m4-ch1
+      title: Seven nights with devices outside bedrooms
+      description: Charge every device, yours too, in one place outside bedrooms for seven nights.

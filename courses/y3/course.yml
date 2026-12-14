@@ -1,0 +1,89 @@
+id: y3
+slug: hard-moments-other-people-long-run
+aliases:
+  - be-the-change
+persona: youth
+level: advanced
+title: Hard moments, other people and the long run
+subtitle: Your first step when something goes wrong online, how to help a friend, and how to restart after a slip
+description: The third course for teenagers aged 13 to 17. It is about the moments that are hard to handle alone. Someone threatens to share an image, or asks for one. A group leaves you out, or turns against you. A friend tells you something too big to carry. An old habit comes back. For each moment you get a first step, words to say, and an adult to go to. The first module is free and needs no account. The reading takes about an hour. The four tasks at home take about four weeks, about one module a week, and the first two can share a week.
+hours: 1
+draft: true
+goals:
+  - Name the five steps for the first hour after a threat to share an image, and the adult you would tell
+  - Say a short no to a request for a sexual image, and leave when you are asked again
+  - Check five privacy settings in five days
+  - Message one person, and not the group, after you were left out
+  - Keep proof, report, block and tell an adult when people turn on you online
+  - Ask a friend one question before you give advice, and tell an adult the same day when a friend is in danger
+  - Write your plan for after a slip, and propose one small change to a group
+  - Count the adults you could tell and the situations where you know your first step, at the start and again at the end
+modules:
+  - id: y3-m1
+    title: Sexual images, pressure and blackmail
+    summary: The first hour after a threat, a short no, and five privacy checks.
+    free: true
+    minutes: 17
+    lessons:
+      - y3-m1-l1
+      - y3-m1-l2
+      - y3-m1-l3
+    badge:
+      code: y3-m1-ready
+      title: Ready
+      description: You know your five steps, and you named your adult.
+    challenge:
+      id: y3-m1-ch1
+      title: Five days, five privacy checks
+      description: Check one setting a day for five days. The five are who can message you, who sees your posts, location, followers and two-step login.
+  - id: y3-m2
+    title: Left out or picked on
+    summary: What to do when a group leaves you out, or turns against you.
+    free: false
+    minutes: 16
+    lessons:
+      - y3-m2-l1
+      - y3-m2-l2
+      - y3-m2-l3
+    badge:
+      code: y3-m2-reacher
+      title: Reached out
+      description: You contacted one person a day for seven days.
+    challenge:
+      id: y3-m2-ch1
+      title: One message to one person
+      description: For seven days, send one message a day to one person you know, and note each one on paper.
+  - id: y3-m3
+    title: Helping a friend
+    summary: Ask before you advise, and know when to tell an adult.
+    free: false
+    minutes: 16
+    lessons:
+      - y3-m3-l1
+      - y3-m3-l2
+      - y3-m3-l3
+    badge:
+      code: y3-m3-listener
+      title: Good listener
+      description: You asked a question before you gave advice.
+    challenge:
+      id: y3-m3-ch1
+      title: Ask first for five days
+      description: Once a day for five days, ask a question, say back what you heard, and only then give your view.
+  - id: y3-m4
+    title: Setbacks and one change for a group
+    summary: What to do after a slip, and one small change that a group tries together.
+    free: false
+    minutes: 16
+    lessons:
+      - y3-m4-l1
+      - y3-m4-l2
+      - y3-m4-l3
+    badge:
+      code: y3-m4-starter
+      title: Group starter
+      description: A group tried your proposal.
+    challenge:
+      id: y3-m4-ch1
+      title: A group tries one thing
+      description: A class, a team or a family agrees on one phone rule for five to seven days, and then decides together what to do with it.

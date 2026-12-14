@@ -1,0 +1,35 @@
+# y1: cast and standing rules
+
+One cast for the whole course. A name has one age and one family in every lesson. Scenes are typical, not real people. Add a line before you use a new name.
+
+## Cast
+
+| Name | Age | Family or role | Lessons |
+| --- | --- | --- | --- |
+| Lina | 15 | Lives with her mother and her younger brother. Takes the bus to school. Top apps: a video app, a chat app, a game | y1-m1-l1 (guess two hours, log four hours and ten minutes), y1-m1-l3 (the pause, her worked week) |
+| Adam | 14 | Lives with his parents and his grandmother. Uses a video app and plays one game that sells paid boxes | y1-m1-l2 |
+| Nour | 17 | Shares a bedroom with her younger sister. In an exam year | y1-m2-l1 |
+| Nour's sister | 11 | Not named. Asleep in the same room | y1-m2-l1 |
+| Maya | 16 | Lives with her parents. Getting ready for a cousin's wedding. Her older cousin Ines is the adult she talks to | y1-m2-l2 |
+| Ines | 24 | Maya's cousin, an adult. Named once | y1-m2-l2 |
+| Leo | 13 | Lives with his father and his older sister. Football videos and a group chat with his team | y1-m2-l3 |
+| Omar | not set | Reserved by the curriculum for y1-m3-l2, with his father | y1-m3-l2 |
+| Sara | not set | Reserved by the curriculum for y1-m4-l1, with her aunt | y1-m4-l1 |
+
+Names still free from the list of the brief: Dani, Sam.
+
+## Standing rules
+
+Each rule is stated in full in one lesson, its home. Every other lesson gives it a few words and a link.
+
+| Rule | Home | In full |
+| --- | --- | --- |
+| The help rule | y1-m1-l1, `## Get help` | One cost to sleep, school, friends or mood is enough to tell an adult you trust and to ask a doctor. No second sign, no waiting. Who the adult can be: a parent, an aunt or an uncle, a grandparent, a teacher or a school nurse |
+| Tell an adult today | y1-m1-l1, `## Get help` (the sentence). The skill is taught in y1-m4-l1 | If something on your phone frightens you, or someone threatens you or asks you for pictures or money, tell an adult you trust today, even if you were asked to keep it secret. Every lesson that touches risk repeats the short form "tell an adult you trust today" |
+| The first measure | y1-m1-l1, `## Try it` | Three fixed lines, repeated word for word in y1-m4-l3 (see `_handover.md`) |
+| The log | y1-m1-l1, `## Lesson` | "The log" is the phone's own record of use. A locked or shared log is never worked around: ask the adult who set the code, or count one evening on paper |
+| Describe the feature | y1-m1-l2 | A feature is something the app does and that you can point to. No sentence says what makers intend, and none labels the reader |
+| Keep, adjust or drop | y1-m1-l3, `## Lesson` | On the last day of an experiment you decide one of three things. Keep it as it is. Adjust one part and run it again. Drop it and write one line about why. All three are results |
+| Watch, change nothing: the exception | y1-m1-l2, `## Try it` | An exercise that only observes says: if something frightens you or someone threatens you, stop and tell an adult you trust today |
+| Reachable | y1-m1-l3, `## Try it` | No exercise delays the app through which your family reaches you |
+| The paper is yours | y1-m1-l1, `## Try it` | Notes in this course belong to the reader, who decides who sees them. No exercise asks for a password, a location or a private message |

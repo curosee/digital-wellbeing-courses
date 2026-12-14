@@ -1,0 +1,89 @@
+id: s3
+slug: keep-your-changes-going
+aliases:
+  - the-attention-architect
+persona: self
+level: advanced
+title: Keep your changes going
+subtitle: Start again after a slip, cope in more than one way, and agree a phone rule with others
+description: A third course for adults who have already changed something about their own screen use. Changes fade. You count which of your changes still stand, choose between a full break and a lasting cut, look at what a long session covers when you feel low or alone, start again after a slip, and propose one phone rule to someone you share time with. The reading takes about an hour. The tasks at home take four to five weeks, about one module a week. In each module the first two tasks take a few minutes and fit in the week of its seven-day task.
+hours: 1
+draft: true
+goals:
+  - Count which of your changes still stand and rate how sure you are that you can start again, at the start and again at the end
+  - Choose between a full break and a lasting cut, with a reason
+  - Tick your changes on paper for seven days, with a way back after a missed day
+  - Name the feeling under one long screen session
+  - Decide what you take to a person and not only to a chatbot
+  - Try three options for one feeling, one of them a person
+  - Name the thought that follows a slip, and say what happened in three sentences
+  - Propose one phone rule for shared time, and test it together
+modules:
+  - id: s3-m1
+    title: Why changes fade
+    summary: Which of your changes still stand, what trials found about a full break and a lasting cut, and seven days of ticks with a way back.
+    free: true
+    minutes: 17
+    lessons:
+      - s3-m1-l1
+      - s3-m1-l2
+      - s3-m1-l3
+    badge:
+      code: s3-m1-standing
+      title: Still standing
+      description: You recorded your changes for seven days.
+    challenge:
+      id: s3-m1-ch1
+      title: Seven days of ticks on paper
+      description: Tick the changes that held each evening for seven days. After a missed day, write "back" on the next line and go on.
+  - id: s3-m2
+    title: When the screen covers something else
+    summary: The feeling under a long session, what is known about chatbots as company, and seven days with more than one way to cope.
+    free: false
+    minutes: 16
+    lessons:
+      - s3-m2-l1
+      - s3-m2-l2
+      - s3-m2-l3
+    badge:
+      code: s3-m2-options
+      title: More than one way
+      description: You tried three options for one feeling.
+    challenge:
+      id: s3-m2-ch1
+      title: Seven days, one feeling, three options
+      description: Write three options for one feeling, one of them a person. For seven days, mark which you chose and how you felt half an hour later.
+  - id: s3-m3
+    title: Slipping back and starting again
+    summary: The difference between a slip and a return to the old pattern, three sentences to say what happened, and a small version of each change for hard days.
+    free: false
+    minutes: 16
+    lessons:
+      - s3-m3-l1
+      - s3-m3-l2
+      - s3-m3-l3
+    badge:
+      code: s3-m3-restart
+      title: Restarter
+      description: You went seven days with no blank day.
+    challenge:
+      id: s3-m3-ch1
+      title: Seven days with no blank day
+      description: Write a full, a reduced and a restart version of one change. Mark each day F, R or S for seven days.
+  - id: s3-m4
+    title: Other people and the long run
+    summary: The words to propose one phone rule for shared time, five shared times to test it, and your first numbers taken again.
+    free: false
+    minutes: 16
+    lessons:
+      - s3-m4-l1
+      - s3-m4-l2
+      - s3-m4-l3
+    badge:
+      code: s3-m4-together
+      title: Shared time
+      description: You kept five shared times without phones.
+    challenge:
+      id: s3-m4-ch1
+      title: Five shared times without phones
+      description: Keep five meals or walks without phones, with someone who agreed to it. If you live alone, plan five meetings with someone.

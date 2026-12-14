@@ -1,0 +1,90 @@
+id: p3
+slug: keep-going-with-screens
+aliases:
+  - raising-humans-digital-world
+persona: parent
+level: advanced
+title: Keep going when it gets hard
+subtitle: Talks that stay open, trouble online, other adults, and handing over
+description: A third course for parents and carers of children aged 0 to 17, with most examples from the ages of 9 to 16. You practise the talk that keeps your child telling you things. You prepare for the day something goes wrong online, such as bullying or a threat over a picture. Then you bring other adults along and hand decisions over to your child, one at a time. Each lesson ends in one small thing to try at home. The reading takes about an hour and a quarter. The tasks at home take five to six weeks, about one module a week, and the tasks of the second module may need two.
+hours: 1.5
+draft: true
+goals:
+  - Ask an open question and say back what you heard, before you say anything of your own
+  - Repair within a day after a row about a screen, and keep the rule
+  - Say the promise before any trouble, that your child can tell you and you will not take the phone first
+  - List six steps for the first hour after a threat over a sexual picture of your child
+  - Ask to be shown one chat with an AI chatbot, and say three facts about it
+  - Ask another adult to keep one rule with you, and adapt an ending routine for a child who finds stopping much harder
+  - Hand one decision about screens over to your child, with a planned step back
+  - Count how often your child told you about their online life without being asked, and rate how sure you are they would tell you about trouble, at the start and again at the end
+modules:
+  - id: p3-m1
+    title: Conversations that stay open
+    summary: The open question, saying back what you heard, and the repair after a row.
+    free: true
+    minutes: 18
+    lessons:
+      - p3-m1-l1
+      - p3-m1-l2
+      - p3-m1-l3
+    badge:
+      code: p3-m1-listener
+      title: Listener
+      description: You asked, listened and repaired.
+    challenge:
+      id: p3-m1-ch1
+      title: One open question a day
+      description: Ask your child one open question a day for seven days and say back the answer once. The first three days are about anything but screens.
+  - id: p3-m2
+    title: Trouble online, before and after
+    summary: A promise made before trouble, the first hour after a threat over a picture, and what is known about AI companions.
+    free: false
+    minutes: 24
+    lessons:
+      - p3-m2-l1
+      - p3-m2-l2
+      - p3-m2-l3
+      - p3-m2-l4
+    badge:
+      code: p3-m2-trusted
+      title: Someone to tell
+      description: You told your child that they can tell you, and what you will not do first.
+    challenge:
+      id: p3-m2-ch1
+      title: Five small questions in five days
+      description: Ask one "what would you do if" question a day for five days. Your child draws the question, and you both answer it.
+  - id: p3-m3
+    title: Other adults, other needs
+    summary: One rule kept across homes and carers, and an ending routine for a child who finds stopping much harder.
+    free: false
+    minutes: 18
+    lessons:
+      - p3-m3-l1
+      - p3-m3-l2
+      - p3-m3-l3
+    badge:
+      code: p3-m3-team
+      title: Team builder
+      description: Another adult keeps one rule with you.
+    challenge:
+      id: p3-m3-ch1
+      title: One rule in two places
+      description: Keep one rule with another carer for a week, or run one adapted ending routine for a week.
+  - id: p3-m4
+    title: The long run
+    summary: Handing decisions over to your child, step by step, and what holds after the course.
+    free: false
+    minutes: 18
+    lessons:
+      - p3-m4-l1
+      - p3-m4-l2
+      - p3-m4-l3
+    badge:
+      code: p3-m4-handover
+      title: Handover
+      description: You handed one decision to your child.
+    challenge:
+      id: p3-m4-ch1
+      title: One week of handed-over responsibility
+      description: Your child runs one area of screen use alone for a week, and you look at it together on day 7.

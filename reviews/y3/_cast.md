@@ -1,0 +1,47 @@
+# y3: cast and standing rules
+
+One cast for the whole course. A name has one age and one family. Add to this list before you use
+a new person. All ten names of the brief are now in use, so modules 3 and 4 reuse these people.
+
+## Cast
+
+| Name | Age | Family or role | Appears in |
+| --- | --- | --- | --- |
+| Omar | 15 | Lives with his father. Was threatened over a picture; told his father; they went to the police | y3-m1-l1 (scene), y3-m1-l3 (his page of five checks, a week later) |
+| Omar's father | adult | Unnamed. Does not take the phone, says "You did right to wake me" | y3-m1-l1, y3-m1-l3 (mentioned) |
+| Omar's cousin | not given | Unnamed girl; could not see his posts after day two | y3-m1-l3 (table) |
+| Maya | 16 | Niece of Ines. Likes Dani; said a short no | y3-m1-l2 |
+| Dani | 17 | Goes to Maya's school. Asked Maya for a picture, and asked again after her no. He has one quoted line in the whole course | y3-m1-l2 |
+| Nour | 16 | Maya's friend. First judges Dani, then asks questions | y3-m1-l2 (dialogue) |
+| Ines | adult | Maya's aunt, and Maya's trusted adult | y3-m1-l2 |
+| Adam | 14 | Lives with his mother. Left out of an evening; friend of Leo; has a cousin and a classmate from last year | y3-m2-l1 (scene and dialogue), y3-m2-l3 (his week) |
+| Leo | 14 | Adam's friend, same sports training | y3-m2-l1 (dialogue), y3-m2-l3 (table). The curriculum gives him y3-m3-l1 |
+| Lina | 15 | Daughter of Sara. A class chat was renamed to mock her | y3-m2-l2 (scene and dialogue). The curriculum names her nowhere else |
+| Sara | adult | Lina's mother. First wants to take the phone, then goes to the school with Lina | y3-m2-l2 (dialogue) |
+| Sam | 15 | Lina's classmate and friend. Wrote nothing in the chat, then wrote to Lina alone | y3-m2-l2 |
+
+Not used as a person: Lina's teacher (unnamed, "your teacher"), Adam's mother (unnamed).
+
+Free for modules 3 and 4: Leo and Adam fit `y3-m3-l1` (Leo tells a friend to play less: the friend
+can be Adam). For `y3-m3-l2` the friend who writes "tell no one" can be Nour writing to Maya, or
+Sam to Lina. Omar has not been seen with friends yet.
+
+## Standing rules
+
+Each rule is stated in full once. Other lessons give it a few words and, where the reader may
+need it, a link.
+
+| Rule | Home | Exact words there | Elsewhere |
+| --- | --- | --- | --- |
+| The help rule: tell an adult you trust today, even if you were told to keep it secret; who that adult can be; an adult outside the home if home is not safe; a second adult if the first gets angry or does nothing; then the police or the child-protection service the same day | `y3-m1-l1`, `## Lesson`, paragraphs "Tell an adult you trust, today" and "Your adult could be" | "Your adult could be a parent, an aunt or uncle, a grandparent, a teacher, a school counsellor or a coach. If home is not a safe place to tell this, choose an adult outside it. If the first adult gets angry or does nothing, go to a second one" | One clause in every `## Get help` of modules 1 and 2, and "the second adult on my paper" in plan lines |
+| The notice for a reader in trouble (module 1 only, by order of the lead: first screen of each lesson) | `y3-m1-l1`, `## Your guess` | "it is not your fault, and you are not in trouble with us. Stop answering the person. Do not pay and do not send more. Do not delete the messages. Tell an adult you trust today, even if you were told to keep it secret." | Same sentence at the top of `y3-m1-l2` (guess) and `y3-m1-l3` (first paragraph of the lesson). Not repeated in modules 2 to 4 |
+| The five steps of the first hour: stop answering; do not pay or send more; keep the messages; report, then block; tell an adult today | `y3-m1-l1`, figure | as in the figure | `y3-m1-l2`, `y3-m1-l3` and `y3-m2-l2` link to it |
+| Never screenshot, copy, forward or show a sexual image of anyone under 18, yourself included; keep words instead (account name, date, the threat in words) | `y3-m1-l1`, step "Keep the messages" | "Do not screenshot, copy, forward or show the image itself, to anyone, even as proof." | One sentence in `y3-m1-l2` (someone else's picture), `y3-m1-l3` (Get help) and `y3-m2-l2` (exception for proof) |
+| The law: differs by country, we cannot tell you yours, the people whose job is to help want you to ask. Never "you cannot get into legal trouble" | `y3-m1-l1`, "### The law" | "Laws about sexual images of people under 18 differ by country, and we cannot tell you the law of yours." | `y3-m1-l2`: "Laws differ by country, and your adult can find out the rules where you live." |
+| Keep, adjust or drop | `y3-m1-l3`, "### Keep, adjust or drop" | "Keep: the change costs you nothing that you miss. Adjust: it shuts out someone you want to hear from. Drop: it costs you more than it gives." | `y3-m2-l3` links to it in one sentence. Modules 3 and 4 do the same |
+| The four steps when people turn on you: keep proof, report, block or mute, tell an adult today; you owe no reply; no hitting back | `y3-m2-l2`, figure and "No hitting back" | as in the figure | The review recalls them |
+| When to ask for help: a cost to sleep, school work, friends or mood is enough | `y3-m2-l1`, `## Get help` | "If it costs you sleep, school work, friends or your mood, that is enough to tell an adult and to ask a doctor." | Same clause in `## Get help` of `y3-m2-l2` and `y3-m2-l3` |
+| Thoughts of hurting yourself or of dying: do not stay alone with it, go to an adult now | every `## Get help` of modules 1 and 2 | "If you think about hurting yourself or about dying, do not stay alone with it. Go to an adult now, or use the helpline finder below." | For a friend: `y3-m2-l2` Get help, "stay with them and get an adult today". The full lesson on a friend in danger is `y3-m3-l2` |
+| An adult who wants to take the phone: "Please do not take it. If you take it, I cannot tell you the next time." | `y3-m2-l2`, dialogue, Lina's third line | as quoted | "I need help, not a punishment" is used in `y3-m1-l1`; its home is `y1-m4-l1` |
+| Notes: no names, no secrets of other people on any sheet; nothing in an exercise is shared | each `## Try it` says it in a few words | | |
+| The first measure | `y3-m1-l1`, `## Try it`, steps 3 and 4 | see `_handover.md` | The review `y3-m4-l3` repeats the words exactly |
