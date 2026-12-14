@@ -6,7 +6,7 @@ opened: abstract
 opened_on: 2026-12-14
 population: "Meta-analysis of 26 longitudinal studies with 24,798 people. The abstract does not give ages or countries. Problematic media use covers more than one kind of media."
 finding: "Loneliness and problematic media use predicted each other over time, in both directions. The pooled effects were small when based on estimated beta coefficients (loneliness to later problematic use 0.10; problematic use to later loneliness 0.09) and larger when based on simple correlations (0.28 and 0.29). The authors found smaller longitudinal effects than an earlier meta-analysis. The funnel plot and Egger test showed an asymmetrical pattern."
-limits: "Abstract only. No confidence intervals in the abstract. Results differed by type of problematic media use. Signs of publication bias. Observational studies: prediction over time is not proof of cause. Ages not stated in the abstract, so it cannot be claimed for adults alone."
+limits: "Abstract only. No confidence intervals in the abstract. Results differed by type of problematic media use. Signs of publication bias. Observational studies: prediction over time is not proof of cause. Ages not stated in the abstract, so it cannot be claimed for adults alone. 'Small' is our reading of the beta-based estimates (0.10, 0.09); the abstract says 'weaker' and also gives correlation-based estimates of 0.28 and 0.29."
 extracts:
   - "A total of 26 studies involving 24,798 individuals were included in the meta-analysis."
   - "Random-effects models revealed bidirectional relationships between loneliness and problematic media use."

@@ -6,7 +6,7 @@ opened: full
 opened_on: 2026-12-14
 population: "Japan (Chiba). 13 parents of adolescents aged 12 to 20 with internet addiction, randomly assigned to 12 video sessions of cognitive behavioural therapy for parents, based on CRAFT (6 parents), or to a waiting list (7 parents). 9 were in the final analysis. Outcomes measured at weeks 0 and 13."
 finding: "The adolescents' mean Internet Addiction Test score fell from 67.7 to 56.2 in the parent-programme group and went from 66.9 to 68.0 in the waiting-list group. No outcome differed significantly between the two groups (all P > .05). The authors conclude only that the programme is feasible and that large trials are needed; they estimate that 108 participants would be needed to show a difference."
-limits: "A pilot with 13 parents, 9 analysed, in one prefecture of Japan. Too small to show an effect, and it showed none. Therapist-led over 12 sessions. Short follow-up (13 weeks)."
+limits: "A pilot with 13 parents, 9 analysed, in one prefecture of Japan. Too small to show an effect, and it showed none. Therapist-led over 12 sessions. Short follow-up (13 weeks). The abstract's 'all P>.05' holds for the adjusted analysis; on the unadjusted t-test the parents' own quality of life (EQ-5D-5L) improved more in the programme group (P = .01)."
 extracts:
   - "we administered CBT to the parents of adolescents with internet addiction, based on Community Reinforcement and Family Training (CRAFT)"
   - "For all outcomes, no significant differences were found between the 2 groups (all P >.05)."
