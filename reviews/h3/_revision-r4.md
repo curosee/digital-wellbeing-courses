@@ -50,3 +50,25 @@ I read the research note and all eight new cards before writing. No `## Get help
 - Cards, as the check words them: `eriksen-2023` `supports` adds the motivational-interviewing line; `nice-2025-gambling` citation adds "Read as the accepted proof (University College London repository)." (footnote synced); `harpas-2025` first `supports` line names "treatments of several kinds, medicines among them"; `chen-2023` second `supports` line adds "in how people were assigned to groups"; `mcgovern-2021` `supports` adds the five-of-seven line.
 - Not taken: the minor caption of h3-m4-l1 ("who agreed to block").
 - Check: 0 errors, 0 warnings; every lesson at most 1,200 reading words; every `## Lesson` 450 to 600.
+
+## After the third score (`_score-r3-b.md`, the ten changes)
+
+1. h3-m1-l1 (summary, line 4; takeaway, line 126), now in the body's words. Summary: "In trials, therapy for gambling eased problems by the end of treatment, with no clear effect at follow-up. For gaming, treatment brought fewer symptoms, still present 90 days later; nothing is known past six months." Takeaway (one sentence, 28 words): "In trials, gambling therapy eased problems by the end of treatment but not clearly at follow-up, and gaming treatment helped until 90 days, so list every door within reach."
+2. h3-m3-l1, safety text. Changed lines, for the safety check:
+   - Figure (`timeline`): new item after "Stay": "Tonight: Help keep them safe" (NIMH's third step, in its order); `alt` "A line of six moments. Tonight, ask, stay, help keep them safe and get help. ..."; caption "Ask, stay, keep them safe, get help and stay in touch follow WHO and the US National Institute of Mental Health. Nothing about money tonight, asking again and the calm day are our view."
+   - Lesson, NIMH sentence: "The US National Institute of Mental Health gives five steps to anyone who worries about someone. They are: ask, be there and listen without judging, help keep the person safe, help them connect with support, and stay in touch afterwards." (the card's `supports` line). No detail on means is given, because the card gives none.
+   - "If the threat is against you": "You may wait to set it until you have a plan for your safety." became "Wait to set it until a helpline has helped you make a plan for your safety."
+   - Plan line **Then:** "I ask my question, I stay with them, I help keep them safe, and we call the helpline on my paper."
+   - Not touched: `## Get help` (the opening help block), the fear line, the fixed sentences, steps 1 to 4 of `## Try it`.
+3. h3-m4-l1: takeaway "An old pattern may return, and you can answer it with one short sentence: ..."; caption "Group averages of the first group of one trial of 2025 with 467 adults. Only about one in four kept the block for ten of the fourteen days." (card: 119 of 467, 25.5%, at least 10 of 14 days).
+
+Others of the ten taken (fact or framing, no added length):
+- 10: h3-m4-l2 "A complaint can come in small words such as "for once" or "finally", or in a question."; h3-m2-l1 guess option "to avoid a fight"; h3-m4-l3 guess explanation "and the contact goes on in a smaller form" (the "not the same as" contrast dropped); h3-m4-l1 line 50 ends "The rest of this lesson is our view." (closing punchline cut).
+- 7 (in part): h3-m4-l3 line 51 "Rosa may step back. She does it for her own strength, not to change Rami: we know of no study that shows stepping back changes the other person."
+- 6 (in part): h3-m4-l2 no longer sends the reader to h3-m1-l2 for where CRAFT's results stop: "That course shows where the results stop", after the link to h2-m4-l1.
+
+Skipped:
+- 10, h3-m1-l1 "Each door has a column for them and a column for you": tried, but it took the lesson over 600 words; reverted.
+- 4 (a tracking line in three skill lessons), 5 (a fallback without an own account or a debt service), 8 (printable cards and sheets), 9 (open questions in place of hand-overs), the rest of 6 (h3-m1-l3 evidence to one sentence) and of 7 (Lina as the review character): they add length, need new material or restructure lessons.
+
+Check: 0 errors, 0 warnings; `sync_definitions.py h3` no change; reading words at most 1,191; every `## Lesson` 452 to 600.
