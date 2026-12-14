@@ -83,3 +83,27 @@ Read against `_score-r1-b.md` (dimensions 1 and 2; changes 1, 2, 5, 6 and 8) and
 
 - `cahill-2010`: in `limits`, replace "whether a newer version exists was not checked" with "The Cochrane evidence page (opened 2026-12-14) shows this pub4 version, with a 2022 issue date and the latest search in August 2010; no newer version was found."
 - `archer-2020`: the `notes` forbid saying that CRAFT about doubled treatment entry, yet extract 2 says word for word "Meta-analysis found CRAFT to be twice as effective as controls/comparison groups", and the Europe PMC abstract opened in round 1 says the same. What could not be verified is only that the doubling held in the randomized comparisons. **Do:** narrow the note to "in the randomized comparisons", and add the supports line "Taken together, the review found CRAFT twice as effective as control or comparison groups at bringing the person into treatment, as the relative reported it." A researcher may add the abstract sentence as an extract: "The main outcome of IP treatment entry rate reported by CSOs up to 12 months after starting CRAFT".
+
+## Card check: unwomen-2026-signs-relationship-abuse
+
+I opened the page once at the card's `url` on 2026-12-14. The site allowed automated reading. h2-m3-l1 hash: see the line below this section.
+
+- **Title and date:** "FAQs: The signs of relationship abuse and how to help", 23 November 2026. Both match the card's citation.
+- **Extracts:** all seven appear word for word on the page.
+  - "monitor where you are and who you are with at all times"
+  - "that you reply right away to their texts, emails, and calls" (the page's sentence begins "You partner insists", sic)
+  - "your passwords to social media sites, email, and other accounts"
+  - "prevent or discourage you from seeing friends, family, or going to work or school"
+  - "attempt to control how you spend money" (the page goes on "and your use of medications or birth control")
+  - "Unless you strongly believe that your friend's life is in danger, avoid taking actions without their consent." (in the section on helping a friend)
+  - "If your life is in danger, call the police if you believe it is safe to do so."
+- **Who the signs are about:** the list is introduced as signs of "an abusive relationship" and mostly speaks of "your partner". The card's `population` ("abuse by a partner") is right.
+- **The lesson sentence** (h2-m3-l1, line 65): "UN Women lists demanding a partner's passwords, keeping them from friends and controlling their money among the signs of abuse." Each part is on the page:
+  - "demands to know your passwords"
+  - "prevent or discourage you from seeing friends"
+  - "attempt to control how you spend money"
+
+  It names a partner, as the page does. The sentence that follows marks the extension to every adult at home as our view. The page does not list looking at a partner's phone, and the lesson does not attribute that example to UN Women. One small tightening is advised, not required: "controlling their money" is a little broader than the page's "attempt to control how you spend money". **Do** (optional): "... keeping them from friends and controlling how they spend money among the signs of abuse."
+- **Card:** one change is needed. In `limits`, replace "Quotes on this card came through a page reader that returns short fragments; spot-check them against the page before publication." with "The seven extracts were checked word for word against the page on 2026-12-14 (h2 sources check)." Nothing else in the card needs to change.
+- **Record:** `reviews/h2/h2-m3-l1.md` still names the old card. Line 25 lists `unwomen-2025-types-of-violence` under "Sources used", and the lesson no longer cites it. Line 27 lists `unwomen-2026-signs-relationship-abuse` as "Read and not cited". **Do:** replace the line 25 row with `unwomen-2026-signs-relationship-abuse` | full | the lesson's sentence with its line (65), and remove `unwomen-2026-signs-relationship-abuse` from line 27. Move `unwomen-2025-types-of-violence` to "Read and not cited", or drop it.
+h2-m3-l1 hash: a72e84321b3a2fbb
