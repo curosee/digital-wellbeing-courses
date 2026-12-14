@@ -26,7 +26,7 @@ modules:
     summary: Qué te quita el sueño por la noche, y cómo te sientes después de deslizar.
     badge:
       title: Observación atenta
-      description: Anotaste tu ánimo después de deslizar durante una semana.
+      description: Durante una semana, anotaste tu ánimo después de deslizar.
     challenge:
       title: Mejor o peor después de 15 minutos
       description: Durante siete días, en una aplicación, pregúntate a los 15 minutos si te sientes mejor o peor que cuando la abriste. Marca la respuesta en papel, y cierra la aplicación si es peor.
