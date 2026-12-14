@@ -1,0 +1,23 @@
+id: allcott-2020
+type: study
+citation: "Allcott H, Braghieri L, Eichmeyer S, Gentzkow M. (2020). The Welfare Effects of Social Media. American Economic Review, 110(3), 629-676."
+url: https://doi.org/10.1257/aer.20190658
+opened: full
+opened_on: 2026-12-14
+population: "Adult Facebook users in the United States who used it more than 15 minutes a day, recruited by adverts on the platform in autumn 2018. 2,897 had valid baseline data, 2,743 received a price offer, and 1,661 (those willing to deactivate for less than $102) formed the sample for the main comparison. Relatively young, well educated and left-leaning compared with the average user."
+finding: "Preregistered randomized experiment. The treatment group was paid $102 to deactivate its Facebook account for the four weeks before the November 2018 US midterm election; the control group was not. Deactivation freed about 60 minutes a day, reduced other online activity, and increased offline activities such as watching TV alone and socializing with family and friends. It lowered news knowledge and political polarization. It improved an index of subjective wellbeing by 0.09 standard deviations, with small improvements in self-reported happiness, life satisfaction, depression and anxiety; mood measured by daily text message improved but not significantly. Several weeks after the experiment, the treatment group's reported use of the platform's mobile app was about 11 minutes (22%) lower than control, and 5% still had their accounts deactivated nine weeks after."
+limits: "One platform, adults, United States, the weeks before an election. People were paid to stop and only those who accepted less than $102 are in the main comparison. Sample not representative. Most outcomes are self-reported. A break of four weeks; effects of longer breaks or of many people leaving at once are unknown. Messenger stayed available. No under-18s."
+extracts:
+  - "Our overall index of subjective well-being improved by 0.09 standard deviations."
+  - "Deactivation caused small but significant improvements in well-being, and in particular in self-reported happiness, life satisfaction, depression, and anxiety. Effects on subjective well-being as measured by responses to brief daily text messages are positive but not significant."
+  - "Several weeks later, the Treatment group's reported usage of the Facebook mobile app was about 11 minutes (22 percent) lower than in Control."
+  - "we also show that the magnitudes of our causal effects are far smaller than those we would have estimated using the correlational approach of much prior literature."
+  - "We recruited a sample of 2,743 users through Facebook display ads"
+  - "Our participants are relatively young, well-educated, and left-leaning compared to the average Facebook user"
+supports:
+  - "In a large 2020 experiment in the United States, adults who were paid to deactivate their account on one social network for four weeks reported slightly higher wellbeing than those who kept using it. The improvement was small: 0.09 standard deviations."
+  - "Leaving the network freed about an hour a day. People spent more time watching television and with family and friends, and they knew less about the news."
+  - "Several weeks after the break ended, people who had taken it were still using the network's app about 11 minutes a day less than the others."
+  - "The authors note that the effect on wellbeing was far smaller than studies that only compare heavy and light users would suggest."
+  - "The experiment was in adults who were paid to stop; it does not show what a break does for teenagers."
+notes: "Settles the sample question in the plan (3.17): 2,743 is the number recruited who received a price offer; 2,897 is the number with valid baseline data; 1,661 is the impact evaluation sample. The figure 2,844 in the notes was not found in the text read; lemahieu-2025 lists this study with 2,813. Read as the authors' manuscript dated November 8, 2019 on the fourth author's university page (https://web.stanford.edu/~gentzkow/research/facebook.pdf); the journal abstract page was also opened. Feeds 3.13: some reduction in use persisted for weeks after a four-week paid break. Funding: Sloan and Knight Foundations. The platform is named in the source; a lesson should say 'one social network'."

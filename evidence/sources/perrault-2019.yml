@@ -1,0 +1,18 @@
+id: perrault-2019
+type: study
+citation: "Perrault AA, Bayer L, Peuvrier M, Afyouni A, Ghisletta P, Brockmann C, Spiridon M, Hulo Vesely S, Haller DM, Pichon S, Perrig S, Schwartz S, Sterpenich V. (2019). Reducing the use of screen electronic devices in the evening is associated with improved sleep and daytime vigilance in adolescents. Sleep, 42(9), zsz125."
+url: https://doi.org/10.1093/sleep/zsz125
+opened: abstract
+opened_on: 2026-12-14
+population: "Students aged 12 to 19, followed for 1 month with actigraphy (a wrist movement recorder) and daily questionnaires. The abstract calls the sample large and gives neither the number nor the country."
+finding: "After a 2-week baseline, students had a 40-minute sleep education workshop and were then asked, for 2 weeks, to stop using screen devices after 9 pm on school nights. During those 2 weeks, the reduction in screen time after 9 pm correlated with earlier sleep onset and longer total sleep duration, and the longer sleep was linked with better daytime vigilance."
+limits: "Only the abstract was read; it gives no sample size, no country and no size of effect. No control group is described: the same students were compared before and after, and the result is reported as a correlation between how much each student cut screen time and how their sleep changed. The request came together with a sleep education workshop, so the two cannot be separated. Two weeks, school nights only."
+extracts:
+  - "This included a 2 week baseline phase, followed by a 40 min sleep education workshop and a 2 week interventional phase, in which participants were asked to stop using screen devices after 9 pm during school nights."
+  - "During the interventional phase, we found that the reduction of screen time after 9 pm correlated with earlier sleep onset time and increased total sleep duration."
+  - "Although previous studies reported associations between screen time and sleep impairment, their causal relationship in adolescents remains unclear."
+supports:
+  - "In a 2019 study, students aged 12 to 19 were asked to stop using screens after 9 pm on school nights for two weeks, after a short workshop about sleep."
+  - "The students who cut their evening screen time more fell asleep earlier and slept longer, measured by a wrist recorder."
+  - "The study had no comparison group in its summary, and the request came with a sleep workshop. It cannot show how much of the change came from the screens alone."
+notes: "Abstract opened through Europe PMC (PubMed 31260534). Do not give a number of students or minutes from this card. Related: bartel-2019 (one-week phone stop time, ages 14 to 18), he-2020 (randomised pilot in university students)."

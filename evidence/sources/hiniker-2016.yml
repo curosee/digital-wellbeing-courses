@@ -1,0 +1,20 @@
+id: hiniker-2016
+type: study
+citation: "Hiniker A, Suh H, Cao S, Kientz JA (2016). Screen Time Tantrums: How Families Manage Screen Media Experiences for Toddlers and Preschoolers. Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, 648-660. ACM."
+url: https://doi.org/10.1145/2858036.2858278
+opened: abstract
+opened_on: 2026-12-14
+population: "Two parts, both with families of children aged 1 to 5 (University of Washington study; the summary read does not say where families were recruited): interviews with 27 families about how they manage media, then a two-week diary study in which 28 other families recorded their children's screen time and how it ended. Read for this card: the University of Washington news release of 5 May 2016, not the paper itself."
+finding: "Most endings of screen time went calmly: parents recorded a neutral reaction in 59% of transitions, a positive one in 19% and a negative one in 22%. Parents said transitions were easier when screen time was part of a routine, and children were less upset when the technology itself ended the session (for example no WiFi) than when the parent did. Against expectation, children who were given a two-minute warning by their parents were more upset when the screen went away. Parents named autoplay and suggested videos as a cause of battles."
+limits: "A small diary study (28 families), parent report, one research site, children aged 1 to 5, no random assignment: parents chose when to warn, so the warning result is an association even though the authors checked for that. The paper was not read; numbers and wording come from the university's press summary. One study, not replicated here. It did not test turning autoplay off."
+extracts:
+  - "Another 19 percent of the transitions evoked a positive reaction, and 22 percent evoked a negative reaction."
+  - "But children aged 1 to 5 who were given a two-minute warning by their parents were more upset when the screen went away."
+  - "Parents reported that screen time transitions were easier when they were part of a routine."
+  - "Children were less likely to be upset, for instance, if they couldn't watch a video because WiFi was unavailable."
+supports:
+  - "In a two-week diary study of 28 families with children aged 1 to 5, about one in five endings of screen time (22%) brought a negative reaction; most went calmly."
+  - "In that study, parents said ending screen time was easier when it was part of a routine."
+  - "In that study, children were less likely to be upset when the technology was the reason screen time ended, for example when WiFi was unavailable."
+  - "In that study, a two-minute warning from the parent went with more upset, not less. It is one small study, so a warning is not shown to help and is not shown to harm in general."
+notes: "Goes against the plan's hoped claim that giving notice helps: the only study opened found the opposite for a two-minute warning in under-6s. A lesson can honestly say that parents in one small study found endings easier when screen time was part of a routine, and can present notice as an option without evidence behind it. 'Natural stopping point' (the end of an episode) is not a finding of the summary read; it stays the course's view. News release: https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/ . The paper PDF on the university repository did not open to an automated reader."

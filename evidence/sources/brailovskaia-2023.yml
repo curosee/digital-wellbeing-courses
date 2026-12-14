@@ -1,0 +1,18 @@
+id: brailovskaia-2023
+type: study
+citation: "Brailovskaia J, Delveaux J, John J, Wicker V, Noveski A, Kim S, Schillack H, Margraf J. (2023). Finding the \"sweet spot\" of smartphone use: Reduction or abstinence to increase well-being and healthy lifestyle?! An experimental intervention study. Journal of Experimental Psychology: Applied, 29(1), 149-161."
+url: https://doi.org/10.1037/xap0000430
+opened: abstract
+opened_on: 2026-12-14
+population: "619 smartphone users in Germany. The abstract gives no ages."
+finding: "Experimental study with three groups: no smartphone use at all for 7 days (200 people); daily use reduced by one hour for 7 days (226); use as usual (193). Online surveys at baseline, after the week, and 1 and 4 months later. Both programmes reduced intensity of use, problematic use tendencies, depressive symptoms and anxiety symptoms, and increased life satisfaction and physical activity. Most effects were stronger and stayed more stable over 4 months in the group that cut one hour a day than in the group that stopped completely."
+limits: "Only the abstract was read: no effect sizes, no figures for phone time at four months, no drop-out or compliance figures, no ages. All outcomes, including phone time, come from online surveys (self-report). One country. It does not test whether keeping a setting in place prevents a return to old use."
+extracts:
+  - "The first experimental group (N = 200) waived smartphone use for 7 days, the second experimental group (N = 226) reduced its daily use by 1 hr, and the control group (N = 193) used smartphone as usual."
+  - "Most effects were stronger and remained more stable over 4 months in the reduction group than in the abstinence group."
+  - "Thus, less time spent on the smartphone leads to more well-being and a healthier lifestyle; a complete smartphone abstinence is not necessary."
+supports:
+  - "In a 2023 study of 619 adults in Germany, one group gave up the smartphone for a week and another cut its use by one hour a day. Both reported better wellbeing afterwards."
+  - "Four months later, the effects had held up better in the group that cut one hour a day than in the group that stopped completely."
+  - "The authors conclude that a complete break from the phone is not necessary."
+notes: "Not in the plan; added for 3.13 (the longest follow-up found: four months) and 3.15 (full break against a limit). Abstract read through the Europe PMC record; full text is behind a subscription, so the size of what remained at four months is not known here. Agrees with may-2025 and castelo-2025 that less strict steps do at least as well as a full break."

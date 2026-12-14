@@ -1,0 +1,20 @@
+id: google-2026-android-modes-help
+type: report
+citation: "Android Help (page read 14 December 2026). Limit interruptions with Modes & Do Not Disturb on Android. Google LLC."
+url: https://support.google.com/android/answer/9069335?hl=en
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. One help page from the maker of the Android phone system, read on 14 December 2026. The page says some steps only work on Android 14 and up and has a separate section for Android 8.1 and below."
+finding: "The page describes Modes, including Do Not Disturb, as the way to silence the phone and choose when and how to be notified (Settings, Modes). In a mode the user chooses which people can get through (calls, messages, conversations, and a repeat caller within 15 minutes), which apps can send notifications, and whether alarms, media sounds, reminders and calendar events are allowed. A mode can be switched on by hand, for a set period, or automatically: the Bedtime mode can follow a schedule or turn on while charging, and a Driving mode can turn on while driving. Users can create their own mode. The page says critical notifications are shown whatever the settings."
+limits: "A maker's help page, not evidence of any effect. A mode silences notifications for a period; it does not gather them into a summary delivered at a chosen time. Menus differ by phone maker and Android version. Paths are as on the date read."
+extracts:
+  - "Use Modes including Do Not Disturb to silence your device and to manage when and how you want to be notified."
+  - "Some of these steps only work on Android 14 and up."
+  - "To let a call through if the same person calls twice in 15 minutes, turn on Allow repeat callers."
+  - "Block or allow alarms, media, touch sounds, reminders, or calendar events."
+  - "With any settings, critical notifications show."
+supports:
+  - "On Android, Modes and Do Not Disturb silence notifications for a period, and the reader chooses which people and apps can still get through (help page checked 14 December 2026)."
+  - "A mode can follow a schedule, for example at bedtime."
+  - "Android's help page says a second call from the same person within 15 minutes can be let through."
+notes: "Dated check for question 1.12, second Android page. This is what a reader can do on a phone without a scheduled summary: silence for set periods, then look at notifications at times they choose. See google-2026-android-notifications-help and apple-2026-scheduled-summary-help."

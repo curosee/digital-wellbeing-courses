@@ -1,0 +1,21 @@
+id: hartanto-2024
+type: review
+citation: "Hartanto A, Lua VYQ, Kasturiratna KTAS, Koh PS, Tng GYQ, Kaur M, Quek FYX, Chia JL, Majeed NM. (2024). The effect of mere presence of smartphone on cognitive functions: A four-level meta-analysis. Technology, Mind, and Behavior, 5(1), 1-14."
+url: https://doi.org/10.1037/tmb0000123
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 166 effect sizes from 53 samples in 33 studies of experiments that compared cognitive performance with a smartphone present and not in use against a phone absent. Mean ages of the samples ranged from 18.54 to 27.59 years (median 21.16), so the participants were young adults. The abstract gives 4,368 participants; the results section gives a total of 5,866 unique individuals."
+finding: "The mere presence of a smartphone had no significant effect on cognitive outcomes: d = -0.02 (SE 0.02, 95% CI -0.06 to 0.01, p = .246). The effect was not moderated by demographics, by how dependent on their phone people were, or by how the phone's presence was arranged (for example where it was placed, or silent or with sound) or how cognition was tested. The authors conclude there is little reason at present to think that complete isolation from smartphones would improve performance, while noting that the distracting effect of notifications is well documented elsewhere."
+limits: "No sample of children or school-age teenagers: the youngest sample mean age is 18.54. Laboratory tasks, not school tests or homework. About a phone that is present and not used; it says nothing about a phone that rings, buzzes or is used. The authors did not analyse separate cognitive domains (a limitation they name). The participant count differs between the abstract and the results section. Among published papers alone there was evidence of bias; across all records there was not."
+extracts:
+  - "the current meta-analysis synthesized 166 effect sizes drawn from 53 samples and 33 studies including 4,368 participants on the effect of mere presence of smartphone on cognitive functions."
+  - "It was found that the mere presence of smartphone had no significant effect on cognitive outcomes (d = −0.02, SE = 0.02, 95% CI [−0.06, 0.01], p = .246)."
+  - "Further, the effect of mere presence of smartphone was not moderated by demographics, trait smartphone dependency, or various methods for manipulating smartphone presence and assessing cognitive outcomes."
+  - "The mean ages of the samples ranged from 18.54 to 27.59 years (Mdn = 21.16)"
+  - "In conclusion, the current meta-analysis did not find strong evidence that the mere presence of smartphones negatively impairs cognitive outcomes."
+  - "While the distracting effect of smartphones’ notifications has been well documented (Agrawal et al., 2017; Stothart et al., 2015; L. D. Turner et al., 2015), there is little evidence that the mere presence of smartphones affects cognitive processing."
+supports:
+  - "A 2024 meta-analysis of 33 studies found that a phone that is only present, and not used, had no significant effect on performance in thinking tasks."
+  - "The studies in that meta-analysis were with young adults; none had a sample with an average age under 18."
+  - "The authors separate a silent phone that is only present, for which they found little evidence of an effect, from notifications, whose distracting effect they describe as well documented."
+notes: "Answers 7.18: the claim 'a silent phone on the desk lowers your thinking' is not supported by this meta-analysis; the lessons y2-m2-l2 and t1-m1-l2 are right not to claim it. Disagrees in emphasis with boettger-2023, which pooled phone USE and phone PRESENCE together and found a small negative effect. See also parry-2024 (preprint abstract only: a small effect on working memory, none on other functions). Ward et al. 2017, the original 'brain drain' study, could not be opened and has no card. Read from the James Cook University repository copy of the published open-access article. Ligatures in the PDF text (fi) were written out in the extracts."

@@ -1,0 +1,19 @@
+id: youtube-2026-recommendations-help
+type: report
+citation: "YouTube Help (page read 14 December 2026). Manage your recommendations & search results. Google LLC."
+url: https://support.google.com/youtube/answer/6342839?hl=en
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. One help page of one video service, read on 14 December 2026. It is the company's own description and has not been independently checked. No update date is shown."
+finding: "The page says recommendations and search results are based on the user's watch history, search history, liked videos and Google Account activity. It lists these controls: 'Not interested' on a video (on pages such as Home and Watch Next), 'Don't recommend channel', removing single videos or searches from history, pausing watch or search history, and clearing history. It says 'Not interested' and 'Don't recommend channel' feedback 'may be used' to tune recommendations. The page does not mention how long a video was watched as a signal."
+limits: "A maker's help page. It says the feedback 'may be used'; it does not say how much a control changes recommendations, and gives no evidence that it does. An independent audit of these controls by the Mozilla Foundation ('Does This Button Work? Investigating YouTube's ineffective user controls') could not be opened (the site refused automated reading), so it has no card."
+extracts:
+  - "Your recommendations and search results are also based on videos that you’ve liked."
+  - "You can mark when you’re “Not Interested” in a video on certain pages, such as your Home and Watch Next pages."
+  - "Your “Not Interested” and “Don’t recommend channel” feedback may be used to tune your recommendations."
+  - "You can view and control your activity at myactivity.google.com."
+supports:
+  - "YouTube's help page (checked 14 December 2026) says its recommendations are based on your watch history, search history and the videos you have liked."
+  - "YouTube says that 'Not interested' and 'Don't recommend channel' feedback may be used to tune recommendations. It does not say by how much."
+  - "On YouTube a user can pause or clear watch history, which the help page says recommendations are based on."
+notes: "For questions 1.13 and 1.14. Question 1.13 (do feed controls change what a feed recommends?) has no opened independent evidence: 'controls help partly' stays our view. The company's separate 'How YouTube Works' page on recommendations was served in German to the reader and is not quoted. A platform is named as an example only."

@@ -1,0 +1,20 @@
+id: ftc-2026-if-scammed
+type: guideline
+citation: "Federal Trade Commission. (2026). What To Do if You Were Scammed. Consumer Advice, consumer.ftc.gov, June 2026."
+url: https://consumer.ftc.gov/articles/what-do-if-you-were-scammed
+opened: full
+opened_on: 2026-12-14
+population: "Official consumer guidance from the United States Federal Trade Commission, for the general public (English language area)."
+finding: "If you paid a scammer, contact the company that moved the money immediately and ask for the payment to be reversed: the bank or credit union for a bank transfer or debit card, the card issuer for a credit card, the gift card issuer for a gift card, the wire transfer company, the payment app, or the cryptocurrency exchange. Use the number on the back of the card or the company's own app or website. If you gave a password, change it and turn on two-factor authentication. If a scammer got into your computer or phone, update security software, run a scan and change passwords. Report the scam to the FTC."
+limits: "Guidance, not a study: it does not say how often money is recovered, and notes that recovery is hard for cryptocurrency. United States bodies and phone numbers; other countries have their own reporting routes."
+extracts:
+  - "Report it to your bank or credit union immediately."
+  - "Report it to the credit card issuer immediately."
+  - "Use the number on the back of your card or log in to your account online or through their app."
+  - "Contact the gift card issuer immediately. Use the number on the back of the card."
+  - "Report a scammer to the FTC at ReportFraud.ftc.gov."
+supports:
+  - "The US Federal Trade Commission advises anyone who has paid a scammer to contact their bank or card company immediately and ask for the payment to be reversed."
+  - "The FTC advises reaching the bank through the number on the back of the card or the bank's own app or website, not through a number the caller gave."
+  - "The FTC advises changing passwords and turning on two-step sign-in if a scammer got a password, and reporting the scam to the authorities."
+notes: "The page says 'immediately'; it does not say 'the same day' in those words. Country examples for other language areas: France (cybermalveillance-2024-faux-conseiller: oppose the card without delay, alert the bank, file a complaint), Spain (incibe-2026-familiar-en-apuros: bank as soon as possible, police report, helpline 017), Saudi Arabia (sama-2020-financial-fraud: tell the bank and the security authorities at once)."

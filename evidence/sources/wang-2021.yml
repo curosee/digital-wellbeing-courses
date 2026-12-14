@@ -1,0 +1,21 @@
+id: wang-2021
+type: review
+citation: "Wang G, Wang Y, Gai X (2021). A Meta-Analysis of the Effects of Mental Contrasting With Implementation Intentions on Goal Attainment. Frontiers in Psychology, 12, 565202."
+url: https://doi.org/10.3389/fpsyg.2021.565202
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 21 studies (24 independent effect sizes, 15,907 participants) that compared mental contrasting with implementation intentions (MCII) with a control condition. MCII means picturing the wished-for result, naming the obstacle that stands in the way, and then making an if-then plan for that obstacle. Samples: college students (9 effect sizes), general adults (5), adult patients (4), children (3). Goals: health (12), academic (5), personal (4), relationship (1). Most studies came from Western countries."
+finding: "MCII helped people reach goals, with a small to medium effect: g = 0.336, 95% CI 0.229 to 0.443. The funnel plot was strongly asymmetric; after a trim-and-fill correction the estimate was 0.242 (95% CI 0.143 to 0.342), and the authors say the actual effect may be smaller. Programmes led in person by an experimenter did better (g = 0.465) than programmes given as a document (g = 0.277). The effect did not differ significantly by age group (children g = 0.301, 3 effect sizes) or by type of goal."
+limits: "Few studies, so the comparisons between groups are weak; only three effect sizes come from children. Signs of publication bias. Two very large online-course studies (about 13,900 of the 15,907 participants) were left out of the group comparisons. The review compares MCII with a control, not with an if-then plan alone, so it does not show what the obstacle step adds. Nothing on screen use. Most studies from Western cultures. The length of the programme and how often people used the method were not examined."
+extracts:
+  - "21 empirical studies with 24 independent effect sizes (15,907 participants)"
+  - "Overall, MCII yielded a small to medium significant effect size, g = 0.336, 95% CI (0.229, 0.443)."
+  - "studies with interventions based on interactions between participants and experimenters (g = 0.465) had stronger effects"
+  - "the actual effect sizes may be smaller"
+  - "0.242, 95% CI (0.143, 0.342)"
+supports:
+  - "A 2021 review of 21 studies found that people who named the obstacle to their goal and then made an if-then plan for it reached their goals somewhat more often than people in a control group."
+  - "The effect was small to medium, and the authors say the true effect may be smaller because of missing studies."
+  - "The method worked better when a person led it face to face than when it was handed out on paper."
+  - "The review does not show how much the obstacle step adds to a plain if-then plan, because it did not compare the two."
+notes: "Full text read through a page reader (the last part of the reference list was cut off); extracts are short for that reason and should be spot-checked. Answers question 4.7 in part. The plan named two more sources: Cross and Sheffield 2019 and Kizilcec et al. 2020 were not opened in this round. The page reader reported that Kizilcec and Cohen (2017) is the large online-course work excluded from the moderator tests. Compare brockmeier-2025: a trial in which 'coping plans' (plans for obstacles) for cutting phone time showed no effect."

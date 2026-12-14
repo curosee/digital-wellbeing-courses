@@ -1,0 +1,19 @@
+id: wegmann-2026
+type: review
+citation: "Wegmann E, Behrendt S, Cousijn J. (2026). Does smartphone addiction exist? A critical evaluation of the validity of behavioural addiction symptoms in problematic smartphone use. Addiction (advance online publication)."
+url: https://doi.org/10.1111/add.70688
+opened: abstract
+opened_on: 2026-12-14
+population: "Not a study with participants. A critical evaluation (argument paper) in the journal Addiction. Only the abstract was read, in the Europe PMC record; the publisher's page refused automated reading."
+finding: "The authors examine whether 'smartphone addiction' exists as a distinct, clinically relevant disorder from three sides: the terms and definition, the evidence of clinical relevance and of psychological mechanisms, and the measurement tools. Their answer: the assumption that problematic smartphone use is a distinct behavioural addiction is not valid, and current evidence does not support it. They say what is missing: clear evidence of clinical relevance, a place in the theoretical models of addiction research, and a standardized definition and classification from which diagnostic criteria could be derived that separate phone use from other problematic behaviours. They ask future research to test whether impairments are due solely to smartphone use, and whether it is better seen within the addiction framework or as a mechanism or medium for a different type of disorder."
+limits: "Abstract only: the detailed grounds, the studies discussed and the critique of each measurement tool were not read. An argument paper, not a systematic review with a stated search. It does not say that heavy phone use is harmless; it says the 'addiction' label is not established. Volume and page numbers were not shown in the record."
+extracts:
+  - "The assumption that problematic smartphone use is a distinct behavioural addiction is not valid."
+  - "Current evidence does not support problematic smartphone use as a distinct behavioural addiction."
+  - "Clear evidence for clinical relevance, the integration in theoretical framework models from addiction research, and a standardized definition and classification for deriving diagnostic criteria distinguishing the usage from other problematic behaviours and activities are needed."
+  - "Future research should use more robust methods to clarify whether it can be conceptualised within the addiction framework or as an alternative mechanism or medium for a different type of disorder."
+supports:
+  - "A 2026 evaluation in the journal Addiction concluded that current evidence does not support problematic smartphone use as a distinct behavioural addiction."
+  - "The authors say three things are missing: clear evidence of clinical relevance, a place in the models of addiction research, and a standard definition from which diagnostic criteria could be drawn."
+  - "The researchers use the term 'problematic smartphone use', and leave open whether the phone is better seen as a medium for a different kind of difficulty."
+notes: "Answers 9.4 at abstract depth. Agrees with panova-2018 and elhai-2020; yu-2020 is the more favourable reading (a continuum, status not settled). The lesson wording 'hard to control, with a real cost' is our plain-language gloss of 'problematic use'; it is not a quote from this paper."

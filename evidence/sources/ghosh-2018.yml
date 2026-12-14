@@ -1,0 +1,21 @@
+id: ghosh-2018
+type: study
+citation: "Ghosh AK, Badillo-Urquiola K, Guha S, LaViola JJ Jr, Wisniewski PJ. (2018). Safety vs. Surveillance: What Children Have to Say about Mobile Apps for Parental Control. Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems (CHI 2018), Montreal."
+url: https://doi.org/10.1145/3173574.3173698
+opened: full
+opened_on: 2026-12-14
+population: "736 public reviews of 37 parental control and online safety apps on one app store, posted 2012 to 2016 and judged by the researchers to be written by children aged 8 to 19 (at least 700 different reviewers). All in English. Only 17% of the reviews stated the child's age."
+finding: "76% of the child reviews gave one star, and the children's average rating (1.79 of 5) was far below that of the other reviewers, presumed to be parents (3.66). 79% of the child reviews disliked the apps. The main complaints were that the apps were too restrictive (35% of reviews), invaded privacy (23%), and stood in for talking, which children described as bad parenting or a lack of communication (14%). 21% saw benefits: help with their own habits, feeling safer, and being able to negotiate limits with a parent and so gain more freedom. The authors conclude that children felt the apps harmed their relationship with their parents."
+limits: "Reviews are written by people with strong feelings, mostly angry ones; the authors say the sample may lean negative. Nobody checked who wrote a review or how old they were. It records what children say, not what the apps do to safety or to the relationship. English-language reviews from 2012 to 2016; apps and built-in controls have changed since. It does not separate hidden monitoring from monitoring the child was told about."
+extracts:
+  - "We conducted a qualitative analysis of 736 reviews of 37 mobile online safety apps from Google Play that were publicly posted and written by children (ages 8-19)."
+  - "Our results indicate that child ratings were significantly lower than that of parents with 76% of the child reviews giving apps a single star."
+  - "Children felt that the apps were overly restrictive and invasive of their personal privacy, negatively impacting their relationships with their parents."
+  - "We found that the majority (79%) of children overwhelmingly disliked these apps, while a small minority (21%) of child reviews saw benefits to the apps."
+  - "Children who liked the apps seemed to feel that the app either helped get their parents off of their backs, provided a reward system for positive behaviors, or at least let them negotiate limits set by the apps with their parents."
+supports:
+  - "Researchers read 736 app-store reviews of parental control apps that appeared to be written by children and teenagers. About three in four gave the app one star."
+  - "The children's most common complaints were that the app was too restrictive and that it invaded their privacy. Some wrote that the app had replaced talking with them."
+  - "About one review in five was positive. Those children said the app helped them manage their own use, made them feel safer, or let them negotiate limits with a parent."
+  - "These are reviews from children who chose to write one, many of them angry. They show how controls can feel to a child, not how most children feel."
+notes: "Read in full as the authors' copy on a University of Central Florida site. The percentages of themes are shares of all child reviews as given in the paper's Table 1. The paper quotes reviews that name apps; do not repeat brand names. Cited in stoilova-2023 as evidence that children review these apps more kindly when the apps give them more say."

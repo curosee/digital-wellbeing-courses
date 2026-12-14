@@ -1,0 +1,19 @@
+id: goodyear-2025
+type: study
+citation: "Goodyear VA, Randhawa A, Adab P, Al-Janabi H, Fenton S, Jones K, Michail M, Morrison B, Patterson P, Quinlan J, Sitch A, Twardochleb R, Wade M, Pallan M. (2025). School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools): a cross-sectional observational study. The Lancet Regional Health - Europe, 51, 101211."
+url: https://doi.org/10.1016/j.lanepe.2025.101211
+opened: full
+opened_on: 2026-12-14
+population: "1,227 pupils aged 12 to 15 (Year 8 and Year 10) in 30 state-funded mainstream secondary schools in England: 20 schools with a restrictive phone policy (recreational phone use not permitted during the school day) and 10 with a permissive policy (phones allowed at all or certain times or places). Data collected November 2022 to November 2023."
+finding: "No evidence of a difference in mental wellbeing between restrictive and permissive schools: adjusted mean difference on the WEMWBS scale -0.48 (95% CI -2.05 to 1.06, p=0.62). No evidence of a difference in anxiety, depression, sleep duration, physical activity, attainment in English or maths, or disruptive classroom behaviour. During school time, pupils in restrictive schools reported less phone use (-0.67 hours, 95% CI -0.92 to -0.43) and less social media use (-0.54 hours, 95% CI -0.74 to -0.36). Total phone use over a weekday (difference 0.01 hours, p=0.96) and a weekend day, and total social media use, did not differ. Across all pupils, more time on phones and social media was linked with lower wellbeing, more anxiety and depression, less sleep, less activity and more disruptive behaviour."
+limits: "Cross-sectional: one point in time, so it cannot show cause, and reverse causation and unmeasured differences between schools cannot be ruled out. Recruited schools differed from the national sampling frame and few schools agreed to take part. Phone and social media time was self-reported, and pupils in restrictive schools may have under-reported use in school. One country. It compares policies as schools ran them, not a perfectly enforced ban. Funded by the NIHR Public Health Research Programme."
+extracts:
+  - "the study design is cross sectional which makes it difficult to draw conclusions about causality"
+  - "there is no evidence to support that restrictive school phone policies, in their current forms, have a beneficial effect"
+  - "recreational phone use is not permitted"
+supports:
+  - "A 2025 study of 1,227 pupils aged 12 to 15 in 30 English secondary schools found no difference in wellbeing, anxiety, depression, sleep or attainment between schools that restricted phones and schools that allowed them."
+  - "In that study pupils in schools with a restrictive rule reported about 40 minutes less phone use during school time, but their total phone use over the whole day was no lower."
+  - "The study compared schools at one point in time, so it cannot show what a phone rule causes."
+  - "In the same study, pupils who spent more time on phones and social media overall reported lower wellbeing. This is a link, not proof of cause."
+notes: "Registered ISRCTN77948572. -0.67 hours is about 40 minutes; -0.54 hours about 32 minutes. Read through the Europe PMC full text (PMC11984610). Sits beside abrahamsson-2024 (Norway, benefits for girls and less bullying) and allcott-2026 (USA, test scores near zero, wellbeing dips then recovers): the three do not agree, and none shows that a school rule lowers use at home."

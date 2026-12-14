@@ -1,0 +1,19 @@
+id: beck-2023
+type: review
+citation: "Beck AK, Baker AL, Britton B, Lum A, Pohlman S, Forbes E, Moore L, Barnoth D, Perkes SJ, Oldmeadow C, Carter G. (2023). Adapted motivational interviewing for brief healthcare consultations: A systematic review and meta-analysis of treatment fidelity in real-world evaluations of behaviour change counselling. British Journal of Health Psychology, 28(4), from p. 972."
+url: https://doi.org/10.1111/bjhp.12664
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review and meta-analysis of 58 studies (110 publications) of 'behaviour change counselling', a short adaptation of motivational interviewing, delivered to adults by existing health workers in real-world health care. Most studies were from the USA, the UK and other high-income countries, and most deliverers were general practitioners or nurses in primary care."
+finding: "The pooled effect on health behaviours and outcomes was small up to six months (Hedges g 0.19, 95% CI 0.11 to 0.27) and smaller after six months (0.09, 95% CI 0.04 to 0.13). The certainty of the short-term effect was rated low. How well the studies followed fidelity recommendations varied widely (mean 63.31%, range 26.83% to 96.23%), and delivery ranged from minimal to proficient. Poor reporting meant the review could not test whether better-delivered counselling worked better."
+limits: "Health workers and adult patients only. The counselling was usually delivered alongside other components. The review cannot say whether skill in delivery matters, because studies reported it too poorly. Nothing about relatives, parents, teachers or screens."
+extracts:
+  - "Searches of 10 electronic databases yielded 110 eligible publications describing 58 unique studies examining BCC delivered within real‐world healthcare settings by existing providers."
+  - "Pooled effect size (Hedges g ) for short‐term and long‐term outcomes was .19 (95% CI [.11, .27]) and .09 (95% CI [.04, .13]), respectively."
+  - "interventions were mostly delivered by GPs and/ or nurses within the context of primary care"
+  - "Inspection of individual study findings suggests wide variation in treatment fidelity, from minimal through to proficient delivery of BCC/MI."
+supports:
+  - "When ordinary health workers used a short form of motivational interviewing in everyday practice, the effect on health behaviour was small in the first six months and smaller after that."
+  - "In everyday practice, how well health workers delivered the method ranged from minimal to proficient."
+  - "Even with trained health workers, the effect of these conversation skills is small. A relative or teacher should not expect more."
+notes: "Supports 11.5 (size and duration in real-world delivery) and frames 11.6. Full text read through Europe PMC (PMC10947272). The plan listed this as 'brief interventions, PMC10947272'. Page range not seen beyond the first page."

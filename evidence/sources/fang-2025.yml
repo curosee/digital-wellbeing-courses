@@ -1,0 +1,20 @@
+id: fang-2025
+type: study
+citation: "Fang CM, Liu AR, Danry V, Lee E, Chan SWT, Pataranutaporn P, Maes P, Phang J, Lampe M, Ahmad L, Agarwal S. (2025). How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study. arXiv preprint arXiv:2503.17473 (v1 21 March 2025, v2 2 October 2025)."
+url: https://arxiv.org/abs/2503.17473
+opened: full
+opened_on: 2026-12-14
+population: "981 adults in the United States (mean age 39.9, 51.8% female), recruited on the online platform CloudResearch and paid $100; 2,539 were enrolled and 981 completed the study. All were over 18 and fluent in English. The study was run jointly by OpenAI and the MIT Media Lab."
+finding: "Each person was randomly assigned to one of nine conditions (text, neutral voice or engaging voice; open-ended, non-personal or personal conversation topics) and asked to use ChatGPT for at least five minutes a day for 28 days. What was randomised (voice or text, and type of conversation) had no significant effect on loneliness or on time spent with real people. What was only observed: people who chose to spend more time per day with the chatbot ended with slightly higher loneliness, less socialising, more emotional dependence on the chatbot and more problematic use. Time spent was not assigned, so this is a link, not a proven effect. Average use was 5.32 minutes per day."
+limits: "A preprint: the arXiv record lists no journal, so it had not been peer reviewed when opened. Several authors work for OpenAI, whose product was tested. No comparison group without a chatbot. Time of use was not randomised, so cause and effect cannot be told apart; the authors say so. Only 981 of the 2,539 people enrolled completed the study. Adults only, United States only, four weeks, self-reported outcomes, one product. The observed links are small (for example a standardised coefficient of 0.02 for loneliness)."
+extracts:
+  - "No significant effects were detected from experimental conditions"
+  - "participants who voluntarily used the chatbot more, regardless of assigned condition, showed consistently worse outcomes"
+  - "Given the correlational nature of these findings and we did not manipulate duration, however, we cannot definitively determine whether increased duration causally drives worse psychosocial outcomes"
+  - "Our study compares different chatbot configurations and usage patterns, and does not compare between AI and non-AI use."
+supports:
+  - "In a four-week trial by OpenAI and the MIT Media Lab with 981 adults, whether the chatbot used voice or text, and what people talked about, made no significant difference to loneliness."
+  - "In the same trial, people who chose to spend more time with the chatbot each day ended the four weeks a little more lonely and more dependent on it. This was linked with their own choice of use, which was not assigned by chance, so the study cannot say which caused which."
+  - "The trial was published as a preprint and had not yet been peer reviewed when we opened it in December 2026."
+  - "The trial tested adults, not children or teenagers."
+notes: "Daily duration (mean-centred within condition) predicted loneliness beta = 0.02, p = 0.027; socialisation beta = -0.05, p = 0.0019; emotional dependence beta = 0.06, p < 0.001; problematic use beta = 0.02, p = 0.017. Preregistered at AsPredicted (#197755); the duration analysis was exploratory and used time rather than the preregistered message count. The abstract of version 1 (March 2025) was worded differently from version 2; this card follows version 2. Do not write 'chatbots cause loneliness' from this card."

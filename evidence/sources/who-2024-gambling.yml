@@ -1,0 +1,29 @@
+id: who-2024-gambling
+type: guideline
+citation: "World Health Organization. (2024). Gambling. Fact sheet, 2 December 2024."
+url: https://www.who.int/news-room/fact-sheets/detail/gambling
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. An official WHO fact sheet on gambling and gambling harm worldwide. It summarises estimates and names no single study on the page for each figure."
+finding: "WHO says gambling disorder is described alongside substance use disorders in both DSM-5 and ICD-11, and that ICD-11 describes three diagnostic requirements: impaired control over gambling; increasing priority given to gambling, taking precedence over other life interests and daily activities; and continuation of gambling despite negative consequences. It adds that gambling harm also occurs well below clinical thresholds. Estimates suggest 1.2% of the world's adult population has a gambling disorder; around 5.5% of women and 11.9% of men globally experience some level of harm from gambling. For every person who gambles at high-risk levels, an average of six others (usually non-gamblers) are affected. Harms listed include relationship breakdown, family violence and financial distress. On online gambling: it is accessible almost anywhere, at any time, and heavy promotion online and through sport poses risks. On protection: WHO lists universal account registration with binding pre-commitment and effective self-exclusion tools, universal loss limits, maximum bet sizes and required breaks, and says universal (mandatory) systems are most effective, while responsible gambling interventions are typically ineffective, particularly where uptake is optional. On treatment: the most effective are long-term cognitive behavioural therapy or motivational interviewing; self-help, medicines and mutual support have less evidence; uptake of treatment is low."
+limits: "A fact sheet: short statements without the studies behind each one on the page, so the size and quality of the evidence cannot be judged from it. WHO itself says standardized global estimation of gambling harms has been limited. The page gives the three ICD-11 requirements but not the duration or impairment wording of entry 6C50, which could not be opened. It does not name betting apps or trading apps. The quotes below are short sentences or fragments."
+extracts:
+  - "The ICD-11 describes three diagnostic requirements:"
+  - "1) impaired control over gambling;"
+  - "2) increasing priority given to gambling, taking precedence over other life interests and daily activities; and"
+  - "3) continuation of gambling despite negative consequences."
+  - "Gambling harm also occurs well below clinical thresholds."
+  - "1.2% of the world's adult population has a gambling disorder."
+  - "For every person who gambles at high-risk levels, an average of six others (usually non-gamblers) are affected."
+  - "Universal (also known as mandatory) systems are most effective."
+  - "Responsible gambling interventions are typically ineffective, particularly where the uptake of measures is optional."
+  - "Currently, the most effective are long-term cognitive behavioural therapy or motivational interviewing."
+supports:
+  - "Gambling disorder is a recognised diagnosis in both ICD-11 and DSM-5, where it sits alongside substance use disorders."
+  - "WHO gives three requirements from ICD-11: impaired control over gambling, gambling taking priority over other life interests and daily activities, and gambling that continues despite negative consequences."
+  - "WHO says gambling harm also occurs well below the level of a diagnosis."
+  - "WHO estimates that 1.2% of the world's adults have a gambling disorder."
+  - "WHO says that for each person who gambles at high-risk levels, an average of six other people are affected, usually people who do not gamble."
+  - "WHO says limits and self-exclusion work best when they apply to everyone, and that optional 'responsible gambling' measures are typically ineffective."
+  - "WHO names long-term cognitive behavioural therapy and motivational interviewing as the most effective treatments at present, and says few people with gambling disorder take up treatment."
+notes: "Answers 9.2 in part (three requirements, official wording; no duration or impairment wording), and gives the official frame for 9.9, 9.13 (six affected others) and 9.14 (voluntary tools are weak, mandatory systems stronger). For the trial evidence behind the treatment sentence see cowlishaw-2012 and the other treatment cards of this cluster."

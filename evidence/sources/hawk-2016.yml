@@ -1,0 +1,17 @@
+id: hawk-2016
+type: study
+citation: "Hawk ST, Becht A, Branje S. (2016). \"Snooping\" as a Distinct Parental Monitoring Strategy: Comparisons With Overt Solicitation and Control. Journal of Research on Adolescence, 26(3), 443-458."
+url: https://doi.org/10.1111/jora.12204
+opened: abstract
+opened_on: 2026-12-14
+population: "Three studies of parents and adolescents; the abstract gives no numbers, ages or country."
+finding: "The studies compared snooping with the two open ways parents get information: asking questions and setting rules about what must be told. The three differed in how often they happen, in their links with the adolescent's sense of privacy invasion, in their links with problems in communication, behaviour and relationships, and in how far parents and adolescents agree that they are acceptable. Snooping was less common than asking or setting rules, and it was the stronger sign of problems in how the adolescent and the family were doing."
+limits: "Only the abstract was read, and it gives no sample sizes or effect sizes. The links are correlations: snooping may be a response to problems as much as a cause of them. The abstract does not say whether digital snooping (reading messages, tracking apps) was included. Nothing here tests whether telling the adolescent what is monitored changes the outcome."
+extracts:
+  - "Parents can use solicitation (asking questions) and control (disclosure rules) to obtain information about adolescents, but only if youths comply. Snooping might uncover additional information, but also strongly violates privacy expectations."
+  - "Snooping is a relatively infrequent monitoring behavior, compared to solicitation and control, but appears to be a stronger indicator of problems in adolescent and family functioning."
+supports:
+  - "Researchers who compared ways parents find things out reported that snooping was rarer than asking questions or setting rules about what must be told."
+  - "In those studies, snooping was a stronger sign of problems in the teenager and the family than open asking or rule-setting was. The summary reports links only, so it cannot say which came first."
+  - "The authors describe snooping as something that strongly breaks a teenager's expectation of privacy."
+notes: "Abstract read through the PubMed record 28581659. With hawk-2013, dietvorst-2018 and burnell-2023 this is what was found for question 6.9: a link between covert or intrusive monitoring and family problems, no test of hidden versus disclosed digital monitoring, and no measure of trust."

@@ -1,0 +1,18 @@
+id: hirshkowitz-2015
+type: guideline
+citation: "Hirshkowitz M, Whiton K, Albert SM, Alessi C, Bruni O, DonCarlos L, Hazen N, Herman J, Katz ES, Kheirandish-Gozal L, Neubauer DN, O'Donnell AE, Ohayon M, Peever J, Rawding R, Sachdeva RC, Setters B, Vitiello MV, Ware JC, Adams Hillard PJ. (2015). National Sleep Foundation's sleep time duration recommendations: methodology and results summary. Sleep Health, 1(1), 40-43."
+url: https://doi.org/10.1016/j.sleh.2014.12.010
+opened: abstract
+opened_on: 2026-12-14
+population: "A consensus statement, not a study. The National Sleep Foundation (United States) convened an 18-member multidisciplinary expert panel, representing 12 stakeholder organizations, which reviewed the scientific literature and voted using the RAND/UCLA Appropriateness Method. The recommendations are for healthy individuals with normal sleep."
+finding: "The panel agreed that the appropriate sleep duration is 14 to 17 hours for newborns, 12 to 15 hours for infants, 11 to 14 hours for toddlers, 10 to 13 hours for preschoolers, 9 to 11 hours for school-aged children, 8 to 10 hours for teenagers, 7 to 9 hours for young adults and adults, and 7 to 8 hours for older adults."
+limits: "Only the abstract was read, and it names the groups (school-aged children, teenagers, adults) without giving their age limits in years, so this card cannot support an age such as '14 to 17'. Expert consensus from one US body. The abstract says sleep need varies from person to person and that durations outside the range may be appropriate. Nothing about screens."
+extracts:
+  - "The panel agreed that, for healthy individuals with normal sleep, the appropriate sleep duration for newborns is between 14 and 17 hours, infants between 12 and 15 hours, toddlers between 11 and 14 hours, preschoolers between 10 and 13 hours, and school-aged children between 9 and 11 hours."
+  - "For teenagers, 8 to 10 hours was considered appropriate, 7 to 9 hours for young adults and adults, and 7 to 8 hours of sleep for older adults."
+  - "Sufficient sleep duration requirements vary across the lifespan and from person to person."
+supports:
+  - "The National Sleep Foundation advises 8 to 10 hours of sleep for teenagers and 9 to 11 hours for school-aged children."
+  - "The National Sleep Foundation advises 7 to 9 hours of sleep for adults and 7 to 8 hours for older adults."
+  - "The Foundation says that how much sleep is enough varies from person to person."
+notes: "Abstract opened through Europe PMC (PubMed 29073412). For ages in years use paruthi-2016 (American Academy of Sleep Medicine: 13 to 18 years, 8 to 10 hours; 6 to 12 years, 9 to 12 hours). The two bodies agree on 8 to 10 hours for teenagers and differ by one hour at the top of the range for school-age children."

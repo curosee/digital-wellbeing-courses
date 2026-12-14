@@ -1,0 +1,24 @@
+id: moreno-2021
+type: study
+citation: "Moreno MA, Binger KS, Zhao Q, Eickhoff JC. (2021). Effect of a Family Media Use Plan on Media Rule Engagement Among Adolescents: A Randomized Clinical Trial. JAMA Pediatrics, 175(4), 351-358."
+url: https://doi.org/10.1001/jamapediatrics.2020.5629
+opened: full
+opened_on: 2026-12-14
+population: "1,520 pairs of one parent and one adolescent aged 12 to 17 (mean age 14.5 years), English-speaking, recruited in the United States through the Qualtrics online panel. Baseline April to May 2019, follow-up about 2 months later (June to July 2019). Randomized 1:1 (760 pairs per group)."
+finding: "Pairs in the plan group filled in the American Academy of Pediatrics family media use plan together online, chose their rules and were told to print it or take a screenshot and put it where the family could see it. The control group filled in surveys only. About 9 in 10 pairs in the plan group (687, 90.4%) completed the plan. Two months later the adolescents' own rating of how far media rules were present and followed at home had not changed in either group: between-group difference -0.1 points on a scale of 11 to 55 (95% CI -1.1 to 0.9). Sleep, physical activity and depression scores did not differ between groups either. One secondary result did differ: adolescents in the plan group rated technology as slightly less important to them (between-group difference -2.2, 95% CI -4.2 to -0.2). Only 790 of the 1,520 adolescents (52%) gave follow-up data on the main outcome (430 plan group, 360 control)."
+limits: "One online trial in one country with a paid survey panel; about half of the participants were lost before follow-up. All outcomes were self-reported by adolescents; nobody measured actual media use. The plan was a one-off online form with no reminder, coaching or review afterwards, so the trial tests filling in a plan once, not a plan that a family keeps and checks. The researchers could not tell whether parent and adolescent really made the plan together. Follow-up was 2 months. Funded through a research agreement with Facebook (the funder had a role in design and conduct, not in analysis or publication)."
+extracts:
+  - "In this randomized clinical trial involving 1520 parent-adolescent dyads, most participants in the intervention group created a family media use plan, but no statistically significant changes in media rule engagement occurred."
+  - "For media rule engagement, the between-group difference was –0.1 (95% CI, –1.1 to 0.9)."
+  - "This randomized clinical trial found that completing a family media use plan did not lead to statistically significant changes in media rule engagement for adolescents in the intervention group."
+  - "Future studies should consider revising the family media use plan and exploring the importance of technology as an intervention outcome."
+  - "This study was supported by a research agreement with Facebook."
+supports:
+  - "In a 2021 trial in the United States, 1,520 parents and their teenagers aged 12 to 17 were split at random into two groups. One group filled in a family media plan together. Two months later, teenagers in the plan group did not report following media rules any more than teenagers in the other group."
+  - "In that trial, about nine in ten families in the plan group completed the plan. Writing the plan was not the hard part."
+  - "The trial found no change in the teenagers' sleep, physical activity or mood after two months."
+  - "The one thing that changed was small: teenagers whose family made a plan rated technology as slightly less important to them."
+  - "The trial tested filling in a plan once, online, with no reminder and no review. It does not tell us what happens when a family comes back to its plan."
+  - "About half of the families did not answer the follow-up survey, so the result is less certain than the size of the trial suggests."
+  - "The trial's authors suggested that the plan itself may need revising."
+notes: "Registered NCT03881397. Primary outcome: 11 statements about media rules rated by the adolescent on a 5-point scale, summed to 11-55. Change within groups: plan -0.2 (SD 7.9), control -0.1 (SD 6.5). Technology importance = Adolescents' Digital Technology Interactions and Importance scale (ADTI). Extracts 1 to 4 are from the abstract and Key Points, extract 5 from the funding statement; the retention numbers and the 90.4% come from the full text on the publisher's page. The authors' own explanations for the null result (a low-touch online intervention, no reminders, too many rule choices, older adolescents with settled habits) are untested. The idea that a regular check-in would help (question 6.3) has no trial behind it; this trial only shows that a plan without follow-up changed nothing measurable."

@@ -1,0 +1,25 @@
+id: harkin-2016
+type: review
+citation: "Harkin B, Webb TL, Chang BPI, Prestwich A, Conner M, Kellar I, Benn Y, Sheeran P (2016). Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence. Psychological Bulletin, 142(2), 198-229."
+url: https://doi.org/10.1037/bul0000025
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 138 randomized studies (total sample 19,951) in which people were assigned either to a programme that prompted them to monitor progress towards a goal or to a control condition. The goals were almost all about health: weight (the most studied, 50 tests), diet, physical activity, blood pressure, blood glucose, asthma, depression and others. Studies that focused on children were excluded. The goal domains reported do not include screen or phone use."
+finding: "Prompting people to monitor their progress made them monitor far more often (d+ = 1.98) and improved goal attainment (d+ = 0.40, 95% CI 0.32 to 0.48). The effect on the goal was larger when the record was reported to someone (d+ = 0.47) or monitoring was done in public (d+ = 0.55) than when it stayed private (d+ = 0.19), and larger when progress was physically recorded (d+ = 0.43) than when it was not (d+ = 0.29). What is monitored matters: monitoring a behaviour changed that behaviour (d+ = 0.79) but not reliably the outcome (d+ = 0.14); monitoring an outcome changed the outcome (d+ = 0.62) but not reliably the behaviour (d+ = 0.17). After a trim-and-fill correction for publication bias the effect on goal attainment fell to d+ = 0.19 (95% CI 0.10 to 0.28); the authors judge the bias 'modest rather than severe'."
+limits: "Health goals; the authors name 'the paucity of data' on behaviours not related to health, so nothing here is about screen use and nothing is about under-18s. Effects varied a great deal between studies. Better-quality studies tended to show smaller effects. Moderator tests were not corrected for multiple testing, and features such as recording and reporting often came together in the same programmes, so their separate effects are uncertain. The bias-corrected estimate is about half the headline figure."
+extracts:
+  - "The sample-weighted average effect size was d+ = 0.40 with a 95% confidence interval from 0.32 to 0.48 (k = 138; N = 18,398)."
+  - "Prompting participants to monitor their progress in public or to report the information that they obtained via monitoring had larger effects on goal attainment (d+ = 0.55 and 0.47, respectively) than did monitoring in private (d+ = 0.19)"
+  - "Physically recording the information derived from monitoring led to larger effects on goal attainment (d+ = 0.43) compared to not recording this information (d+ = 0.29)"
+  - "monitoring behavior had a large, reliable effect on behavior (d+ = 0.79, 95% CI: 0.50 to 1.07, k = 17, N = 2,565), but no reliable effect on outcomes (d+ = 0.14, 95% CI: -0.18 to 0.46, k = 8, N = 1,175)"
+  - "The trim and fill analysis imputed 37 and 31 additional effect sizes and produced adjusted estimates of d+ =1.16 (95% CI = 0.89 to 1.44) and d+ = 0.19 (95% CI = 0.10 to 0.28) for the frequency of progress monitoring and goal attainment, respectively."
+  - "we acknowledge the paucity of data concerning effects in particular domains (e.g., behaviors not related to health)"
+  - "Nine studies (1%) were excluded because they focused on children"
+supports:
+  - "A 2016 review pooled 138 randomized studies with about 20,000 people. People who were prompted to keep track of their progress came closer to their goal than people who were not."
+  - "The goals in those studies were health goals such as weight, diet, exercise and blood pressure, not screen use, and studies of children were left out."
+  - "The effect was larger when people wrote the progress down than when they did not."
+  - "The effect was larger when people reported their progress to someone, or tracked it in public, than when they kept it private."
+  - "Tracking a behaviour changed that behaviour; tracking a result, such as weight, changed the result."
+  - "The average effect was small to medium, and smaller again after the authors corrected for studies that may be missing from the record."
+notes: "Read in full as the authors' accepted version (White Rose Research Online, https://eprints.whiterose.ac.uk/id/eprint/91437/), which 'may not exactly replicate the final version published in the APA journal'. d+ is a sample-weighted standardized mean difference. Effects by goal: depression 0.66, blood pressure 0.63, asthma 0.60, physical activity 0.59, blood glucose 0.51, weight 0.30, diet 0.23. Participants' age and gender were not associated with effect size. Compare sheeran-2024, where recording an if-then plan went with a smaller effect: recording progress and recording a plan are different things."

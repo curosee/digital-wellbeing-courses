@@ -1,0 +1,19 @@
+id: shang-2022
+type: review
+citation: "Shang Y, Wu Z, Du X, Jiang Y, Ma B, Chi M. (2022). The psychology of the internet fraud victimization of older adults: A systematic review. Frontiers in Psychology, 13, 912242."
+url: https://doi.org/10.3389/fpsyg.2022.912242
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review (PRISMA) of 21 studies on older adults and online fraud: 12 used experimental methods and 9 used questionnaire surveys. 17 studies from the United States, 2 from Canada, 1 from the United Kingdom, 1 from China. No single age cut-off for 'older adult'."
+finding: "The review found no evidence that older adults make up a larger share of online fraud victims than people of other ages. Research on why older adults fall for online fraud centres on cognitive function, trust, personality traits and social loneliness, with no consensus. On loneliness the authors conclude that its effect on older adults' susceptibility to online fraud is uncertain. They advise applying fraud-prevention strategies for older adults with caution."
+limits: "21 studies, almost all North American; simulated experiments and questionnaires, with social desirability bias in self-report. Covers online fraud only, not telephone or doorstep fraud. Does not measure money lost."
+extracts:
+  - "there was no evidence that older adults were more prevalent than other individuals"
+  - "There is no evidence that older adults are more vulnerable than other groups to online fraud."
+  - "Therefore, the impact of loneliness on the susceptibility of older adults to online fraud is uncertain."
+  - "fraud prevention and control strategies for older adults should be applied with caution"
+supports:
+  - "A 2022 systematic review of 21 studies found no evidence that older adults are victims of online fraud more often than people of other ages."
+  - "The same review judged the role of loneliness in older adults falling for online fraud to be uncertain."
+  - "Scams reach people of every age. A lesson should not say that older people are easier to fool online."
+notes: "Compare deliema-2025 (loneliness linked with more repeated victimisation among known victims of mail fraud) and ftc-2026-older-consumers (older adults reported losing money less often than younger adults but with a higher median loss). The review above is about how often people are victims online, not the size of the loss."

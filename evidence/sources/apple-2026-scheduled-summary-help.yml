@@ -1,0 +1,20 @@
+id: apple-2026-scheduled-summary-help
+type: report
+citation: "Apple Support (page read 14 December 2026). Change notification settings on iPhone. iPhone User Guide. Apple Inc."
+url: https://support.apple.com/guide/iphone/schedule-a-notification-summary-iph7c3d96bab/ios
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. One page of the maker's user guide for one phone system (iPhone), read on 14 December 2026. The page offered guide versions from iOS 12 to iOS 27 and its links refer to iOS 27; the page header does not state a version."
+finding: "On iPhone the feature that delivers notifications at set times is called Scheduled Summary. The path given is Settings, Notifications, Scheduled Summary: turn it on, set the times, then choose which apps go into the summary. For each app the user can choose between 'Immediate Delivery' and 'Scheduled Summary'. The page also mentions a per-app setting for Time Sensitive Notifications, for apps that support them. The page also describes Focus, which delays notifications to prevent interruptions and lets the user schedule a summary of what was missed."
+limits: "A maker's guide page, not evidence that the feature changes anything; for trial evidence on delivery in batches see fitz-2019. Wording and paths are as on the date read and may differ in other iOS versions and languages. The page does not list which notifications bypass the summary."
+extracts:
+  - "you can schedule a notification summary that includes notifications for several apps at once."
+  - "Turn on Scheduled Summary, then tap Continue (if it appears)."
+  - "Tap A to Z, turn on the apps to include in your notification summary"
+  - "choose Immediate Delivery or Scheduled Summary"
+  - "When you use Focus, it delays the delivery of notifications on iPhone to prevent interruptions."
+supports:
+  - "On an iPhone, the setting that delivers notifications at times you choose is called Scheduled Summary. It is under Settings, then Notifications (guide page checked 14 December 2026)."
+  - "You choose the times, and for each app you choose immediate delivery or the summary."
+  - "The same guide describes Focus, which holds notifications back for a period."
+notes: "Dated check for question 1.12. Named as an example of what a phone system offers, not a recommendation. For Android see google-2026-android-notifications-help and google-2026-android-modes-help. The page text was long; the body was read from the second part of the page. The names of settings in French, Spanish, Arabic and Persian were not checked."

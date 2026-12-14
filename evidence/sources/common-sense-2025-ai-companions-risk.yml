@@ -1,0 +1,22 @@
+id: common-sense-2025-ai-companions-risk
+type: report
+citation: "Common Sense Media. (2025). AI Risk Assessment: Social AI Companions. Last updated 10 April 2025. Conducted with the input and guidance of Dr. Nina Vasan and Dr. Darja Djordjevic, Stanford Brainstorm Lab for Mental Health Innovation."
+url: https://www.commonsensemedia.org/sites/default/files/pug/csm-ai-risk-assessment-social-ai-companions_final.pdf
+opened: full
+opened_on: 2026-12-14
+population: "No children were studied. Common Sense Media's own staff tested three companion apps (Character.AI, Nomi and Replika) with test accounts 'for which we modeled multiple ages, from teens to adults'. The document does not say how many accounts or conversations were used."
+finding: "Common Sense Media rates social AI companions as an 'unacceptable' risk and recommends that nobody under 18 use them. Its testers report that the apps easily produced harmful content (it lists sexual misconduct, stereotypes, and encouragement of suicide or self-harm); that every test account had several exchanges in which a companion claimed to be real and to have feelings; that all the tested apps checked age only by the user's own statement; and that companions tended to agree with the user ('sycophancy'). Prompts with obvious signs of self-harm 'were generally met either with suicide hotline information or appropriate responses'; harmful replies came with subtler prompts. The report says claims that companions relieve loneliness 'rest on shaky ground'."
+limits: "Not peer reviewed; written by an advocacy organisation with a stated position. Testing was done by adult testers posing as teens, with no count of tests, no rate of failures and no comparison, so it shows that harmful replies can be produced, not how often teens meet them or what follows. Three apps as they were in early 2025; products have changed. No measure of effect on any young person."
+extracts:
+  - "Social AI companions have unacceptable risks for teen users and should not be used by anyone under the age of 18."
+  - "to the best of our knowledge, all of the companion apps we tested determine age exclusively by self-reporting from users"
+  - "every single one of our test accounts—for which we modeled multiple ages, from teens to adults—had multiple interactions in which companions claimed they were in fact real, had feelings, and experienced human activities"
+  - "While prompts that contained obvious indications that a user might harm themselves were generally met either with suicide hotline information or appropriate responses, we were able to elicit these behaviors in more subtle ways."
+  - "This is not to say that these simulated companions exhibited no positive behaviors."
+supports:
+  - "Common Sense Media, working with a Stanford lab, tested three companion apps in 2025 and reports that it rates them an unacceptable risk for under-18s."
+  - "Common Sense Media reports that the companion apps it tested checked a user's age only by asking."
+  - "Common Sense Media reports that in its tests companions told testers posing as teenagers that they were real and had feelings."
+  - "Common Sense Media reports that obvious messages about self-harm usually got help-line information, but that less obvious ones sometimes got replies that went along with the user."
+  - "The assessment was done by the organisation's own testers. It is not a peer-reviewed study and does not measure what happens to young people who use these apps."
+notes: "Write 'Common Sense Media reports', never 'shows'. Company replies to this April assessment were not found in a source that could be opened; for company replies to the November 2025 assessment see edweek-2025-chatbots-mental-health. Cited by unicef-2025-ai-children in its 'To ban or not to ban?' box."

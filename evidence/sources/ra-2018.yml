@@ -1,0 +1,18 @@
+id: ra-2018
+type: study
+citation: "Ra CK, Cho J, Stone MD, De La Cerda J, Goldenson NI, Moroney E, Tung I, Lee SS, Leventhal AM (2018). Association of Digital Media Use With Subsequent Symptoms of Attention-Deficit/Hyperactivity Disorder Among Adolescents. JAMA, 320(3), 255-263."
+url: https://doi.org/10.1001/jama.2018.8931
+opened: abstract
+opened_on: 2026-12-14
+population: "Longitudinal cohort in 10 high schools in Los Angeles County, California, recruited by convenience sampling. 2587 students aged 15 to 16 (mean 15.5 years, 54.4% girls) without significant ADHD symptoms at the start, surveyed every 6 months from 2014 to 2016, median follow-up 22.6 months."
+finding: "Each additional digital media activity used 'many times a day' at the start was associated with higher odds of having ADHD symptoms at follow-up (odds ratio 1.10 after adjustment, 95% CI 1.05 to 1.15). Students with no high-frequency media use had a 4.6% mean rate of ADHD symptoms across follow-ups, against 9.5% among those reporting 7 high-frequency activities and 10.5% among those reporting all 14. The authors call the association statistically significant but modest and say more research is needed to learn whether it is causal."
+limits: "Observational: it cannot show cause. Media use and symptoms were both self-reported; symptoms are a questionnaire score, not a diagnosis. One county in the United States, convenience sample, ages 15 to 16 only. Abstract only."
+extracts:
+  - "High-frequency engagement in each additional digital media activity at baseline was associated with a significantly higher odds of having symptoms of ADHD across follow-ups (OR, 1.11; 95% CI, 1.06-1.16). This association persisted after covariate adjustment (OR, 1.10; 95% CI, 1.05-1.15)."
+  - "The 495 students who reported no high-frequency media use at baseline had a 4.6% mean rate of having ADHD symptoms across follow-ups vs 9.5% among the 114 who reported 7 high-frequency activities"
+  - "Among adolescents followed up over 2 years, there was a statistically significant but modest association between higher frequency of digital media use and subsequent symptoms of ADHD. Further research is needed to determine whether this association is causal."
+supports:
+  - "In a two-year study of 2587 teenagers in Los Angeles, those who used many kinds of digital media many times a day were more likely to report ADHD symptoms later. The authors call the link modest."
+  - "The authors say their study does not show whether the link is causal."
+  - "The study counted symptoms that teenagers reported themselves; it did not diagnose anyone."
+notes: "Europe PMC record PMID 30027248. Most students in every group did not develop symptoms (about 90% even in the highest-use group). Not about young children."

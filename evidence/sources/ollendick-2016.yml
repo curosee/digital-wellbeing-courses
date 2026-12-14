@@ -1,0 +1,21 @@
+id: ollendick-2016
+type: study
+citation: "Ollendick TH, Greene RW, Austin KE, Fraire MG, Halldorsdottir T, Allen KB, Jarrett MA, Lewis KM, Whitmore MJ, Cunningham NR, Noguchi RJP, Canavera K, Wolff JC. (2016). Parent Management Training and Collaborative & Proactive Solutions: A Randomized Control Trial for Oppositional Youth. Journal of Clinical Child and Adolescent Psychology, 45(5), 591-604."
+url: https://doi.org/10.1080/15374416.2015.1004681
+opened: full
+opened_on: 2026-12-14
+population: "134 young people aged 7 to 14 (61.9% boys, 83.6% white) in rural Southwest Virginia, United States, all meeting the diagnostic criteria for oppositional defiant disorder (ODD). Referred by health and school staff or recruited through local advertisements. 99% had at least one other diagnosis, most often ADHD or an anxiety disorder. Randomized to Collaborative & Proactive Solutions (CPS, 60), Parent Management Training (PMT, 63) or a waiting list (11)."
+finding: "Both treatments, delivered by therapists, did better than the waiting list and did not differ from each other. After treatment about half of the young people in each treatment no longer met the diagnosis and were rated much or very much improved, against none on the waiting list. Gains held at the 6-month follow-up. Both treatments worked better for younger children and for children who also had an anxiety disorder. In CPS the therapist helps parents and child name the unsolved problems behind the outbursts (the paper gives homework and chores as typical examples) and solve them together, rather than by the adult's decision alone."
+limits: "A clinical treatment given by trained therapists to children with a diagnosed behaviour disorder; it was not a self-help method for ordinary family disagreements, and it was not tested on arguments about screens. The waiting-list group was very small (11). The sample was mostly white and fairly well educated, in one rural area; the authors say the result may not hold in other groups. No follow-up beyond 6 months. Ross Greene, who created CPS, is an author."
+extracts:
+  - "One hundred and thirty four youth (ages 7 – 14, 61.9% male, 83.6% white) who fulfilled Diagnostic and Statistical Manual of Mental Disorders (4th ed.) criteria for ODD were randomized to either CPS, PMT or WLC groups."
+  - "Both treatment conditions were superior to the WLC condition but did not differ from one another in either our responder or remitter analyses."
+  - "Approximately 50% of youth in both active treatments were diagnosis free and were judged to be much or very much improved at post-treatment, compared to 0% in the waitlist condition."
+  - "CPS focuses primarily on helping parents and children learn to collaboratively and proactively solve the problems that contribute to these challenging behaviors."
+  - "The efficacy of CPS and its equivalence to PMT may only be in educated Caucasian samples and further research is needed to implement and evaluate CPS in more racial/ethnic and socioeconomically diverse samples."
+supports:
+  - "Collaborative and Proactive Solutions is a method in which parent and child name a problem that keeps coming back and work out a solution together. It was proposed by Ross Greene in his book The Explosive Child."
+  - "In a 2016 trial in the United States, 134 children aged 7 to 14 with a diagnosed behaviour disorder were treated with this method, with standard parent training, or put on a waiting list. Both treatments helped about half of the children, and neither did better than the other."
+  - "The method was tested as a treatment given by therapists to children with serious behaviour problems. The trial did not test it on family arguments about screens, so using it there is borrowing."
+  - "The trial counted problems such as homework and chores among the typical ones families worked on."
+notes: "Read in full as the author manuscript in PubMed Central (PMC4564364). ODD = oppositional defiant disorder. WLC = waitlist control. Funded by the US National Institute of Mental Health (R01 MH76141). CPS was earlier called Collaborative Problem Solving and is based on Greene's book The Explosive Child. Replicated in a community setting in Australia: murrihy-2023."

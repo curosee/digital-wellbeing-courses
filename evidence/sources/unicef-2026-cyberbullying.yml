@@ -1,0 +1,23 @@
+id: unicef-2026-cyberbullying
+type: guideline
+citation: "UNICEF (last updated January 2026). Cyberbullying: What is it and how to stop it. What teens want to know about cyberbullying. unicef.org."
+url: https://www.unicef.org/end-violence/how-to-stop-cyberbullying
+opened: full
+opened_on: 2026-12-14
+population: "Question-and-answer advice page for teenagers from the United Nations children's agency, worldwide. Answers are signed either by UNICEF or by technology companies (Facebook, Instagram, Roblox, Snapchat, Threads, TikTok). The page links to French, Spanish, Arabic and Chinese versions; no Persian version is linked. Not a study."
+finding: "In the answers signed by UNICEF, the first step for a young person who thinks they are being bullied online is to seek help from someone they trust, such as a parent, a close family member or another trusted adult; at school, a counsellor, coach or teacher; or a child helpline in their country if they do not want to talk to someone they know. UNICEF then advises considering blocking the bully and formally reporting the behaviour on the platform, and collecting evidence such as text messages and screenshots of posts. If the bullying comes from other students, report it to the school; in immediate danger, contact the police or emergency services. To a teenager afraid to talk to parents it suggests choosing a time when they have the parents' full attention and explaining how serious the problem is. To a teenager whose friend does not want to report, it advises listening, offering to go with them, and, if they still refuse, helping them find a trusted adult."
+limits: "Advice, not evidence that these steps work. The page mixes UNICEF's answers with answers written by the platforms about their own tools; only the UNICEF-signed answers are used on this card. The UNICEF answers do not say 'do not reply' and give no fixed order beyond 'the first step is to seek help from someone you trust'."
+extracts:
+  - "If you think you’re being bullied, the first step is to seek help from someone you trust such as your parents, a close family member or another trusted adult."
+  - "If the bullying is happening on a social platform, consider blocking the bully and formally reporting their behaviour on the platform itself."
+  - "It can be helpful to collect evidence – text messages and screen shots of social media posts – to show what’s been going on."
+  - "Choose a time to talk when you know you have their full attention. Explain how serious the problem is for you."
+  - "If your friend still does not want to report the incident, then support them in finding a trusted adult who can help them deal with the situation."
+  - "If you are being cyberbullied by other students, report it to your school."
+supports:
+  - "UNICEF advises a teenager who is bullied online to start by seeking help from someone they trust, such as a parent, a close family member or another trusted adult."
+  - "UNICEF advises blocking the person, reporting the behaviour on the platform, and collecting evidence such as messages and screenshots of posts."
+  - "UNICEF advises reporting to the school when the bullying comes from other students."
+  - "For a teenager who is afraid to tell a parent, UNICEF suggests choosing a moment when the parent can give full attention and explaining how serious the problem feels."
+  - "When a friend is being bullied and does not want to report it, UNICEF advises listening, offering to go with them, and helping them find a trusted adult."
+notes: "Main card for 8.13 and part of 8.15. Available in four of the five course languages (English, French, Spanish, Arabic). 'Do not reply' is not in UNICEF's answers; the nearest opened source is c3p-2026-needhelpnow ('do not respond'), written for threats over images. The US government bullying site refused automated reading."

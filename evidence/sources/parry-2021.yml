@@ -1,0 +1,24 @@
+id: parry-2021
+type: review
+citation: "Parry DA, Davidson BI, Sewall CJR, Fisher JT, Mieczkowski H, Quintana DS (2021). A systematic review and meta-analysis of discrepancies between logged and self-reported digital media use. Nature Human Behaviour, 5(11), 1535-1547."
+url: https://doi.org/10.1038/s41562-021-01117-5
+opened: full
+opened_on: 2026-12-14
+population: "Pre-registered systematic review and meta-analysis. 47 records gave 106 effect sizes that compared what people said about their digital media use with what a device or platform logged. Correlation analysis: 66 effect sizes from 44 studies, total sample 52,007. Accuracy analysis: 49 comparisons from 30 studies, total sample 17,523. Mostly phone use (49 of 66 effect sizes), then social media. Samples were coded as adolescents, adults, students, general or unknown; studies that targeted clinical groups were left out; only studies reported in English."
+finding: "What people said and what was logged went together only moderately (r = 0.38, 95% CI 0.33 to 0.42). In only 3 of 49 comparisons (6.12%) was the average self-report within 5% of the logged average. The errors went both ways: in 23 comparisons (46.94%) people reported more than the log, and in 23 (46.94%) less. The pooled ratio of self-reported to logged use was 1.21 (95% CI 0.94 to 1.54), which is not enough to say that people typically over-report or under-report. Scores on 'problematic use' questionnaires were only weakly linked with logged use (r = 0.25, 95% CI 0.20 to 0.29; 40 effect sizes, 19 studies, N = 5,552)."
+limits: "The accuracy figures compare group averages inside each study, not each person's own error. Very high variation between studies (I2 about 92%). Logs are not perfect either (they can count background activity). Too few adolescent samples to analyse on their own: only two effect sizes, so the review gives no separate result for under-18s. Mostly phones; too few studies of games, the internet or computers. 55.56% of the papers were rated acceptable in quality, the rest lower. English-language reports only."
+extracts:
+  - "The correlation between self-reported and logged measures of digital media use was calculated with robust variance estimation (RVE), revealing a relationship that was positive, but only medium in magnitude (r = 0.38, 95% CI [0.33, 0.42], p < 0.001)"
+  - "Of the 49 included comparisons, only three (6.12%) mean self-reported media use estimates fell within 5% of the logged mean."
+  - "similar proportions of studies reported mean self-reports of media use that were either over- (k = 23, 46.94%) or under- (k = 23, 46.94%) reported relative to the logged measure."
+  - "the evidence is insufficient to conclude whether estimates are typically under- or over-reported compared to logs of media use."
+  - "The correlation between self-reported problematic use and logged use (calculated with RVE) was positive, but small (r = 0.25, 95% CI [0.20, 0.29], p < 0.001)"
+  - "This analysis did not include the adolescent population group as only two effect sizes were available."
+supports:
+  - "A 2021 review of 47 reports found that people's own estimates of their screen use matched the device log only moderately."
+  - "In that review, the average estimate came within 5% of the logged figure in only 3 of 49 comparisons."
+  - "The errors went both ways: in about half of the comparisons people guessed more than the log showed, and in about half they guessed less."
+  - "The review could not say that people usually guess too high or usually guess too low."
+  - "Scores on questionnaires about 'problematic' phone use were only weakly linked with how much the phone was actually used."
+  - "The review had too few studies of teenagers to give a separate result for them."
+notes: "Read in full as the authors' accepted manuscript (University of Bath repository, https://purehost.bath.ac.uk/ws/files/219658181/Final_Manuscript.pdf); the publisher's page sits behind a sign-in wall. Extracts are from the accepted manuscript, whose wording can differ slightly from the printed version. Post hoc tests found no evidence that the correlation or the accuracy differed by population type, but the adolescent, general and unknown groups were dropped from the correlation test for lack of data. For a study of adolescents alone see verbeij-2021."

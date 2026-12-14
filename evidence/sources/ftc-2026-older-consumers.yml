@@ -1,0 +1,21 @@
+id: ftc-2026-older-consumers
+type: report
+citation: "Federal Trade Commission. (2026). Protecting Older Consumers 2025-2026: A Report of the Federal Trade Commission. Washington, DC: FTC, October 19, 2026."
+url: https://www.ftc.gov/reports/protecting-older-consumers-2025-2026-report-federal-trade-commission
+opened: full
+opened_on: 2026-12-14
+population: "Fraud reports filed in 2025 with the FTC's Consumer Sentinel Network in the United States. About 46% of fraud reports gave an age; 469,597 of those came from people aged 60 and over, and about 123,000 of these reported losing money."
+finding: "People aged 60 and over reported fraud losses of over $3 billion in 2025, up from about $600 million in 2020. Older adults reported losing money to fraud at a lower rate than younger adults, but when they lost money the median loss was higher: about $900 for ages 60 and over and $2,000 for ages 80 and over. Compared with younger adults they were over four times more likely to report a loss to a tech support scam, 48% more likely to a romance scam, 15% more likely to a government impersonation scam and 15% more likely to a scam impersonating a friend or family member. By total money, investment scams, government impersonation and business impersonation were the top types. Total losses were highest for frauds that began on social media; the median loss was higher for frauds that began with a phone call ($3,000 against $599)."
+limits: "Self-reported complaints, not a survey: people choose whether to report and what to say, and fewer than half gave an age. The FTC states that most frauds are never reported, so the totals are a fraction of the real harm. United States only. It describes who reports which scams; it does not study why, and says nothing on loneliness or viewing hours. Report mixes change from year to year."
+extracts:
+  - "Reported losses from people 60 and older totaled over $3 billion, up from about $2.4 billion in 2024."
+  - "Older adults continued to report losing money to fraud at lower rates than younger adults and filed no-loss fraud reports at much higher rates."
+  - "The disparity remained particularly large among people 80 and over, whose median reported loss was $2,000."
+  - "(3) 48% more likely to report a loss on a romance scam; (4) 15% more likely to report a loss on a government impersonation scam; and (5) 15% more likely to report a loss on a scam impersonating a friend or family member."
+  - "Sentinel data is self-reported and not a survey."
+supports:
+  - "In reports to the US Federal Trade Commission for 2025, adults aged 60 and over lost money to fraud less often than younger adults, but lost more when they did. The median reported loss for people aged 80 and over was 2,000 dollars."
+  - "The FTC reports that older adults were more likely than younger adults to report losing money to tech support scams, prize scams, romance scams, scams that pretend to be the government and scams that pretend to be a friend or family member."
+  - "In the FTC's 2025 data, when a scam against an older adult began with a phone call, the loss was most often to a scam that pretended to be a business, and next most often to one that pretended to be a government body."
+  - "These figures count only the frauds that people reported in one country. The FTC says most frauds are never reported."
+notes: "When the contact was a phone call, older adults most often reported losses to business-impersonation scams (36%), then government-impersonation scams (26%), then prize, sweepstakes and lottery scams (15%). No-loss phone reports were often about scams impersonating Medicare, banks, Amazon and the FTC. The FTC's estimate of the full cost of fraud to older adults in 2025 is between $13.3 billion and $119.5 billion depending on assumptions about underreporting; too uncertain to quote as a fact. Consistent with shang-2022: older adults are not victims more often, though some scam types and larger losses fall more on them. PDF read: ftc.gov/system/files/ftc_gov/pdf/2026-older-adults-report-10192026.pdf."

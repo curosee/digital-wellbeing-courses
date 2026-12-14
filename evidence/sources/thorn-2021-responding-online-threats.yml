@@ -1,0 +1,22 @@
+id: thorn-2021-responding-online-threats
+type: report
+citation: "Thorn, with Benenson Strategy Group (2021). Responding to Online Threats: Minors' Perspectives on Disclosing, Reporting, and Blocking. Findings from 2020 quantitative research among 9–17 year olds. May 2021."
+url: https://info.thorn.org/hubfs/Research/Responding%20to%20Online%20Threats_2021-Full-Report.pdf
+opened: full
+opened_on: 2026-12-14
+population: "2,002 minors aged 9 to 17 in the United States (742 aged 9 to 12; 1,260 aged 13 to 17), online survey of 20 minutes from October 26 to November 12, 2020, weighted by age, gender, race and geography. The questions on disclosure were asked of a random half, 1,000 minors (391 aged 9 to 12; 609 aged 13 to 17). Caregivers signed a release form."
+finding: "Among minors who had had a potentially harmful online experience, 85% used an online tool (66% blocked the person, 46% reported to the platform, 27% muted), 41% turned to someone offline, 29% told a parent, caregiver or other trusted adult, 26% told a friend and 16% ignored it. Asked in theory, 68% said they would tell a caregiver or peer; in practice 41% of those with such an experience had. One in four (24%) of those with a potentially harmful experience turned to no one. Their reasons (more than one could be chosen): felt it was not a big deal 62%; worried the report would not be anonymous 24%; felt embarrassed and worried about being judged 23%; worried about being in trouble with their family 19%; worried about police getting involved 15%; worried about not being allowed to use a platform 15%; felt to blame or partly to blame 15%; worried about losing friends 8%."
+limits: "Published by a non-profit that works on child-safety technology, not peer reviewed. Self-report, one country, online panel, late 2020. The reasons come only from the minors who told no one, a subgroup whose size is not given in the passage read; the column for online sexual interactions has a base under 100. 'Not being allowed to use a platform' is the nearest item to losing a device: the survey did not ask about confiscating a phone. It shows what children say, not what would make them tell."
+extracts:
+  - "In total, 2,002 minors from across the United States participated in a 20-minute online survey from October 26 to November 12, 2020."
+  - "The current research found a similar trend: one in four 9-17 year olds (24%) who have had a potentially harmful online experience turned to “no one” for support."
+  - "Of these minors, nearly two-thirds (62%) said they chose not to report because they felt it was not “a big deal” and one in four said they didn’t because of anonymity concerns (24%) or embarrassment (23%)."
+  - "You worried about being in trouble with your family"
+  - "You worried about not being allowed to use a platform"
+  - "However, in practice, for those who’ve actually had a potentially harmful online experience, far fewer (41%) have sought help from the people in their lives."
+supports:
+  - "In a 2020 US survey by the non-profit Thorn, 29% of 9 to 17 year olds who had a potentially harmful experience online told a parent, caregiver or other trusted adult; 66% blocked the person."
+  - "In the same survey, about one in four of those young people turned to no one."
+  - "Of those who told no one, 62% said it did not feel like a big deal, 23% felt embarrassed or feared being judged, 19% worried about being in trouble with their family, and 15% worried about not being allowed to use a platform."
+  - "In the Thorn survey, 68% of minors said they would tell a caregiver or a friend about a harmful online experience, but only 41% of those who had one had done so."
+notes: "Best opened source for the second half of 8.14 (reasons). It supports 'some children stay silent because they fear trouble at home or losing access to a platform' as a reported reason given by a minority (19% and 15%), with 'not a big deal' far ahead. It does not support 'children hide trouble because telling costs the device' as the main reason. See also unicef-2026-sextortion (expert statement, no numbers)."

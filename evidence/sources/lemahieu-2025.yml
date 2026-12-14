@@ -1,0 +1,21 @@
+id: lemahieu-2025
+type: review
+citation: "Lemahieu L, Vander Zwalmen Y, Mennes M, Koster EHW, Vanden Abeele MMP, Poels K. (2025). The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis. Scientific Reports, 15, 7581."
+url: https://doi.org/10.1038/s41598-025-90984-3
+opened: full
+opened_on: 2026-12-14
+population: "Ten experimental studies with 4,674 adults in total (38 effect sizes), mostly from developed countries; many samples were students. Studies of minors were excluded by design. Breaks lasted from 1 to 28 days; most lasted about seven days."
+finding: "Preregistered systematic review and meta-analysis of full breaks from social media (abstinence, not reduction). Pooled effects were not significant for positive affect (g = 0.03, 95% CI -0.11 to 0.16), negative affect (g = -0.01, 95% CI -0.13 to 0.10) or life satisfaction (g = 0.03, 95% CI -0.17 to 0.22). The length of the break was not related to any of the three outcomes. The studies differed a lot from each other (I2 about 59 to 64%)."
+limits: "Only ten studies, mostly short (about a week), so subgroup analyses were not possible; high heterogeneity between studies in platforms, devices and length. Covers only three outcomes (positive mood, negative mood, life satisfaction), not depression or anxiety symptoms. Adults only: says nothing about under-18s. Fewer than half of the included studies were preregistered. Does not test cutting down, only stopping."
+extracts:
+  - "In total, ten studies (N = 4674) were included, allowing an examination of 38 effect sizes across these three outcomes. The analyses revealed no significant effects of social media abstinence interventions on positive affect, negative affect, or life satisfaction."
+  - "Relationships between social media abstinence duration and the three outcomes were also non-significant."
+  - "The pooled effect size for life satisfaction was not significant (g = 0.03, 95%-CI = [− 0.17; 0.22], p = 0.75)."
+  - "The vast majority of the included studies had a social media abstinence duration of approximately seven days"
+  - "we excluded papers that examined disconnection interventions other than social media abstinence (e.g., smartphone abstinence, reducing smartphone/social media use), outcomes other than affective well-being and life satisfaction (e.g., mental well-being), and/or focused on other age demographics (e.g., minors)."
+supports:
+  - "A 2025 review pooled ten experiments with 4,674 adults who stopped using social media for a time. On average, the break made no clear difference to good mood, bad mood or satisfaction with life."
+  - "In that review, a longer break did not do better than a shorter one. Most of the breaks lasted about a week."
+  - "The review's authors conclude that a temporary full break may not be the best way to feel better, and call for research on other approaches such as cutting down."
+  - "The review covered adults only; studies of under-18s were left out."
+notes: "Sensitivity analysis: with between-subjects studies only, positive affect became borderline significant (g = 0.13, 95% CI 0.00 to 0.27, p = 0.047). Its table lists the Allcott et al. Facebook study with a sample of 2,813. Disagrees in emphasis with liu-2025 (small positive effect across 20 trials, wider set of outcomes and interventions) and may-2025 (depressive symptoms, g = 0.25, driven by limited-use trials); see burnell-2025 if present."

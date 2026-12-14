@@ -1,0 +1,19 @@
+id: mostyn-sullivan-2023
+type: review
+citation: "Mostyn Sullivan B, George AM. (2023). The association of motives with problematic smartphone use: A systematic review. Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 17(1), Article 2."
+url: https://doi.org/10.5817/CP2023-1-2
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review of 44 studies. Samples were mostly university students (21 studies) and school students (7); most others were young adults. 20 studies from East Asia, 11 from the USA, others from countries including Oman, Italy, Australia, Germany, France, the Netherlands, Israel and Turkey. 43 studies were cross-sectional and 1 longitudinal."
+finding: "Using a smartphone to manage mood (which in this review includes using it to escape) was positively associated with problematic smartphone use in all 16 studies that examined it, mostly with medium to large effects. Using it to pass time was positively associated in 10 of 11 studies. Depression and anxiety were indirectly linked with problematic use through motives, especially mood regulation. The 19 motive questionnaires had 72 dimensions under 55 different names, so the authors could not say which motives matter most."
+limits: "Almost all cross-sectional, so no direction or cause. Mostly students and young adults, few older adults. Self-report; many convenience samples; 40 studies rated fair and 4 poor for risk of bias. No pooled effect size. It is about problematic smartphone use, not about whether using a screen to cope helps or harms mood."
+extracts:
+  - "there remains a lack of consensus on what these motives are"
+  - "were generally positively associated with PSU"
+  - "Ten of the 11 studies that examined the association of “pass-time” motives with PSU"
+  - "This highlights the need for a valid and comprehensive smartphone use motives measure."
+supports:
+  - "A 2023 systematic review of 44 studies, mostly of students and young adults, found that people who use their phone to manage their mood or to escape more often report problematic phone use."
+  - "In the same review, using the phone to pass time was linked with problematic phone use in 10 of 11 studies."
+  - "Nearly all of these studies were single surveys. They cannot show whether reaching for the phone to feel better leads to problems, or whether people who already struggle reach for it more."
+notes: "PSU = problematic smartphone use. Escape items were grouped under mood regulation; some escapism items fell under passing time. See wolfers-2021 for the wider research field on media and coping. No review restricted to adults beyond student age was found for this question."

@@ -1,0 +1,22 @@
+id: kuhner-2023
+type: review
+citation: "Kühner C, Rudolph CW, Derks D, Posch M, Zacher H. (2023). Technology-assisted supplemental work: A meta-analysis. Journal of Vocational Behavior, 142, 103861."
+url: https://doi.org/10.1016/j.jvb.2023.103861
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 77 publications with 89 independent samples, 39,085 employed adults. Only correlational studies (cross-sectional or diary/longitudinal). The measure had to be actual work tasks done with technology after or outside regular work hours (for example checking e-mails, taking a work call)."
+finding: "Doing work tasks with technology after regular hours was linked with less mental switching off from work (psychological detachment, corrected correlation -0.38, 30 samples), slightly poorer sleep quality (-0.10, 9 samples), more job strain (0.12, 30 samples), slightly more negative affect (0.08) and more conflict between work and the rest of life (0.32, 40 samples). No significant link with sleep quantity (-0.06), recovery state (0.01) or physiological strain (0.10). It was also linked with better work performance (0.27), organizational commitment (0.16), job satisfaction (0.07) and work-nonwork enrichment (0.12). Expectations to be available after work were the strongest correlate of doing such work (0.45)."
+limits: "Correlations only, almost all from cross-sectional, single-source self-report data. The authors say they cannot draw conclusions about causality and that reverse or reciprocal effects are possible. The links with sleep quality and strain are small. Sleep quantity rests on 4 samples. It measures doing work after hours, not merely being reachable."
+extracts:
+  - "outcomes of TASW (K = 89 independent samples, N = 39,085 employees)"
+  - "TASW was negatively related to psychological detachment (ρ̄ = − 0.38) and sleep quality (ρ̄ = − 0.10)."
+  - "TASW was positively associated with job strain (ρ̄ = 0.12) and negative affect (ρ̄ = 0.08)."
+  - "These results suggest that TASW is a double-edged sword: it is associated with negative well-being and, at the same time, with certain favorable outcomes."
+  - "Finally, we cannot draw conclusions regarding the causality of the investigated relationships because we had to rely on cross-sectional data. It is therefore possible that reverse or reciprocal effects exist."
+supports:
+  - "A 2023 meta-analysis of 89 samples and about 39,000 employees found that doing work tasks on a device after hours was linked with finding it harder to switch off from work in the mind."
+  - "In the same meta-analysis, work on a device after hours was linked with more conflict between work and home life, with a little more job strain and with slightly poorer sleep quality. It was not linked with shorter sleep."
+  - "The same meta-analysis found that people who work on a device after hours also report somewhat better work performance and commitment. The authors call after-hours work on devices a double-edged sword."
+  - "These are links from surveys taken at one point in time. They do not show that after-hours messages cause strain. It may also be that strained or very committed workers do more work after hours."
+  - "In this meta-analysis, an expectation at work to be available after hours was the factor most strongly linked with actually working after hours."
+notes: "TASW = technology-assisted supplemental work. Values are correlations corrected for unreliability (rho-bar); uncorrected values are a little smaller (detachment -0.33, strain 0.10, sleep quality -0.08, work-nonwork conflict 0.29). 95% CI for detachment [-0.43, -0.32], sleep quality [-0.15, -0.04], job strain [0.08, 0.15], work-nonwork conflict [0.28, 0.36]. Read from the open-access copy in the LMU Munich repository (epub.ub.uni-muenchen.de/117773). Agrees with geldof-2026 on availability expectations."

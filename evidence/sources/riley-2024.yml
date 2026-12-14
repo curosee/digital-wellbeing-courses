@@ -1,0 +1,21 @@
+id: riley-2024
+type: review
+citation: "Riley BJ, Oakes J, Lawn S. (2024). Gambling Harm-Minimisation Tools and Their Impact on Gambling Behaviour: A Review of the Empirical Evidence. International Journal of Environmental Research and Public Health, 21(8), 998."
+url: https://doi.org/10.3390/ijerph21080998
+opened: full
+opened_on: 2026-12-14
+population: "Narrative synthesis, from a systematic search of four databases (January 2015 to July 2022), of 55 peer-reviewed empirical studies in English on tools meant to reduce gambling harm: self-exclusion (12 studies), limit setting and pre-commitment (11 studies), forced breaks (4 studies) and others. Bank or card gambling blocks and blocking software were not covered."
+finding: "Self-exclusion: positive outcomes for some gamblers, though breaches are common and are often overlooked by operators; shorter exclusions appear less effective. Limit setting and pre-commitment: potential benefits for some gamblers, but low uptake (in one study only 1.31% of gamblers voluntarily used the pre-commitment tool); prompts to set limits did not reduce gambling in one trial; long-term effectiveness unknown. Forced breaks: mixed and inconclusive. Overall the authors say uptake of the available tools is exceptionally low, most studied tools are opt-in, and more attention is needed to opt-out or mandatory tools."
+limits: "A narrative review, not a meta-analysis: no pooled effect sizes. English-language peer-reviewed studies only, to July 2022. The authors' quality appraisal found that many quantitative studies did not account for confounders; people who choose to self-exclude or set limits differ from those who do not. The paper gives two counts of included studies (55 and 57). Commissioned by the Victorian Responsible Gambling Foundation (Australia), which had no role in design, analysis or writing. The last part of the page (about a fifth) was not read by the page reader."
+extracts:
+  - "Positive outcomes for some gamblers, though breaches are common and are often overlooked by operators."
+  - "Potential harm-minimisation benefits for some gamblers; however, low uptake."
+  - "1.31% of gamblers voluntarily used the precommitment tool."
+  - "The evidence indicates that the uptake of available tools is exceptionally low."
+  - "There is a need for a greater focus on how opt-out or mandatory tools can be better integrated."
+supports:
+  - "A 2024 review of 55 studies found that self-exclusion, where a person asks to be barred from gambling, had positive outcomes for some gamblers, though breaches were common and often overlooked by operators."
+  - "The same review found that limits a gambler sets in advance may help some people, but very few people use them."
+  - "The reviewers found that the uptake of the tools gambling companies offer is exceptionally low."
+  - "The effect of self-exclusion and of limits over the long term is not known."
+notes: "Answers part of 9.14 (self-exclusion, deposit limits). No measured effect size can be given for self-exclusion from this card: write 'helped some people' and 'breaches are common'. For bank blocks see bit-2024-bank-gambling-tools; for one deposit-limit trial see ivanova-2019."

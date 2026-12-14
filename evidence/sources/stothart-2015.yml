@@ -1,0 +1,18 @@
+id: stothart-2015
+type: study
+citation: "Stothart C, Mitchum A, Yehnert C. (2015). The attentional cost of receiving a cell phone notification. Journal of Experimental Psychology: Human Perception and Performance, 41(4), 893-897."
+url: https://doi.org/10.1037/xhp0000100
+opened: abstract
+opened_on: 2026-12-14
+population: "Participants in a laboratory experiment on an attention-demanding task. The abstract does not give their number, age or country."
+finding: "Phone notifications alone (a sound or a vibration announcing a call or a message) significantly disrupted performance on an attention-demanding task, even though participants did not touch or look at the phone during the task. The size of the distraction was comparable to that seen when people actively use a phone for calls or texting. The authors' explanation is that a notification prompts task-irrelevant thoughts (mind wandering)."
+limits: "Only the abstract was read: no numbers, no sample size, no ages. A laboratory attention task, not homework or a school test; the abstract does not say the participants were pupils. It shows more errors on a task, not lost study time. One experiment."
+extracts:
+  - "We found that cellular phone notifications alone significantly disrupted performance on an attention-demanding task, even when participants did not directly interact with a mobile device during the task."
+  - "The magnitude of observed distraction effects was comparable in magnitude to those seen when users actively used a mobile phone, either for voice calls or text messaging."
+  - "Although these notifications are generally short in duration, they can prompt task-irrelevant thoughts, or mind wandering, which has been shown to damage task performance."
+supports:
+  - "In a 2015 experiment, people doing a task that needed close attention performed worse when their phone sounded or buzzed, even though they did not pick it up."
+  - "In that experiment the distraction from a notification alone was about as large as the distraction from using the phone."
+  - "The researchers' explanation is that an alert starts thoughts about something else."
+notes: "Answers 7.17 for alerts specifically: the supported sentence is 'an alert you do not answer can still pull your attention and lead to mistakes', not 'alerts cost study time' (see mark-2008, where interrupted work was faster and more stressful). hartanto-2024 cites this study when it says the distracting effect of notifications is well documented, in contrast to a silent phone that is only present. Read through the Europe PMC record (PMID 26121498)."

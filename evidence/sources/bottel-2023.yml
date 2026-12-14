@@ -1,0 +1,19 @@
+id: bottel-2023
+type: study
+citation: "Bottel L, te Wildt BT, Brand M, Pape M, Herpertz S, Dieris-Hirche J. (2023). Telemedicine as bridge to the offline world for person affected with problematic internet use or internet use disorder and concerned significant others. Digital Health, 9, 20552076221144185."
+url: https://doi.org/10.1177/20552076221144185
+opened: full
+opened_on: 2026-12-14
+population: "Germany. 107 people affected by problematic internet use or internet use disorder (mean age 34, 86% male) and 38 relatives or partners (mean age 53, 28.9% male) who each took part in two 60-minute webcam counselling sessions. Affected people received motivational interviewing; relatives received a manual based on CRAFT, including rules of positive communication. No comparison group."
+finding: "Six months later, 43.9% of the affected people and 42.1% of the relatives had reached the local health care system. As reported by the relatives, 31.6% of the people who had been unwilling to enter treatment did so. The authors write that, to their knowledge, no study had been published that used the CRAFT approach to support relatives of people with internet use disorder, and they ask for randomized controlled trials."
+limits: "No control group, so the study cannot show that the sessions caused anyone to seek help. Only 38 relatives. Two sessions drawing on CRAFT, not the full CRAFT programme. Follow-up by email after six months; outcomes for the unwilling person were reported by the relative. One service in Germany."
+extracts:
+  - "Motivational interviewing for PA and CRAFT (Community Reinforcement and Family Training) for CSO were used as methods."
+  - "After participation, 43.9% of the PA and 42.1% of the CSO reached the health care system."
+  - "to our knowledge, to date there are no studies published which have used the CRAFT approach to support CSO of PA with IUD"
+  - "Future studies should verify if these results can be replicated in randomized controlled trials."
+supports:
+  - "In 2023 the authors of a German study wrote that they knew of no published study that had used CRAFT with relatives of people with problematic internet use."
+  - "A German service gave 38 relatives two video sessions based on CRAFT. There was no comparison group, so it does not show that the approach works for internet use."
+  - "CRAFT for internet or gaming problems has been tried in small studies and has not been shown to work in a controlled trial."
+notes: "Answers 11.4 together with horita-2024 and nielsen-2021. 'PA' is person affected, 'CSO' the relative, 'IUD' internet use disorder. Full text read through Europe PMC (PMC9829884)."

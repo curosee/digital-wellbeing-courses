@@ -1,0 +1,24 @@
+id: sohn-2019
+type: review
+citation: "Sohn SY, Rees P, Wildridge B, Kalk NJ, Carter B. (2019). Prevalence of problematic smartphone usage and associated mental health outcomes amongst children and young people: a systematic review, meta-analysis and GRADE of the evidence. BMC Psychiatry, 19(1), 356."
+url: https://doi.org/10.1186/s12888-019-2350-x
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review of 41 studies (38 cross-sectional, 3 cohort) published 2011 to October 2017, with 41,871 children and young people (mean age of each sample no greater than 25), 55% female. Studies came from Asia (30), Europe (9) and America (2). Studies of gaming or gambling on phones were excluded."
+finding: "The median share of young people classed as having 'problematic smartphone usage' (PSU) was 23.3% (interquartile range 14.0 to 31.2%); 31 of the 41 studies found between 10 and 30%. The authors sum this up as 'approximately one in every four'. PSU was defined as phone use with at least some element of dysfunctional use, such as anxiety when the phone was not available or neglect of other activities, and was measured with many different self-report scales and thresholds. PSU was linked with higher odds of depression (OR 3.17, 95% CI 2.30 to 4.37), anxiety (OR 3.05, 2.64 to 3.53), perceived stress (OR 1.86, 1.24 to 2.77) and poorer sleep quality (OR 2.60, 1.39 to 4.85). The authors rated the evidence for depression as moderate quality and for anxiety, stress and sleep as low quality."
+limits: "PSU is not a diagnosis: the authors themselves say an accepted and validated diagnostic definition is 'firstly required'. Definitions and thresholds varied widely between studies; some scales required a single criterion. 22 of the 41 studies were judged of poor methodological quality and 19 of moderate quality. Almost all were cross-sectional, so the links cannot show cause, and the authors say reverse causality cannot be excluded. Mental health outcomes were self-report questionnaires, not diagnoses. 30 of 41 studies were from Asia; many samples were students up to age 25, not children. Data end in 2017."
+extracts:
+  - "The median prevalence of PSU amongst CYP was 23.3% (14.0–31.2%)."
+  - "PSU was reported in approximately one in every four CYP and accompanied by an increased odds of poorer mental health."
+  - "We defined PSU in accordance with the literature as smart phone use associated with at least some element of dysfunctional use, such as anxiety when the phone was not available, or neglect of other activities"
+  - "Of those, 22 studies were deemed to be of poor methodological quality, and 19 of moderate quality"
+  - "Weaknesses of implementation include varying definitions and thresholds for PSU, some of which were incompletely described."
+  - "Furthermore, reverse causality cannot be excluded as rationale for the associations found."
+  - "To address PSU amongst CYP, an accepted and validated diagnostic definition is firstly required, to systematically identify those suffering."
+supports:
+  - "The figure 'one in four young people' comes from a 2019 review of 41 studies, in which a median of 23.3% of children and young people scored above a cut-off for 'problematic smartphone usage'."
+  - "That figure counts answers on questionnaires with differing definitions and cut-offs; it does not count young people with a diagnosis, and the authors say an accepted diagnostic definition does not yet exist."
+  - "The same review rated 22 of its 41 studies as poor in quality and the rest as moderate."
+  - "In the review, problematic smartphone usage was linked with higher odds of depression, anxiety, stress and poor sleep; the authors say the studies cannot show which comes first."
+  - "The review described problematic use as phone use with some element of dysfunction, such as anxiety when the phone is not available or neglect of other activities."
+notes: "Shared card (9.6, 9.16, 13.4). Answers 9.16 on where 'one in four' comes from: do not write 'one in four young people is addicted to the phone'. For 9.6 it gives a researchers' description of problematic use (anxiety without the phone, neglect of other activities), not an official checklist. In the body text the anxiety odds ratio before removing one outlying study is printed as 2.60 (1.39 to 4.85), the same numbers as for sleep; the abstract figures are used here. Whether a later correction to this article exists was not checked."

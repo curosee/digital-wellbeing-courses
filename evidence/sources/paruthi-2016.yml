@@ -1,0 +1,23 @@
+id: paruthi-2016
+type: guideline
+citation: "Paruthi S, Brooks LJ, D'Ambrosio C, Hall WA, Kotagal S, Lloyd RM, Malow BA, Maski K, Nichols C, Quan SF, Rosen CL, Troester MM, Wise MS. (2016). Recommended Amount of Sleep for Pediatric Populations: A Consensus Statement of the American Academy of Sleep Medicine. Journal of Clinical Sleep Medicine, 12(6), 785-786."
+url: https://doi.org/10.5664/jcsm.5866
+opened: full
+opened_on: 2026-12-14
+population: "A consensus statement, not a study. A panel of 13 experts in sleep medicine and research, convened by the American Academy of Sleep Medicine (United States), reviewed 864 scientific articles on sleep duration and health in children aged 0 to 18 years and voted in several rounds over 10 months, ending in February 2016."
+finding: "The American Academy of Sleep Medicine advises, on a regular basis and per 24 hours: 12 to 16 hours at 4 to 12 months (including naps), 11 to 14 hours at 1 to 2 years (including naps), 10 to 13 hours at 3 to 5 years (including naps), 9 to 12 hours at 6 to 12 years, and 8 to 10 hours at 13 to 18 years. It says regularly sleeping fewer hours than this is associated with attention, behaviour and learning problems. The statement was endorsed by the American Academy of Pediatrics, the Sleep Research Society and the American Association of Sleep Technologists."
+limits: "Expert consensus from one US body, based on studies that mostly link sleep duration with health and do not prove cause. It gives ranges, and says individual sleep need varies with genetic, behavioural, medical and environmental factors. It says nothing about screens. The two-page statement summarises the recommendations; the longer paper with the evidence was not opened. Published in 2016; no check was made for a later revision."
+extracts:
+  - "Children 6 to 12 years of age should sleep 9 to 12 hours per 24 hours on a regular basis to promote optimal health."
+  - "Teenagers 13 to 18 years of age should sleep 8 to 10 hours per 24 hours on a regular basis to promote optimal health."
+  - "Regularly sleeping fewer than the number of recommended hours is associated with attention, behavior, and learning problems."
+  - "Individual variability in sleep need is influenced by genetic, behavioral, medical, and environmental factors."
+  - "These recommendations have been endorsed by the American Academy of Pediatrics, the Sleep Research Society and the American Association of Sleep Technologists."
+supports:
+  - "The American Academy of Sleep Medicine advises 8 to 10 hours of sleep in every 24 hours for teenagers aged 13 to 18."
+  - "The same body advises 9 to 12 hours for children aged 6 to 12."
+  - "For younger children it advises 10 to 13 hours at ages 3 to 5 and 11 to 14 hours at ages 1 to 2, naps included."
+  - "The American Academy of Pediatrics endorsed these figures."
+  - "The Academy says that regularly sleeping less than this is linked with problems of attention, behaviour and learning."
+  - "These are ranges. How much sleep one person needs varies."
+notes: "Modified RAND Appropriateness Method. Read from the PDF of the statement on aasm.org (aasm.org/resources/pdf/pediatricsleepdurationconsensus.pdf). Funded by the AASM with support from a US Centers for Disease Control and Prevention cooperative agreement. A second body gives slightly different ranges and age bands: hirshkowitz-2015 (National Sleep Foundation: teenagers 8 to 10 hours, school-aged children 9 to 11 hours)."

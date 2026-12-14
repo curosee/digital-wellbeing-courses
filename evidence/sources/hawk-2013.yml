@@ -1,0 +1,18 @@
+id: hawk-2013
+type: study
+citation: "Hawk ST, Keijsers L, Frijns T, Hale WW 3rd, Branje S, Meeus W. (2013). \"I still haven't found what I'm looking for\": Parental privacy invasion predicts reduced parental knowledge. Developmental Psychology, 49(7), 1286-1298."
+url: https://doi.org/10.1037/a0029484
+opened: abstract
+opened_on: 2026-12-14
+population: "497 Dutch adolescents (mean age 13 years at the start, 57% boys) and both of their parents, followed for 3 years. Adolescents reported how far they felt their parents invaded their privacy; adolescents and parents reported on secrecy and on what parents knew."
+finding: "Adolescents who reported more privacy invasion by their parents had fathers and mothers who reported knowing less about them one year later. For mothers, the path ran through secrecy: more perceived invasion went with more secrecy by the adolescent, and more secrecy with less maternal knowledge. No such path was found in the fathers' reports. The authors conclude that privacy invasion works against parents' wish to stay informed."
+limits: "Only the abstract was read. An observational study: it follows families over time but cannot prove cause. It measures the adolescent's feeling that privacy was invaded; the abstract does not mention phone checking, monitoring apps or location tracking, or whether any monitoring was hidden. One country. A later reanalysis with different data questions the direction of the link within families (dietvorst-2018)."
+extracts:
+  - "This 3-year, multi-informant study examined whether youths' perceptions of parental privacy invasion predicted lower parental knowledge over time, as a function of increased adolescent secrecy."
+  - "Higher youth-reported invasion predicted lower father- and mother-reported knowledge 1 year later."
+  - "The results suggest that privacy invasion is counterproductive to parents' efforts to remain knowledgeable about youths, due to increased adolescent secrecy."
+supports:
+  - "In a three-year Dutch study of 497 families, teenagers who felt their parents invaded their privacy had parents who reported knowing less about them a year later."
+  - "The authors' reading is that a teenager who feels watched keeps more secrets, so the parent ends up knowing less."
+  - "The study asked about privacy invasion in general; its summary does not mention phones or tracking apps. It cannot prove cause."
+notes: "Abstract read through the PubMed record 22889388. Use together with dietvorst-2018, which shows the picture is less simple."

@@ -1,0 +1,16 @@
+id: valkenburg-2022
+type: review
+citation: "Valkenburg PM, Meier A, Beyens I. (2022). Social media use and its impact on adolescent mental health: An umbrella review of the evidence. Current Opinion in Psychology, 44, 58-68."
+url: https://doi.org/10.1016/j.copsyc.2021.08.017
+opened: abstract
+opened_on: 2026-12-14
+population: "Umbrella review of 25 reviews published between 2019 and mid-2021 on social media use and adolescent mental health: seven meta-analyses, nine systematic reviews and nine narrative reviews."
+finding: "Most of the 25 reviews interpreted the associations between social media use and mental health as 'weak' or 'inconsistent', whereas a few described the same associations as 'substantial' and 'deleterious'. The authors offer an explanation for why reviewers read the same evidence differently."
+limits: "Only the abstract was read; it gives no effect sizes and does not state the explanation for the diverging interpretations or anything about differences between individual teenagers. A review of reviews of mostly correlational work."
+extracts:
+  - "Our search yielded 25 reviews: seven meta-analyses, nine systematic, and nine narrative reviews."
+  - "Results showed that most reviews interpreted the associations between social media use and mental health as 'weak' or 'inconsistent,' whereas a few qualified the same associations as 'substantial' and 'deleterious.'"
+supports:
+  - "A 2022 review of 25 reviews found that most called the link between social media use and teenagers' mental health weak or inconsistent, while a few called the same link substantial and harmful."
+  - "Researchers looking at the same studies have reached different conclusions about how much social media use matters for teenagers' mental health."
+notes: "Answers part of 7.8 (how far researchers disagree). The abstract does NOT support a sentence about effects differing from one teenager to the next; that claim needs another card. Read through the Europe PMC record (PMID 34563980). Agrees with tolboll-2026, which says its conclusions 'remain consistent with earlier umbrella reviews'."

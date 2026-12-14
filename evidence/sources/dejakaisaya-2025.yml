@@ -1,0 +1,19 @@
+id: dejakaisaya-2025
+type: review
+citation: "Dejakaisaya H, Mahikul W, Na-ek N, Hirunpattarasilp C. (2025). Television watching and cognitive outcomes in adults and older adults: A systematic review and dose-response meta-analysis of observational studies. PLoS One, 20(9), e0323863."
+url: https://doi.org/10.1371/journal.pone.0323863
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review of 35 observational studies with 1,292,052 adults aged 18 and over, including 8,572 people with cognitive impairment. 28 studies were pooled: 10 cross-sectional, 15 cohort, 3 case-control."
+finding: "Longer television time was associated with a very slightly lower cognitive score (pooled mean difference -0.02, 95% CI -0.03 to -0.003, six studies). In the dose-response analysis, the risk of cognitive impairment rose in a nonlinear way, particularly beyond 4 hours a day (four studies), and a lower cognitive score became significant at about 6 hours a day. The simple comparison of more against less television found no overall association with cognitive impairment (pooled relative risk 1.01, 95% CI 0.95 to 1.08, 11 studies)."
+limits: "All studies were observational, so they cannot show that television causes decline: people whose memory or health is already failing, or who are low in mood or see few people, may watch more. Substantial differences between studies. The authors rated certainty as moderate for the dose-response on cognitive impairment, low for the dose-response on scores and very low for the simple comparisons. Some results rest on four to seven studies. It does not cover mood, loneliness or scams."
+extracts:
+  - "Watching television for a longer period was associated with negative cognitive outcomes in adults and older adults"
+  - "all the included studies were observational in design"
+  - "causality in the relationship remains to be fully elucidated"
+  - "Further research is needed to confirm this association and elucidate the underlying biological mechanisms"
+supports:
+  - "A 2025 meta-analysis of observational studies in adults found that watching more than about four hours of television a day was linked with a higher risk of cognitive impairment."
+  - "The same meta-analysis found only a very small link between television time and scores on thinking tests, and no overall link in the simplest comparison."
+  - "These studies watched what people already did. They cannot show that television harms thinking. Poor health, low mood or little company may lead to more television."
+notes: "Covers television only, in adults of all ages, not older adults alone. Useful for h3-m2-l2 as a link with a clear caution on direction. No card was written on long viewing hours and mood or loneliness in older adults."

@@ -1,0 +1,21 @@
+id: stevens-2021
+type: review
+citation: "Stevens MW, Dorstyn D, Delfabbro PH, King DL. (2021). Global prevalence of gaming disorder: A systematic review and meta-analysis. The Australian and New Zealand Journal of Psychiatry, 55(6), 553-568."
+url: https://doi.org/10.1177/0004867420962851
+opened: abstract
+opened_on: 2026-12-14
+population: "Systematic review and meta-analysis of 53 studies conducted between 2009 and 2019, with 226,247 participants in 17 countries. Only the abstract was read (Europe PMC record)."
+finding: "The pooled worldwide prevalence of gaming disorder was 3.05% (confidence interval 2.38 to 3.91). When only studies with more stringent sampling (for example stratified random sampling) were counted, the figure was 1.96% (0.19 to 17.12). The estimates varied greatly. The choice of screening tool accounted for 77% of the variance. Adolescent samples, lower cut-off scores and smaller samples predicted higher figures. Rates were approximately 2.5 to 1 in favour of males. The authors conclude that prevalence rates appear to be inflated by methodological characteristics, particularly measurement and sampling."
+limits: "Abstract only. The underlying studies used screening questionnaires, not clinical diagnosis under ICD-11, so the figures count people above a cut-off on a scale. The stricter estimate has a very wide interval (0.19 to 17.12). Country-by-country and age-by-age figures are not in the abstract."
+extracts:
+  - "The worldwide prevalence of gaming disorder was 3.05% (confidence interval: [2.38, 3.91]); this figure was adjusted to 1.96% [0.19, 17.12] when considering only studies that met more stringent sampling criteria (e.g. stratified random sampling)."
+  - "The choice of screening tool accounted for 77% of the variance"
+  - "Adolescent samples, lower cut-off scores and smaller sample size were significant predictors of higher prevalence."
+  - "Gaming disorder prevalence rates appear to be inflated by methodological characteristics, particularly measurement and sampling issues."
+supports:
+  - "A 2021 analysis of 53 studies put the worldwide share of people with gaming disorder at about 3%, and at about 2% when only the studies with stricter sampling were counted."
+  - "The figure depends heavily on the method: the choice of questionnaire explained 77% of the differences between studies."
+  - "Studies of teenagers, studies with lower cut-off scores and small studies gave higher figures."
+  - "The authors concluded that the published rates appear to be inflated by how the studies measured and sampled."
+  - "Across the studies, gaming disorder was found in about 2.5 males for each female."
+notes: "Answers 9.5 with kim-2022, which found nearly the same. These are questionnaire-based estimates across many countries, not counts of diagnosed people. Write 'about 2 to 3 in 100, by questionnaire' and never apply the figure to a class or a family."

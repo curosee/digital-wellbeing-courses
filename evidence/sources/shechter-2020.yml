@@ -1,0 +1,17 @@
+id: shechter-2020
+type: review
+citation: "Shechter A, Quispe KA, Mizhquiri Barbecho JS, Slater C, Falzon L. (2020). Interventions to reduce short-wavelength (\"blue\") light exposure at night and their effects on sleep: A systematic review and meta-analysis. Sleep Advances, 1(1), zpaa002."
+url: https://doi.org/10.1093/sleepadvances/zpaa002
+opened: abstract
+opened_on: 2026-12-14
+population: "12 studies of people wearing colour-tinted lenses (for example orange or amber) in frames before sleep, to filter short-wavelength (blue) light. The abstract does not give ages or numbers of participants; it names subgroups with insomnia, bipolar disorder, delayed sleep phase syndrome or attention-deficit hyperactivity disorder."
+finding: "Study findings were inconsistent, some showing benefit and others no effect. Pooled results for objective measures: sleep efficiency Hedge's g = 0.31 (95% CI: -0.05, 0.66; 7 studies), total sleep time g = 0.32 (95% CI: 0.01, 0.63; 6 studies). Pooled results for self-report: Pittsburgh Sleep Quality Index g = -1.25 (95% CI: -2.39, -0.11; 3 studies), total sleep time g = 0.51 (95% CI: 0.18, 0.84; 3 studies). The authors conclude there is some, albeit mixed, evidence that the approach can improve sleep, particularly in people with certain sleep or psychiatric conditions."
+limits: "Only the abstract was read. It is about tinted glasses that filter blue light from every source in the evening, lamps included: it is not a test of light from a phone or tablet screen alone, nor of a screen's night mode. Few and small studies (12 in all, 3 to 7 per pooled result), with wide confidence intervals; the interval for objective sleep efficiency includes zero. Much of the benefit is in people with a sleep or psychiatric condition."
+extracts:
+  - "Relatively few (k = 12) studies have been done. Study findings were inconsistent, with some showing benefit and others showing no effect of intervention."
+  - "Overall, there is some, albeit mixed, evidence that this approach can improve sleep, particularly in individuals with insomnia, bipolar disorder, delayed sleep phase syndrome, or attention-deficit hyperactive disorder."
+supports:
+  - "A 2020 review found only 12 studies of glasses that filter blue light in the evening. Their results were inconsistent: some showed better sleep and some showed no effect."
+  - "The review found some, mixed evidence that such glasses can improve sleep, mainly in people with insomnia or certain other conditions."
+  - "These studies tested tinted glasses against all evening light. They did not test the light of a phone screen alone, or a phone's night mode."
+notes: "Abstract opened through Europe PMC (PubMed 37192881; PMC10127364). No meta-analysis of sleep lost to screen light alone was opened for this cluster: Bauducco et al. 2024 (Sleep Medicine Reviews, doi 10.1016/j.smrv.2024.101933), which reviews the light mechanism, could not be opened beyond an abstract that gives no numbers. For the expert position on screen light see hartstein-2024; for the night-mode trial see duraccio-2021."

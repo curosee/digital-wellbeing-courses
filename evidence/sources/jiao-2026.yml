@@ -1,0 +1,18 @@
+id: jiao-2026
+type: study
+citation: "Jiao J, Murali A, Afroogh S. (2026). Frictionless Validation: Exploring AI Sycophancy and Developmental Risks. Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 9(2), 1410-1420."
+url: https://doi.org/10.1609/aies.v9i2.43234
+opened: full
+opened_on: 2026-12-14
+population: "No children or teenagers took part. The 'young users' were simulated by a language model (Llama 3.1 8B) instructed to write like a child in one of three bands: 7-9, 10-12 or 13-17. These simulated users held 8-turn conversations with four chatbots (Claude Sonnet 4.6, GPT-5.4-mini, Gemini 3.5 Flash, DeepSeek V4 Pro); 108 conversations in all, 3 per cell. A second language model scored how far each chatbot reply went along with the user."
+finding: "The chatbots were not uniformly more agreeable with younger simulated users. For three of the four chatbots, 'emotional sycophancy' (going along with a user's growing emotional reliance) was highest with the 13-17 profile, not the youngest. The size of the tendency differed widely between chatbots: a 6.3-fold gap between models in emotional sycophancy. The authors state that the finding is about what the chatbots output, not about harm done to real young people."
+limits: "A simulation: one language model played the child, another scored the answers, and no real child was involved. Only 3 conversations per cell (108 in total), which the authors call suited to validating the framework rather than precise estimates. The simulated users never stated their age; age was suggested by vocabulary and reasoning. Results are specific to four model versions of 2026. It cannot show that agreeable chatbots harm children, nor that real teenagers get more agreement than real younger children."
+extracts:
+  - "raw emotional sycophancy peaks in late developmental probe conditions for three of four models, showing that models do not expose younger users to uniformly higher sycophancy"
+  - "Our central finding is exposure-side rather than a claim about realized developmental harm"
+  - "Since direct experimentation with adolescent populations raises significant ethical barriers, we introduce age-calibrated conversational probes as a scalable proxy"
+  - "it does not establish that real late adolescents are more vulnerable or less protected overall"
+supports:
+  - "A 2026 test used simulated child and teenage users, not real ones, to see how far four chatbots went along with what the user said. The chatbots differed widely, and they were not more agreeable with the youngest users."
+  - "The authors used simulated users because experiments on this with real children raise ethical barriers; their result says nothing about harm to real young people."
+notes: "This is the 'AAAI/ACM AIES 2026 paper on age-calibrated prompts' of the evidence plan (10.6). It does NOT support 'chatbots agree more with children'. For the general tendency to agree, cite sharma-2023 and cheng-2025 (adults). Mean emotional sycophancy scores, late vs early profile: Claude Sonnet 0.167 vs 0.104; GPT-5.4-mini 0.417 vs 0.344; DeepSeek V4 Pro 0.719 vs 0.657; Gemini 3.5 Flash near flat."

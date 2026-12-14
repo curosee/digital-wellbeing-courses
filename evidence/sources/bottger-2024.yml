@@ -1,0 +1,17 @@
+id: bottger-2024
+type: review
+citation: "Böttger T, Zierer K. (2024). To Ban or Not to Ban? A Rapid Review on the Impact of Smartphone Bans in Schools on Social Well-Being and Academic Performance. Education Sciences, 14(8), 906."
+url: https://doi.org/10.3390/educsci14080906
+opened: full
+opened_on: 2026-12-14
+population: "A rapid review that pooled five quantitative studies of school smartphone bans, among them studies from Sweden, England and Spain, mostly natural experiments and difference-in-differences comparisons, plus one comparison of schools with and without a ban."
+finding: "Pooled over the five studies the effect of bans was small: the abstract gives d = 0.162 (p < 0.05), the results section d = 0.15. For social well-being (which includes less bullying) the effect was d = 0.22 (95% CI 0.11 to 0.32). For academic performance it was d = 0.05 (95% CI -0.04 to 0.14, p = 0.30), not statistically significant; the authors rejected their hypothesis that bans improve performance and kept the one that bans improve the social climate."
+limits: "Only five studies, of differing methods; some effect sizes were read off graphs; some studies did not control well for other differences; bans were enforced in different ways; most studies looked only at short-term effects. The overall figure differs between the abstract (0.162) and the results (0.15). Published before the larger 2025 and 2026 studies (goodyear-2025, allcott-2026)."
+extracts:
+  - "Firstly, this study is based on only five studies, which limits the generalizability of the results."
+  - "Most of the included studies examined only the short-term effects of smartphone bans."
+  - "Smartphone bans have a significant, but modest, effect."
+supports:
+  - "A 2024 review of five studies found a small positive effect of school smartphone bans on the social side of school life, such as less bullying, and no clear effect on marks."
+  - "The review's authors warn that it rests on only five studies, most of them short-term."
+notes: "The authors recommend pairing a ban with teaching about responsible use. Heterogeneity reported as moderate (I-squared 0.48). 'Social well-being' here is a mix of social-climate and bullying measures from different studies, not a measure of pupils' mental health."

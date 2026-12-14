@@ -1,0 +1,20 @@
+id: zhong-2025
+type: study
+citation: "Zhong C, Masters M, Donzella SM, Diver WR, Patel AV. (2025). Electronic Screen Use and Sleep Duration and Timing in Adults. JAMA Network Open, 8(3), e252493."
+url: https://doi.org/10.1001/jamanetworkopen.2025.2493
+opened: abstract
+opened_on: 2026-12-14
+population: "122 058 adults in the American Cancer Society Cancer Prevention Study-3, from 35 US states and Puerto Rico, who answered a survey in 2018: 80.0% women; median age 56 years (range 27 to 85)."
+finding: "41.2% reported using a screen in the hour before bed every day; 17.4% reported none. Compared with no screen use, daily screen use before bed was associated with a 33% higher prevalence of poor sleep quality (prevalence ratio 1.33; 95% CI, 1.27-1.39), 7.64 fewer minutes of sleep on workdays (95% CI, 6.65-8.63) and 5.04 fewer minutes on non-workdays (95% CI, 4.03-6.05). The link was stronger in people with an evening chronotype (8.36 minutes) than a morning chronotype (5.64 minutes). Daily screen users went to bed later on workdays: 9.33 minutes later (morning types) and 15.62 minutes later (evening types). The authors sum this up as approximately 50 minutes less sleep each week."
+limits: "Only the abstract was read. Cross-sectional and self-reported: a link at one time, which cannot show that screens caused the shorter sleep. Volunteers in a cancer prevention cohort, 80% women, mostly middle-aged, United States. The differences are small per night (about 5 to 8 minutes). 'Screen' is any electronic screen in the hour before bed; the abstract does not separate phone from television, or say where the device was."
+extracts:
+  - "Daily screen use before bed was reported by 50 289 participants (41.2%), whereas 21 275 (17.4%) reported no screen use."
+  - "Compared with no screen use, daily screen use prior to bed was associated with a 33% higher prevalence of poor sleep quality (prevalence ratio, 1.33; 95% CI, 1.27-1.39) and 7.64 fewer minutes of sleep on workdays (95% CI, 6.65-8.63 minutes)."
+  - "Daily screen use was associated with later bedtimes and approximately 50 minutes less sleep each week."
+supports:
+  - "In a 2018 survey of about 122,000 adults in the United States, four in ten used a screen in the hour before bed every day."
+  - "Adults who used a screen before bed every day slept about 8 minutes less on work nights than adults who used none, and more of them reported poor sleep quality."
+  - "The authors put the difference at about 50 minutes less sleep a week."
+  - "The link was stronger in people who are naturally late to bed."
+  - "This was a survey at one point in time. It shows a link, and a small one per night. It cannot show that the screen caused the shorter sleep."
+notes: "Abstract opened through Europe PMC (PubMed 40146105). Useful for adult lessons as the largest adult sample found; compare hartstein-2024, where the expert panel reached no consensus for adults. Other adult cards: exelmans-2016, hjetland-2025, hughes-2018."

@@ -1,0 +1,15 @@
+id: hunt-2018
+type: study
+citation: "Hunt MG, Marx R, Lipson C, Young J. (2018). No More FOMO: Limiting Social Media Decreases Loneliness and Depression. Journal of Social and Clinical Psychology, 37(10), 751 onwards."
+url: https://doi.org/10.1521/jscp.2018.37.10.751
+opened: abstract
+opened_on: 2026-12-14
+population: "143 undergraduates at the University of Pennsylvania, United States, described by the university as aged 18 to 22."
+finding: "As described in the university's own news release: after one baseline week, students were randomly assigned for three weeks either to keep using social media as usual or to limit three platforms to 10 minutes per platform per day (about 30 minutes in all). Use was checked from phone battery-screen screenshots. The limit group showed significant decreases in loneliness and depression compared with control, strongest in those who were more depressed at the start."
+limits: "The journal page refused automated reading, so only the university's official news release was read: no effect sizes, no drop-out figures, and the summary is the university's wording, not the paper's. Students at one US university; three weeks; only three platforms, tracked on phones only; self-reported mood. The release itself says results may not apply to other platforms or age groups. No under-18s."
+extracts:
+  - "limited time on Facebook, Snapchat, and Instagram to 10 minutes per platform per day"
+supports:
+  - "In a 2018 trial, 143 university students in the United States either used social media as usual or limited three platforms to 10 minutes each a day for three weeks. The students with the limit reported feeling less lonely and less low."
+  - "The limit in that trial was 10 minutes a day on each of three platforms, about 30 minutes in all."
+notes: "Settles the dose question in the plan (3.17): both versions in the notes describe the same rule, 10 minutes per platform per day on three platforms, which the authors sum up as about 30 minutes a day. Source read: Penn Today, University of Pennsylvania, 8 November 2018 (https://penntoday.upenn.edu/news/social-media-use-increases-depression-and-loneliness). Shared card for 13.5: the card supports only what the release states; upgrade if a full text becomes available. Pooled evidence (may-2025, liu-2025) should carry the claim; this single trial is an example."

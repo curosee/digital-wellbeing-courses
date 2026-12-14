@@ -1,0 +1,22 @@
+id: mark-2008
+type: study
+citation: "Mark G, Gudith D, Klocke U. (2008). The cost of interrupted work: more speed and stress. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '08), 107-110. ACM."
+url: https://doi.org/10.1145/1357054.1357072
+opened: full
+opened_on: 2026-12-14
+population: "48 adults in a university laboratory in Germany (33 women, 15 men); 81% were German university students, mean age 26. Paid 12 euros."
+finding: "Laboratory experiment. Each person answered three blocks of 12 emails in a simulated office task: once without interruptions, once interrupted by questions on the same topic, once by questions on a different topic, by telephone or instant message about every two minutes. Interrupted tasks were completed in LESS time (time on the interruptions subtracted), with no significant difference in errors or politeness; uninterrupted emails were longer. After interrupted work people rated more stress (means on a 1 to 20 scale: 6.92 without interruption, 9.46 and 9.13 with), more frustration (4.73 against 6.63 and 6.48), more time pressure (11.02 against 12.69 and 12.17) and more effort (9.50 against 11.04 and 11.52). Whether the interruption was on the same topic made no difference to time."
+limits: "Small laboratory study with adults, mostly university students, on an email task of about 20 minutes per condition; a short conference paper. Not about pupils, homework, studying or phone notifications: interruptions were phone calls and instant messages from a 'supervisor' that had to be answered at once. Stress, frustration, pressure and effort were self-rated. The paper contains no figure of '23 minutes' to refocus or resume. The authors note that interruptions may lengthen the task right after the interruption and that people compensate by working faster; they did not measure that."
+extracts:
+  - "We found that context does not make a difference but surprisingly, people completed interrupted tasks in less time with no difference in quality."
+  - "Our data suggests that people compensate for interruptions by working faster, but this comes at a price: experiencing more stress, higher frustration, time pressure and effort."
+  - "Forty-eight subjects participated. 81% of subjects were German university students with a mean age of 26"
+  - "We found there was no significant difference in the number of errors that were made across interruption types (F(2,92)=1.70, p<.19)."
+  - "After only 20 minutes of interrupted performance people reported significantly higher stress, frustration, workload, effort, and pressure."
+  - "When people are constantly interrupted, they develop a mode of working faster (and writing less) to compensate for the time they know they will lose by being interrupted."
+supports:
+  - "In a 2008 laboratory study, 48 adults answered emails with and without interruptions. When interrupted they finished the task faster and made no more errors, but they reported more stress, frustration, time pressure and effort."
+  - "The researchers' explanation is that people who are interrupted work faster and write less to make up the time, and that this has a price in stress."
+  - "After only 20 minutes of interrupted work, people in that study reported clearly higher stress."
+  - "That study was with adults doing an office task, not with pupils doing homework."
+notes: "Answers 7.17 and goes against the hoped claim 'alerts cost study time': in this study interrupted work took less time, and the cost was stress and effort. The often-quoted '23 minutes to get back to a task' is NOT in this paper; do not attach it to this citation. Read from the first author's copy on the University of California, Irvine site (ics.uci.edu/~gmark/chi08-mark.pdf); page numbers and proceedings title from the DOI registry record."

@@ -1,0 +1,20 @@
+id: google-2026-android-notifications-help
+type: report
+citation: "Android Help (page read 14 December 2026). Control notifications on Android. Google LLC."
+url: https://support.google.com/android/answer/9079661?hl=en
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. One help page from the maker of the Android phone system, read on 14 December 2026. The page names no Android version and says steps vary by device."
+finding: "The page describes no feature that delivers notifications at set times in one batch. The controls it does describe: turning off all notifications or single categories for an app (Settings, Notifications, App notifications); setting a notification type to 'Silent' so the phone makes no sound or vibration; snoozing a notification (after turning on 'Allow notification snoozing'); 'Notification cooldown' (Settings, Notifications, General), which lowers sound and pop-ups when many notifications arrive close together, except calls, alarms, priority conversations and emergency alerts; notification history; and what shows on the lock screen. It links to separate pages for Do Not Disturb and Modes."
+limits: "A maker's help page, not evidence that any of these controls changes phone use. Android differs by phone maker and version; some makers add their own features, which this page does not cover. Absence of a scheduled batch feature on this page is not proof that no Android phone has one. Paths are as on the date read."
+extracts:
+  - "Your device minimizes sound interruptions and pop-ups on the screen"
+  - "Exceptions include calls, alarms, priority conversations, and emergency alerts."
+  - "Your phone won't make a sound or vibrate."
+  - "To snooze a notification, tap the Down arrow"
+  - "Some devices may not have notification history"
+supports:
+  - "Android's own help page (checked 14 December 2026) describes no setting that delivers notifications at set times in one batch."
+  - "On Android a reader can switch off notifications app by app, or set a kind of notification to Silent so the phone makes no sound."
+  - "Android has a setting called Notification cooldown that quietens the phone when many notifications arrive close together."
+notes: "Dated check for question 1.12. So the answer for the two main phone systems is: iPhone has Scheduled Summary (apple-2026-scheduled-summary-help); stock Android, on this page, has no equivalent, and the nearest tools are per-app switches, Silent, Notification cooldown, and a scheduled mode or Do Not Disturb (google-2026-android-modes-help). A Google blog post of 2 December 2025 ('Stay organized and express yourself with Android 16's new updates', https://blog.google/products-and-platforms/platforms/android/android-16-december/ , opened in full) announces a 'Notification organizer' that 'automatically groups and silences your lower-priority notifications' on eligible Pixel devices; it sorts and silences, it does not deliver at set times. Steps vary by device, so lessons should give the idea and one example path, with the date."

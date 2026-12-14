@@ -1,0 +1,16 @@
+id: walsh-2025
+type: review
+citation: "Walsh O, Linehan C, Ryan C (2025). Is there evidence that playing games promotes social skills training for autistic children and youth? Autism, 29(2), 329-343."
+url: https://doi.org/10.1177/13623613241277309
+opened: abstract
+opened_on: 2026-12-14
+population: "Systematic review of studies that used games to teach social skills to autistic children and youth. Five databases, 3070 records, 17 studies included; all 17 used some form of technology."
+finding: "Each of the 17 included studies reported that its game helped improve social skills in autistic children. The authors add that many studies were unclear about which social skills they targeted or how they defined them, that there is no agreement on how to design such games, and that autistic people should be involved in the design."
+limits: "About games built to teach social skills, used in studies; not about everyday games, videos or chat at home. The abstract gives no effect sizes and no quality rating, and positive results are more likely to be published. Abstract only (lay abstract)."
+extracts:
+  - "We searched five databases and found 3070 studies, which we narrowed down to 17 that met our criteria. Each of these 17 studies reported that their game helped improve social skills in autistic children."
+  - "many studies were not clear on what specific social skills they were targeting or how they defined 'social skills'."
+supports:
+  - "A review of 17 studies found that games designed to teach social skills were each reported to help autistic children, though the studies were often unclear about what they measured."
+  - "This is about purpose-built games in studies, not about ordinary screen time at home."
+notes: "Europe PMC record PMID 39305194, PMC11816463. For question 5.15 (nice). No review was opened on calm, shared interests or contact through ordinary screen use in neurodivergent children; ophir-2023 notes only that the studies do not rule out that children with autism choose screens to avoid social challenges. What screens give these children stays the course's view unless another source is found."

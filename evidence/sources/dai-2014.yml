@@ -1,0 +1,19 @@
+id: dai-2014
+type: study
+citation: "Dai H, Milkman KL, Riis J (2014). The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science, 60(10), 2563-2582."
+url: https://doi.org/10.1287/mnsc.2014.1901
+opened: abstract
+opened_on: 2026-12-14
+population: "Three archival field studies: Google searches for the word 'diet' (Study 1), gym visits (Study 2), and commitments to pursue goals (Study 3). The abstract gives no sample sizes, ages or countries."
+finding: "Searches for 'diet', gym visits and commitments to goals all increased after dates that mark a new period: the start of a new week, month, year or semester, a birthday, a holiday. The authors call this the 'fresh start effect' and propose that such dates put past imperfections into a previous period."
+limits: "Only the abstract was read: no numbers. Archival records, not an experiment: they show that people start more often after such dates, not that picking a date makes a person more likely to succeed, and not that the effort lasts. The reason offered (past failures feel left behind) is the authors' proposal, not a tested result in the abstract. Dieting searches, gym visits and goal commitments, not screen use. Nothing on under-18s. It is about starting, not about restarting after a slip."
+extracts:
+  - "Across three archival field studies, we provide evidence of a 'fresh start effect.'"
+  - "to pursue goals (Study 3) all increase following temporal landmarks"
+  - "(e.g., the outset of a new week, month, year, or semester; a birthday; a holiday)."
+  - "each year, which relegate past imperfections to a previous period,"
+supports:
+  - "A 2014 study of web searches, gym visits and goal commitments found that people start on goals more often just after a date that marks a new period, such as a Monday, the first of the month or a birthday."
+  - "The authors suggest that such a date helps people put past failures behind them. That is their explanation, not a tested result."
+  - "The study shows when people start. It does not show that starting on such a date makes the change last."
+notes: "Abstract read from the publisher's record at Crossref (api.crossref.org/works/10.1287/mnsc.2014.1901); full text not opened. Answers question 4.13 only in part. Not opened in this round: the 2021 field experiment on fresh-start framing and the brief saying an imposed fresh start can demotivate; without them a lesson should offer a restart date as an option ('some people find a Monday easier'), not as something shown to help."

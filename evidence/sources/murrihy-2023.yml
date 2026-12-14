@@ -1,0 +1,19 @@
+id: murrihy-2023
+type: study
+citation: "Murrihy RC, Drysdale SAO, Dedousis-Wallace A, Rémond L, McAloon J, Ellis DM, Halldorsdottir T, Greene RW, Ollendick TH. (2023). Community-Delivered Collaborative and Proactive Solutions and Parent Management Training for Oppositional Youth: A Randomized Trial. Behavior Therapy, 54(2), 400-417."
+url: https://doi.org/10.1016/j.beth.2022.10.005
+opened: abstract
+opened_on: 2026-12-14
+population: "160 young people aged 7 to 14 (72% male) with oppositional defiant disorder, diagnosed by interview, treated in a community setting in Australia. Randomized to Collaborative and Proactive Solutions (CPS, 81) or Parent Management Training (PMT, 79) for up to 16 weekly sessions."
+finding: "The two treatments gave similar results: 45 to 50% of the young people were in the non-clinical range after treatment and 67% were rated much improved. No difference was found between the groups, and gains were kept at the 6-month follow-up. The authors conclude that CPS works as well as the established treatment, PMT, for young people with oppositional defiant disorder in a community setting."
+limits: "Only the abstract was read. No untreated comparison group, so the trial shows that the two treatments did equally well, not how much either adds over no treatment (for that see ollendick-2016). A treatment of up to 16 weekly sessions for a diagnosed disorder, not a self-help method; the abstract reports nothing about screen arguments. Six months of follow-up. The creator of CPS is an author."
+extracts:
+  - "160 youth with ODD (ages 7-14; 72% male; ethnicity representative of the wider Australian population) were randomized to CPS (n = 81) or PMT (n = 79) for up to 16 weekly sessions."
+  - "Both treatments demonstrated similar outcomes, with 45-50% of youth in the nonclinical range after treatment, and 67% considered much improved."
+  - "No differences were found between groups, and group equivalency was shown on the independent clinician and parent-rated measures. Gains were maintained at the 6-month follow-up."
+  - "CPS works as effectively as the well-established treatment, PMT, for youths with ODD, when implemented in a community-based setting."
+supports:
+  - "A 2023 trial in Australia gave 160 children aged 7 to 14 with a diagnosed behaviour disorder either Collaborative and Proactive Solutions or standard parent training, for up to 16 weekly sessions. The two did equally well."
+  - "In that trial, about half of the children were in the normal range after treatment, and the gains were still there six months later."
+  - "The method has been tested with children aged 7 to 14 who have a diagnosed behaviour disorder, in weekly treatment sessions. The trial did not test it on arguments about screens."
+notes: "Abstract read through the PubMed record 36858768. Same method and partly the same authors as ollendick-2016, which had a waiting-list group."

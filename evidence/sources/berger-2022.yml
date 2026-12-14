@@ -1,0 +1,21 @@
+id: berger-2022
+type: review
+citation: "Berger MN, Taba M, Marino JL, Lim MSC, Skinner SR. (2022). Social media use and health and well-being of lesbian, gay, bisexual, transgender, and queer youth: Systematic review. Journal of Medical Internet Research, 24(9), e38449."
+url: https://doi.org/10.2196/38449
+opened: abstract
+opened_on: 2026-12-14
+population: "Systematic review (PRISMA; registered as PROSPERO CRD42020222535) of 26 peer-reviewed studies, published from 2012 onward, of LGBTQ young people aged 10 to 24 and their use of social media for peer connection, identity development or social support. 15 studies were qualitative, 8 quantitative (6 cross-sectional, 2 cohort) and 3 mixed methods. Searches run in March 2021."
+finding: "Social media was a popular way for LGBTQ young people to connect with LGBTQ communities. In the qualitative studies, young people explored and negotiated identity and obtained support from peers on social media; managing who sees what (being anonymous, restricting audiences, using more than one account) was important for deciding when to disclose. Three of the eight quantitative studies showed that social media was associated with fewer mental health concerns and higher well-being. Mental health concerns arising from social media were attributed to discrimination, victimization, and policies that did not accommodate changed identities. The authors conclude that social media may support the mental health and well-being of LGBTQ youths, with findings limited by weaknesses in the evidence."
+limits: "Mostly qualitative studies; of the 8 quantitative ones, 6 were cross-sectional and only 3 showed the positive association, so the benefit is a link reported by some studies, not a measured effect. The authors say more robust and longitudinal studies are needed, particularly among adolescents. Ages run to 24. Only the abstract was read; the countries of the studies are not in it."
+extracts:
+  - "A total of 26 studies (n=15, 58% qualitative; n=8, 31% quantitative; n=3, 12% mixed methods) met the inclusion criteria. Of the 8 quantitative studies, 6 (75%) were cross-sectional, and 2 (25%) were cohort studies."
+  - "In qualitative data, we found that LGBTQ youths negotiated and explored identity and obtained support from peers on social media."
+  - "Quantitative studies (3/8, 38%) showed that social media was associated with reduced mental health concerns and increased well-being among LGBTQ youths."
+  - "Mental health concerns arising from social media use were attributed to discrimination, victimization, and policies that did not accommodate changed identities."
+  - "We found that social media may support the mental health and well-being of LGBTQ youths through peer connection, identity management, and social support, but findings were limited by weaknesses in the evidence."
+  - "More robust and longitudinal studies are needed to determine the relationship between social media use and LGBTQ mental health, particularly among adolescents."
+supports:
+  - "A 2022 review of 26 studies found that LGBTQ young people use social media to find others like them, to explore who they are and to get support from peers."
+  - "The reviewers concluded that social media may support the mental health and well-being of LGBTQ young people, and that the evidence for this is still weak: most studies were qualitative, and few followed young people over time."
+  - "In the same review, harm to LGBTQ young people on social media was tied to discrimination and victimization."
+notes: "Answers 7.7 for one group, with the kind of study stated (mostly qualitative, some cross-sectional). For benefits in general see nasem-2024-social-media (connection with friends and family; support during bereavement, illness or mental health problems) and apa-2023-social-media (recommendation 1 and its notes on isolated young people). The Youth & Society review named in the plan was not found. Read through the Europe PMC record (PMID 36129741); the article is open access but its full text could not be fetched during this session."

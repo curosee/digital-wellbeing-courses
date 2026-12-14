@@ -1,0 +1,19 @@
+id: nhs-2026-supporting-autistic-child
+type: guideline
+citation: "NHS (2026). Supporting an autistic child. NHS website (nhs.uk), page last reviewed 6 May 2026."
+url: https://www.nhs.uk/conditions/autism/autism-and-everyday-life/help-for-day-to-day-life/
+opened: full
+opened_on: 2026-12-14
+population: "Advice page of the National Health Service (England) for parents and carers of autistic children. Official health information; not a study, and it cites no trials."
+finding: "The NHS advises parents of autistic children to keep to routines the child is familiar with, to tell the child about changes as soon as they can, to introduce change slowly and in a safe and familiar place, to plan ahead with the child to avoid triggers, to make surroundings comfortable (light and noise), and to give space and time to rest. The page says nothing about screens, tablets or phones, and does not mention timers or visual aids."
+limits: "General advice on daily life, not tested advice on ending screen time. No evidence grading on the page. One country. It supports the principle (familiar routine, early notice of change) only; applying it to screens is the course's own step."
+extracts:
+  - "keep to routines they’re familiar with and let them know about changes as soon as you can"
+  - "introducing change slowly and in a safe and familiar place"
+  - "plan ahead with them to avoid things that might cause them distress (triggers)"
+  - "Make sure children have space and time to rest and relax."
+supports:
+  - "For autistic children, the NHS advises keeping to familiar routines and telling the child about changes as soon as you can."
+  - "The NHS advises introducing change slowly, in a place that is safe and familiar to the child."
+  - "This NHS advice is about daily life in general; the page does not mention screens."
+notes: "For question 5.14. NICE guidance on autism (CG170) and ADHD (NG87) refused automated reading and was not opened. A visible timer and 'longer notice' for screens are not in any official page opened: they stay the course's view, with 'plan with the professional who knows your child'. Note hiniker-2016: in young children in general, a two-minute warning went with more upset."

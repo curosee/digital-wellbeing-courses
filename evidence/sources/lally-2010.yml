@@ -1,0 +1,21 @@
+id: lally-2010
+type: study
+citation: "Lally P, van Jaarsveld CHM, Potts HWW, Wardle J (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009."
+url: https://doi.org/10.1002/ejsp.674
+opened: abstract
+opened_on: 2026-12-14
+population: "96 volunteers who each chose one eating, drinking or activity behaviour to do every day in the same context (for example after breakfast) for 12 weeks (84 days), and rated each day how automatic it felt. 82 gave enough data; the habit curve could be fitted for 62 people, and fitted well for 39."
+finding: "The time people took to reach 95% of their own plateau of automaticity ranged from 18 to 254 days. The authors stress the wide variation and that it can take a very long time. Missing one opportunity to do the behaviour did not materially affect the habit formation process. People who did the behaviour more consistently fitted the model better."
+limits: "Only the abstract was read, so the median (66 days, reported in singh-2024) and the details of the missed-day analysis are not confirmed from the paper itself. A small volunteer sample: the range rests on 62 people, or 39 with a good fit. The study ran 84 days, so the longer times (up to 254 days) are projections from each person's curve, not observed. Automaticity was self-rated. The behaviours were new healthy actions (eating, drinking, activity); nothing was about stopping a behaviour or about screen use. The abstract does not give ages. The abstract speaks of missing one opportunity; it does not say that missing many makes no difference."
+extracts:
+  - "To investigate the process of habit formation in everyday life, 96 volunteers chose an eating, drinking or"
+  - "The model fitted for 62 individuals, of whom 39 showed a good fit."
+  - "The time it took participants to reach 95% of their asymptote of automaticity ranged from 18 to 254 days;"
+  - "Missing one opportunity to perform the behaviour did not materially affect the habit formation process."
+  - "Performing the behaviour more consistently was associated with better model fit."
+supports:
+  - "In a 2010 study, 96 volunteers each tried to build one new daily habit over 12 weeks. The time it took for the action to feel automatic ranged from 18 to 254 days."
+  - "In that study, missing one chance to do the action did not materially affect how the habit formed."
+  - "The study is small: the habit curve could be fitted for 62 of the 96 people."
+  - "The habits in the study were small healthy actions that people chose to start, not things they were trying to stop."
+notes: "Abstract read from the publisher's record at Crossref (api.crossref.org/works/10.1002/ejsp.674). The publisher's page and two repository copies refused automated reading, so the full text was not opened. First published online 16 July 2009; journal issue October 2010. For the median of 66 days cite singh-2024, which reports it from this study. The missed-day finding supports 'one missed day did not undo the habit'; it does not support any claim about longer gaps. This card is the correction for the forbidden '21 days' claim, together with singh-2024."

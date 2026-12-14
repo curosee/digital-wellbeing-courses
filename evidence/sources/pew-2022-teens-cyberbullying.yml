@@ -1,0 +1,19 @@
+id: pew-2022-teens-cyberbullying
+type: report
+citation: "Vogels EA (2022). Teens and Cyberbullying 2022. Pew Research Center, December 15, 2022."
+url: https://www.pewresearch.org/internet/2022/12/15/teens-and-cyberbullying-2022/
+opened: full
+opened_on: 2026-12-14
+population: "1,316 United States teenagers aged 13 to 17, surveyed online by Ipsos from April 14 to May 4, 2022; recruited through their parents from a probability-based panel and weighted to be representative of US teens aged 13 to 17 who live with parents."
+finding: "46% of US teens reported ever experiencing at least one of six cyberbullying behaviours: offensive name-calling (32%), false rumours spread about them (22%), being sent explicit images they did not ask for (17%), someone other than a parent constantly asking where they are or what they are doing (15%), physical threats (10%), and having explicit images of them shared without their consent (7%). 28% had experienced more than one type. 54% of girls aged 15 to 17 had experienced at least one, against 44% of boys of that age. 53% of teens called online harassment and bullying a major problem for people their age. 66% said parents are doing a good or excellent job of addressing online harassment; 40% said this of teachers and 25% of social media sites. The report does not ask whether bullied teens told a parent or another adult, or why not."
+limits: "Self-report, one country, one survey at one time. 'Ever experienced' covers a wide range of severity. It does not measure telling an adult, so it cannot support any sentence about how many children tell or what stops them."
+extracts:
+  - "Nearly half of U.S. teens ages 13 to 17 (46%) report ever experiencing at least one of six cyberbullying behaviors asked about in a Pew Research Center survey conducted April 14-May 4,"
+  - "while 10% say they have been physically threatened and 7% of teens say they have had explicit images of them shared without their consent."
+  - "In total, 28% of teens have experienced multiple types of cyberbullying."
+  - "According to teens, parents are doing the best of the five groups asked about in terms of addressing online harassment and online bullying, with 66% of teens saying parents are doing at least a good job, including one-in-five saying it is an excellent job."
+supports:
+  - "In a 2022 Pew Research Center survey of 1,316 US teenagers aged 13 to 17, 46% said they had experienced at least one of six kinds of online bullying or harassment."
+  - "In the same survey, 7% of US teens said explicit images of them had been shared without their consent, and 17% had been sent explicit images they did not ask for."
+  - "In the Pew survey, 66% of US teens said parents were doing a good or excellent job of addressing online harassment, more than said so of teachers (40%) or social media sites (25%)."
+notes: "The parent curriculum named this survey for 8.14, but it does not answer 8.14. For who children tell, see smahel-2020; for reasons for telling no one, see thorn-2021-responding-online-threats."

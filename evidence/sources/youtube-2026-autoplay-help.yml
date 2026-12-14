@@ -1,0 +1,20 @@
+id: youtube-2026-autoplay-help
+type: report
+citation: "YouTube Help (page read 14 December 2026). Autoplay videos. Google LLC."
+url: https://support.google.com/youtube/answer/6327615?hl=en
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. One help page of one video service, given as an example of a maker's own instructions. English page, read on 14 December 2026. The page shows no update date and no app version (footer: 2026)."
+finding: "The page says that with Autoplay on, another related video plays automatically when a video ends. The switch is in the video player (at the bottom on a computer, at the top on a phone) and, in the phone app, under the profile picture, Settings, Autoplay; in the TV app it is under Settings, Autoplay. The page says Autoplay is off by default for users aged 13 to 17, and that a teenager may not be able to change it if a parent or guardian has turned it off. It says Autoplay stops by itself after 30 minutes without activity on a mobile network and after 4 hours on Wi-Fi. For the short-video feed (Shorts) the page describes a separate setting, Autoscroll, which moves to the next Short when one finishes; it says Autoscroll is off by default on phones and tablets, off by default for users under 18, and can be blocked by parents."
+limits: "A maker's help page, not evidence of any effect, and not independently verified on a device. It describes the settings on the date read; they change. The page does not say what a Short does when Autoscroll is off, and it describes no switch that stops the short-video feed from starting to play. Nothing here shows what these defaults do to viewing time."
+extracts:
+  - "When Autoplay is on, another related video will automatically play after a video ends."
+  - "For users aged 13-17 on YouTube, Autoplay is turned off by default."
+  - "If you're connected to a mobile network, Autoplay will stop automatically if you've been inactive for 30 minutes."
+  - "If you are on Wi-Fi, Autoplay will stop automatically after 4 hours."
+  - "Autoscroll automatically advances to the next Short after the Short is finished"
+supports:
+  - "On YouTube, for example, the autoplay switch is in the video player and in the app's settings (help page checked 14 December 2026)."
+  - "YouTube's help page says autoplay is off by default for users aged 13 to 17."
+  - "YouTube's help page says autoplay stops by itself after 4 hours on Wi-Fi if nobody touches the screen."
+notes: "Dated check for question 1.11. Named as an example, not a recommendation. For short-video feeds: this is the only maker's page on such a feed that could be read. The help pages of two other short-video apps could not be read by an automated reader (one returned an empty page; another was not tried within the budget), so the claim 'short-video feeds have no autoplay switch' is NOT confirmed for any named app. Re-check before publication."

@@ -1,0 +1,22 @@
+id: dekker-2024
+type: study
+citation: "Dekker CA, Baumgartner SE. (2024). Is life brighter when your phone is not? The efficacy of a grayscale smartphone intervention addressing digital well-being. Mobile Media & Communication, 12(3), 688-708."
+url: https://doi.org/10.1177/20501579231212062
+opened: full
+opened_on: 2026-12-14
+population: "84 adults (65% female, mean age 21.95), Android users, recruited through the online lab of the University of Amsterdam and the first author's personal network; 85% said they intended to reduce their phone use. 118 started; 26 left early and 8 were excluded."
+finding: "Preregistered within-person study with no control group: one baseline week with phone use logged by an app, then one week with the screen set to grey. Daily screen time fell from 287 to 268 minutes, about 20 minutes a day (p = .022). The number of unlocks did not change (80.0 before, 80.3 during; p = .860). In daily surveys people reported more control over their phone use, less sense of overuse, less preoccupation with the phone and less stress during the grey week; productivity and sleep quality did not change. People rated the grey screen as annoying (5.39 of 7) more than helpful (3.66 of 7); half said they would never (31.3%) or rarely (20.0%) use it again."
+limits: "No control group and no random assignment: the grey week is compared with the same people's week before, so other changes over time, and knowing what the study was about, cannot be ruled out. One week only, no follow-up. Small sample of young adults, mostly students, Android only, most already wanting to cut down. Compliance (about 90%) was self-reported. Wellbeing outcomes are single self-report questions. No under-18s."
+extracts:
+  - "Findings indicate that daily screen time was significantly reduced by 20 min, yet the daily number of phone unlocks did not change, suggesting deep-rooted checking habits."
+  - "Moreover, grayscaling improved perceived control over one's smartphone use, and reduced perceived overuse, online vigilance, and stress, but did not affect productivity or sleep quality."
+  - "Participants' smartphone use was tracked for 2 weeks (N = 84). The first week served as a baseline measure, followed by a 1-week grayscale intervention."
+  - "Regarding daily number of phone unlocks, no significant difference between the baseline and intervention week was found, t(84) = 0.18, p = .860"
+  - "Half of the sample would never (31.3%) or rarely (20.0%) use it again"
+supports:
+  - "In a 2024 study, 84 young adults in the Netherlands set their phone screen to grey for one week. Their screen time fell by about 20 minutes a day, from 287 to 268 minutes."
+  - "The number of times they unlocked the phone did not change: about 80 times a day in both weeks."
+  - "During the grey week they reported feeling more in control of their phone use and less stressed. Sleep quality and productivity did not change."
+  - "Many found the grey screen annoying, and about half said they would never or rarely use it again."
+  - "The study had no comparison group and lasted one week, so it cannot show whether the saving lasts."
+notes: "Answers 3.8. Different paper from dekker-2025 (same first author; notifications switched off). The '80 unlocks a day' figure describes these 84 motivated young Android users and must not be written as a fact about people in general (standard, Never claim 8). For a randomized comparison of the grey screen with self-set limits see zimmermann-2023 (abstract only). Funding: University of Amsterdam research priority area. Read from the university repository copy of the published article (https://pure.uva.nl/ws/files/227312734/Is_life_brighter_when_your_phone_is_not.pdf)."

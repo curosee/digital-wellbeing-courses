@@ -1,0 +1,18 @@
+id: thorell-2024
+type: review
+citation: "Thorell LB, Burén J, Ström Wiman J, Sandberg D, Nutley SB (2024). Longitudinal associations between digital media use and ADHD symptoms in children and adolescents: a systematic literature review. European Child & Adolescent Psychiatry, 33(8), 2503-2526."
+url: https://doi.org/10.1007/s00787-022-02130-3
+opened: abstract
+opened_on: 2026-12-14
+population: "Systematic review of 28 longitudinal studies, published from 2011 to June 2021, of digital media (gaming and social media) and ADHD symptoms in children and adolescents aged 0 to 17. The authors rated all 28 as adequate or high quality."
+finding: "The review found support for links in both directions. Children with ADHD symptoms appear more vulnerable to developing high or problematic use of digital media, and digital media use was also followed by higher ADHD symptom levels. The links were more consistent for problematic use than for screen time. The authors say more studies of what explains the links are needed."
+limits: "A narrative systematic review: the abstract gives no pooled effect size. Longitudinal studies show order in time but still not proof of cause. Outcomes are symptom levels, mostly questionnaires, not diagnoses. Abstract only (the paper is open access; the full text was not read for this card)."
+extracts:
+  - "we included 28 studies, all with adequate or high quality. Results showed support for reciprocal associations between digital media and ADHD symptoms, with associations being more consistent for problematic use of digital media than for screen time."
+  - "children with ADHD symptoms appear more vulnerable to developing high or problematic use of digital media (i.e., selection effects), and digital media also have effects on later ADHD symptom levels, either because of specific characteristics of digital media or because of indirect effects on, for example, sleep and social relations"
+supports:
+  - "A review of 28 studies that followed children over time found the link between digital media and ADHD symptoms runs both ways."
+  - "In that review, children with ADHD symptoms appeared more likely to develop high or problematic use of digital media."
+  - "In that review, the link was more consistent for problematic use than for the amount of screen time."
+  - "The review does not show that screens cause ADHD; it reports symptom levels, and the authors ask for more research."
+notes: "Europe PMC record PMID 36562860, PMC11272698. Published online December 2022, in print 2024. This is the best card for 'direction': it supports saying that children with ADHD symptoms may find digital media harder to keep in bounds ('more vulnerable to developing high or problematic use'), which is the nearest evidence to 'stopping is harder'. It does not measure stopping itself."

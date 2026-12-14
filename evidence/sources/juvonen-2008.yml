@@ -1,0 +1,16 @@
+id: juvonen-2008
+type: study
+citation: "Juvonen J, Gross EF (2008). Extending the school grounds?—Bullying experiences in cyberspace. Journal of School Health, 78(9), 496-505."
+url: https://doi.org/10.1111/j.1746-1561.2008.00335.x
+opened: abstract
+opened_on: 2026-12-14
+population: "1,454 young people aged 12 to 17 who use the internet, anonymous web-based survey (United States authors; country of respondents not stated in the abstract)."
+finding: "Within the past year, 72% of respondents reported at least one incident of online bullying, and 85% of those had also been bullied in school. About two thirds of cyberbullying victims knew the perpetrator, and half of them knew the bully from school. Ninety percent of the sample reported that they do not tell an adult about cyberbullying, and only a minority had used digital tools to prevent incidents."
+limits: "Abstract only: the reasons for not telling are in the full text, which is behind a paywall and was not read, so this card supports no sentence about reasons. Data are from before 2008, from a self-selected anonymous web survey, so the 72% and 90% figures are old and not representative. Cross-sectional self-report."
+extracts:
+  - "Ninety percent of the sample reported they do not tell an adult about cyberbullying, and only a minority of participants had used digital tools to prevent online incidents."
+  - "About two thirds of cyberbullying victims reported knowing their perpetrators, and half of them knew the bully from school."
+supports:
+  - "In a 2008 survey of 1,454 internet users aged 12 to 17, nine in ten said they do not tell an adult about cyberbullying."
+  - "In that survey, about two thirds of those bullied online knew who was doing it, and half of them knew the person from school."
+notes: "Older and less representative than smahel-2020 and thorn-2021-responding-online-threats; use only as a dated example, with the year. If the full text is obtained later, check the reasons it reports before citing any."

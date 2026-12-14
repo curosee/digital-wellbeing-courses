@@ -1,0 +1,18 @@
+id: ivanova-2019
+type: study
+citation: "Ivanova E, Magnusson K, Carlbring P. (2019). Deposit Limit Prompt in Online Gambling for Reducing Gambling Intensity: A Randomized Controlled Trial. Frontiers in Psychology, 10, 639."
+url: https://doi.org/10.3389/fpsyg.2019.00639
+opened: full
+opened_on: 2026-12-14
+population: "4,328 online slot players in mainland Finland, out of 10,339 new customers randomized on the platform of the gambling operator Paf (a publicly governed company based in the Åland Islands). Follow-up 90 days from account registration."
+finding: "New customers were randomly assigned to be prompted to set a voluntary deposit limit at registration, before the first deposit, or after the first deposit, or to no prompt (control). The prompts raised the share who set a limit from 6.5% in the control group to 45.0%, 38.8% and 21.9%. But being prompted did not change net loss over 90 days compared with not being prompted: share with a positive net loss OR = 0.991 (0.836 to 1.176), p = 0.921; size of the loss B = -0.080, p = 0.291. There was also no effect among the 10% most active gamblers. Customers who set a limit without being prompted gambled more intensely, which the authors say may be a marker of gambling problems."
+limits: "Tests a one-time, non-intrusive prompt to set a limit of any size the customer chose, not a compulsory or low limit; the authors say such a prompt may be insufficient for a substantial effect. One operator, slot players, one country; gambling on other sites was not seen. Net loss includes promotional credits. Outcome is money lost, not gambling problems. Conflicts of interest: the operator provided the data and designed the prompt and funds the first author's PhD position; other authors have gambling-company research funding."
+extracts:
+  - "did not affect subsequent net loss compared to unprompted customers."
+  - "may be a marker of gambling problems."
+  - "the use of a non-intrusive one-time prompt, which may be insufficient for a substantial effect."
+supports:
+  - "In a randomised trial with more than 4,000 online slot players in Finland, asking new customers to set a deposit limit of their own choice made many more of them set one."
+  - "In that trial, the customers who were asked to set a limit lost no less money over 90 days than those who were not asked."
+  - "A voluntary deposit limit that the gambler sets at any size has not been shown to reduce losses."
+notes: "Answers part of 9.14 (deposit limits). Agrees with who-2024-gambling (optional measures are typically ineffective) and riley-2024 (low uptake, long-term effect unknown). The article number 639 is taken from the DOI; the page reader did not show it. Quotes are sentence fragments returned by the page reader."

@@ -1,0 +1,20 @@
+id: exelmans-2016
+type: study
+citation: "Exelmans L, Van den Bulck J. (2016). Bedtime mobile phone use and sleep in adults. Social Science & Medicine, 148, 93-101."
+url: https://doi.org/10.1016/j.socscimed.2015.11.037
+opened: abstract
+opened_on: 2026-12-14
+population: "844 Flemish adults (Belgium) aged 18 to 94 who answered a survey about electronic media use and sleep habits. Half owned a smartphone."
+finding: "Six out of ten respondents took their mobile phone with them to the bedroom. Sending or receiving text messages or phone calls after lights out predicted poorer self-reported sleep quality, in particular longer time to fall asleep, worse sleep efficiency, more sleep disturbance and more daytime dysfunction. Bedtime mobile phone use predicted a later rise time, a higher insomnia score and more fatigue. Age changed the pattern: more bedtime phone use went with more fatigue and later rise times among younger respondents (about 41 and under), and with an earlier rise time and shorter sleep among older respondents (about 60 and over)."
+limits: "Only the abstract was read. Cross-sectional and self-reported: a link at one time, which cannot show that the phone caused the poorer sleep. One region of Belgium. The survey predates the paper's 2016 publication, when half the sample did not own a smartphone. The abstract reports use of the phone in bed; it gives no result for a phone that is in the bedroom and not used."
+extracts:
+  - "Half of the respondents owned a smartphone, and six out of ten took their mobile phone with them to the bedroom."
+  - "Sending/receiving text messages and/or phone calls after lights out significantly predicted respondents' scores on the PSQI, particularly longer sleep latency, worse sleep efficiency, more sleep disturbance and more daytime dysfunction."
+  - "Bedtime mobile phone use predicted respondents' later self-reported rise time, higher insomnia score and increased fatigue."
+  - "Findings suggest that bedtime mobile phone use is negatively related to sleep outcomes in adults, too."
+supports:
+  - "In a survey of 844 adults in Flanders, Belgium, published in 2016, six in ten took their mobile phone into the bedroom."
+  - "Adults who sent or received messages or calls after lights out reported poorer sleep quality and took longer to fall asleep."
+  - "Adults who used their phone at bedtime reported more fatigue and higher insomnia scores."
+  - "The survey shows a link at one point in time. It cannot show that the phone caused the poorer sleep."
+notes: "Abstract opened through Europe PMC (PubMed 26688552). Measures: Pittsburgh Sleep Quality Index, Fatigue Assessment Scale, Bergen Insomnia Scale. Larger and more recent adult surveys: zhong-2025 (United States), hjetland-2025 (Norway, students)."

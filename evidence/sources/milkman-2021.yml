@@ -1,0 +1,22 @@
+id: milkman-2021
+type: study
+citation: "Milkman KL, Gromet D, Ho H, Kay JS, Lee TW, et al. (2021). Megastudies improve the impact of applied behavioural science. Nature, 600(7889), 478-483."
+url: https://doi.org/10.1038/s41586-021-04128-4
+opened: full
+opened_on: 2026-12-14
+population: "61,293 adult members of one US gym chain (24 Hour Fitness) who signed up for a free 'habit-building' workout programme. They were randomly assigned to one of 54 four-week digital programmes (53 experimental conditions and a placebo control) designed by 30 scientists from 15 US universities. Gym visits were counted from check-in records for a year before and a year after."
+finding: "During the four weeks, 45% of the 53 experimental programmes raised weekly gym visits compared with the placebo control, by 9% to 27% (0.14 to 0.40 extra visits a week; control mean 1.48 visits a week). Only 8% produced a significant increase in visits in the four weeks after the programme ended (2.5% would be expected by chance). The top performer paid a bonus of 125 points (US$0.09) for returning to the gym after a missed workout: an estimated 0.40 more weekly visits (27%) than control, and 16% more than the basic programme of planning, reminders and small rewards. A second version with a 225-point bonus (US$0.16) gave 0.34 more weekly visits (23%). The basic programme alone gave 0.14 more weekly visits (9%)."
+limits: "Gym visits by adult gym members in the USA who chose to join; not screen use, not under-18s, not people cutting down a behaviour. The return-after-a-miss bonus was added on top of planning, reminders and points for each visit, and it was a paid reward, so the study does not test a private plan for 'the way back'. The authors warn that the effects of the top performers are 'probably inflated' because they were picked as the best of many, and call for replication. Most effects did not last beyond the four weeks. The paper cannot say how representative the participants were of the gym's members."
+extracts:
+  - "We show that 45% of these interventions significantly increased weekly gym visits by 9% to 27%; the top-performing intervention offered microrewards for returning to the gym after a missed workout."
+  - "only 8% produced significant increases in the frequency of gym visits during the four weeks post-intervention, compared with 2.5% that would be expected to do so by chance"
+  - "rewarding participants with a bonus of 125 points (US$0.09) for returning to the gym after a missed workout produced an estimated 0.40 more weekly gym visits per participant (a 27% increase in exercise) compared with the placebo control"
+  - "the criteria used for their selection (that they are the top performers in a distribution) mean that these estimated treatment effects are probably inflated."
+  - "Replicating the effects of outlier interventions identified in megastudies will therefore be important for establishing their true impact."
+supports:
+  - "In a 2021 study, 61,293 members of a US gym chain were given one of 54 four-week programmes meant to help them exercise more. Fewer than half of the programmes raised gym visits during the four weeks."
+  - "Only 8% of the programmes still showed an effect in the four weeks after they ended."
+  - "The programme that did best gave a very small reward, worth about 9 US cents, for coming back to the gym after a missed workout."
+  - "The authors warn that the size of that effect is probably overstated, because it was the best of many, and that it needs to be repeated."
+  - "This was a study of gym visits by adults, not of screen habits."
+notes: "Read in full as the NIH author manuscript (CaltechAUTHORS repository, https://authors.library.caltech.edu/records/mys88-cc756); the publisher's page sits behind a sign-in wall. The paper does not report in the main text whether the return-after-a-miss programmes were among the 8% with a lasting effect. For the 45% of programmes that worked, each extra visit during the four weeks went with a mean of 0.30 extra visits over the next ten weeks. Use for 'plan the way back after a miss' only as a loose parallel, and name the setting."

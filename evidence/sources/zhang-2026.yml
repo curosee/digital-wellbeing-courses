@@ -1,0 +1,17 @@
+id: zhang-2026
+type: study
+citation: "Zhang Y, Zhao D, Wang Y, Anselmetti R, Hancock JT, Kraut R, Yang D. (2026). Living with AI Companions: Sustained AI Companionship Predicts Lower Well-Being Through Lower Human Interaction. arXiv preprint arXiv:2609.07243 (v3, 20 October 2026)."
+url: https://arxiv.org/abs/2609.07243
+opened: abstract
+opened_on: 2026-12-14
+population: "Users of the companion platform CharacterAI: 1,182 surveyed at the start, 439 surveyed again after a mean of 12 months. The abstract does not give ages or countries."
+finding: "How much people used the companion, how much they used it for company and how much they disclosed about themselves all stayed fairly stable over the year. Sustained social use of the companion across the two surveys was consistently linked with lower well-being, and the link was mainly explained by less in-person social contact."
+limits: "Only the abstract was read. A preprint, not peer reviewed when opened. Observational: people chose their own use, so lower well-being may lead to heavy use as well as follow from it. Only 439 of 1,182 answered the second survey. Self-report. One platform. Ages are not given in the abstract, so it cannot be cited as a study of teenagers."
+extracts:
+  - "we conducted a two-wave longitudinal study of CharacterAI users, surveying 1,182 participants at baseline and 439 after a mean follow-up of 12 months"
+  - "sustained social engagement across these dimensions was consistently associated with lower well-being"
+  - "these links were mainly explained by lower in-person social interaction"
+supports:
+  - "A 2026 study followed 439 users of one companion platform for about a year. Those who kept using it for company were found to have lower well-being, and this was linked with seeing people in person less."
+  - "The study has not yet been peer reviewed, and because people chose their own use it cannot say which came first."
+notes: "Longer follow-up than fang-2025 (four weeks) and the same direction: more use, worse outcomes, as a link. Contrast with de-freitas-2025 (short relief after a chat). Check for a peer-reviewed version before the lesson is published."

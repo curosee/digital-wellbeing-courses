@@ -1,0 +1,17 @@
+id: brailovskaia-2024
+type: study
+citation: "Brailovskaia J, Siegel J, Precht LM, Friedrichs S, Schillack H, Margraf J. (2024). Less smartphone and more physical activity for a better work satisfaction, motivation, work-life balance, and mental health: An experimental intervention study. Acta Psychologica, 250, 104494."
+url: https://doi.org/10.1016/j.actpsy.2024.104494
+opened: abstract
+opened_on: 2026-12-14
+population: "278 employees from different professional sectors and workplaces in Germany."
+finding: "Experimental study with four groups for one week: reduce daily non-work smartphone use by one hour (73 people); add 30 minutes of physical activity a day (69); do both (72); change nothing (64). Online surveys at baseline, after the week and two weeks later. Reducing smartphone use, and the combination, significantly increased work satisfaction, work motivation, work-life balance and positive mental health, and reduced the experience of work overload and problematic smartphone use. All three programmes reduced depressive symptoms and increased sense of control."
+limits: "Only the abstract was read: no effect sizes, no information on how group assignment was done, how compliance was checked, or how large the changes were at follow-up. One week, two-week follow-up, self-reported outcomes, employees in one country. It tested one hour less of non-work phone use a day, not a rule about messages after working hours and not a cut-off time. No under-18s."
+extracts:
+  - "For one week, the smartphone group (N = 73) reduced its daily smartphone use by one hour, the physical activity group (N = 69) increased its daily physical activity by 30 minutes, the combination group (N = 72) followed both interventions, the control group (N = 64) did not change its behavior."
+  - "The reduction of smartphone use time and the combination of both interventions increased work satisfaction, work motivation, work-life balance, and positive mental health significantly; experience of work overload and problematic smartphone use significantly decreased."
+  - "All interventions decreased depressive symptoms and enhanced sense of control significantly."
+supports:
+  - "In a 2024 study in Germany, 278 employees were split into groups for one week. Those who cut their non-work phone use by one hour a day reported more satisfaction with work and a better balance between work and private life than before."
+  - "The study tested one hour less phone use a day. It did not test a rule about answering work messages after hours."
+notes: "Shared card for plan questions 3.17 and 13.7. As the plan says, this is a reduction of one hour a day, not a cut-off. Abstract read through the Europe PMC record. See brailovskaia-2023 for the same group's comparison of a full week without the phone against one hour less, with a four-month follow-up."

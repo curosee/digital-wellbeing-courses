@@ -1,0 +1,21 @@
+id: mallawaarachchi-2024
+type: review
+citation: "Mallawaarachchi S, Burley J, Mavilidi M, Howard SJ, Straker L, Kervin L, Staton S, Hayes N, Machell A, Torjinski M, Brady B, Thomas G, Horwood S, White SLJ, Zabatiero J, Rivera C, Cliff D (2024). Early Childhood Screen Use Contexts and Cognitive and Psychosocial Outcomes: A Systematic Review and Meta-analysis. JAMA Pediatrics, 178(10), 1017-1026."
+url: https://doi.org/10.1001/jamapediatrics.2024.2620
+opened: abstract
+opened_on: 2026-12-14
+population: "Systematic review of studies up to 31 December 2023 on the context of screen use in children aged 0 to 5.99 years. 100 studies (176 742 participants); 64 observational studies were pooled in meta-analyses (pooled samples from 711 to 69 232)."
+finding: "In children under 6, background television (r = -0.10) and programme viewing (r = -0.16) were linked with lower cognitive outcomes. Age-inappropriate content (r = -0.11) and caregiver screen use during child routines (r = -0.11) were linked with poorer psychosocial outcomes. Co-use, meaning using screens together with a caregiver, was linked with better cognitive outcomes (r = 0.14). The authors describe the effects as small to moderate and say advice should look at context beyond time limits."
+limits: "The pooled results come from observational studies, so they are correlations. Ages 0 to 5.99 only: it says nothing about co-use with older children. Abstract only: measures, study quality and the narrative results of the trials were not read."
+extracts:
+  - "background television (n = 8; k = 18; r, -0.10; 95% CI, -0.18 to -0.02) were negatively associated with cognitive outcomes"
+  - "age-inappropriate content (n = 9; k = 36; r, -0.11; 95% CI, -0.17 to -0.04), and caregiver screen use during routines (n = 6; k = 14; r, -0.11; 95% CI, -0.20 to -0.03) were negatively associated with psychosocial outcomes."
+  - "Co-use was positively associated with cognitive outcomes (n = 8; k = 28; r, 0.14; 95% CI, 0.03 to 0.25)."
+  - "Findings show small to moderate effect sizes that highlight the need to consider screen use contexts when making recommendations for families, clinicians, and educators beyond screen time limits; including encouraging intentional and productive screen use, age-appropriate content, and co-use with caregivers."
+supports:
+  - "In a 2024 review of studies of children under 6, television left on in the background was linked with slightly lower cognitive outcomes (thinking, language and early academic skills)."
+  - "In the same review, content not made for the child's age was linked with slightly more behaviour and emotional difficulties."
+  - "In the same review, using screens together with a caregiver was linked with slightly better cognitive outcomes (thinking, language and early academic skills). The studies were of children under 6."
+  - "In the same review, a caregiver's screen use during the child's routines was linked with slightly poorer behaviour and social skills, across 6 studies."
+  - "These are small links from observational studies; they do not prove cause."
+notes: "The DOI in the evidence plan was not recorded; the Europe PMC record (PMID 39102255) gives 10.1001/jamapediatrics.2024.2620. 'Cognitive outcomes' = executive functioning, language and academic skills; 'psychosocial' = internalizing and externalizing behaviour problems and socioemotional competence. n = studies, k = effect sizes. Agrees with madigan-2020 on background television and co-viewing."

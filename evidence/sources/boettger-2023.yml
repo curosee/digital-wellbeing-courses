@@ -1,0 +1,21 @@
+id: boettger-2023
+type: review
+citation: "Böttger T, Poschik M, Zierer K. (2023). Does the brain drain effect really exist? A meta-analysis. Behavioral Sciences, 13(9), 751."
+url: https://doi.org/10.3390/bs13090751
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 22 studies with 43 effects on smartphones and cognitive performance, chosen for similarity to the 2017 'brain drain' study. The studies cover both using a smartphone and its mere presence. The authors note that not all studies reported age or other personal characteristics."
+finding: "Pooled over all 43 effects, smartphone use and presence together had a small negative effect on cognitive performance: g = -0.14 (95% CI -0.24 to -0.03), with significant heterogeneity (I2 = 61.84). By domain, only memory was significant (g = -0.23, 95% CI -0.36 to -0.10); attention (g = -0.07, p = 0.29) and general cognitive performance were not. By region, only studies from Asia showed a significant effect (g = -0.39); European (g = -0.20, p = 0.12) and North American (g = -0.03) studies did not, and the authors found no satisfactory explanation."
+limits: "The pooled figure MIXES phone use and phone presence, so it is not an estimate for a silent phone that is only present. Only 22 studies; significant heterogeneity overall and inside subgroups; means and standard errors were not always available; age and other characteristics often unreported; no moderator analysis beyond domain and region. The authors' conclusion that the 'tendencies' of the brain drain study are confirmed goes further than the mixed pooled estimate allows for presence alone."
+extracts:
+  - "Here we show a significant overall negative effect of smartphone use and presence. In a database search we identified 22 studies with a total of 43 relevant effects that could be assigned to the categories “memory”, “attention”, and “general cognitive performance”."
+  - "The pooled effect across all studies was g = −0.14, with a 95% confidence interval (CI) of −0.24 to −0.03, at p < 0.05"
+  - "A subgroup analysis suggests that not all cognitive domains are equally affected by the negative effect of smartphones."
+  - "It showed that the overall negative effect of smartphones was more pronounced and significant in the Asian region. Unfortunately, we did not find a satisfactory explanation for this result."
+  - "Some studies showed that both smartphone use and the presence of the device result in negative effects on aspects of cognitive performance. However, not all studies reached this conclusion"
+  - "In addition, the overall effect and the effects in some subgroups showed significant heterogeneity."
+supports:
+  - "A 2023 meta-analysis of 22 studies found a small negative effect on thinking tasks when smartphone use and smartphone presence were counted together (g = -0.14)."
+  - "In that meta-analysis the effect was clear for memory tasks only, and for studies from Asia only; studies from Europe and North America showed no significant effect."
+  - "That meta-analysis mixed using a phone with merely having it nearby, so it does not show what a silent, unused phone does."
+notes: "Answers 7.18 together with hartanto-2024, which looked at presence alone in 33 studies and found no significant effect (d = -0.02). Where a lesson needs one sentence: for a phone that is only present, the evidence does not show an effect; for a phone in use or sending alerts, distraction is better documented. Read from the University of Augsburg repository copy of the open-access article. Some numbers for 'general cognitive performance' were garbled in the text extraction and are left out."

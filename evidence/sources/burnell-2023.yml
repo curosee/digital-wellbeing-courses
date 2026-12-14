@@ -1,0 +1,21 @@
+id: burnell-2023
+type: study
+citation: "Burnell K, Andrade FC, Kwiatek SM, Hoyle RH. (2023). Digital location tracking: A preliminary investigation of parents' use of digital technology to monitor their adolescent's location. Journal of Family Psychology, 37(4), 561-567."
+url: https://doi.org/10.1037/fam0001067
+opened: full
+opened_on: 2026-12-14
+population: "729 adolescents aged 12 to 18 (mean 15.0 years, 55% female) and their parents (90% female) in one south-eastern state of the United States, surveyed in 2018 as the third wave of a school-based longitudinal study. Adolescents and parents each answered one question on how often the parent checks the adolescent's location with technology or an app."
+finding: "About half of the parents and about half of the adolescents reported digital location tracking. Girls and younger adolescents were more likely to be tracked. Tracking was linked with more behaviour problems and more alcohol use, but these links did not hold up across the two reporters and the sensitivity analyses. Among older adolescents and those who rated their parents lower on positive parenting, tracking tended to go with more behaviour problems and cannabis use, but these results did not survive statistical correction. The authors call the study preliminary and say the direction of any link is unknown: parents may start tracking after problems appear."
+limits: "One survey at one point in time, one question about tracking, one US state. It did not measure trust or the quality of the relationship, did not ask whether the adolescent knew about or had agreed to the tracking, and did not ask why parents tracked. The links found were weak and not robust. It cannot show that tracking causes or prevents anything."
+extracts:
+  - "Overall, about half of parents and adolescents reported digital location tracking."
+  - "Girls and younger adolescents were more likely to be tracked, and tracking was associated with greater externalizing problems and alcohol consumption; however, these associations were not robust across multiple informants and sensitivity analyses."
+  - "Older adolescents are increasingly striving for independence and autonomy, and adolescents who perceive lower positive parenting may view digital tracking as controlling and intrusive. However, results were not robust after statistical correction."
+  - "This brief report is intended to serve as a preliminary investigation into digital location tracking, and future research is needed to determine the directionality of associations."
+  - "associations with adjustment may vary depending on whether adolescents willingly disclose their location to their parents, versus if their location is solicited by their parents, especially if the latter is paired with little open communication regarding the reasoning for tracking."
+supports:
+  - "In a 2018 survey of 729 teenagers and their parents in one US state, about half said the parent checked the teenager's location with an app."
+  - "That study found no reliable link, good or bad, between location tracking and how the teenagers were doing. Its authors call it a first look."
+  - "The study did not ask whether the teenager knew about the tracking or had agreed to it, and it did not measure trust. Its authors say this is what future research needs to ask."
+  - "The authors suggest that tracking may land differently when a teenager shares their location willingly than when it is taken with little talk about the reason. They did not test this."
+notes: "Read in full as the author manuscript in PubMed Central (PMC10238636). The tracking question named several apps as examples; do not repeat brand names. For question 6.9 this is the only study found that measures digital location tracking by parents of adolescents with outcome data, and it does not answer the question about trust or about telling the child. See hawk-2013, hawk-2016 and dietvorst-2018 for privacy invasion and snooping in general, and hertog-2024 for a research agenda."

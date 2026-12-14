@@ -1,0 +1,18 @@
+id: aepd-2026-canal-prioritario
+type: guideline
+citation: "Agencia Española de Protección de Datos (AEPD) (undated web page, opened December 2026). Canal prioritario: #PuedesPararlo."
+url: https://www.aepd.es/canalprioritario
+opened: full
+opened_on: 2026-12-14
+population: "Official page in Spanish of Spain's data-protection regulator describing its 'priority channel' for asking for the removal of sexual or violent content published online without permission. Applies when the person affected is Spanish or is in Spain. Not a study."
+finding: "Anyone who knows that photos, videos or audio of sexual or violent content have been published online, where the unlawful sharing seriously endangers the rights, freedoms or health of the people affected, can ask the regulator for immediate removal through its priority channel. The page addresses young people aged 14 to 17 directly, whether the content shows them or someone else, and tells anyone under 18 to contact the agency. It tells a person who receives sexual or violent content shared without the victim's permission to report it in the priority channel. Partner institutions listed include the Interior and Education ministries and the public prosecutor's office."
+limits: "Only the channel's landing page was opened, not its conditions ('in which cases you can use it') or FAQ, so this card cannot say how fast removal is, how often it succeeds or exactly which cases are refused. Spain only. No outcome data."
+extracts:
+  - "Si tienes conocimiento de la publicación en internet de fotografías, vídeos o audios de contenido sexual o violento cuya difusión ilícita pone en grave riesgo los derechos y libertades o la salud física y/o mental de las personas afectadas, puedes solicitar su retirada inmediata en el Canal prioritario de la Agencia."
+  - "Si tienes entre 14 y 17 años y sabes que se están publicando en Internet fotografías, vídeos o audios de contenido sexual o violento sin la autorización de la persona afectada"
+  - "Si te llega un contenido violento o sexual difundido sin permiso de la víctima, denúncialo en Canal prioritario."
+supports:
+  - "In Spain, the data-protection regulator (AEPD) runs a priority channel where a person can ask for the immediate removal of sexual or violent photos, videos or audio published online without permission."
+  - "The Spanish regulator addresses 14 to 17 year olds directly and says they can use the channel whether the content shows them or another person who is Spanish or in Spain."
+  - "The Spanish regulator tells a person who receives sexual or violent content shared without the victim's permission to report it through its priority channel."
+notes: "Spanish route for 8.5, 8.6 and 8.8 (a teenager who receives someone else's image: report it, do not pass it on). It is a regulator's channel, not a hash-matching tool like Take It Down (ncmec-2026-take-it-down), which is also offered in Spanish."

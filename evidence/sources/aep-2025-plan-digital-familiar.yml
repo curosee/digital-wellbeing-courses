@@ -1,0 +1,21 @@
+id: aep-2025-plan-digital-familiar
+type: guideline
+citation: "Salmerón-Ruiz MA, García de Ribera C, Sebastián Barberán V, Eddy Ives L, Álvarez-Pitti J (2025). Impact of digital media on development and physical health. Anales de Pediatría (English Edition), 102(6), 503876."
+url: https://doi.org/10.1016/j.anpede.2025.503876
+opened: full
+opened_on: 2026-12-14
+population: "Article by members of the Spanish Association of Paediatrics (Asociación Española de Pediatría, AEP) that updates the recommendations of its Family Digital Plan for families in Spain, ages 0 to 16. The AEP is a paediatric association, not the Spanish government. Guidance from a literature review; not a study."
+finding: "The AEP's revised recommendations (Table 3 of the article) are: ages 0 to 6, zero screen time, with screens allowed for social interaction under adult supervision; ages 7 to 12, less than one hour, schoolwork and homework included, and limited use of devices with internet access; ages 13 to 16, less than 2 hours, schoolwork and homework included, with phones without internet access preferred. The article says the Family Digital Plan was first published online in 2022 on the evidence available through 2021, and that these are proposed revisions."
+limits: "A national association's advice, stricter than WHO (2019) for ages 2 to 4 and one of the few to count school work inside the limit. The card does not assess the evidence behind the hours. The article page was read through an automated reader; only the quoted table lines are certain word for word. The hours are the AEP's, never this course's own."
+extracts:
+  - "Zero screen time, no amount of screen use is considered safe."
+  - "under adult supervision, screens may be used for social interaction."
+  - "Less than one hour (including schoolwork and homework)"
+  - "Less than 2 hours (including schoolwork and homework)."
+  - "Use of phones without internet access is preferred."
+supports:
+  - "Spain's paediatric association, the AEP (2025), advises zero screen time from 0 to 6 years, except social contact under adult supervision."
+  - "The AEP (2025) advises less than one hour for ages 7 to 12 and less than two hours for ages 13 to 16, with school work and homework counted."
+  - "The AEP (2025) prefers phones without internet access for ages 13 to 16."
+  - "National bodies disagree: the AEP (2025) advises no screens before 6, while WHO (2019) allows up to one hour a day from age 2."
+notes: "Spanish language area. Matches the `es-aep-2025` entry of content/guidelines/screen-time.yml (the Spanish wording there comes from the AEP's family site https://plandigitalfamiliar.aeped.es/ , not reopened for this card; this card quotes the English edition of the journal article). The article does not say 'per day' in the quoted table lines; the lesson should quote them as written. Journal page: https://www.analesdepediatria.org/en-impact-digital-media-on-development-articulo-S2341287925001528"

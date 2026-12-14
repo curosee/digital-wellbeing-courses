@@ -1,0 +1,20 @@
+id: tiktok-2020-for-you-recommendations
+type: report
+citation: "TikTok (18 June 2020). How TikTok recommends videos #ForYou. TikTok Newsroom. Page read 14 December 2026."
+url: https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. A statement by the platform about its recommendation system, published 18 June 2020 and read on 14 December 2026. It is the company's own description and has not been independently checked."
+finding: "The page says the For You feed ranks videos on a combination of factors: user interactions (videos liked or shared, accounts followed, comments posted, content created), video information (captions, sounds, hashtags), and device and account settings (language, country, device type), which it says receive lower weight. It gives one example of weighting: whether a user finishes watching a longer video from beginning to end is a strong indicator of interest and counts for more than a weak one, such as viewer and creator being in the same country. It says follower count and earlier high-performing videos are not direct factors. For control it describes a long press on a video and 'Not Interested', hiding videos from a creator or with a certain sound, and reporting."
+limits: "The platform's own account from 2020; the system has changed since and this page may no longer describe it. No weights or numbers are given, and nothing was verified by an outside audit. The platform's current help page on recommendations could not be read by an automated reader (it returned an empty page). It gives no evidence that 'Not Interested' changes the feed."
+extracts:
+  - "The system recommends content by ranking videos based on a combination of factors"
+  - "whether a user finishes watching a longer video from beginning to end"
+  - "they receive lower weight in the recommendation system"
+  - "neither follower count nor whether the account has had previous high-performing videos are direct factors"
+  - "you can simply long-press on a video and tap \"Not Interested\""
+supports:
+  - "TikTok's own explanation (2020) says that finishing a longer video is a strong sign of interest for its recommendation system."
+  - "TikTok said in 2020 that its feed ranks videos on what a user likes, shares, follows and comments on, among other factors."
+  - "TikTok's 2020 explanation describes a 'Not Interested' option reached by a long press on a video."
+notes: "For question 1.14 (and 1.13). A statement from 2020: write the year. It supports 'the platform says watching a video to the end counts as interest'; it does not support 'feeds repeat what you stop on' as a measured fact about the product today. A platform is named as an example only."

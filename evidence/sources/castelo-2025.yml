@@ -1,0 +1,25 @@
+id: castelo-2025
+type: study
+citation: "Castelo N, Kushlev K, Ward AF, Esterman M, Reiner PB. (2025). Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being. PNAS Nexus, 4(2), pgaf017."
+url: https://doi.org/10.1093/pnasnexus/pgaf017
+opened: full
+opened_on: 2026-12-14
+population: "467 adults in the United States and Canada, recruited from the Prolific online panel; iPhone users only; average age 32; 63% female; 29% students. Mostly people who wanted to use the phone less (83% chose 5 or more out of 7 for motivation to reduce)."
+finding: "Preregistered randomized trial with a waiting-list control and cross-over. One group agreed to block all mobile internet on the phone (Wi-Fi and mobile data) for two weeks with an app; calls, texts and internet on other devices stayed. The other group waited two weeks, then did the same. In the first group, average daily phone screen time went from 314 minutes before, to 161 minutes during the block, and back up to 265 minutes two weeks after it ended. Only 119 of the 467 (25.5%) kept the block on for at least 10 of the 14 days; 266 set it up at all. Analysed by intention to treat, the block improved a wellbeing index (dz = 0.46), a mental health symptom index (dz = 0.57) and a computer test of sustained attention (dz = 0.24); the waiting group did not change in that time and improved by similar amounts when its turn came. Text-message mood ratings were higher in the block group (6.62 against 6.02 out of 10). People reported more time with others in person, exercising and in nature, and slightly more sleep."
+limits: "Adults who mostly wanted to cut down, paid, iPhone only, US and Canada; no under-18s. Waiting-list control with no active comparison, and participants knew the purpose, so expectation may have raised self-reported results (the authors say so); the attention test is the one objective outcome. One third dropped out before the last survey (313 of 467 completed all three) and the main analysis uses those completers; completers had better mental health and attention at the start. Follow-up is only two weeks after the block. The block was of all mobile internet, not of one app. Comparisons with antidepressants in the paper are the authors' own framing in a non-clinical sample."
+extracts:
+  - "Average screen time decreased in the Intervention group from 314 min at T1 to 161 min at T2 (Cohen's dz = 2.22, P < 0.001) and rebounded to 265 at T3 (dz = 1.02, P < 0.001 compared with T1)."
+  - "of the 467 who committed to blocking mobile internet for 2 weeks, 266 set up the app required to do so and 119 (25.5% of those who committed) met our preregistered definition of \"compliant\" (having the block active for at least 10 of the 14 intervention days"
+  - "The intervention improved mental health, subjective well-being, and objectively measured ability to sustain attention; 91% of participants improved on at least one of these outcomes."
+  - "Indeed, the relatively low compliance observed with our intervention suggests that less restrictive approaches may be beneficial."
+  - "Expectancy effects, such as placebo and demand effects, could have contributed to our findings."
+  - "Three hundred and twenty-seven participants completed both the T1 and T2 self-report surveys (70%), and 313 completed all three surveys (67%)."
+supports:
+  - "In a 2025 trial, 467 adults in the United States and Canada agreed to block mobile internet on their phones for two weeks. Calls and texts still worked."
+  - "Only about one in four (25.5%) kept the block on for at least 10 of the 14 days."
+  - "In the first group, phone time fell from 314 minutes a day to 161 during the block, and was back up to 265 two weeks after it ended."
+  - "On average, the adults reported better mood and wellbeing after the two weeks, and did better on a test of sustained attention, compared with the group that was still waiting."
+  - "The people in the trial knew what it was testing and most wanted to use their phones less, so part of the reported improvement may be expectation; the authors name this as a limit."
+  - "The authors conclude that because so few people kept the full block, less strict approaches may work better for most people."
+  - "The trial was in adults; it does not tell us what a block does for children or teenagers."
+notes: "Delayed group screen time: 336 min (T1), 322 (T2), 190 after its own block (T3). Wellbeing and mental health in the first group stayed above baseline at T3 (two weeks after), while screen time was also still below baseline; no later follow-up. Treatment-on-treated effects for compliers: dz = 0.50, 0.68, 0.26. Funding: Silicon Valley Community Foundation grant. The blocking app is named in the paper; lessons should not name it. Do not repeat 'more than antidepressants' or '10 years younger' as fact: these are comparisons across very different samples."

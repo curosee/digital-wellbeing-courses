@@ -1,0 +1,21 @@
+id: common-sense-2025-teen-ai-companions
+type: report
+citation: "Robb MB, Mann S. (2025). Talk, trust, and trade-offs: How and why teens use AI companions. San Francisco, CA: Common Sense Media. Published 16 July 2025."
+url: https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions
+opened: full
+opened_on: 2026-12-14
+population: "1,060 U.S. teens aged 13 to 17, surveyed in April and May 2025 by NORC at the University of Chicago for Common Sense Media; described as nationally representative; overall margin of sampling error +/- 4.2 percentage points."
+finding: "72% had ever used an AI companion and 52% were regular users (a few times a month or more); 8% used one several times a day and 5% once a day; 28% had never used one. 46% see companions as a tool or program; 33% use them for some kind of social interaction (conversation practice 18%, emotional or mental health support 12%, role-play 12%, as a friend 9%, romantic or flirtatious 8%). Top reasons among users: entertaining (30%), curious about the technology (28%), gives advice (18%), always available (17%). 67% of all teens find conversations with AI companions less satisfying than with real friends; 80% of users spend more time with friends than with companions. Among users, 33% had chosen an AI companion instead of a person for something important or serious, 34% had felt uncomfortable with something a companion said or did, and 24% had shared personal or private information (real name, location, secrets). 50% do not trust the information or advice; 23% do."
+limits: "A survey by an advocacy organisation, not peer reviewed. United States only, one point in time, self-report. The report itself warns that some teens may have counted general AI use (such as ChatGPT for homework) as 'AI companion' use, which could inflate the figures; the definition shown to teens said companions 'could also include' sites like ChatGPT or Claude. It shows what teens say they do, not any effect on wellbeing."
+extracts:
+  - "Ever used: 72% Regular users (a few times a month or more): 52%"
+  - "despite having been provided with a clear definition of AI companions, some respondents may have conflated general AI use (such as ChatGPT for homework help) with AI companion interactions, potentially inflating usage statistics."
+  - "Have you ever shared personal or private information (e.g., real name, location, secrets) with an AI companion? ... Yes (NET): 24%"
+  - "this cross-sectional survey captures teen attitudes and behaviors at a single point in time"
+supports:
+  - "Common Sense Media reports that in a survey of 1,060 U.S. teenagers in spring 2025, 72% had tried an AI companion at least once and 52% used one a few times a month or more."
+  - "In that survey the most common reasons were that it is entertaining (30%) and curiosity about the technology (28%); 12% of teens used companions for emotional or mental health support."
+  - "Two in three teens in that survey (67%) said talking with an AI companion was less satisfying than talking with real friends."
+  - "About one in four teen users (24%) said they had shared personal or private information, such as their real name, location or secrets, with an AI companion."
+  - "The report's authors warn that some teens may have counted general chatbot use as companion use, so the 72% may be too high."
+notes: "This is the 'July 2025 survey, 72% of teenagers' of the evidence plan (10.1). Write 'Common Sense Media reports', never 'shows'. Opened: the report page, the full report PDF and the toplines PDF. Pair with pew-2025-teens-chatbots (64% use chatbots of any kind)."

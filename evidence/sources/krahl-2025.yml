@@ -1,0 +1,19 @@
+id: krahl-2025
+type: study
+citation: "Krahl H, Hartwig K, Fischer A-K, Nikolakopoulou T, Pires Cabritas G, Ungeheuer E, Gerber N, Stöver A (2025). Playful but Persuasive: Deceptive Designs and Advertising Strategies in Popular Mobile Apps for Children. arXiv preprint arXiv:2512.17819."
+url: https://arxiv.org/abs/2512.17819
+opened: full
+opened_on: 2026-12-14
+population: "20 popular free children's apps, not children. The apps came from the Kids section of Google Play (rated for age 4 and up, at least 50 million downloads, also available on iOS), chosen on 25 November 2024 for the German-speaking market. Two researchers each explored every app for 60 minutes in December 2024 and January 2025, acting as a child of about four."
+finding: "All 20 apps contained deceptive design patterns: 116 instances in all, a median of 5.5 per app. Interface interference was found in all 20 apps, sneaking in 90%, obstruction in 70%, forced action in 55% and social engineering in 40%. 90% of the apps showed advertising: 500 advertisements in 40 hours of observation, most of them (72.8%) not skippable."
+limits: "A preprint that has not been peer reviewed. Only 20 apps, all free, from one store section and one language market; paid apps are excluded. Adults played in place of children, for 60 minutes an app. It counts design patterns and adverts; it did not measure whether they changed how long any child played or what was spent. The apps are rated 4 and up, so it does not describe games chosen by 6 to 12 year olds or by teenagers."
+extracts:
+  - "Deceptive designs were present in every app we analyzed (N=20)."
+  - "Across 40 hours of observation, we documented 500 advertisements"
+  - "The majority of ads (72.8%) were non-skippable"
+  - "Each app was independently explored by two researchers for 60 minutes each"
+  - "this excludes paid apps, iOS-exclusive titles, and region-restricted content"
+supports:
+  - "A 2025 preprint, not yet peer reviewed, examined 20 popular free children's apps in the German-speaking market and found deceptive design patterns in all of them."
+  - "In that analysis, 18 of the 20 apps showed advertising, and most of the adverts could not be skipped."
+notes: "For question 1.2. No coding study of design features in apps or games used by children aged 6 to 12 or by teenagers was found; this preprint (apps rated 4+) and radesky-2022 (ages 3 to 5) are the nearest. The lessons should give these ages and not stretch them. The text gives the share of non-skippable adverts once as 72.8% and once as 359 of 500 (71.8%). Coding scheme for advertising follows radesky-2022."

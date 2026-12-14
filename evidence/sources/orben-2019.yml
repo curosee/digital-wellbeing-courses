@@ -1,0 +1,18 @@
+id: orben-2019
+type: study
+citation: "Orben A, Przybylski AK. (2019). The association between adolescent well-being and digital technology use. Nature Human Behaviour, 3(2), 173-182."
+url: https://doi.org/10.1038/s41562-018-0506-1
+opened: abstract
+opened_on: 2026-12-14
+population: "Adolescents in three large-scale social datasets, total n = 355,358. The abstract does not name the datasets, the countries or the ages."
+finding: "The authors ran the same question in very many defensible ways (specification curve analysis) across three large survey datasets. The association between digital technology use and adolescent well-being was negative but small: it explained at most 0.4% of the variation in well-being. The authors conclude that effects of this size are too small to warrant policy change."
+limits: "Correlational: secondary analysis of survey data, so it cannot show that technology use causes lower well-being or the reverse. It is about digital technology use in general, not social media alone, and about the average across very many adolescents, not about any one teenager. Only the abstract was read, so dataset names, countries, ages and how use was measured are not on this card."
+extracts:
+  - "Here we address these methodological challenges by applying specification curve analysis (SCA) across three large-scale social datasets (total n = 355,358) to rigorously examine correlational evidence for the effects of digital technology on adolescents."
+  - "The association we find between digital technology use and adolescent well-being is negative but small, explaining at most 0.4% of the variation in well-being."
+  - "Taking the broader context of the data into account suggests that these effects are too small to warrant policy change."
+supports:
+  - "In 2019 two researchers analysed three large surveys covering 355,358 adolescents. Technology use was linked with slightly lower well-being, and it explained at most 0.4% of the differences in well-being between adolescents."
+  - "The authors of that study wrote that the link was negative but small, and too small to justify a change in policy."
+  - "That study shows a link in survey data. It does not show that technology use caused the lower well-being."
+notes: "Answers 7.1. The abstract also explains why earlier analyses of the same kind of data disagreed: many variables and analytic flexibility mark small effects as statistically significant. Read through the Europe PMC record (PMID 30944443); the article itself is behind a paywall. Do not write the popular comparisons (potatoes, glasses): they are not in the abstract."

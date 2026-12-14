@@ -1,0 +1,22 @@
+id: radesky-2022
+type: study
+citation: "Radesky J, Hiniker A, McLaren C, et al. (2022). Prevalence and Characteristics of Manipulative Design in Mobile Applications Used by Children. JAMA Network Open, 5(6), e2217641."
+url: https://doi.org/10.1001/jamanetworkopen.2022.17641
+opened: full
+opened_on: 2026-12-14
+population: "160 children aged 3 to 5 years (mean age 4.0) who had their own tablet or smartphone, from the Preschooler Tablet Study, a single-centre study run from the University of Michigan (United States). A community-based convenience sample of English-speaking parents recruited online. For each child the apps used longest (up to 3) were taken from device usage data: 133 different apps in all. Two trained adult coders played each app for 10 to 15 minutes and scored 11 design codes as present or absent. Years of data collection are not given; the analysis was done April to August 2021."
+finding: "Of the 133 apps, 26 (19.6%) had none of the coded manipulative design features, so about 80% had at least one. 64.7% had at least one feature that prolongs play and 55.6% at least one that encourages purchases. By feature (prolonging play / encouraging purchases): pressure from a character 24.8% / 18.8%; time pressure such as countdowns 17.3% / 10.5%; navigation constraints such as pop-ups or auto-advancing 45.9% / 36.8%; attractive lures such as rewards 45.1% / 45.9%. 31.6% had at least one advertising feature of the coded kinds. Children from households with less parental education had apps with somewhat more of these features (median score 3.7 against 3.0, P = .02); the authors call the socioeconomic analysis exploratory."
+limits: "One centre, a convenience sample, only children aged 3 to 5 who had their own device. Only each child's longest-used apps were coded, so the authors say the figures may be too high for children's apps overall. It counts features in apps; it did not measure whether a feature made any child play longer or spend more. It says nothing about apps used by children over 5 or by teenagers. Coders were adults playing for 10 to 15 minutes."
+extracts:
+  - "26 apps (19.6%) contained none."
+  - "Time pressure was used to prolong gameplay in 23 apps (17.3%) and to promote purchases in 14 apps (10.5%)"
+  - "so these results may overestimate the prevalence of manipulative design in childrens’ apps overall."
+  - "Design features that encourage monetization of children’s digital experiences were common in this sample"
+  - "apps made by the nonprofit group PBS KIDS had zero manipulative design features (other than use of autoplay)"
+supports:
+  - "In a 2022 study of 133 apps used by 160 children aged 3 to 5 in the United States, about four in five apps had at least one design feature that prolongs play or pushes purchases."
+  - "In that study, 17% of the apps used time pressure, such as a countdown, to prolong play, and about 10% used it to promote purchases."
+  - "Nearly half of the apps (45%) showed rewards or other lures at the moment a child might stop."
+  - "The authors say their figure may be too high for children's apps overall, because they coded only the apps each child used most."
+  - "The study counted design features. It did not test whether they made children play longer."
+notes: "Cross-sectional content analysis. Percentages by feature are of 133 apps. The 80% figure is by subtraction from '26 apps (19.6%) contained none'; the article's Key Points say 'only 20% of apps had no manipulative design features'. Ages 3 to 5 only: do not stretch to school-age children or teenagers (question 1.2: no comparable coding study found for those ages; see krahl-2025 for a small preprint on apps rated for age 4 and up). For question 1.9 this is the only coded figure on time pressure found, and it is for ages 3 to 5."

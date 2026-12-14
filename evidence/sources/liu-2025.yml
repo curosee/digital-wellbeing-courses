@@ -1,0 +1,20 @@
+id: liu-2025
+type: review
+citation: "Liu Y, Mohamad E, Azlan AA, Tan Y. (2025). Am I Happier Without You? Social Media Detox and Well-Being: A Meta-Analysis of Randomized Controlled Trials. Behavioral Sciences, 15(3), 290."
+url: https://doi.org/10.3390/bs15030290
+opened: full
+opened_on: 2026-12-14
+population: "20 randomized controlled trials, 56 effect sizes, 10,106 participants from general populations; the authors note the trials are mostly of young adults and college students."
+finding: "Meta-analysis of trials in which people stopped or cut down social media, or took part in a therapy-based programme about it. Overall there was a small positive effect on wellbeing (effect size 0.233, 95% CI 0.154 to 0.313), similar for positive indicators (0.231) and negative indicators (0.239). By type: full abstinence 0.223 (95% CI 0.120 to 0.326), limited use 0.121 (95% CI 0.019 to 0.223), therapy-based programmes 0.472 (95% CI 0.156 to 0.788); the difference between the three types was not statistically significant (Q = 5.19, p = 0.074). Age, share of women and length of the programme did not change the overall effect. Single-study effects ranged from -0.66 to 1.58, and heterogeneity was high (I2 about 69%)."
+limits: "Trials are mostly in young adults and students, short, and with self-reported outcomes; the authors ask for studies in adolescents and older adults. High heterogeneity. The therapy-based group rests on few studies with a wide interval. English-language publications only. The text mixes the words 'correlation' and 'effect' and has slips (one sentence about programme length mentions the share of women). Published in an MDPI journal; no external funding."
+extracts:
+  - "A total of 20 RCTs and 56 effect sizes (positive indicators of well-being k = 33; negative indicators of well-being k = 23) were analyzed. The meta-analysis findings using random effects showed that there was a positive and small effect of SMD on well-being"
+  - "there were no significant differences in the effect sizes for overall well-being among the groups categorized by full abstinence (0.223, 95% CI [0.120, 0.326]), limited use (0.121, 95% CI [0.019, 0.223]) and the therapy-based intervention (0.472, 95% CI [0.156, 0.788]) groups."
+  - "The common effect size value for overall well-being was estimated at 0.233, with a 95% confidence interval ranging from 0.154 to 0.313."
+  - "the studies included in this meta-analysis predominantly focused on young individuals and college students, resulting in findings that lack broader representativeness."
+supports:
+  - "A 2025 analysis of 20 randomized trials found that stopping or cutting down social media had a small positive effect on wellbeing on average."
+  - "In that analysis, a full break, a limit on use and therapy-based programmes all showed small positive effects, and the differences between the three were not statistically significant."
+  - "Results of single trials ranged from worse to clearly better, so the average does not tell one person what a break will do for them."
+  - "Most of the trials were in young adults and students, not in under-18s."
+notes: "Answers 3.16. Therapy-based programmes had the largest point estimate (0.472) and limited use the smallest (0.121), but the subgroup test was not significant (p = 0.074): a lesson may say 'did not differ reliably', not 'therapy-based works best'. Compare lemahieu-2025 (full breaks only: no significant effect on mood or life satisfaction) and may-2025 (depressive symptoms: only limited-use trials significant). The three meta-analyses point the same way on size: none to small."

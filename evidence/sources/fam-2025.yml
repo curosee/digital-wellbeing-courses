@@ -1,0 +1,17 @@
+id: fam-2025
+type: review
+citation: "Fam JY, Männikkö N. (2025). Loneliness and problematic media use: Meta-analysis of longitudinal studies. Journal of Medical Internet Research, 27, e60410."
+url: https://doi.org/10.2196/60410
+opened: abstract
+opened_on: 2026-12-14
+population: "Meta-analysis of 26 longitudinal studies with 24,798 people. The abstract does not give ages or countries. Problematic media use covers more than one kind of media."
+finding: "Loneliness and problematic media use predicted each other over time, in both directions. The pooled effects were small when based on estimated beta coefficients (loneliness to later problematic use 0.10; problematic use to later loneliness 0.09) and larger when based on simple correlations (0.28 and 0.29). The authors found smaller longitudinal effects than an earlier meta-analysis. The funnel plot and Egger test showed an asymmetrical pattern."
+limits: "Abstract only. No confidence intervals in the abstract. Results differed by type of problematic media use. Signs of publication bias. Observational studies: prediction over time is not proof of cause. Ages not stated in the abstract, so it cannot be claimed for adults alone."
+extracts:
+  - "A total of 26 studies involving 24,798 individuals were included in the meta-analysis."
+  - "Random-effects models revealed bidirectional relationships between loneliness and problematic media use."
+  - "The longitudinal relationships were weaker when examined using estimated beta coefficients (rLPMU=0.10; rPMUL=0.09)."
+supports:
+  - "A 2025 meta-analysis of 26 studies that followed about 24,800 people over time found that loneliness and problematic media use each predicted the other later on. Both effects were small."
+  - "Lonely people were a little more likely to develop problematic media use later, and people with problematic use were a little more likely to become lonelier. The link runs both ways."
+notes: "rLPMU = loneliness predicting later problematic media use; rPMUL = the reverse. Abstract read in the Europe PMC record (PMC12352803); the journal page and the full-text service did not return text."

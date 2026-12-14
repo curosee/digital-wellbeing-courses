@@ -1,0 +1,19 @@
+id: pagano-2023
+type: review
+citation: "Pagano M, Bacaro V, Crocetti E. (2023). \"Using digital media or sleeping ... that is the question\". A meta-analysis on digital media use and unhealthy sleep in adolescence. Computers in Human Behavior, 146, 107813."
+url: https://doi.org/10.1016/j.chb.2023.107813
+opened: abstract
+opened_on: 2026-12-14
+population: "23 longitudinal studies of adolescents, found by searches up to 28 January 2023: N = 116,431; 53.2% female; mean age at baseline 13.4 years."
+finding: "Digital media use was related to poorer sleep health at a later time point: traditional media use (r = -0.33 [-0.44; -0.22]), social media use (r = -0.12 [-0.22; -0.01]), prolonged use (r = -0.06 [-0.11; -0.01]) and dysfunctional use (r = -0.19 [-0.29; -0.09]). In the other direction, sleep patterns were not related to later social media use (r = -.05 [-0.10; 0.00]) or to time of use (r = -0.13 [-0.30; 0.04]), but were related to later dysfunctional use of media (r = -0.22 [-0.33; -0.10]). The authors describe a vicious cycle between digital media use and sleep health in adolescence."
+limits: "Only the abstract was read. The abstract is about digital media use in general; it does not report a result for use at night or at bedtime, so this card cannot support a sentence about night-time use. Longitudinal studies show what comes first, not what causes what. The link with amount of use is very small (r = -0.06). The abstract does not define 'traditional media', 'dysfunctional use' or 'sleep health', nor give the countries or the time between measurements."
+extracts:
+  - "A final set of 23 studies (N = 116,431; 53.2% female; Mage at baseline = 13.4 years) were included."
+  - "Conversely, sleep patterns were not related to social media use (r = −.05 [-0.10; 0.00]) and utilization time (r = −0.13 [-0.30; 0.04]), but they were related to dysfunctional use of media (r = −0.22 [-0.33; −0.10])."
+  - "Overall, this review highlights the presence of a vicious cycle between digital media use and sleep health in adolescence."
+supports:
+  - "A 2023 review pooled 23 studies that followed 116,431 teenagers over time, with an average age of 13 at the start."
+  - "Social media use, long use and problem use (the review calls it dysfunctional use) were each linked with poorer sleep later on. For long use the link was very small."
+  - "For problem use the link ran both ways: poorer sleep was also linked with more problem use of media later."
+  - "Studies that follow teenagers over time show which came first. They do not prove that one caused the other."
+notes: "Systematic review and meta-analysis of longitudinal studies; study quality rated high on an adapted Newcastle-Ottawa Scale, per the abstract. The abstract was read in the OpenAlex record of the paper; the University of Bologna repository copy and the publisher's page refused automated reading. The evidence plan (2.7) describes this as a meta-analysis of night-time media use: the abstract does not say that. For a device at bedtime see carter-2016 (cross-sectional) and brosnan-2024."

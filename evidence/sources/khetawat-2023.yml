@@ -1,0 +1,18 @@
+id: khetawat-2023
+type: review
+citation: "Khetawat D, Steele RG. (2023). Examining the association between digital stress components and psychological wellbeing: A meta-analysis. Clinical Child and Family Psychology Review, 26(4), 957-974."
+url: https://doi.org/10.1007/s10567-023-00440-9
+opened: abstract
+opened_on: 2026-12-14
+population: "Meta-analysis of studies of adolescents and young adults on five components of digital stress and psychosocial distress: 7 studies on availability stress, 73 on approval anxiety, 60 on fear of missing out, 19 on connection overload and 16 on online vigilance."
+finding: "All five components of digital stress, including availability stress (distress about having to be reachable) and connection overload, had a significant medium association with psychosocial distress (r = .26 to .34). The associations did not differ statistically from one another. Age and sex did not significantly moderate most of them; age moderated the association for connection overload."
+limits: "Associations from mostly questionnaire studies; they do not show that the stress causes the distress (distressed young people may also feel more pressure). Only 7 studies on availability stress. Adolescents and young adults pooled. Nothing on group chats, reply speed or muting. Only the abstract was read; it does not define the components or name the limitations."
+extracts:
+  - "After reviewing inclusion and exclusion criteria, 7, 73, 60, 19, and 16 studies were included for availability stress, approval anxiety, FOMO, connection overload, and online vigilance, respectively."
+  - "The results suggested that all five digital stress components had significant medium association with psychosocial distress (r = .26 to .34; p < .001)."
+  - "Age and sex did not significantly moderate the association between most digital stress components and psychosocial distress."
+  - "Our findings further suggested no statistical differences among the associations between the five digital stress components and psychosocial distress."
+supports:
+  - "A 2023 meta-analysis found that young people who feel more stress about having to be available online also report more distress. The link was of medium size."
+  - "Only seven studies in that analysis looked at stress about being available, and they show a link, not a cause."
+notes: "Answers 7.13 in part (what pressure to be available is linked with). The gloss of 'availability stress' in the finding is the card writer's, following steele-2020, which names the component without defining it in its abstract. See fox-2023, nick-2022, angelini-2025 and saferinternet-2019-zeitstress. Read through the Europe PMC record (PMID 37432506)."

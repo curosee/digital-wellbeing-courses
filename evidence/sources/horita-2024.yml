@@ -1,0 +1,19 @@
+id: horita-2024
+type: study
+citation: "Horita H, Seki Y, Yamaguchi T, Shiko Y, Kawasaki Y, Shimizu E. (2024). Videoconference-Delivered Cognitive Behavioral Therapy for Parents of Adolescents With Internet Addiction: Pilot Randomized Controlled Trial. JMIR Pediatrics and Parenting, 7, e60604."
+url: https://doi.org/10.2196/60604
+opened: full
+opened_on: 2026-12-14
+population: "Japan (Chiba). 13 parents of adolescents aged 12 to 20 with internet addiction, randomly assigned to 12 video sessions of cognitive behavioural therapy for parents, based on CRAFT (6 parents), or to a waiting list (7 parents). 9 were in the final analysis. Outcomes measured at weeks 0 and 13."
+finding: "The adolescents' mean Internet Addiction Test score fell from 67.7 to 56.2 in the parent-programme group and went from 66.9 to 68.0 in the waiting-list group. No outcome differed significantly between the two groups (all P > .05). The authors conclude only that the programme is feasible and that large trials are needed; they estimate that 108 participants would be needed to show a difference."
+limits: "A pilot with 13 parents, 9 analysed, in one prefecture of Japan. Too small to show an effect, and it showed none. Therapist-led over 12 sessions. Short follow-up (13 weeks)."
+extracts:
+  - "we administered CBT to the parents of adolescents with internet addiction, based on Community Reinforcement and Family Training (CRAFT)"
+  - "For all outcomes, no significant differences were found between the 2 groups (all P >.05)."
+  - "This study suggested the practical feasibility of vCBT for parents of adolescents with internet addiction. Further large-scale, multicenter randomized controlled trials are necessary to examine the effectiveness."
+  - "the ideal sample size would be 108 cases for vCBT (n=54) and control group (n=54) combined"
+supports:
+  - "One small trial in Japan gave 13 parents of teenagers a programme based on CRAFT for internet use. It found no significant difference from a waiting list."
+  - "The trial was too small to tell whether a CRAFT-based programme helps with a teenager's internet use; its authors say larger trials are needed."
+  - "CRAFT has not been shown to work for gaming or internet use."
+notes: "Answers 11.4 with bottel-2023 and nielsen-2021: the plan's 'likely answer' (untested) needs one correction. It has been tried, in one uncontrolled service study and one pilot trial with 13 parents, and neither shows an effect. A lesson can write 'not shown to work for gaming or internet use'. Full text read through Europe PMC (PMC11487207)."

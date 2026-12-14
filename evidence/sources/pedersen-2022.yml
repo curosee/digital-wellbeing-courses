@@ -1,0 +1,23 @@
+id: pedersen-2022
+type: study
+citation: "Pedersen J, Rasmussen MGB, Sørensen SO, Mortensen SR, Olesen LG, Brønd JC, Brage S, Kristensen PL, Grøntved A. (2022). Effects of Limiting Recreational Screen Media Use on Physical Activity and Sleep in Families With Children: A Cluster Randomized Clinical Trial. JAMA Pediatrics, 176(8), 741-749."
+url: https://doi.org/10.1001/jamapediatrics.2022.1519
+opened: full
+opened_on: 2026-12-14
+population: "89 families (181 children, 164 adults) from 10 municipalities in Southern Denmark, enrolled June 2019 to March 2021. Found through a population survey of households with a child aged 6 to 10; children in the trial were on average about 9 years old (8.6 years in the reduction group, 9.5 in the control group). To take part, the parent who answered had to report more than 2.4 hours of leisure screen use per day and be in full-time work or study. Families with a child under 4, a sleep disorder or a neuropsychiatric or developmental disorder were excluded. Families volunteered."
+finding: "Whole families were assigned at random. In the 45 reduction families, every participant was asked to keep leisure screen use to 3 hours a week or less for 2 weeks and to hand over smartphones and tablets (they got a basic phone in return); the 44 control families carried on as usual. Almost all children kept to it (83 of 86, 97%). Children in the reduction group moved more in their free time: non-sedentary leisure time rose by 44.8 minutes a day against 1.0 minute in the control group (between-group difference 45.8 minutes a day, 95% CI 27.9 to 63.6), measured by accelerometers. Sleep measured at home with a single-channel EEG device did not differ between groups, for children or adults (a later, unplanned analysis found longer sleep in adults only). Adults' physical activity did not differ between groups. Outcomes were measured during the 2 weeks only; there was no later follow-up."
+limits: "Small trial in one region of Denmark with volunteer families whose parent used screens more than average. Two weeks only, with no measurement after families got their devices back, so it says nothing about lasting change. Nobody was blinded. The method was strict (devices handed to researchers, logging, reminder signs, about 70 euros per family), which is not how a family rule normally works. The authors say the sleep measurement may have been too unreliable to detect a difference. It tested families, not classes, teams or schools."
+extracts:
+  - "This was a cluster randomized clinical trial with a 2-week follow-up."
+  - "Families were randomly assigned to the screen media reduction intervention (45 families, 86 children, 82 adults) designed to ensure participant compliance to a maximum use of screen media (≤3 hours per week) for a 2-week period."
+  - "Eighty-three children (97%) in the intervention group were compliant to the screen use reduction during the intervention."
+  - "The mean (SD) change in leisure nonsedentary activity in the intervention group was 44.8 (63.5) minutes per day and in the control group was 1.0 (55.1) minute per day"
+  - "No significant between-group mean differences were observed between intervention and control for the electroencephalography-based sleep outcomes."
+supports:
+  - "In a Danish trial published in 2022, 89 families were split at random. Half kept their leisure screen time to three hours a week each for two weeks and handed in their smartphones and tablets. The other half carried on as usual."
+  - "During those two weeks, the children who cut back were active for about 45 minutes more per day in their free time than the children who did not."
+  - "The trial found no difference in children's sleep, and no difference in how active the adults were."
+  - "The whole family did it together, adults included, and almost every child kept to the limit."
+  - "The trial lasted two weeks and measured nothing afterwards. It cannot tell us whether anything lasts once the devices come back."
+  - "It was a trial with families. Nobody has tested the same two-week rule with a class, a team or a school."
+notes: "The SCREENS trial, NCT04098913. Primary outcome: leisure non-sedentary time by thigh and waist accelerometers over 7 days. Compliance was judged against 7 hours a week or less, a looser line than the 3-hour instruction. 157 children (87%) had complete data. Adults were allowed up to 30 minutes of necessary screen use a day. Funded by the European Research Council and UK public funders. Extracts are from the abstract; other details from the full text on the publisher's page. Children's mental health results from the same trial are in schmidt-persson-2024."

@@ -1,0 +1,20 @@
+id: zhu-2024
+type: review
+citation: "Zhu S, Sinha D, Kirk M, Michalopoulou M, Hajizadeh A, Wren G, Doody P, Mackillop L, Smith R, Jebb SA, Astbury NM. (2024). Effectiveness of behavioural interventions with motivational interviewing on physical activity outcomes in adults: systematic review and meta-analysis. BMJ, 386, e078713."
+url: https://doi.org/10.1136/bmj-2023-078713
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review and meta-analysis of 97 randomized controlled trials (129 papers, 27 811 adults, 105 comparisons) published up to 1 March 2023, comparing a behavioural programme that included motivational interviewing with a comparator without it. Outcome: physical activity and sitting time. Most trials involved patients with a specific health condition. 70% of comparisons were against no intervention or a minimal one."
+finding: "Programmes that included motivational interviewing increased total physical activity compared with comparators (standardised mean difference 0.45, 95% CI 0.33 to 0.65, equivalent to 1323 extra steps a day; low certainty evidence). When the comparator was a programme of similar intensity without motivational interviewing, evidence of a difference was lacking (7 trials, 1340 participants; 0.43, 95% CI -0.08 to 0.927). The effect became smaller with longer follow-up, and beyond one year there was no evidence of a benefit. Most trials reporting total physical activity (52%) were judged at high risk of bias."
+limits: "About physical activity only, in adults, mostly patients, with trained deliverers inside health programmes. Certainty rated low or very low. It cannot say whether motivational interviewing itself, or simply more contact, produced the gains. Nothing about screens, and nothing about relatives, parents or teachers using the skills."
+extracts:
+  - "129 papers reporting 97 randomised controlled trials totalling 27 811 participants and 105 comparisons were included."
+  - "Evidence for a difference in any outcome compared with comparators of similar intensity was lacking."
+  - "The magnitude of effect diminished over time, and evidence of an effect of motivational interviewing beyond one year was lacking."
+  - "The totality of evidence suggests that although interventions with motivational interviewing increase physical activity and decrease sedentary behaviour, no difference was found in studies where the effect of motivational interviewing could be isolated."
+supports:
+  - "A 2024 review of 97 trials found that health programmes using motivational interviewing raised physical activity a little, with low certainty."
+  - "When motivational interviewing was compared with a programme of similar intensity without it, the review found no clear difference."
+  - "The effect of motivational interviewing on physical activity faded with time, and the review found no evidence of a benefit after one year."
+  - "The gains from motivational interviewing are small, fade, and show up mostly against doing little or nothing."
+notes: "Answers the 'how large, how lasting, against what' parts of 11.5 for one behaviour. Full text read through Europe PMC (PMC11234249). Funded through UK National Institute for Health and Care Research centres. Agrees with frost-2018 that benefits appear against weak comparators."

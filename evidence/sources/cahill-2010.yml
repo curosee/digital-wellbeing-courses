@@ -1,0 +1,21 @@
+id: cahill-2010
+type: review
+citation: "Cahill K, Lancaster T, Green N. (2010). Stage-based interventions for smoking cessation. Cochrane Database of Systematic Reviews, (11), CD004492."
+url: https://doi.org/10.1002/14651858.CD004492.pub4
+opened: abstract
+opened_on: 2026-12-14
+population: "Cochrane systematic review of 41 randomized controlled trials (more than 33,000 smokers) with at least six months of follow-up, comparing help matched to a smoker's 'stage of change' with unmatched help, usual care or assessment only. Latest search August 2010."
+finding: "Four trials compared the same help in a stage-matched and a standard version and found no clear advantage for matching: relative risk 0.93 (95% CI 0.62 to 1.39) for self-help materials and 1.00 (95% CI 0.82 to 1.22) for counselling. Stage-based self-help and counselling did better than usual care or assessment only (for example relative risk 1.32, 95% CI 1.17 to 1.48, for self-help against usual care), which the authors say is in line with the known benefit of the same help without staging. They conclude that the extra value of adapting help to the stage of change is uncertain, and that the evidence does not support restricting quitting advice and encouragement to smokers judged to be ready."
+limits: "Only the abstract was read. Smoking only. Search ended in 2010; whether a newer version exists was not checked. Only four trials made the direct matched-against-unmatched comparison. The review tests matching of help to stages; it does not test whether the stages describe people well."
+extracts:
+  - "We found 41 trials (>33,000 participants) which met our inclusion criteria."
+  - "Four trials, which directly compared the same intervention in stage-based and standard versions, found no clear advantage for the staging component."
+  - "Stage-based versus standard counselling (two trials) gave a relative risk of 1.00 (95% CI 0.82 to 1.22)."
+  - "However, the additional value of adapting the intervention to the smoker's stage of change is uncertain."
+  - "The evidence does not support the restriction of quitting advice and encouragement only to those smokers perceived to be in the preparation and action stages."
+supports:
+  - "A Cochrane review of 41 trials on stopping smoking found no clear advantage in matching help to a person's 'stage of change'."
+  - "In the trials that compared the same counselling with and without matching to a stage, the results were the same."
+  - "The reviewers say help should not be kept back from people who seem 'not ready'."
+  - "The 'stages of change' are a way of describing where a person is. Matching help to a stage has not been shown to work better than the same help without it."
+notes: "Answers 11.8: the plan's likely answer holds. Abstract read through the Europe PMC record (PubMed 21069681). The 2005 review named in the plan was not opened."

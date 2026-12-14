@@ -1,0 +1,19 @@
+id: nagata-2024
+type: study
+citation: "Nagata JM, Cheng CM, Shim J, Kiss O, Ganson KT, Testa A, He J, Baker FC. (2024). Bedtime Screen Use Behaviors and Sleep Outcomes in Early Adolescents: A Prospective Cohort Study. Journal of Adolescent Health, 75(4), 650-655."
+url: https://doi.org/10.1016/j.jadohealth.2024.06.006
+opened: abstract
+opened_on: 2026-12-14
+population: "9,398 early adolescents aged 11 to 12 (48.4% female, 45% racial/ethnic minority) in the Adolescent Brain Cognitive Development Study in the United States, followed from Year 2 to Year 3 of the study (2018 to 2021)."
+finding: "Bedtime screen habits reported by the adolescents in one year were related to sleep one year later, after adjusting for their sleep at the start. Having a television or an Internet-connected device in the bedroom was associated with shorter sleep one year later. Adolescents who left their phone ringer on overnight had greater odds of sleep disturbance and shorter sleep one year later than those who turned their phone off at bedtime. Talking or texting on the phone, listening to music and using social media at bedtime were each associated with shorter sleep and more sleep disturbance one year later."
+limits: "Only the abstract was read, and it gives no sizes for these links. Observational: it shows what came first, not what caused what, and families that keep devices out of bedrooms may differ in other ways. Screen habits and sleep duration were self-reported by 11 to 12 year olds; sleep disturbance was reported by caregivers. United States only, ages 11 to 12, data from 2018 to 2021."
+extracts:
+  - "Having a television or Internet-connected electronic device in the bedroom was prospectively associated with shorter sleep duration one year later."
+  - "Adolescents who left their phone ringer activated overnight had greater odds of experiencing sleep disturbance and experienced shorter sleep duration one year later, compared to those who turned off their phones at bedtime."
+  - "Talking/texting on the phone, listening to music, and using social media were all prospectively associated with shorter sleep duration, greater overall sleep disturbance, and a higher factor score for disorders of initiating and maintaining sleep one year later."
+supports:
+  - "A study that followed 9,398 children aged 11 to 12 in the United States found that those with a television or an internet-connected device in the bedroom slept less one year later."
+  - "Children who left their phone's ringer on overnight had more disturbed sleep and shorter sleep one year later than children who turned the phone off at bedtime."
+  - "Texting, social media and listening to music at bedtime were each linked with shorter sleep one year later."
+  - "The study followed children over time and did not change anything. It shows a link, not a cause."
+notes: "Prospective cohort; regression adjusted for sociodemographic factors and for sleep at the start. Abstract opened through Europe PMC (PubMed 39046391). Adds a longitudinal result at ages 11 to 12 to the cross-sectional carter-2016. See also brosnan-2024 (ages 11 to 14, same-night, objective measures)."

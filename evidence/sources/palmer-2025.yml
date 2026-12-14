@@ -1,0 +1,23 @@
+id: palmer-2025
+type: study
+citation: "Palmer L, Brooks GA, Clark L. (2025). A longitudinal replication study testing migration from video game loot boxes to gambling in British Columbia, Canada. BMC Psychology, 13, 459."
+url: https://doi.org/10.1186/s40359-025-02766-1
+opened: full
+opened_on: 2026-12-14
+population: "Young adults aged 19 to 25 in British Columbia, Canada, who played video games at least 3 hours a week, recruited through Reddit and a university eSports Discord server in July 2021. After data cleaning (60% of baseline responses were removed, many as likely bots) 126 remained: 83 who said they did not currently gamble and 43 who did. Of the 83, 54 (65.1%) answered again after 6 months."
+finding: "A replication of an earlier, larger study by the same team (Brooks and Clark), which had found that loot box spending at baseline predicted starting to gamble 6 months later. Here, 7 of the 54 non-gambling participants reported gambling at follow-up. In the standard (frequentist) tests, loot box spending did not significantly predict starting to gamble (OR = 1.31, p = 0.118), nor did the Risky Loot Box Index (OR = 2.11, p = 0.124); the authors say they failed to support these two hypotheses and that power was compromised. Loot box spending and the index did predict how much was spent on gambling at follow-up. In Bayesian tests that used the earlier study's results as prior information, loot box spending predicted starting to gamble (OR = 1.27 per doubling of spend, Bayes factor 7.46, 'moderate' support). Spending on non-random purchases did not predict starting to gamble. The authors conclude that young adults who spend on loot boxes are at elevated risk for real-money gambling."
+limits: "Very small: only 7 people started gambling. The positive result on starting to gamble appears only when the earlier study is fed in as a prior, so it is not independent confirmation. Self-report; 'Do you currently gamble?' was not limited to real money. Attrition 45.7%; heavy data loss; a sample of engaged gamers from Reddit; adults only, no one under 19; 6 months of follow-up. The outcome is gambling at all and gambling spend, not gambling problems or harm. The authors state that a prospective design shows temporal precedence only and that experiments are needed for causal pathways. The research centre is funded by the Province of British Columbia and the British Columbia Lottery Corporation, a gambling operator owned by the province."
+extracts:
+  - "Of these participants, 7 reported gambling initiation at the follow-up."
+  - "The predictive link between loot box spending at baseline and gambling migration, when controlling for baseline DPM spending, also failed to reach significance (OR = 1.31, p = 0.118)."
+  - "As such, we failed to support the two hypotheses (H1 and H2) that baseline loot box purchasing and RLI score predict later initiation of gambling."
+  - "our longitudinal tests focus on gambling involvement but do not extend these effects to markers of problem gambling or gambling harm, which would likely require longer follow-up intervals."
+  - "prospective designs allow one form of causal inference to be tested (i.e., temporal precedence or ‘Granger’ causality) and that other designs including experimental manipulations are needed to provide convergent evidence for causal pathways"
+  - "Many researchers have taken care to note that cross-sectional data do not speak directly to any causal relationship between loot boxes and gambling"
+supports:
+  - "A 2025 Canadian study followed young adult gamers for six months to see whether those who spent more on loot boxes were more likely to start gambling."
+  - "Only 7 of 54 non-gamblers started gambling, and in the standard tests loot box spending did not significantly predict who started."
+  - "Loot box spending at the start was linked with more money spent on gambling six months later."
+  - "The authors say a study of this kind can show what comes first in time, and cannot prove that loot boxes cause gambling."
+  - "The study was in adults aged 19 to 25; it says nothing direct about children or teenagers, and it measured gambling, not gambling problems."
+notes: "This is PMC12044733, the '2025 follow-up study' of 9.11. The honest summary: a small, mixed replication; cause is not shown. The earlier study it replicates (Brooks and Clark, young adults 18 to 25 recruited on Prolific from the UK, North America and Australia; migration rate 11.3%) and a Spanish adolescent study (González-Cabrera et al.) are described in this paper's introduction as finding that baseline loot box engagement predicted later gambling at 6 months; neither was opened, so cite them only as 'described in palmer-2025'. Pair with garea-2021 and spicer-2021."

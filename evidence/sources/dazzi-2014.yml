@@ -1,0 +1,18 @@
+id: dazzi-2014
+type: review
+citation: "Dazzi T, Gribble R, Wessely S, Fear NT. (2014). Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? Psychological Medicine, 44(16), 3361-3363."
+url: https://doi.org/10.1017/S0033291714001299
+opened: abstract
+opened_on: 2026-12-14
+population: "A short review of published studies that examined whether asking about suicide brings on suicidal thoughts, in adults and adolescents, in general and at-risk populations. The asking took place in research and clinical settings. The abstract does not give the number of studies."
+finding: "None of the studies reviewed found a statistically significant increase in suicidal thoughts among participants who were asked about them. The authors say the findings suggest that acknowledging and talking about suicide may reduce, and not increase, suicidal thoughts, and may lead to improvements in mental health in people seeking treatment."
+limits: "Only the abstract was read; it gives no count of studies and no effect sizes. A brief review, not a meta-analysis. The asking was done by researchers and clinicians, in questionnaires, interviews and assessments; no study in the abstract concerns a relative or friend asking at home. 'May reduce' is the authors' cautious reading, not a proven effect."
+extracts:
+  - "We conducted a review of the published literature examining whether enquiring about suicide induces suicidal ideation in adults and adolescents, and general and at-risk populations."
+  - "None found a statistically significant increase in suicidal ideation among participants asked about suicidal thoughts."
+  - "Our findings suggest acknowledging and talking about suicide may in fact reduce, rather than increase suicidal ideation, and may lead to improvements in mental health in treatment-seeking populations."
+supports:
+  - "A 2014 review found no study in which asking people about suicidal thoughts raised those thoughts."
+  - "The reviewers concluded that talking about suicide may reduce suicidal thoughts and does not seem to increase them."
+  - "The studies were about researchers and clinicians asking. Official guidance for the public gives the same advice to relatives and friends (see who-2026-suicide-qa)."
+notes: "Answers the evidence half of 11.13 (the lead from memory exists). Abstract read through the Europe PMC record (PubMed 24998511). A later meta-analysis (Blades and colleagues, 2018) was searched for but could not be opened, so it has no card."

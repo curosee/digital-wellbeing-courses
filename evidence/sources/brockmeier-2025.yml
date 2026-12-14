@@ -1,0 +1,19 @@
+id: brockmeier-2025
+type: study
+citation: "Brockmeier LC, Keller J, Dingler T, Paduszynska N, Luszczynska A, Radtke T (2025). Planning a digital detox: Findings from a randomized controlled trial to reduce smartphone usage time. Computers in Human Behavior, 168, 108624."
+url: https://doi.org/10.1016/j.chb.2025.108624
+opened: abstract
+opened_on: 2026-12-14
+population: "787 university students in three cohorts, recruited in the period before end-of-term exams and randomly assigned to a planning group (n = 389) or a control group (n = 398). The planning group wrote up to three action plans and three coping plans at the start. Phone use was measured objectively, with follow-up to three weeks. Preregistered."
+finding: "The planning programme had no significant effect on total smartphone usage time. There was a significant indirect effect through self-efficacy (confidence at the second measurement went with less phone time at the third), but no evidence that intention, action planning or coping planning carried an effect."
+limits: "Only the abstract was read: no effect sizes, and the country and the exact wording of the plans are not given there. University students before exams, so not under-18s and not the general public. Follow-up of three weeks. The target was total phone time, not one chosen app or one moment of the day. One trial; a null result in one trial does not show that plans never help."
+extracts:
+  - "This preregistered study investigates the effectiveness of a planning intervention"
+  - "A total of N = 787 participants were allocated to either an intervention condition (n = 389)"
+  - "At baseline measurement (T1) the intervention condition formed up to three actions and three coping plans."
+  - "The analysis revealed no significant effect on total smartphone usage time."
+supports:
+  - "In a 2025 trial with 787 university students, writing action plans and coping plans did not reduce total phone time over three weeks."
+  - "This was a large, preregistered trial with phone time measured by the device, so the null result deserves weight."
+  - "The analysis did find one indirect path: through students' confidence that they could cut down, measured at the second point, to less phone time at the third."
+notes: "Abstract read from the TU Delft repository record (https://repository.tudelft.nl/record/uuid:bb93f7c9-94c1-47cf-9822-1db593e7ac72); the full-text file did not open. 'Coping plans' are plans for what to do when an obstacle comes up, close to an 'if that fails' line. The title uses 'digital detox'; lessons must not (see the standard's voice table). Read with sheeran-2024, whose authors say few studies have tested if-then plans for reducing smartphone use. The self-efficacy link is correlational (a mediation analysis), not a tested cause."

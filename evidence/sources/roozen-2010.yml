@@ -1,0 +1,19 @@
+id: roozen-2010
+type: review
+citation: "Roozen HG, de Waart R, van der Kroft P. (2010). Community reinforcement and family training: an effective option to engage treatment-resistant substance-abusing individuals in treatment. Addiction, 105(10), 1729-1738."
+url: https://doi.org/10.1111/j.1360-0443.2010.03016.x
+opened: abstract
+opened_on: 2026-12-14
+population: "Systematic review with meta-analysis of four randomized controlled trials, which the authors rate as high quality, with 264 relatives and partners ('concerned significant others') of people with substance use disorders who were opposed to treatment."
+finding: "CRAFT led to about three times more people entering treatment than Al-Anon/Nar-Anon (relative risk 3.25, 95% CI 2.11 to 5.02; number needed to treat 2) and about twice as many as the Johnson Institute intervention, a planned confrontation (relative risk 2.15, 95% CI 1.28 to 3.62; number needed to treat 3). Overall, CRAFT encouraged approximately two-thirds of treatment-resistant patients to attend treatment, typically after four to six sessions. Relatives showed marked psychosocial and physical improvements whichever of the three approaches they were assigned to."
+limits: "Only the abstract was read. Four trials, 264 relatives, alcohol and drugs only. The outcome is attending treatment, not change in use. The relatives' improvement was similar in all three arms, so it cannot be credited to CRAFT in particular. Says nothing about gambling, gaming or internet use."
+extracts:
+  - "Four high-quality randomized controlled trials were identified, with a total sample of 264 CSOs."
+  - "CRAFT produced three times more patient engagement than Al-Anon/Nar-Anon [relative risk (RR) 3.25, 95% confidence interval (CI) 2.11-5.02, P < 0.0001; numbers needed to treat (NNT) = 2] and twice the engagement of the Johnson Institute intervention (RR 2.15, 95% CI 1.28-3.62, P = 0.004; NNT = 3)."
+  - "CSOs showed marked psychosocial and physical improvements whether they were assigned to CRAFT, Al-Anon/Nar-Anon or the Johnson Institute intervention within the 6-month treatment window."
+supports:
+  - "A 2010 review of four trials with 264 relatives found that CRAFT got about twice as many people into treatment as a planned family confrontation."
+  - "In those trials about two-thirds of people who had refused treatment attended it after their relative took part in CRAFT."
+  - "Relatives felt better in all three kinds of programme, including the ones that got fewer people into treatment."
+  - "These trials were about alcohol and drugs."
+notes: "Supports 11.3 together with miller-1999 (one of the four trials). Abstract read through the Europe PMC record for PubMed 20626372. archer-2020 is the newer and wider review."

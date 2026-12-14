@@ -1,0 +1,21 @@
+id: cybermalveillance-2024-faux-conseiller
+type: guideline
+citation: "Cybermalveillance.gouv.fr. (2024). Fraude au faux conseiller bancaire [fiche réflexe, version V240201]. In partnership with the Ministère de l'Intérieur and the Agence nationale de la sécurité des systèmes d'information."
+url: https://www.cybermalveillance.gouv.fr/medias/2023/01/240208_FicheReflexe_FraudeFauxConseillerBancaire.pdf
+opened: full
+opened_on: 2026-12-14
+population: "Official one-page guidance from the French public service for victims of online crime, for the general public (French language area)."
+finding: "Describes the false bank adviser fraud: the caller claims to be from the bank's anti-fraud service, sometimes showing the bank's own number, says suspicious payments are in progress, and asks for codes received by SMS or for confirmations in the banking app; these in fact approve fraudulent purchases or transfers. It states that no bank adviser will ask for a password or confirmation codes, or ask you to act in your banking app, because of a supposed fraud. Advice: distrust alarming calls or messages and check by contacting your bank through your usual means; never give passwords or codes and never validate operations you did not start, even on the pretext of cancelling them. If it has happened: block the bank card without delay and change the online banking password, alert the bank to ask for cancellation, keep the evidence, report card fraud on the Perceval platform, file a complaint with the police or gendarmerie, scan devices for viruses, and call Info Escroqueries on 0 805 805 817 (free)."
+limits: "Guidance, not a study. Covers one scam type (false bank adviser) and French reporting routes. Not written specifically for older adults."
+extracts:
+  - "il demande à la victime de lui donner des codes reçus par SMS ou de confirmer des actions sur son application bancaire"
+  - "vérifiez l’information par vous-même en contactant votre banque par vos moyens habituels."
+  - "NE VALIDEZ EN AUCUN CAS DES OPÉRATIONS DONT VOUS N’ÊTES PAS À L’ORIGINE même sous prétexte de les annuler."
+  - "FAITES OPPOSITION À VOTRE CARTE BANCAIRE SANS DÉLAI"
+  - "ALERTEZ VOTRE BANQUE des opérations frauduleuses identifiées pour en demander l’annulation."
+supports:
+  - "France's public cybercrime service describes the false bank adviser scam: a caller who claims to be from the bank's fraud team, sometimes showing the bank's real number, asks for codes sent by text or for a confirmation in the banking app."
+  - "The French service states that no bank adviser will ask for your password or confirmation codes because of a supposed fraud."
+  - "The French service advises checking any alarming call yourself by contacting your bank the way you usually do, and never approving a payment you did not start, even to cancel it."
+  - "If the fraud has happened, the French service advises blocking the card without delay, alerting the bank to ask for cancellation, keeping the evidence and filing a complaint with the police."
+notes: "Example for the French language area. Quoted in French; a lesson translates. Uppercase is in the original. File metadata dates the sheet to February 2024."

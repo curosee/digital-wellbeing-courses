@@ -1,0 +1,21 @@
+id: ophir-2023
+type: review
+citation: "Ophir Y, Rosenberg H, Tikochinski R, Dalyot S, Lipshits-Braziler Y (2023). Screen Time and Autism Spectrum Disorder: A Systematic Review and Meta-Analysis. JAMA Network Open, 6(12), e2346775."
+url: https://doi.org/10.1001/jamanetworkopen.2023.46775
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review and meta-analysis of 46 observational studies (41 cross-sectional, 5 longitudinal), 562 131 participants, published up to 1 May 2023, on screen time and autism spectrum disorder (a clinical diagnosis or autism symptoms), in children and in adults."
+finding: "Pooled, more screen time went with more autism (log OR 0.54), but after correcting for publication bias the link shrank and was no longer significant (log OR 0.22, 95% CI -0.004 to 0.44). The link was significant only in studies of general screen use and strongest in studies of children; for social media the link ran the other way (log OR -1.24). The authors conclude that the claimed association between screen use and autism 'is not sufficiently supported in the existing literature', and that the findings do not rule out that children with autism may prefer screen activities to avoid social challenges. They rate the overall quality of the studies as relatively low."
+limits: "All 46 studies are observational, most cross-sectional, so direction and cause cannot be determined; the authors say so. Methods and measures differ widely between studies, and confounders such as socioeconomic factors were not controlled. It does not study difficulty with stopping, and it measures time, not what children do on screens."
+extracts:
+  - "Of the 4682 records identified, 46 studies with a total of 562 131 participants met the inclusion criteria. The studies were observational (5 were longitudinal and 41 were cross-sectional)"
+  - "A trim-and-fill correction for a significant publication bias (Egger z = 2.15; P = .03) resulted in a substantially decreased and nonsignificant effect size (log OR, 0.22 [95% CI, -0.004 to 0.44])."
+  - "The findings of this systematic review and meta-analysis suggest that the proclaimed association between screen use and ASD is not sufficiently supported in the existing literature."
+  - "These findings also do not rule out the complementary hypothesis that children with ASD may prioritize screen activities to avoid social challenges."
+  - "the correlational nature of the included studies limits our ability to determine the direction of the association"
+supports:
+  - "A 2023 review of 46 studies concluded that the claimed link between screen use and autism is not sufficiently supported by the existing research."
+  - "In that review, the link between screen time and autism became small and no longer statistically significant once publication bias was corrected for."
+  - "The studies cannot tell which comes first. The authors say children with autism may choose screen activities because these avoid social difficulties."
+  - "The research does not support the claim that screens cause autism."
+notes: "Full text read from the Europe PMC open-access copy (PMC10709772). The paper cites two earlier reviews: Stiller and Mößle 2018 (47 studies, inconclusive on whether children with autism have more screen time) and Slobodin et al. 2019, quoted as saying 'there are no data to confirm or refute a causal relationship between ASD and screen use'; neither was opened. No review opened for this cluster measured difficulty with stopping in autistic children."

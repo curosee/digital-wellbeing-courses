@@ -1,0 +1,20 @@
+id: panova-2018
+type: review
+citation: "Panova T, Carbonell X. (2018). Is smartphone addiction really an addiction? Journal of Behavioral Addictions, 7(2), 252-259."
+url: https://doi.org/10.1556/2006.7.2018.49
+opened: full
+opened_on: 2026-12-14
+population: "Not a study with participants. A narrative review of quantitative and qualitative studies on 'smartphone addiction' by two researchers at Ramon Llull University, Barcelona. No financial support was received."
+finding: "The authors did not find sufficient support, from the addiction perspective, to confirm that smartphone addiction exists at this time. They say the behaviours seen in the research are better labelled problematic or maladaptive smartphone use, and that their consequences do not reach the severity of those caused by addiction. Their grounds: screening and correlational studies are weak, case and longitudinal studies are scarce, the criteria are vaguely defined, and severe psychological or physical consequences are lacking. They note that more time on the phone can also mean a promotion at work or new friends, so time alone is not a sign of a disorder. They propose the term 'problematic use' and warn against creating false epidemics by pathologizing common behaviours."
+limits: "A narrative review without a stated systematic search, so the selection of studies cannot be checked. It reflects the literature up to 2017-2018. The authors hold a known position in this debate (against the addiction framework). It does not show that heavy phone use is harmless."
+extracts:
+  - "we did not find sufficient support from the addiction perspective to confirm the existence of smartphone addiction at this time."
+  - "The behaviors observed in the research could be better labeled as problematic or maladaptive smartphone use and their consequences do not meet the severity levels of those caused by addiction."
+  - "the weakness of screening and correlational studies, the scarcity of the case and longitudinal studies, the vague definitions of the criteria for smartphone addiction, and the lack of severe psychological or physical consequences associated with it do not support the existence of smartphone addiction at this time"
+  - "Increased time on the smartphone and higher messaging behavior can be indicators of problematic use or they may indicate a promotion at work, new friends, etc."
+supports:
+  - "A 2018 review concluded that the research did not give sufficient support to confirm that smartphone addiction exists, and proposed the term 'problematic use'."
+  - "The reviewers said the consequences seen in studies of heavy phone use do not reach the severity of those caused by addiction."
+  - "Time on the phone alone is a poor sign of a problem: more time can also mean a new job or new friends."
+  - "The reviewers warned that calling a common behaviour an addiction can create false epidemics."
+notes: "This is PMC6174603 in the plan (9.4). The plan called it one of 'two older reviews that disagree'; in fact it agrees with wegmann-2026. The contrasting view is yu-2020. Read: abstract, the sections on tolerance and terminology, and the conclusions."

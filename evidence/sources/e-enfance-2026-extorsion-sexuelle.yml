@@ -1,0 +1,26 @@
+id: e-enfance-2026-extorsion-sexuelle
+type: guideline
+citation: "Association e-Enfance / 3018, Observatoire (2026). L'extorsion sexuelle (« sextorsion ») : comprendre pour mieux agir. Fiche de 3 pages (PDF)."
+url: https://e-enfance.org/wp-content/uploads/2026/07/Lextorsion-sexuelle.pdf
+opened: full
+opened_on: 2026-12-14
+population: "Three-page advice sheet in French from the French child-protection association that runs the national service for young victims of online violence (known by its short number, 3018). Written for victims, parents and professionals in France. Its figures are cases reported to that service in 2025, not a survey."
+finding: "For victims the sheet lists, in this order: stop replying to the person; do not give in (send no money and no further content); keep proof by taking screenshots of the conversation and recording all information about the person; report the conversation and the account; contact the national service quickly for support and to ask for removal of the content; file a police complaint, and contact your bank at once if a payment was made. For parents and professionals: listen without minimising or judging; tell the victim clearly that they are not responsible; assess their distress; do not negotiate with the offender; contact the service and go with the victim through the steps. It states that a victim who sent the image themselves is never responsible for the blackmail. It says boys aged 14 to 17 are particularly affected by financial sexual extortion and girls more by extortion for sexual content, and that offenders can be adults or minors. It lists the French Penal Code articles that can apply (among them art. 227-22-2 on sexual extortion). The service has 'trusted flagger' status with platforms. It reports 267 sexual extortion cases notified to platforms by the service in 2025, and 1231 cases reported to it in 2025 that took place through private messaging."
+limits: "An advice sheet from one association in France; no method is given for the statements about who is targeted. Case counts are reports to one service. The sheet does not say what happens after a victim pays. The service is named by its phone number, which a lesson must not print: describe it as France's national service for young victims of online violence. PDF metadata date: July 2026."
+extracts:
+  - "Ne pas céder au chantage : ne pas envoyer d’argent, ni d’autres contenus"
+  - "Conserver des preuves : faire des captures d’écran de la conversation et enregistrer toutes les informations concernant l’auteur"
+  - "Signaler la conversation et le compte de l’auteur"
+  - "Déposer plainte. Si un paiement a été effectué, contacter immédiatement votre banque"
+  - "Même si la victime a envoyé elle-même un contenu intime, elle n’est jamais responsable du chantage qu’elle subit."
+  - "Écouter sans minimiser, ni juger"
+  - "Ne pas négocier directement avec l’auteur"
+  - "Les garçons de 14 à 17 ans sont particulièrement concernés par l’extorsion sexuelle financière"
+supports:
+  - "In France, the child-protection association e-Enfance advises a victim to stop replying, to send no money and no more images, to take screenshots of the conversation and note everything known about the person, to report the account, and to file a police complaint."
+  - "e-Enfance advises contacting the bank at once if a payment has already been made."
+  - "e-Enfance tells parents to listen without minimising or judging, to tell the child clearly that they are not responsible, and not to negotiate with the blackmailer."
+  - "e-Enfance states that a victim who sent the image themselves is never responsible for the blackmail."
+  - "e-Enfance says boys aged 14 to 17 are particularly affected by sexual extortion for money."
+  - "France has a national service for young victims of online violence that can ask platforms to remove content quickly, because platforms treat its reports as coming from a trusted flagger."
+notes: "French-language example for 8.1, 8.2, 8.4, 8.6 and 8.7. The French government page on the same campaign is card france-2026-sextorsion (penalties and national figures). Here the proof to keep is the conversation and the details of the account, not the image."

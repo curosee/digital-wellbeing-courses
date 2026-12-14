@@ -1,0 +1,25 @@
+id: sullivan-2026
+type: study
+citation: "Sullivan EC, Cairney SA, Henderson LM. (2026). Innovations in Practice: A pilot randomised trial on smartphone and social media abstinence - effects on sleep quality and psychological wellbeing in adolescents. Child and Adolescent Mental Health (online ahead of print)."
+url: https://doi.org/10.1111/camh.70118
+opened: full
+opened_on: 2026-12-14
+population: "82 adolescents aged 13 to 18 (62% female) from two secondary schools in the United Kingdom, recruited by email to caregivers, February to June 2025. Only 113 of 1,845 eligible students expressed interest (6.1%). 71 completed the three weeks."
+finding: "Preregistered pilot randomized trial, not blinded. Three groups for 21 days: no smartphone at all (phone locked in a school office) and no social media on any device (26); the same, but with a basic phone for calls and texts (26); or carry on as usual (30). Television and gaming were allowed. After three weeks, self-reported sleep time had risen by 49 and 45 minutes in the two break groups against 14 minutes in the control group; perceived stress fell more in both break groups; depressive symptoms and daytime sleepiness improved more in the no-phone group only; working memory improved in the basic-phone group. Sleep measured by a wrist device, sleep quality, positive mood and loneliness did not change. None of the improvements were still there at the follow-up two months later. Half of the participants reported mixed (39%) or negative (11%) feelings about the experience; 48% named needing the phone for everyday tasks, 36% fear of missing out or less contact, 27% boredom. 66% said they stayed off social media for the full 21 days."
+limits: "A pilot, designed to test whether such a trial can be run, and not powered to detect group differences: the authors call the results tentative. Very small groups, two schools, volunteers (6% of those invited), whom the authors think were less affected by their phone use than others. Compliance was self-reported. Sleep gains appeared in self-report but not in the wrist-device data. Gaming was not restricted. A full break only; it did not test a limit, a pause, a grey screen or notification changes."
+extracts:
+  - "we conducted a preregistered (https://osf.io/79zd2) pilot randomised controlled trial with 82 adolescents aged 13–18 years from UK schools."
+  - "At 21-days, one or both detox groups showed tentative improvements in sleep duration, daytime sleepiness, depressive symptoms, perceived stress and working memory relative to the controls, however, these changes were not maintained at a 2-month follow-up."
+  - "the present study was designed as a feasibility study, guided by convenience sampling, and was not powered to detect statistically significant between-group differences in outcome measures."
+  - "Sleep quality and wearable sleep duration showed no change across sessions/weeks or between groups"
+  - "Sixty-six percent reported abstaining from social media for the full 21 days."
+  - "Participants self-selected into the study, which likely biased the sample towards individuals less affected by their smartphone or social media use."
+  - "evidence from adolescents is lacking"
+supports:
+  - "Almost all trials of a break from phones or social media are in adults. One small pilot trial in 2026 tested a three-week break with 82 teenagers aged 13 to 18 in two schools in the United Kingdom."
+  - "After the three weeks, the teenagers who took the break reported more sleep and less stress than those who carried on as usual. The authors call these results tentative, because the trial was too small to be sure."
+  - "Two months later, none of the improvements remained."
+  - "Half of the teenagers had mixed or negative feelings about the break. Many said they needed the phone for everyday tasks, missed contact with friends, or were bored."
+  - "About two in three said they stayed off social media for the whole three weeks."
+  - "The authors suggest that future trials test smaller steps, such as switching off the phone's internet at bedtime, in place of a full break."
+notes: "Answers 3.18 and corrects the plan's 'none': one pilot randomized trial in under-18s now exists (most participants were 16 to 18; the 13 to 14 year olds were a minority). It does not support a claim that breaks help teenagers; it supports 'one small pilot, tentative, gone at two months'. The paper mentions an earlier uncontrolled feasibility study by the same group in twenty-six 12-year-olds (Sullivan et al. 2025, not opened) and a larger school-based trial of social media limits for ages 12 to 15 in the UK is registered (ISRCTN75400619, results not yet available; registry not opened). Funding: Huo Family Foundation. Read from the university repository copy of the published open-access article. 'Detox' is the source's word; lessons say 'a break'."

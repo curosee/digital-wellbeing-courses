@@ -1,0 +1,19 @@
+id: huang-2024
+type: study
+citation: "Huang S, Lai X, Ke L, Li Y, Wang H, Zhao X, Dai X, Wang Y. (2024). AI Technology panic - is AI Dependence Bad for Mental Health? A Cross-Lagged Panel Model and the Mediating Roles of Motivations for AI Use Among Adolescents. Psychology Research and Behavior Management, 17, 1087-1102."
+url: https://doi.org/10.2147/PRBM.S440889
+opened: full
+opened_on: 2026-12-14
+population: "3,843 adolescents in China (1,848 male; mean age 13.21, SD 2.55) who answered questionnaires twice: spring semester 2022 and autumn semester 2022. 5,057 took part in the first wave; 1,209 dropped out. 'AI' was defined broadly for them (voice assistants, chatbots, social robots and similar), not companion apps alone."
+finding: "17.14% of the adolescents met the study's threshold for 'AI dependence' at the first wave and 24.19% at the second. Anxiety and depression at the first wave predicted more AI dependence at the second (depression beta = 0.104, anxiety beta = 0.078, both p < 0.001). AI dependence at the first wave did not predict later depression or anxiety (beta = 0.018, p = 0.188 for depression). Using AI to escape and for social reasons carried part of the link from emotional problems to dependence; using it for fun or as a tool did not."
+limits: "Self-report questionnaires. China only. Data from 2022 and about AI products in general, so it says little about today's companion apps. The 'AI dependence' scale was adapted from a smartphone addiction scale and is not a diagnosis. Two waves one school semester apart; a cross-lagged model shows the order of events, not proof of cause. About a quarter of the first-wave sample dropped out."
+extracts:
+  - "Only mental health problems positively predicted subsequent AI dependence, not vice versa."
+  - "A two-wave cohort program with 3843 adolescents (Male = 1848, Mage = 13.21 ± 2.55) was used"
+  - "17.14% of the adolescents experienced AI dependence at T1, and 24.19% experienced dependence at T2."
+  - "Excessive panic about AI dependence is currently unnecessary"
+supports:
+  - "One of the few studies to follow under-18s over time, of 3,843 adolescents in China in 2022, found that those with more anxiety or depression went on to lean more heavily on AI tools a few months later."
+  - "In that study, leaning heavily on AI tools did not predict more anxiety or depression later."
+  - "The study dates from 2022 and asked about AI tools in general, such as voice assistants and chatbots, so it cannot settle what today's companion apps do."
+notes: "Answers 10.8: a study over time in under-18s exists, but it predates today's chatbots and does not single out companions. Its direction of effect (distress first, heavy use after) matches the caution in fang-2025 that heavy use may be a sign as much as a cause. 'AI dependence' is the source's term; in lesson voice write 'leaning heavily on' or 'finding it hard to stop'. No experiment on companion use in under-18s was found; see kim-2025 (transcript experiment)."

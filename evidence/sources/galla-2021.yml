@@ -1,0 +1,26 @@
+id: galla-2021
+type: study
+citation: "Galla BM, Choukas-Bradley S, Fiore HM, Esposito MV. (2021). Values-alignment messaging boosts adolescents' motivation to control social media use. Child Development, 92(5), 1717-1734."
+url: https://doi.org/10.1111/cdev.13553
+opened: full
+opened_on: 2026-12-14
+population: "2,733 US high school students aged 13 to 19, in two preregistered experiments."
+finding: "Students were given either no message, a traditional message stressing the long-term personal benefits of avoiding social media use, or a 'values-alignment' message (an exposé of how social media companies use 'addictive designs') that framed controlling social media use as consistent with autonomy and social justice. In both experiments the values-alignment message led to greater motivation to control social media use immediately afterwards than no message or the traditional message. In Study 2 it also led to greater awareness of 'addictive' design features in daily life three months later (d = .20 against each comparison group). Self-reported behaviour change at follow-up did NOT differ between the groups in either study (Study 1, two to six weeks later: p = .090; Study 2, three months later: p = .533). The message was more motivating for girls than for boys. The traditional message was no more effective than no message. The authors call the support 'preliminary' and the message a proof of concept."
+limits: "The framing raised motivation and awareness; it did not change reported behaviour at follow-up in either study, and actual social media use was never measured (the authors suggest sensor data for future work). All outcomes are self-reported scales made or adapted for this study. Follow-up data were available for about two-thirds of students in Study 2. US high school students only (13 to 19), not 11 to 12 year olds. Stronger for girls than boys, and not all the gender effects survived correction for multiple comparisons. The authors say the study should not be taken as a recommendation to use this specific message in a curriculum."
+extracts:
+  - "Two preregistered experiments with 2,733 U.S. high school students (age range = 13-19 years) compared the impact of different messages on adolescents' motivation to control social media use (SMU)."
+  - "A traditional message emphasized the benefits of avoiding SMU, whereas a values-alignment message framed controlling SMU as being consistent with autonomy and social justice."
+  - "Compared to no message or a traditional message, in both studies, a values-alignment message led to greater motivation to control SMU immediately afterward, and in Study 2, awareness of \"addictive\" social media designs 3 months later."
+  - "As hypothesized, values-alignment messaging was more motivating for girls than boys."
+  - "Results offer preliminary support for leveraging adolescents' drives for autonomy and social justice to motivate self-regulation of SMU."
+  - "At 3-month follow-up, students assigned to a values-alignment message reported greater awareness of addictive social media design features in their daily life (F(2, 1,257) = 5.63, p = .004) compared to a traditional message and the no-treatment control (ps < .01, ds = .20 and .20, respectively)."
+  - "Condition was not a significant predictor of behavior change (F(2, 1,266) = 0.63, p = .533) or mindfulness of SMU (F(2, 1,269) = 0.74, p = .480)."
+  - "Two-to-six weeks after the experimental session, conditions did not differ significantly on behavior change (F(2, 314) = 2.43, p = .090)"
+  - "Another limitation is that results are based exclusively on a single set of self-reported outcomes that were created or adapted for this investigation. Future research could use sensor data to capture objective SMU or other behavioral outcomes"
+supports:
+  - "In two experiments with 2,733 US high school students, a message that presented controlling one's social media use as a way of being in charge of oneself and of standing up for fairness raised students' motivation to control their use more than a message about the benefits of avoiding social media."
+  - "Three months later, students who had read that message were more aware of the design features that keep people on social media."
+  - "The message did not change what students said they did: weeks or months later, reported behaviour was no different from the other groups, and actual use was not measured."
+  - "A traditional message about the long-term benefits of using social media less raised motivation no more than no message at all."
+  - "The message worked better for girls than for boys."
+notes: "Answers 7.16 for screens: tested = a values and autonomy framing against a traditional 'avoid it' message; outcome = motivation (immediately) and awareness of design (three months); reported behaviour change showed NO difference, and use was not measured. So the youth lessons (y1-m1-l1, y1-m1-l2) may use the framing as a way to write, and must not promise that it lowers use. 'Addictive' is in quotation marks in the source; the house style describes the design feature instead. See bryan-2016 and bryan-2019 for the food experiments the idea comes from. Full text read through Europe PMC (PMC8519154); non-breaking hyphens in the source text are written as plain hyphens in the extracts."
