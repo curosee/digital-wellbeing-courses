@@ -1,29 +1,27 @@
 # h3: cast and standing rules
 
-A name has one age and one family in the whole course. Add new people here before you write them.
+A name has one age and one family in the whole course, and one person across the pathway (h1, h2, h3). Add new people here before you write them.
 
-## Cast
+## Cast (after the revision of round 1)
 
 | Name | Age | Family or role | Lessons |
 | --- | --- | --- | --- |
-| Maya | 41 | Wife of Omar. Works in a shop. Their town has no therapist; the nearest is three hours away by bus. Her doors: her doctor, a helpline for relatives, her cousin. | h3-m1-l1, h3-m1-l3, h3-m2-l1, h3-m2-l3 |
-| Omar | 44 | Maya's husband. Bets on football through an app on his phone. They share a joint account. He has not spoken in a dialogue; the only words given to him are "All right." in Maya's sheet. | h3-m1-l1, h3-m2-l1, h3-m2-l3 (named in h3-m1-l3) |
-| Adam | 58 | Father of Leo. Gets up at five. Offered help once and was told no; the paper with a doctor and a helpline is in the hall drawer. For a year Leo's game was paid from Adam's card. On a calm Sunday he said: "From next month I no longer pay for the game. I go on paying for the flat and the food." Three weeks later, on the first of the month, the payment fails. His bad turn: "You only say that to get the money." He asks twice, stays, and they call a helpline together. Later his own mother pays the game bill; he does not ask her to stop, and agrees one sentence with her. | h3-m1-l2 (named in h3-m1-l3), h3-m3-l1, one paragraph in h3-m3-l3 |
-| Leo | 29 | Adam's son. Lives with his father. Left his job in March, plays online most nights. Said "I do not need help". On the first of the month: "Then I might as well be dead", then "Forget it. Just pay the bill", then "I do not know. Sometimes, at night." He sits next to Adam during the call. No diagnosis is given. | h3-m1-l2 (named in h3-m1-l3), h3-m3-l1 |
-| Nour | 48 | Daughter. Visits her father, agreed a pact with him, calls him three days a week on days he chose. | h3-m2-l2, h3-m2-l3 |
-| Nour's father | 79 | No name; the dialogue label is "Father". Widowed two years ago, lives alone, kept the books of a workshop for forty years. A tablet plays about ten hours a day by his own count. A false "bank" phoned him and asked for a code; he did not give it. | h3-m2-l2, h3-m2-l3 |
-| Lina | 36 | Wife of Sam, mother of Sara and of a boy of 5 (no name). The supporter of modules 3 and 4. Her agreed sentence: "Dad is on his phone a lot at the moment. It is not because of you. You can always ask me." Her count in h3-m3-l3: S 5, T 1, M 2 (both M with her own sister on the phone). She shouted "Three weeks for nothing. You will never change", repaired first with a "but", then without. Her seven lines in h3-m4-l2: four S marks. | h3-m3-l2, h3-m3-l3, h3-m4-l1, h3-m4-l2 |
-| Sam | 38 | Lina's husband. Plays a game on his phone, also at the table. He decided by himself to stop his game at ten in the evening, kept it for three weeks, then played until four on a Friday night. Says "Not today" and "What do you want?". At the end of h3-m4-l2 his evenings "are as they were". | h3-m3-l2, h3-m4-l1, h3-m4-l2 (named in h3-m3-l3) |
-| Sara | 9 | Daughter of Lina and Sam. Asks "Is Dad ill? Is it because I am loud?" and "Grandma says Dad is lost. Is he lost?" | h3-m3-l2, h3-m3-l3 (named in h3-m4-l2) |
-| Sam's mother | 66 (not stated in a lesson) | No name; the dialogue label is "Grandmother". Looks after the children after school. Said "Your father loves that phone more than he loves you" in front of Sara. Agrees to say "Not because of you". | h3-m3-l2 (named in h3-m3-l3) |
-| Ines | 52 | Sister of Dani. Tried for two years (a doctor, a helpline, a debt adviser, her spare room). First measure: four doors for him, one for her, alone 9. Second: four, three, 6. Her three lines: stops new addresses and lending money; keeps a call on the first Sunday of the month; "If he asks, I go with him to the first visit." | h3-m4-l3 |
-| Dani | 49 | Brother of Ines. Lives in another town, bets on his phone, has said no to every offer. He never speaks. | h3-m4-l3 |
+| Lina | 38 | Partner of Omar; the same woman as in h1 (h1 states no age; 38 was her age there in round 1). Works in a shop. Their town has no therapist; the nearest is three hours away by bus. Her doors: her doctor, a helpline for relatives, her cousin. | h3-m1-l1, h3-m1-l3, h3-m2-l1, h3-m2-l3; named in h3-m3-l1 |
+| Omar | 41 | Lina's partner, as in h1. Bets on football through an app on his phone. They share a joint account. Only words: "All right." in Lina's sheet. | h3-m1-l1, h3-m2-l1, h3-m2-l3 (named in h3-m1-l3) |
+| Karim | 58 | Father of Noah (was Adam). Gets up at five. Offered help once; the paper is in the hall drawer. Stopped paying for the game on a calm Sunday ("From next month I no longer pay for the game. I go on paying for the flat and the food."). His mother pays the game bill later. | h3-m1-l2 (named in h3-m1-l3), h3-m3-l1, one paragraph in h3-m3-l3 |
+| Noah | 29 | Karim's son (was Leo). Lives with his father, left his job in March, plays online most nights. "Then I might as well be dead"; "I do not know. Sometimes, at night." No diagnosis. | h3-m1-l2, h3-m3-l1, named in h3-m3-l3 |
+| Hana | 48 | Daughter (was Nour). Agreed a pact with her father; calls him on three days he chose. | h3-m2-l2, h3-m2-l3 |
+| Hana's father | 79, no name | Widowed two years ago, lives alone, kept the books of a workshop for forty years, a tablet about ten hours a day by his own count. Label "Father". | h3-m2-l2, h3-m2-l3 |
+| Nadia | 36 | Wife of Elias, mother of Mila and of a boy of 5 (no name); was Lina. Supporter of modules 3 and 4. Agreed sentence: "Dad is on his phone a lot at the moment. It is not because of you. You can always ask me." Sentence for adults: "Elias plays a lot at the moment, and I look after my own evenings." Count: S 5, T 1, M 2 (both with her own sister). | h3-m3-l2, h3-m3-l3, h3-m4-l1, h3-m4-l2 |
+| Elias | 38 | Nadia's husband (was Sam). Plays a game on his phone; stopped at ten for three weeks by his own choice, then played until four on a Friday. | h3-m3-l2, h3-m4-l1, h3-m4-l2 (named in h3-m3-l3) |
+| Mila | 9 | Daughter of Nadia and Elias (was Sara). | h3-m3-l2, h3-m3-l3, named in h3-m4-l2 |
+| Elias's mother | not stated, no name | Label "Grandmother". Looks after the children after school. | h3-m3-l2 (named in h3-m3-l3) |
+| Rosa | 52 | Sister of Rami (was Ines). Two years of offers. First measure: four, one, alone 9; second: four, three, 6. Her three lines: stop new addresses and lending money; a call on the first Sunday of the month; "If he asks, I go with him to the first visit." | h3-m4-l3 |
+| Rami | 49 | Brother of Rosa (was Dani). Lives in another town, bets on his phone. Never speaks. | h3-m4-l3 |
 
-People without a name: Maya's sister (says "Therapy fixes this", h3-m1-l1), Maya's cousin and Omar's uncle (entries on Maya's list, h3-m1-l1), Leo's cousin (a meal Leo slept through, h3-m1-l2), Lina's own sister (phones in the evening; h3-m3-l3, h3-m4-l2), Adam's mother, who is Leo's grandmother (pays the game bill; h3-m3-l3), Lina's and Sam's son of 5 (h3-m4-l2: "the children").
+People without a name: Lina's sister ("Therapy fixes this"), Lina's cousin and Omar's uncle (h3-m1-l1), Noah's cousin (h3-m1-l2), Nadia's sister (h3-m3-l3, h3-m4-l2), Karim's mother (h3-m3-l3), the son of 5 (h3-m4-l2). People in check questions have no name.
 
-People in check questions (a sister with a trading app, a partner, a brother who bets, a mother who pays game bills, an aunt of 77, a son of 7, a daughter of 10) have no name on purpose.
-
-No name from the standard's list is free any more. In this course Dani is a man (Ines's brother) and Sam is Lina's husband. The first course of the pathway uses Dani (46) and Sam (44) as two friends in `h1-m1-l2`, and the second course has other people called Lina, Sam, Sara, Ines and Dani; those are other casts.
+Across the pathway: Lina and Omar are the couple of h1 (Omar's mother and Nour, Lina's friend, appear there; nothing here contradicts them). Every other name of round 1 (Adam, Leo, Nour, Maya, Sam, Sara, Ines, Dani) meant a different person in h1 or h2, so each was replaced by a short name from the brief's second list (Karim, Noah, Hana, Nadia, Elias, Mila, Rosa) or, for the eighth, Rami. None of the new names is used in h1 or h2.
 
 ## Standing rules
 
