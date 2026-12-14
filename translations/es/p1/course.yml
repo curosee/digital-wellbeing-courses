@@ -8,7 +8,7 @@ goals:
   - Decir qué aconseja un organismo oficial para la edad de tu hijo
   - Mantener una rutina diaria sin tu propio móvil
   - Dibujar las pantallas de tu hogar en una página, y elegir un momento en el que trabajar
-  - Contar los días con una discusión al apagar una pantalla, y poner una nota a tu preocupación, al principio y otra vez al final
+  - Contar los días con una discusión al apagar una pantalla, y puntuar tu preocupación, al principio y otra vez al final
 modules:
   - id: p1-m1
     title: Por qué cuesta parar
