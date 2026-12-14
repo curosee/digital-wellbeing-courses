@@ -1,7 +1,7 @@
 source_hash: eac3e31ffaafa532
 title: Faire durer vos changements
 subtitle: Repartir après un écart, faire face de plus d'une façon, et convenir d'une règle de téléphone avec d'autres
-description: Un troisième cours pour les adultes qui ont déjà changé quelque chose dans leur propre usage des écrans. Les changements s'effacent. Vous comptez ceux de vos changements qui tiennent encore, vous choisissez entre une pause complète et une réduction durable, vous regardez ce qu'une longue séance devant l'écran recouvre quand vous avez le moral bas ou que vous vous sentez seul ou seule, vous repartez après un écart, et vous proposez une règle de téléphone à une personne avec qui vous partagez du temps. La lecture prend environ une heure. Les tâches à la maison prennent quatre à cinq semaines, à raison d'environ un module par semaine. Dans chaque module, les deux premières tâches prennent quelques minutes et tiennent dans la semaine de sa tâche de sept jours.
+description: Un troisième cours pour les adultes qui ont déjà changé quelque chose dans leur propre usage des écrans. Les changements s'effacent. Vous comptez ceux de vos changements qui tiennent encore, vous choisissez entre une pause complète et une réduction durable, vous regardez ce qu'une longue séance devant l'écran recouvre quand vous avez le moral bas ou que vous vous sentez seul ou seule, vous repartez après un écart, et vous proposez une règle de téléphone à une personne avec qui vous partagez du temps. La lecture prend environ une heure. Les tâches à la maison prennent quatre à cinq semaines, à raison d'environ un module par semaine. Dans chaque module, les deux premières tâches prennent quelques minutes et trouvent leur place dans la semaine de sa tâche de sept jours.
 goals:
   - Compter ceux de vos changements qui tiennent encore et noter votre confiance dans votre capacité à repartir, au début puis de nouveau à la fin
   - Choisir entre une pause complète et une réduction durable, avec une raison
@@ -16,7 +16,7 @@ modules:
     title: Pourquoi les changements s'effacent
     summary: Ceux de vos changements qui tiennent encore, ce que des essais ont trouvé sur une pause complète et une réduction durable, et sept jours de coches avec un moyen de reprendre.
     badge:
-      title: Toujours debout
+      title: Ça tient toujours
       description: Vous avez noté vos changements pendant sept jours.
     challenge:
       title: Sept jours de coches sur papier
