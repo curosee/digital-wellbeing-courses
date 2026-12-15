@@ -1,0 +1,50 @@
+source_hash: ae118a7a3d039c49
+title: Momentos difíceis, outras pessoas e o longo prazo
+subtitle: O seu primeiro passo quando algo dá errado na internet, como ajudar um amigo e como recomeçar depois de um deslize
+description: O terceiro curso para adolescentes de 13 a 17 anos. Trata dos momentos difíceis de enfrentar sozinho. Alguém ameaça compartilhar uma imagem, ou pede uma. Um grupo deixa você de fora ou se volta contra você. Um amigo conta algo grande demais para carregar. Um hábito antigo volta. Para cada momento, você recebe um primeiro passo, palavras para dizer e um adulto a quem recorrer. O primeiro módulo é gratuito e não exige conta. A leitura leva cerca de uma hora. As quatro tarefas em casa levam cerca de quatro semanas, cerca de um módulo por semana, e as duas primeiras podem dividir uma semana.
+goals:
+  - Nomear os cinco passos da primeira hora depois de uma ameaça de compartilhar uma imagem e o adulto a quem você contaria
+  - Dizer um não curto a um pedido de imagem sexual e sair quando pedirem de novo
+  - Verificar cinco configurações de privacidade em cinco dias
+  - Mandar mensagem para uma pessoa, e não para o grupo, depois de ser deixado de fora
+  - Guardar provas, denunciar, bloquear e contar a um adulto quando as pessoas se voltam contra você na internet
+  - Fazer uma pergunta a um amigo antes de dar um conselho e contar a um adulto no mesmo dia quando um amigo está em perigo
+  - Escrever o seu plano para depois de um deslize e propor uma pequena mudança a um grupo
+  - Contar os adultos a quem você poderia contar e as situações em que você sabe o seu primeiro passo, no começo e de novo no fim
+modules:
+  - id: y3-m1
+    title: Imagens sexuais, pressão e chantagem
+    summary: A primeira hora depois de uma ameaça, um não curto e cinco verificações de privacidade.
+    badge:
+      title: Pronto
+      description: Você conhece os seus cinco passos e nomeou o seu adulto.
+    challenge:
+      title: Cinco dias, cinco verificações de privacidade
+      description: Verifique uma configuração por dia, durante cinco dias. As cinco são quem pode enviar mensagens a você, quem vê as suas publicações, localização, seguidores e login em duas etapas.
+  - id: y3-m2
+    title: Deixado de fora ou alvo de zombaria
+    summary: O que fazer quando um grupo deixa você de fora ou se volta contra você.
+    badge:
+      title: Mão estendida
+      description: Você procurou uma pessoa por dia durante sete dias.
+    challenge:
+      title: Uma mensagem a uma pessoa
+      description: Durante sete dias, envie uma mensagem por dia a uma pessoa que você conhece e anote cada uma no papel.
+  - id: y3-m3
+    title: Ajudar um amigo
+    summary: Pergunte antes de aconselhar e saiba quando contar a um adulto.
+    badge:
+      title: Bom ouvinte
+      description: Você fez uma pergunta antes de dar um conselho.
+    challenge:
+      title: Pergunte primeiro durante cinco dias
+      description: Uma vez por dia, durante cinco dias, faça uma pergunta, repita o que ouviu e só depois dê a sua opinião.
+  - id: y3-m4
+    title: Deslizes e uma mudança para um grupo
+    summary: O que fazer depois de um deslize e uma pequena mudança que um grupo experimenta junto.
+    badge:
+      title: Iniciador de grupo
+      description: Um grupo experimentou a sua proposta.
+    challenge:
+      title: Um grupo experimenta uma coisa
+      description: Uma turma, uma equipe ou uma família combina uma regra sobre o celular por cinco a sete dias e depois decide junto o que fazer com ela.

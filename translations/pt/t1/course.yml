@@ -1,0 +1,50 @@
+source_hash: 0d26d7a7ff7b9efc
+title: O que um professor pode fazer em relação às telas
+subtitle: Responder a uma família, mandar uma folha para casa, manter uma regra de turma, repassar uma preocupação e ter as noites livres
+description: Um curso para professores de alunos de 5 a 18 anos, em qualquer país e sistema escolar. Trata do que você faz, sem planos de aula. Você conta a sua semana, encontra palavras para uma mãe ou um pai preocupado ou com raiva, manda uma folha para casa, mantém uma regra de turma, repassa no mesmo dia uma preocupação com um aluno e define horários para mensagens da escola. A política e o procedimento de proteção da sua escola vêm primeiro. A leitura leva cerca de 1h30. As tarefas levam quatro a cinco semanas letivas, cerca de um módulo por semana; as dos módulos 3 e 4 podem dividir uma semana.
+goals:
+  - Contar suas conversas com famílias sobre telas e quantas terminaram em um próximo passo combinado, no começo e de novo no fim
+  - Dizer em duas frases o que os estudos associam a uma regra escolar sobre o celular e o que eles não mostraram
+  - Dizer uma reflexão e uma pergunta aberta a uma mãe ou um pai preocupado, e nomear o objetivo comum antes da regra com alguém que está com raiva
+  - Mandar uma folha para casa com um pedido e uma data, e contar quantas famílias a usaram
+  - Manter uma regra de turma por cinco dias letivos, com a mesma primeira resposta
+  - Pedir a um aluno que explique o próprio trabalho e dizer, para uma tarefa, qual uso de IA é permitido
+  - Nomear a pessoa responsável pela proteção de crianças e adolescentes na sua escola e os passos que você dá no mesmo dia quando um aluno preocupa você
+  - Ler as mensagens da escola em dois horários fixos nos dias de trabalho
+modules:
+  - id: t1-m1
+    title: Onde o esforço do professor conta
+    summary: O que os estudos mostraram sobre aulas e regras escolares de celular, e a sua semana em números.
+    badge:
+      title: Observador
+      description: Você contou cinco dias letivos e escolheu por onde começar.
+    challenge:
+      title: Cinco dias letivos de contagem
+      description: Conte quatro coisas no papel por cinco dias letivos, sem nomes, e escolha uma tarefa para começar.
+  - id: t1-m2
+    title: Trabalhar com as famílias
+    summary: Palavras para uma mãe ou um pai preocupado e para um com raiva, e uma folha que volta usada.
+    badge:
+      title: Ponte com as famílias
+      description: Você mandou algo para casa e perguntou como foi.
+    challenge:
+      title: Uma folha para casa, contada após uma semana
+      description: Mande uma folha com um pedido e uma data e, no dia 7, conte quantas famílias a usaram, sem nomes.
+  - id: t1-m3
+    title: Na sua turma
+    summary: Uma regra que você consegue manter, uma resposta ao uso de IA na lição de casa e uma semana sem telas.
+    badge:
+      title: Regra firme
+      description: Você manteve uma regra de turma por cinco dias letivos, com a mesma primeira resposta.
+    challenge:
+      title: Uma regra de turma mantida por cinco dias letivos
+      description: Diga a regra uma vez por dia, responda a cada descumprimento do mesmo modo e conte os lembretes, nunca os nomes.
+  - id: t1-m4
+    title: Momentos difíceis e o seu tempo
+    summary: O que fazer no mesmo dia quando um aluno preocupa você, e como manter as suas noites livres de mensagens da escola.
+    badge:
+      title: Tempo próprio
+      description: Você manteve horários fixos para mensagens por cinco dias de trabalho.
+    challenge:
+      title: Horários fixos de mensagens por cinco dias de trabalho
+      description: Leia as mensagens da escola em dois horários fixos por cinco dias de trabalho e conte o que chega fora deles.

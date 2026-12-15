@@ -1,0 +1,50 @@
+source_hash: 084c86581269cf53
+title: Organize regras, aparelhos e rotinas
+subtitle: Um acordo, configurações em cada aparelho, um fim tranquilo e aparelhos fora dos quartos
+description: Um segundo curso para mães, pais e cuidadores de crianças de 0 a 17 anos. Você organiza seis coisas em casa, uma de cada vez. Diz uma regra com o motivo, escreve um acordo de uma página, confere o acordo toda semana, configura cada aparelho do seu filho, monta um jeito de terminar o tempo de tela e tira os aparelhos dos quartos à noite. Cada aula termina com uma tarefa em casa. A leitura leva cerca de uma hora. As tarefas levam cerca de quatro semanas, um módulo por semana, porque cada módulo tem sete dias de teste. As configurações do segundo módulo podem dividir a semana com o acordo.
+goals:
+  - Dizer uma regra de tela em três partes, com o desejo do seu filho, o limite e um motivo
+  - Escrever um acordo de uma página com no máximo cinco regras, uma delas para você
+  - Fazer um check-in de dez minutos toda semana
+  - Fazer seis configurações no aparelho do seu filho, junto com ele
+  - Dar a cada filho um perfil em um aparelho compartilhado
+  - Terminar o tempo de tela com os mesmos quatro passos todos os dias e contar os fins tranquilos antes e depois
+  - Carregar por sete noites, em um mesmo lugar longe das camas, todos os aparelhos que participam
+  - Contar quantos dos seis arranjos estão em prática, no começo e de novo no fim
+modules:
+  - id: p2-m1
+    title: Regras que funcionam
+    summary: Diga uma regra com o motivo, escrevam juntos um acordo de uma página e confiram-no depois de sete dias.
+    badge:
+      title: Autor do acordo
+      description: Sua família escreveu um acordo e o conferiu depois de sete dias.
+    challenge:
+      title: Sete dias com o acordo
+      description: Mantenha um acordo de no máximo cinco regras por sete dias, marque cada regra toda noite e faça um check-in de dez minutos no dia 7.
+  - id: p2-m2
+    title: Aparelhos configurados
+    summary: Configurações no aparelho próprio de uma criança e nos compartilhados, feitas com seu filho e ditas abertamente.
+    badge:
+      title: Configurações feitas
+      description: Você revisou as configurações de cada aparelho que seu filho usa, junto com ele.
+    challenge:
+      title: Sete dias com uma configuração nova
+      description: Teste por sete dias uma configuração que seu filho escolheu com você e conte os dias no papel.
+  - id: p2-m3
+    title: Terminar o tempo de tela
+    summary: Um jeito de terminar o tempo de tela todos os dias e uma conversa calma para um conflito que se repete.
+    badge:
+      title: Voz serena
+      description: Você terminou o tempo de tela do mesmo jeito por sete dias.
+    challenge:
+      title: Sete fins tranquilos
+      description: Termine o tempo de tela com os mesmos quatro passos por sete dias. Seu filho põe um adesivo em cada dia com os passos, e você escreve embaixo tranquilo ou não tranquilo.
+  - id: p2-m4
+    title: Sono
+    summary: No que um painel de 2024 concordou sobre telas e sono, e sete noites com os aparelhos longe das camas.
+    badge:
+      title: Noites tranquilas
+      description: Os aparelhos passaram sete noites em um mesmo lugar longe das camas.
+    challenge:
+      title: Sete noites com os aparelhos fora dos quartos
+      description: Carregue todos os aparelhos que participam, o seu também, em um mesmo lugar longe das camas por sete noites e escreva um número a cada manhã.

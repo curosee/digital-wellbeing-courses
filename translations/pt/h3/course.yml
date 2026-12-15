@@ -1,0 +1,50 @@
+source_hash: 4f2540ef28658f23
+title: Casos difíceis e o longo prazo
+subtitle: Ajuda externa, dinheiro compartilhado, um parente mais velho, uma ameaça, um retrocesso e quando você já fez o bastante
+description: Terceiro curso para adultos preocupados com o uso de telas, jogos eletrônicos ou apostas de outro adulto. Essa pessoa é adulta e decide. Você decide sobre suas palavras, seu dinheiro e sua ajuda. Você oferece ajuda externa uma vez, protege o dinheiro comum sem ler celular ou contas do outro, faz um pacto contra golpes com um parente idoso, planeja a resposta a uma ameaça, responde a um retrocesso e diz quando fez o bastante. A leitura leva cerca de uma hora. As tarefas levam cerca de quatro semanas, um módulo por semana, e em cada módulo a de sete dias pode dividir a semana com as outras duas.
+goals:
+  - Listar a ajuda ao seu alcance em duas colunas, uma para a outra pessoa e outra para você
+  - Oferecer ajuda externa uma vez, em três frases, e aceitar a resposta que vier
+  - Procurar uma fonte de ajuda para você
+  - Definir três proteções do seu lado do dinheiro que vocês dividem e dizer cada uma abertamente
+  - Combinar com um parente mais velho que cada um liga para o outro antes de pagar a quem pedir
+  - Escrever o que você diz e faz quando um limite é respondido com uma ameaça
+  - Dizer uma de três frases depois de um retrocesso, dele ou seu
+  - Contar as portas de ajuda que você sabe nomear e avaliar o quanto se sente sozinho ou sozinha com isso, no começo e de novo no fim, e escrever o que é suficiente para você
+modules:
+  - id: h3-m1
+    title: Ajuda externa
+    summary: Que ajuda existe e o que ela pode prometer, como oferecê-la uma vez, e uma porta que você abre para si.
+    badge:
+      title: Portas abertas
+      description: Você encontrou três portas e abriu uma.
+    challenge:
+      title: Abra uma porta para você
+      description: Em sete dias, escolha três fontes de ajuda para você e procure uma delas.
+  - id: h3-m2
+    title: O dinheiro, e um parente mais velho
+    summary: Proteções que todos conhecem, definidas do seu lado do dinheiro ou combinadas com um parente mais velho.
+    badge:
+      title: Proteção às claras
+      description: Você definiu uma proteção que todos conhecem.
+    challenge:
+      title: Uma rotina às claras
+      description: Por sete dias, mantenha uma rotina que a outra pessoa conhece. Olhe o seu próprio dinheiro numa hora marcada, ou ligue para um parente mais velho numa hora combinada.
+  - id: h3-m3
+    title: Ameaças, e outras pessoas
+    summary: O que você diz e faz depois de uma ameaça, e uma frase simples para as crianças e os parentes que perguntam.
+    badge:
+      title: Preparado
+      description: Você escreveu o seu plano para uma crise.
+    challenge:
+      title: Uma frase compartilhada
+      description: Por sete dias, use uma frase combinada com outro adulto sempre que uma criança ou um parente perguntar.
+  - id: h3-m4
+    title: Retrocessos e o longo prazo
+    summary: Palavras para um retrocesso, uma semana anotando o que deu certo e três linhas suas sobre o que é suficiente.
+    badge:
+      title: Longo prazo
+      description: Você escreveu o seu "suficiente".
+    challenge:
+      title: Sete dias do que deu certo
+      description: Por sete dias, escreva a cada dia uma coisa que deu certo e diga-a à pessoa numa frase, sem "mas".

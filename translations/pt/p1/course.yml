@@ -1,0 +1,48 @@
+source_hash: 52e91ec6b677e658
+title: Veja o que as telas fazem na sua família
+subtitle: Por que parar é difícil, quando se preocupar e por onde começar
+description: Um primeiro curso para mães, pais e cuidadores de crianças e adolescentes de 0 a 17 anos. Você olha antes de mudar qualquer coisa. Vê o que mantém seu filho em uma tela, o que os órgãos oficiais recomendam, o que seu filho vê do seu próprio celular e como as telas são usadas na sua casa. Cada aula termina com uma pequena coisa para experimentar em casa. A leitura leva cerca de uma hora e quinze minutos. As tarefas em casa são anotações curtas em papel ao longo de quatro a cinco semanas, mais ou menos um módulo por semana, e as três primeiras tarefas cabem na mesma semana.
+goals:
+  - Nomear o que mantém seu filho em uma tela e criar um ponto de parada
+  - Distinguir o uso intenso de um problema que precisa de ajuda, com três perguntas
+  - Dizer o que um órgão oficial recomenda para a idade do seu filho
+  - Manter uma rotina diária sem o seu próprio celular
+  - Desenhar as telas da sua casa em uma página e escolher um momento para trabalhar
+  - Contar os dias com discussão por causa de desligar uma tela e avaliar sua preocupação, no início e de novo no final
+modules:
+  - id: p1-m1
+    title: Por que é difícil parar
+    summary: O que mantém uma criança em um aplicativo, o que seu filho ganha com ele e quando se preocupar.
+    badge:
+      title: Olhar atento
+      description: Você nomeou o que mantém seu filho em uma tela.
+    challenge:
+      title: Cinco dias de observação
+      description: Anote um momento de tela por dia durante cinco dias, na folha de observação ou no papel, sem intervir.
+  - id: p1-m2
+    title: O que as recomendações e os estudos dizem
+    summary: As recomendações por idade dos órgãos oficiais, o que se sabe sobre redes sociais e adolescentes e cinco perguntas para qualquer atividade com telas.
+    badge:
+      title: Leitor atento
+      description: Você descreveu um momento de tela com cinco perguntas.
+    challenge:
+      title: Cinco perguntas em uma só conversa
+      description: "Sente-se uma vez com seu filho e responda a cinco perguntas sobre o momento de tela que se repetiu na sua folha de observação. As cinco são: criança, conteúdo, calma, o que fica de fora e comunicação."
+  - id: p1-m3
+    title: Seu próprio celular
+    summary: O que seu filho vê quando você usa o celular e uma rotina diária sem ele.
+    badge:
+      title: Presente
+      description: Você manteve uma rotina diária sem o celular.
+    challenge:
+      title: Uma rotina sem o seu celular
+      description: Mantenha uma rotina diária com seu filho sem o seu celular durante cinco dias. O celular fica em um lugar fora do seu alcance.
+  - id: p1-m4
+    title: Sua casa em uma página
+    summary: Quem usa qual tela, onde e quando, em cada casa onde seu filho passa tempo.
+    badge:
+      title: Mapa feito
+      description: Você desenhou as telas da sua casa em uma página.
+    challenge:
+      title: Sete dias no mapa
+      description: Marque as telas no mapa da sua casa toda noite durante sete dias e circule dois momentos.

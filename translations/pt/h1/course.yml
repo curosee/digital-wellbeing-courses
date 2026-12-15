@@ -1,0 +1,50 @@
+source_hash: 71ee49b2c535e582
+title: "Preocupação com o uso de telas de outro adulto: veja com clareza"
+subtitle: Diga o que você vê, saiba o que não pode esperar e faça três gestos seus
+description: "Um primeiro curso para quem se preocupa com o uso de telas de outro adulto: companheiro ou companheira, filho ou filha adulto, pai, mãe, irmão, irmã ou amigo. Essa pessoa decide por si, então nenhuma aula pede que você a vigie ou confira o aparelho dela. Você descreve o que vê sem rótulos, separa o que precisa de ajuda hoje de uma preocupação lenta, pergunta o que a tela dá a ela e cuida da sua própria semana. A leitura leva cerca de uma hora. As tarefas em casa são curtas e levam cerca de quatro semanas, um módulo por semana. As das duas primeiras aulas cabem num dia."
+goals:
+  - Escrever o que você vê como fatos simples, com dia e hora e sem rótulo
+  - Separar o que precisa de ajuda hoje de uma preocupação lenta e guardar em papel três formas de pedir ajuda
+  - Anotar as suas próprias reações por sete noites e experimentar uma reação diferente
+  - Guardar o seu palpite sobre a pessoa como uma pergunta e pedir que ela mostre aquilo de que gosta
+  - Dizer quais problemas com telas são diagnósticos e quem pode avaliar um
+  - Separar o que cabe a você decidir do que cabe a ela e fazer três pequenos gestos seus
+  - Contar a uma pessoa o que isso custa a você e guardar uma coisa da sua semana para você
+  - Dar uma nota à sua preocupação e contar os seus dias bons juntos, no começo e de novo no fim
+modules:
+  - id: h1-m1
+    title: O que você vê, e o que não pode esperar
+    summary: Uma descrição simples no lugar de um rótulo, quatro perguntas que separam uma emergência de uma preocupação lenta e uma semana de anotações sobre as suas próprias reações.
+    badge:
+      title: Olhar claro
+      description: Você descreveu com palavras simples o que viu e sabe o que não pode esperar.
+    challenge:
+      title: Uma linha por dia
+      description: Em sete noites, escreva uma linha sobre o momento em que você sentiu mais a preocupação e o que fez. Nas três últimas, experimente uma reação sua diferente.
+  - id: h1-m2
+    title: O que pode estar acontecendo
+    summary: O que uma tela pode dar à pessoa, quais problemas com telas são diagnósticos e cinco dias pedindo para ver.
+    badge:
+      title: Curiosidade
+      description: Você pediu para ver e aceitou a resposta.
+    challenge:
+      title: Peça para ver
+      description: Em cinco dias, peça à pessoa que mostre uma coisa de que ela gosta na tela. Aceite todo "agora não" e anote o que você aprende.
+  - id: h1-m3
+    title: A sua parte e a parte dela
+    summary: O que cabe a você decidir, o que cabe a ela e um convite fácil de recusar.
+    badge:
+      title: Firme
+      description: Você fez três gestos seus.
+    challenge:
+      title: Três pequenos gestos
+      description: Em sete dias, faça um convite, deixe de fazer uma coisa e faça uma coisa para você.
+  - id: h1-m4
+    title: A sua própria semana
+    summary: O que isso custa a você, uma pessoa que escuta e uma coisa que você guarda para si.
+    badge:
+      title: A sua própria semana
+      description: Você guardou uma coisa da sua semana para você.
+    challenge:
+      title: Uma coisa para você
+      description: Em três de sete dias, numa hora que você marcou, faça uma coisa que você fazia.

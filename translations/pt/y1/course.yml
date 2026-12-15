@@ -1,0 +1,50 @@
+source_hash: 18313a0564c375a0
+title: Veja o que o seu celular faz
+subtitle: O que prende você nos aplicativos, o que isso custa e uma coisa que vale mudar
+description: Um primeiro curso para adolescentes de 13 a 17 anos. Você olha antes de mudar qualquer coisa. Lê seus próprios números, nomeia os recursos que não deixam feeds e jogos pararem e anota suas noites e seu humor. Lê o que os estudos podem dizer e o que não podem, e escolhe uma mudança sua. Toda decisão deste curso é sua. A leitura leva cerca de uma hora. As tarefas são notas curtas no papel ao longo de quatro a cinco semanas, mais ou menos um módulo por semana, e as tarefas das duas primeiras aulas cabem em uma noite.
+goals:
+  - Escrever seu palpite, depois os números do registro do seu celular, e dar uma nota de quanto do seu uso foi escolha sua
+  - Nomear os recursos que prendem você no seu aplicativo mais usado
+  - Fazer uma pausa antes de um aplicativo por sete dias e decidir se mantém a pausa
+  - Anotar três noites e dizer o que tirou o seu sono
+  - Marcar o que deixa você se sentindo pior e sair da sessão quando isso acontecer
+  - Dizer o que estudos sobre redes sociais e adolescentes encontraram e o que não encontraram
+  - Escolher o adulto a quem você contaria quando algo on-line preocupar você, e sua primeira frase
+  - Fazer uma mudança por sete dias e depois refazer sua primeira medida
+modules:
+  - id: y1-m1
+    title: O que prende você em um aplicativo
+    summary: Seus próprios números do registro, seis recursos que não deixam feeds e jogos pararem e uma pausa antes de um aplicativo.
+    badge:
+      title: De olho nos recursos
+      description: Você nomeou os recursos do seu aplicativo mais usado.
+    challenge:
+      title: Uma pausa antes de um aplicativo
+      description: Por sete dias, conte até dez antes de abrir seu aplicativo mais usado. Marque no papel, a cada vez, se você abriu ou deixou para lá.
+  - id: y1-m2
+    title: Sua noite e seu humor
+    summary: O que tira o seu sono à noite e como você se sente depois de rolar a tela.
+    badge:
+      title: Olhar atento
+      description: Você anotou seu humor depois de rolar a tela por uma semana.
+    challenge:
+      title: Melhor ou pior depois de 15 minutos
+      description: Por sete dias, em um aplicativo, pergunte-se depois de 15 minutos se você se sente melhor ou pior do que quando o abriu. Marque a resposta no papel e saia se for pior.
+  - id: y1-m3
+    title: O que os estudos dizem e o que você diz
+    summary: O que estudos sobre redes sociais e adolescentes encontraram e as suas palavras para um adulto que reclama do seu celular.
+    badge:
+      title: Leitura de evidências
+      description: Você sabe dizer o que os estudos encontraram e o que não encontraram.
+    challenge:
+      title: Um propósito por dia
+      description: Em cinco dias de escola, escreva de manhã um propósito para o seu celular. À noite, marque se você o cumpriu.
+  - id: y1-m4
+    title: Sua escolha e um adulto do seu lado
+    summary: O adulto a quem você contaria, uma mudança sua e sua primeira medida refeita.
+    badge:
+      title: Sua própria escolha
+      description: Você decidiu o que manter.
+    challenge:
+      title: Uma mudança por sete dias
+      description: Escolha uma mudança, escreva um plano "se-então" para ela e faça uma anotação por dia durante sete dias.

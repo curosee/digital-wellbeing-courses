@@ -1,0 +1,49 @@
+source_hash: 3d4f06a7ca8948b3
+title: Converse com outro adulto sobre o uso de telas
+subtitle: Uma frase de abertura, dois jeitos de escutar, um limite seu e um momento compartilhado
+description: "Um segundo curso para quem se preocupa com outro adulto, como parceiro, filho ou filha adultos, pai, mãe, irmão, irmã ou amigo. Você pratica uma frase de abertura com um fato e um sentimento, dois jeitos de escutar sem conselho, um limite sobre os seus atos e um momento sem telas que vale para vocês dois. A outra pessoa é adulta e decide sobre a própria tela. Se você tem medo dessa pessoa, a primeira aula leva você a buscar ajuda para si. A leitura leva cerca de uma hora. A prática em casa leva de quatro a cinco semanas, e os módulos 1 e 2 podem ficar na mesma semana."
+goals:
+  - Identificar o que deu errado na sua última conversa e escolher um objetivo que uma única conversa consiga alcançar
+  - Abrir uma conversa com um fato, um sentimento seu e uma pergunta
+  - Dizer de volta o que você ouviu e fazer uma pergunta aberta, por duas falas, sem dar conselho
+  - Dizer um limite sobre os seus próprios atos, sem ameaça
+  - Combinar um momento compartilhado sem telas que valha para você também
+  - Dizer para que estas habilidades foram testadas e o que elas não podem prometer
+  - Contar como terminaram suas três últimas conversas e avaliar quão preparado você se sente, no início e de novo no fim
+modules:
+  - id: h2-m1
+    title: Antes de falar
+    summary: Quatro jeitos de uma conversa sobre telas dar errado, e uma primeira frase com um fato, um sentimento e uma pergunta.
+    badge:
+      title: Primeira frase
+      description: Você tem uma frase de abertura com um fato e um sentimento.
+    challenge:
+      title: Uma frase de abertura por dia
+      description: Durante cinco dias, diga uma frase de abertura por dia sobre um assunto pequeno e anote no papel as suas próprias palavras.
+  - id: h2-m2
+    title: Escute primeiro
+    summary: Dois movimentos que mantêm a outra pessoa falando. Você diz de volta o que ouviu e faz uma pergunta que não consegue responder sozinho.
+    badge:
+      title: Quem escuta
+      description: Você escutou por cinco minutos e não deu nenhum conselho.
+    challenge:
+      title: Cinco minutos de escuta
+      description: Em cinco dias, escute alguém por cinco minutos. Você só diz de volta e pergunta, e depois conta onde aconselhou.
+  - id: h2-m3
+    title: Um limite e um momento compartilhado
+    summary: Um limite sobre os seus próprios atos, e um momento compartilhado sem telas que vale para vocês dois.
+    badge:
+      title: Limite claro
+      description: Você disse um limite sobre os seus próprios atos.
+    challenge:
+      title: Um limite ou um momento compartilhado
+      description: Durante sete dias, mantenha um limite sobre os seus próprios atos ou um momento compartilhado sem telas. Você anota o que fez, não o que a outra pessoa fez.
+  - id: h2-m4
+    title: O que estas habilidades podem prometer
+    summary: Para que as habilidades de escuta foram testadas, uma conversa planejada de dez minutos e um olhar para trás.
+    badge:
+      title: Uma conversa calma
+      description: Você teve uma conversa planejada e a encerrou na hora.
+    challenge:
+      title: Uma conversa de dez minutos com uma regra para parar
+      description: Em até sete dias, tenha uma conversa planejada de dez minutos. Você diz sua frase de abertura, escuta por duas falas e para na hora.
