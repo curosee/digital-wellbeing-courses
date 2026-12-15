@@ -1,0 +1,50 @@
+source_hash: 084c86581269cf53
+title: Mettre en place les règles, les appareils et les routines
+subtitle: Un accord, des réglages sur chaque appareil, une fin calme et des appareils hors des chambres
+description: "Un deuxième cours pour les parents et adultes qui s'occupent d'un enfant de 0 à 17 ans. Vous mettez en place six choses, une à la fois : une règle avec sa raison, un accord d'une page, sa revue chaque semaine, les réglages de chaque appareil, une façon de finir le temps d'écran, et les appareils hors des chambres la nuit. Chaque leçon finit par une chose à faire. La lecture prend environ une heure. Les tâches prennent environ quatre semaines, un module par semaine, avec sept jours d'essai par module. Les réglages du module 2 peuvent partager une semaine avec l'accord."
+goals:
+  - Dire une règle d'écran en trois parties, avec l'envie de votre enfant, la limite et une raison
+  - Écrire un accord d'une page avec cinq règles au plus, dont une pour vous
+  - Faire chaque semaine un point de dix minutes
+  - Faire six réglages sur l'appareil de votre enfant, avec votre enfant
+  - Donner à chaque enfant un profil sur un appareil partagé
+  - Finir le temps d'écran avec les quatre mêmes étapes chaque jour, et compter les fins calmes avant et après
+  - Pendant sept nuits, faire charger dans un même endroit, loin des lits, chaque appareil qui participe
+  - Compter combien des six mises en place sont faites chez vous, au début puis de nouveau à la fin
+modules:
+  - id: p2-m1
+    title: Des règles qui tiennent
+    summary: Dire une règle avec sa raison, écrire ensemble un accord d'une page, et le vérifier au bout de sept jours.
+    badge:
+      title: Accord écrit
+      description: Votre famille a écrit un accord et l'a vérifié au bout de sept jours.
+    challenge:
+      title: Sept jours avec l'accord
+      description: Tenez un accord de cinq règles au plus pendant sept jours, marquez chaque règle chaque soir, et faites un point de dix minutes le jour 7.
+  - id: p2-m2
+    title: Des appareils réglés
+    summary: Des réglages sur l'appareil personnel d'un enfant et sur les appareils partagés, faits avec votre enfant et dits ouvertement.
+    badge:
+      title: Réglages faits
+      description: Vous avez passé en revue les réglages de chaque appareil que votre enfant utilise, avec votre enfant.
+    challenge:
+      title: Sept jours avec un nouveau réglage
+      description: Gardez pendant sept jours un réglage que votre enfant a choisi avec vous, et comptez les jours sur papier.
+  - id: p2-m3
+    title: Finir le temps d'écran
+    summary: Une seule façon de finir le temps d'écran chaque jour, et une discussion calme pour un conflit qui revient.
+    badge:
+      title: Voix posée
+      description: Vous avez fini le temps d'écran de la même façon pendant sept jours.
+    challenge:
+      title: Sept fins calmes
+      description: Finissez le temps d'écran avec les quatre mêmes étapes pendant sept jours. Votre enfant colle un autocollant chaque jour où les étapes ont été faites, et vous écrivez dessous calme ou pas calme.
+  - id: p2-m4
+    title: Le sommeil
+    summary: Ce sur quoi un groupe d'experts s'est accordé en 2024 au sujet des écrans et du sommeil, et sept nuits avec les appareils loin des lits.
+    badge:
+      title: Nuits tranquilles
+      description: Les appareils ont passé sept nuits à un même endroit loin des lits.
+    challenge:
+      title: Sept nuits avec les appareils hors des chambres
+      description: Pendant sept nuits, faites charger dans un même endroit, loin des lits, chaque appareil qui participe, le vôtre aussi, et écrivez un chiffre chaque matin.

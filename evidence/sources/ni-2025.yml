@@ -1,0 +1,18 @@
+id: ni-2025
+type: review
+citation: "Ni N, Ahrari S, Zaremohzzabieh Z, Zarean M, Roslan S. (2025). A meta-analytic study of partner phubbing and its antecedents and consequences. Frontiers in Psychology, 16, 1561159."
+url: https://doi.org/10.3389/fpsyg.2025.1561159
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 52 studies (58 samples), 19,698 adults in romantic relationships, from about 20 countries including the USA, China, Türkiye, Pakistan, Germany and the UK. Mean ages of samples mostly between about 19 and 46. Most studies were cross-sectional surveys in which a person rated how much their partner uses a phone in their company (partner phubbing)."
+finding: "People who reported more partner phubbing reported lower relationship satisfaction (pooled Fisher rz = -0.219, 95% CI -0.26 to -0.175, 30 samples, 9,040 people), lower marital satisfaction (rz = -0.264), lower intimacy quality (rz = -0.267), less felt responsiveness from the partner (rz = -0.292), more jealousy (rz = 0.289) and more conflict (rz = 0.573, 95% CI 0.228 to 0.918, 7 samples). The link with life satisfaction was not significant."
+limits: "Correlations, mostly from cross-sectional self-report surveys; the authors say this prevents causal conclusions about whether phubbing damages relationships. An unhappy partner may also notice or report the phone more. The conflict estimate rests on 7 samples and has a very wide interval. Clinical or vulnerable groups are scarcely studied."
+extracts:
+  - "Pphubbing was negatively related to relationship satisfaction (rz = −0.219, 95% CI [−0.26, −0.175], p < 0.001)"
+  - "positively related to conflict (rz = 0.573, 95% CI [0.228, 0.918], p = 0.001)"
+  - "the predominance of cross-sectional designs prevents causal conclusions about whether Pphubbing damages relationships"
+supports:
+  - "A 2025 meta-analysis of 52 studies and about 19,700 adults found that people who say their partner often turns to a phone during shared time report somewhat lower satisfaction with the relationship. The link is small to moderate."
+  - "In the same meta-analysis, more phone use by a partner during shared time was linked with more conflict about it, more jealousy and a weaker sense that the partner is responsive."
+  - "Most of these studies are single surveys. They show a link, not that the phone caused the dissatisfaction. It may run both ways."
+notes: "Publication date 13 May 2025. 'Pphubbing' is the paper's short form of partner phubbing (snubbing a partner by looking at a phone). Effect sizes are Fisher z-transformed correlations. Culture moderated some results (relationship satisfaction -0.250 in Western versus -0.176 in Eastern samples). The page reads the media-addiction antecedent as 0.492 in the abstract and 0.495 in the results; not used here."

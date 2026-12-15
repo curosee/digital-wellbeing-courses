@@ -1,0 +1,18 @@
+id: loid-2020
+type: study
+citation: "Loid K, Täht K, Rozgonjuk D (2020). Do pop-up notifications regarding smartphone use decrease screen time, phone checking behavior, and self-reported problematic smartphone use? Evidence from a two-month experimental study. Computers in Human Behavior, 102, 22-30. Read as the abstract."
+url: https://doi.org/10.1016/j.chb.2019.08.007
+opened: abstract
+opened_on: 2026-12-14
+population: "73 people (mean age 26.5 years, SD 8.5; 82% women), randomly assigned to three groups: control, tracking with notifications, or tracking only. Both tracking groups used an app that logged their phone use for three weeks. The notification group was then given its own data and set the app to send notices based on its personal use patterns for the next month. Two months in all."
+finding: "Contrary to what the authors expected, notices about excessive use, built on the person's own tracked use, did not lower screen time, the number of phone checks, or self-reported problematic smartphone use."
+limits: "Only the abstract was read: no effect sizes, and the country and recruitment are not stated there. Small sample (73 across three groups), mostly women, adults. A small study can miss a real but small effect. It tests tracking plus automatic notices, not a written diary and not a planned review of the log with a goal."
+extracts:
+  - "The effective sample comprised 73 people (age M = 26.5, SD = 8.5; 82% women) who were randomly assigned"
+  - "Then, active and passive experimental group used a smartphone use tracking application for three weeks."
+  - "Contrary to our expectations, notifications regarding excessive smartphone use did not lower self-reported PSU,"
+  - "nor participants' screen time or the frequency of phone-checking behavior."
+supports:
+  - "In a small 2020 trial with 73 adults, people who tracked their phone use and then got notices based on their own use did not cut their screen time or check their phones less."
+  - "The trial was small, so it could have missed a small effect."
+notes: "Abstract read from the British Library's legal deposit catalogue record (https://eld.bl.uk/catalog/100094507754_0x000001); the publisher's full text was not opened. PSU = problematic smartphone use. For question 4.3 read with harkin-2016 (keeping track helps with health goals in general) and with the self-monitoring group of Zimmermann and Sobolev 2023 (card owned by cluster 3). One small null trial: do not turn it into 'tracking does not work'."

@@ -1,0 +1,50 @@
+source_hash: eac3e31ffaafa532
+title: Mantén tus cambios en marcha
+subtitle: Vuelve a empezar después de un tropiezo, afronta lo difícil de más de una forma y acuerda con otras personas una regla para el móvil
+description: Un tercer curso para personas adultas que ya han cambiado algo en su propio uso de pantallas. Los cambios se desgastan. Cuentas cuáles de tus cambios siguen en pie, eliges entre un descanso completo y una reducción duradera, miras qué tapa una sesión larga cuando tienes el ánimo bajo o sientes soledad, vuelves a empezar después de un tropiezo y propones una regla para el móvil a alguien con quien compartes tiempo. La lectura lleva más o menos una hora. Las tareas en casa llevan de cuatro a cinco semanas, más o menos un módulo por semana. En cada módulo, las dos primeras tareas llevan unos minutos y caben en la semana de su tarea de siete días.
+goals:
+  - Contar cuáles de tus cambios siguen en pie y valorar hasta qué punto confías en poder volver a empezar, al principio y otra vez al final
+  - Elegir entre un descanso completo y una reducción duradera, con un motivo
+  - Marcar tus cambios en papel durante siete días, con una forma de retomarlos después de un día sin marcas
+  - Nombrar el sentimiento que hay debajo de una sesión larga de pantalla
+  - Decidir qué llevas a una persona, y no solo a un chatbot
+  - Probar tres opciones para un mismo sentimiento, y que una de ellas sea una persona
+  - Nombrar el pensamiento que sigue a un tropiezo, y contar lo que pasó en tres frases
+  - Proponer una regla para el móvil en un tiempo compartido, y ponerla a prueba en común
+modules:
+  - id: s3-m1
+    title: Por qué los cambios se desgastan
+    summary: Cuáles de tus cambios siguen en pie, qué encontraron los ensayos sobre un descanso completo y una reducción duradera, y siete días de marcas con una forma de retomar.
+    badge:
+      title: Sigue en pie
+      description: Anotaste tus cambios durante siete días.
+    challenge:
+      title: Siete días de marcas en papel
+      description: Cada noche, durante siete días, marca los cambios que se cumplieron. Después de un día sin marcas, escribe «retomo» en la línea siguiente y sigue.
+  - id: s3-m2
+    title: Cuando la pantalla tapa otra cosa
+    summary: El sentimiento que hay debajo de una sesión larga, lo que se sabe de los chatbots como compañía, y siete días con más de una forma de afrontarlo.
+    badge:
+      title: Más de una forma
+      description: Probaste tres opciones para un mismo sentimiento.
+    challenge:
+      title: Siete días, un sentimiento, tres opciones
+      description: Escribe tres opciones para un mismo sentimiento, y que una de ellas sea una persona. Durante siete días, marca cuál elegiste y cómo te sentiste media hora después.
+  - id: s3-m3
+    title: Tropezar y volver a empezar
+    summary: La diferencia entre un tropiezo y una vuelta al patrón de antes, tres frases para contar lo que pasó, y una versión pequeña de cada cambio para los días difíciles.
+    badge:
+      title: Otra vez en marcha
+      description: Pasaste siete días sin ningún día en blanco.
+    challenge:
+      title: Siete días sin ningún día en blanco
+      description: Escribe una versión completa, una reducida y una de reinicio de un mismo cambio. Durante siete días, escribe cada día qué versión mantuviste.
+  - id: s3-m4
+    title: Las demás personas y el largo plazo
+    summary: Las palabras para proponer una regla para el móvil en un tiempo compartido, cinco ratos compartidos para ponerla a prueba, y tus primeros números, medidos otra vez.
+    badge:
+      title: Tiempo compartido
+      description: Mantuviste cinco ratos compartidos sin móviles.
+    challenge:
+      title: Cinco ratos compartidos sin móviles
+      description: Mantén cinco comidas o paseos sin móviles, con alguien que lo aceptó. Si vives solo o sola, planea cinco encuentros con alguien.

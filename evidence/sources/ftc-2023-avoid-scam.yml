@@ -1,0 +1,21 @@
+id: ftc-2023-avoid-scam
+type: guideline
+citation: "Federal Trade Commission. (2023). How To Avoid a Scam. Consumer Advice, consumer.ftc.gov, July 2023."
+url: https://consumer.ftc.gov/articles/how-avoid-scam
+opened: full
+opened_on: 2026-12-14
+population: "Official consumer guidance from the United States Federal Trade Commission, for the general public (English language area)."
+finding: "The FTC names four signs of a scam: scammers pretend to be from an organisation you know; they say there is a problem or a prize; they pressure you to act immediately; they tell you to pay in a specific way. Its advice: block unwanted calls and texts; do not give personal or financial information in response to a request you did not expect; resist the pressure to act immediately; know how scammers tell you to pay; stop and talk to someone you trust. To check a request, contact the organisation through a website you know is trustworthy, or look up its phone number."
+limits: "Guidance, not a study: it does not report tests of whether these steps reduce losses. Written for the United States; payment methods and reporting bodies differ by country."
+extracts:
+  - "Scammers PRETEND to be from an organization you know."
+  - "Scammers PRESSURE you to act immediately."
+  - "Scammers want you to act before you have time to think."
+  - "Don't give your personal or financial information in response to a request that you didn't expect."
+  - "Stop and talk to someone you trust."
+supports:
+  - "The US Federal Trade Commission lists four signs of a scam: someone pretends to be from an organisation you know, says there is a problem or a prize, presses you to act at once, and tells you to pay in a specific way."
+  - "The FTC advises people to resist pressure to act at once, because scammers want you to act before you have time to think."
+  - "The FTC advises checking a request by contacting the organisation yourself, through a website you know is real or a phone number you look up, not through the contact details in the message."
+  - "The FTC advises stopping to talk to someone you trust before doing anything else."
+notes: "Example for the English language area. Matching guidance in other language areas: cybermalveillance-2024-faux-conseiller (French), incibe-2026-familiar-en-apuros (Spanish), sama-2020-financial-fraud (Arabic). For steps after paying see ftc-2026-if-scammed."

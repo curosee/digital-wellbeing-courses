@@ -1,0 +1,20 @@
+id: garea-2021
+type: review
+citation: "Garea SS, Drummond A, Sauer JD, Hall LC, Williams MN. (2021). Meta-analysis of the relationship between problem gambling, excessive gaming and loot box spending. International Gambling Studies, 21(3), 460-479. Read as the abstract."
+url: https://doi.org/10.1080/14459795.2021.1914705
+opened: abstract
+opened_on: 2026-12-14
+population: "Meta-analysis of 15 studies on loot box spending and problem gambling, and 7 studies on loot box spending and excessive gaming. Only the abstract was read (bibliographic record on IDEAS/RePEc); the open copy in the university repository refused automated reading. Ages and countries of the samples are not in the abstract."
+finding: "Loot box spending had a small-to-moderate positive correlation with gambling symptoms, r = 0.26 (r = 0.37 after a trim-and-fill correction), and with excessive gaming, r = 0.25. The authors call the link with gambling symptoms small, replicable and potentially clinically relevant, and at least as large as the link with excessive gaming symptoms."
+limits: "Abstract only. A correlation between two things measured at one time: it cannot show whether loot box spending leads to gambling problems, or people with gambling problems spend more on loot boxes, or both share a cause. r = 0.26 is a small-to-moderate link: most people who buy loot boxes do not have gambling problems. The abstract does not say whether any of the samples were children."
+extracts:
+  - "We found significant small-to-moderate positive correlations between loot box spending and gambling symptomology,"
+  - " r = 0.26 (r = 0.37 using Trim and Fill), and excessive gaming, r = 0.25."
+  - "Our results suggest a small, but replicable and potentially clinically relevant, relationship"
+  - "Loot boxes are purchasable randomized rewards contained in some video games."
+supports:
+  - "Loot boxes are random rewards that can be bought in some video games."
+  - "A 2021 analysis of 15 studies found that people who spend more on loot boxes tend to report more symptoms of problem gambling; the link was small to moderate (r = 0.26)."
+  - "The same analysis found a link of similar size between loot box spending and excessive gaming."
+  - "These studies show a link, not a cause."
+notes: "Answers 9.11 (size of the link) with spicer-2021 (r = 0.27). The last 'supports' sentence is our reading of the design (correlations); the abstract itself does not discuss cause, spicer-2021 and palmer-2025 do. The quotes are pieces of abstract sentences as returned by the page reader."

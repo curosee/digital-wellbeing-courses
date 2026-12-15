@@ -1,0 +1,15 @@
+id: rixen-2023
+type: study
+citation: "Rixen JO, Meinhardt L-M, Glöckler M, Ziegenbein M-L, Schlothauer A, Colley M, Rukzio E, Gugenheimer J (2023). The Loop and Reasons to Break It: Investigating Infinite Scrolling Behaviour in Social Media Applications and Reasons to Stop. Proceedings of the ACM on Human-Computer Interaction, 7(MHCI), Article 228. Read as the abstract."
+url: https://doi.org/10.1145/3604275
+opened: abstract
+opened_on: 2026-12-14
+population: "46 participants in a one-week field study, run by researchers at Ulm University and TU Darmstadt (Germany). An app on each participant's phone recorded when five social media apps with endless feeds were opened and closed (6,605 app sessions) and triggered 1,064 short questionnaires when a session ended. Ages and country of the participants are not in the part read."
+finding: "The abstract reports that most of the reasons people gave for ending a social media session were not about the app but about what was going on around them. The authors argue that tools meant to help people stop should take the person's situation into account, not only the app."
+limits: "Only the abstract and introduction were read, so no numbers on session length or regret are given here. 46 participants, one week, self-reported reasons. It is a field study of people's own use, not an experiment: it did not compare an endless feed with a paged feed."
+extracts:
+  - "Based on a one-week-long field study (N=46), we unfolded and categorized general reasons for leaving social media and related those to IS."
+  - "most reasons to break SM sessions were not related to the app but the user’s general context."
+supports:
+  - "In a one-week field study of 46 people in 2023, most of the reasons people gave for ending a social media session came from their surroundings, not from the app."
+notes: "For question 1.5, as background only; it does not compare feed designs. 'IS' is the paper's abbreviation for infinite scrolling and 'SM' for social media. Open-access PDF read (first two pages): https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.100/1-hci/hci-paper/2023/4-TheLoopAndHowToBreakIT.pdf . Full text is available there if a lesson needs the session figures."

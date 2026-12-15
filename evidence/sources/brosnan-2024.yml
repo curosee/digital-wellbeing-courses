@@ -1,0 +1,22 @@
+id: brosnan-2024
+type: study
+citation: "Brosnan B, Haszard JJ, Meredith-Jones KA, Wickham SR, Galland BC, Taylor RW. (2024). Screen Use at Bedtime and Sleep Duration and Quality Among Youths. JAMA Pediatrics, 178(11), 1147-1154. Read as the abstract."
+url: https://doi.org/10.1001/jamapediatrics.2024.2914
+opened: abstract
+opened_on: 2026-12-14
+population: "79 healthy young people aged 11 to 14.9 years (mean age 12.9; 47 male) in Dunedin, New Zealand, studied at home from March to December 2021."
+finding: "Screen use was filmed by wearable or fixed cameras from 2 hours before bedtime until the young person first tried to sleep, on 4 non-consecutive nights; sleep was measured by wrist-worn accelerometers. All but 1 of the 79 used a screen before bed. Screen use in the 2 hours before bed had no association with most measures of sleep that night. Screen time once in bed was associated with less sleep: 3 minutes less total sleep for every 10 minutes of screen time in bed (95% CI, -6 to -1). In bed, every 10 minutes of interactive screen use was associated with 9 minutes less sleep (95% CI, -16 to -2) and passive use with 4 minutes less (95% CI, -7 to 0). Every 10 minutes of gaming was associated with 17 minutes less sleep (95% CI, -28 to -7), and nights with multitasking with 35 minutes less (95% CI, -67 to -4). All types of screen time were associated with later sleep onset, especially interactive use (10 minutes later for every additional 10 minutes; 95% CI, 4 to 16)."
+limits: "Only the abstract was read. 79 young people in one city in New Zealand, 4 nights each. Observational: it shows what went together on the same night, not that the screen caused the shorter sleep (a young person who cannot sleep may pick up a phone). Wide confidence intervals, especially for multitasking. Being filmed may change behaviour."
+extracts:
+  - "Screen use in the 2 hours before bed had no association with most measures of sleep health that night (eg, mean difference in total sleep time, 0 minutes [95% CI, -3 to 20 minutes] for every 10 minutes more total screen time)."
+  - "Every 10 minutes of additional screen time in bed was associated with shorter total sleep time (mean difference, -3 minutes; 95% CI, -6 to -1 minute)."
+  - "The mean difference in total sleep time was -9 minutes (95% CI, -16 to -2 minutes) for every 10 minutes of interactive screen use and -4 minutes (95% CI, -7 to 0 minutes) for passive screen use."
+  - "These findings suggest that current sleep hygiene recommendations to restrict all screen time before bed seem neither achievable nor appropriate."
+supports:
+  - "A 2024 study in New Zealand filmed the evenings of 79 young people aged 11 to 14 and measured their sleep with a wrist device."
+  - "Screen use in the two hours before bed was not linked with most measures of sleep that night."
+  - "Screen use once in bed was linked with less sleep that night: about 3 minutes less for every 10 minutes on a screen in bed."
+  - "In bed, interactive use such as gaming was linked with more lost sleep than passive use such as watching: about 9 minutes less against about 4 minutes less for every 10 minutes."
+  - "Using several screens or doing several things at once in bed was linked with less sleep that night."
+  - "The authors concluded that telling young people to avoid all screens before bed seems neither achievable nor appropriate."
+notes: "Repeated-measures cohort; night-by-night mixed-effects models adjusted for weekends. Abstract opened through Europe PMC (PubMed 39226046). In the abstract, 'interactive' covers gaming and multitasking; the full list of activities coded (10 options) was not read. The first extract is quoted as printed, including the interval '-3 to 20'. Fits with hartstein-2024 (content and timing agreed, light not agreed)."

@@ -1,0 +1,50 @@
+source_hash: 4f2540ef28658f23
+title: Cas difficiles et long terme
+subtitle: L'aide extérieure, l'argent partagé, un proche âgé, une menace, un revers, et le moment où vous en avez fait assez
+description: "Un troisième cours pour les adultes inquiets des écrans, des jeux ou des paris d'un autre adulte. Cette personne décide ; vous décidez de vos mots, de votre argent, de votre aide. Vous proposez une fois une aide extérieure, protégez l'argent commun sans lire son téléphone ni ses comptes, convenez avec un proche âgé d'un pacte anti-arnaque, préparez un plan pour une menace, répondez à un revers, et dites quand c'est assez. La lecture prend environ une heure. Les tâches prennent environ quatre semaines ; par module, la tâche de sept jours peut partager une semaine avec les deux autres."
+goals:
+  - Lister l'aide à votre portée en deux colonnes, l'une pour la personne et l'autre pour vous
+  - Proposer une seule fois une aide extérieure, en trois phrases, et accepter la réponse que vous recevez
+  - Contacter une source d'aide pour vous-même
+  - Mettre en place trois protections de votre propre côté de l'argent que vous partagez, et annoncer chacune ouvertement
+  - Convenir avec un proche âgé que chacun de vous appelle l'autre avant de payer toute personne qui demande de l'argent
+  - Écrire ce que vous dites et ce que vous faites quand une limite est accueillie par une menace
+  - Dire l'une de trois phrases après un revers, le sien ou le vôtre
+  - Compter les portes d'aide que vous pouvez nommer et noter à quel point vous vous sentez seul ou seule face à cela, au début puis de nouveau à la fin, et écrire ce qui est assez pour vous
+modules:
+  - id: h3-m1
+    title: L'aide extérieure
+    summary: Quelle aide existe et ce qu'elle peut promettre, comment la proposer une seule fois, et une porte que vous ouvrez pour vous-même.
+    badge:
+      title: Portes ouvertes
+      description: Vous avez trouvé trois portes et vous en avez ouvert une.
+    challenge:
+      title: Ouvrir une porte pour vous-même
+      description: En sept jours, choisissez trois sources d'aide pour vous-même et contactez-en une.
+  - id: h3-m2
+    title: L'argent, et un proche âgé
+    summary: Des protections que tout le monde connaît, mises en place de votre propre côté de l'argent ou convenues avec un proche âgé.
+    badge:
+      title: Protection au grand jour
+      description: Vous avez mis en place une protection que tout le monde connaît.
+    challenge:
+      title: Une routine au grand jour
+      description: Pendant sept jours, tenez une routine que l'autre personne connaît. Regardez votre propre argent à une heure fixe, ou appelez un proche âgé à une heure convenue.
+  - id: h3-m3
+    title: Les menaces, et les autres
+    summary: Ce que vous dites et faites après une menace, et une phrase simple pour les enfants et les proches qui posent des questions.
+    badge:
+      title: Plan prêt
+      description: Vous avez écrit votre plan de crise.
+    challenge:
+      title: Une phrase commune
+      description: Pendant sept jours, utilisez une phrase convenue avec un autre adulte chaque fois qu'un enfant ou un proche pose des questions.
+  - id: h3-m4
+    title: Les revers et le long terme
+    summary: Des mots pour un revers, une semaine à noter ce qui s'est bien passé, et trois lignes à vous sur ce qui est assez.
+    badge:
+      title: Long terme
+      description: Vous avez écrit ce qui est assez pour vous.
+    challenge:
+      title: Sept jours de ce qui s'est bien passé
+      description: "Chaque jour pendant sept jours, écrivez une chose qui s'est bien passée, et dites-la à la personne en une phrase, sans « mais »."

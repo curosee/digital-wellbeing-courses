@@ -1,0 +1,50 @@
+source_hash: 0d26d7a7ff7b9efc
+title: Lo que puede hacer un docente con las pantallas
+subtitle: Responder a una familia, enviar una hoja a casa, mantener una norma de clase, comunicar una preocupación y tener las noches libres
+description: Un curso para docentes de alumnos de 5 a 18 años, en cualquier país y sistema. Trata de lo que haces tú, sin planes de clase. Cuentas tu semana, encuentras palabras para una familia preocupada o enfadada, envías una hoja a casa, mantienes una norma de clase, comunicas el mismo día una preocupación por un alumno y fijas horarios para los mensajes del centro. Va primero la normativa de tu centro y su protocolo de protección de menores. La lectura lleva una hora y media. Las tareas llevan de cuatro a cinco semanas de clase, un módulo por semana, y las de los módulos 3 y 4 pueden compartir una.
+goals:
+  - Contar tus conversaciones con familias sobre pantallas y cuántas terminaron con un siguiente paso acordado, al principio y otra vez al final
+  - Decir en dos frases qué relacionan los estudios con una norma escolar sobre el móvil, y qué no han demostrado
+  - Decir un reflejo y una pregunta abierta a una familia preocupada, y nombrar el objetivo común antes de la norma con una familia enfadada
+  - Enviar una hoja a casa con una petición y una fecha, y contar cuántas familias la usaron
+  - Mantener una norma de clase durante cinco días de clase con la misma primera respuesta
+  - Pedir a un alumno que explique su trabajo, y decir para una tarea qué uso de la IA se permite
+  - Nombrar a la persona responsable de la protección de menores en tu centro y los pasos que das el mismo día cuando un alumno te preocupa
+  - Leer los mensajes del centro en dos momentos fijos los días laborables
+modules:
+  - id: t1-m1
+    title: Dónde cuenta el esfuerzo de un docente
+    summary: Lo que encontraron los estudios sobre las clases y las normas escolares sobre el móvil, y tu propia semana en números.
+    badge:
+      title: Primera observación
+      description: Contaste cinco días de clase y elegiste por dónde empezar.
+    challenge:
+      title: Cinco días de clase contando con marcas
+      description: Cuenta cuatro cosas en un papel durante cinco días de clase, sin nombres, y elige una tarea por la que empezar.
+  - id: t1-m2
+    title: Trabajar con las familias
+    summary: Palabras para una familia preocupada y para una enfadada, y una hoja que vuelve usada.
+    badge:
+      title: Puente con las familias
+      description: Enviaste algo a casa y preguntaste cómo salió.
+    challenge:
+      title: Una hoja a casa, contada al cabo de una semana
+      description: Envía una hoja con una petición y una fecha, y cuenta el día 7 cuántas familias la usaron, sin nombres.
+  - id: t1-m3
+    title: En tu clase
+    summary: Una norma que puedes mantener, una respuesta al uso de la IA en los deberes y una semana sin pantallas.
+    badge:
+      title: Norma firme
+      description: Mantuviste una norma de clase durante cinco días de clase con la misma primera respuesta.
+    challenge:
+      title: Una norma de clase mantenida durante cinco días de clase
+      description: Di la norma una vez al día, responde a cada incumplimiento de la misma manera y cuenta los avisos con marcas, nunca con nombres.
+  - id: t1-m4
+    title: Momentos difíciles y tu propio tiempo
+    summary: Qué hacer el mismo día cuando un alumno te preocupa, y cómo mantener tus noches libres de mensajes del centro.
+    badge:
+      title: Tiempo propio
+      description: Mantuviste horarios fijos para los mensajes durante cinco días laborables.
+    challenge:
+      title: Horarios de mensajes durante cinco días laborables
+      description: Lee los mensajes del centro en dos momentos fijos durante cinco días laborables, y cuenta con marcas lo que llega fuera de ellos.

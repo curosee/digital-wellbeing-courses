@@ -1,0 +1,24 @@
+id: who-2019-under5
+type: guideline
+citation: "World Health Organization (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age. Geneva: World Health Organization. ISBN 978-92-4-155053-6. Figures read in WHO's news release of 24 April 2019, \"To grow up healthy, children need to sit less and play more\"."
+url: https://www.who.int/publications/i/item/9789241550536
+opened: abstract
+opened_on: 2026-12-14
+population: "Global WHO guideline for children under 5 years (infants under 1, children aged 1 to 2, children aged 3 to 4). Read for this card: WHO's publication page, the front matter and overview of the guideline (Europe PMC bookshelf record), and in full WHO's news release of 24 April 2019 with the 'recommendations at a glance'. The guideline's own recommendation and evidence chapters did not open (WHO's document repository did not answer; the NCBI copy refuses automated reading)."
+finding: "WHO (2019) advises: for infants under 1 year, screen time is not recommended. For 1-year-olds, sedentary screen time (watching TV or videos, playing computer games) is not recommended. For 2-year-olds, and for children aged 3 to 4, sedentary screen time should be no more than 1 hour, and less is better. At every age under 5, when the child is sedentary, reading and storytelling with a caregiver is encouraged. The advice sits inside a 24-hour guideline on activity, sitting and sleep, whose overview says it gives 'the maximum recommended time these children should spend on screen-based sedentary activities' and does not address how to achieve it. WHO says the guidelines were developed from the best available evidence, expert consensus and considerations of values, acceptability, feasibility and equity."
+limits: "The figures are about sedentary screen time in a guideline on movement and sleep, not about content, learning or video calls. How WHO graded this evidence could NOT be confirmed on a page opened for this card: the label 'strong recommendations, very low quality evidence' was seen only in a search result, so it is not an extract here and a lesson must not quote it from this card. Under 5 only; WHO gives no number from age 5."
+extracts:
+  - "Screen time is not recommended."
+  - "For 1-year-olds, sedentary screen time (such as watching TV or videos, playing computer games) is not recommended."
+  - "For those aged 2 years, sedentary screen time should be no more than 1 hour; less is better."
+  - "Sedentary screen time should be no more than 1 hour; less is better."
+  - "When sedentary, engaging in reading and storytelling with a caregiver is encouraged."
+  - "The guidelines do not address how these durations of activity, sedentary time or sleep should be achieved."
+supports:
+  - "WHO (2019) does not recommend screen time for infants under 1 year."
+  - "WHO (2019) does not recommend sedentary screen time for 1-year-olds."
+  - "WHO (2019) advises no more than 1 hour of sedentary screen time for children aged 2 to 4, and says less is better."
+  - "WHO (2019) encourages reading and storytelling with a caregiver when a young child is sitting still."
+  - "WHO's 2019 figures are part of a guideline on physical activity, sitting and sleep for children under 5."
+  - "WHO's guideline says what the maximum is; it does not say how families should reach it."
+notes: "Matches the `who-2019` entry of content/guidelines/screen-time.yml (all five quotes confirmed against the news release on 2026-12-14). The release does not say 'per day' in the screen-time lines; the guideline covers 'a 24-hour day', so 'a day' is a fair reading, but quote the line as written. News release: https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more . OPEN GAP for question 5.1: the evidence grade. To close it, open the guideline PDF (https://iris.who.int/handle/10665/311664) in a browser and add the exact grading sentence as an extract. Related paper, abstract seen only: Willumsen J, Bull F (2020), J Phys Act Health 17(1):96-100, which says the guidelines used systematic reviews and the GRADE Evidence to Decision framework."

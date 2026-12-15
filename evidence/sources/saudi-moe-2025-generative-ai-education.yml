@@ -1,0 +1,17 @@
+id: saudi-moe-2025-generative-ai-education
+type: guideline
+citation: "Ministry of Education, Kingdom of Saudi Arabia, with the Saudi Data and Artificial Intelligence Authority (SDAIA). (2025). Guide to the use of generative artificial intelligence in general education. Ministry news release, 24 January 2025 (in Arabic). Read through the ministry's news release, not the guide itself."
+url: https://moe.gov.sa/ar/updates-and-media/updates/news1_24012025
+opened: abstract
+opened_on: 2026-12-14
+population: "Not a study. An official guide for general (school) education in Saudi Arabia, addressed to students, teachers and parents."
+finding: "The ministry's news release says the guide aims to raise the quality of education 'ethically and responsibly' while keeping the teacher's central role, to support students' learning and to raise parents' awareness. It has three parts: what generative AI is, how it works and its benefits in education; guidance on using its tools in teaching and learning for students, teachers and parents; and the basics of writing instructions (prompts) for AI tools. The release says the guide also raises awareness of the risks of use. It was aligned with Saudi government guidance and compared with UNESCO, the OECD and countries such as the United States, Australia and New Zealand."
+limits: "Only the ministry's news release was read, not the guide itself. The release states no age limit and no rule on homework or detection; do not attribute any to the guide. One country of the Arabic language area."
+extracts:
+  - "أصدرت وزارة التعليم بالتعاون مع الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)، الدليل الإرشادي لاستخدام الذكاء الاصطناعي التوليدي في التعليم العام"
+  - "موجهة إلى الطلبة والمعلمين وأولياء الأمور لرفع الوعي تجاه آلية عمل الذكاء الاصطناعي التوليدي، وتقديم إرشادات لاستخدام أدواته بشكل أخلاقي ومسؤول"
+  - "بما يكفل المحافظة على دور المعلم المحوري"
+supports:
+  - "Saudi Arabia's Ministry of Education published a guide in January 2025 on using generative AI in schools, written for students, teachers and parents."
+  - "The Saudi ministry says the guide is meant to support ethical and responsible use while keeping the teacher's central role."
+notes: "The Arabic-language example for 10.15. The guide's own PDF is linked from the page and was not opened. No official Persian-language school guidance was found in one search; UNESCO lists a Persian translation of its 2023 guidance (not opened)."

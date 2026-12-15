@@ -1,0 +1,50 @@
+source_hash: 71ee49b2c535e582
+title: "S'inquiéter pour les écrans d'un autre adulte : y voir clair"
+subtitle: Dire ce que vous voyez, savoir ce qui ne peut pas attendre, et faire trois gestes qui vous appartiennent
+description: "Un premier cours pour un adulte qui s'inquiète de l'usage des écrans d'un autre adulte (partenaire, enfant devenu grand, parent, frère, sœur, ami). Cette personne décide pour elle-même : aucune leçon ne demande de la surveiller ni de vérifier son appareil. Vous décrivez ce que vous voyez sans étiquette, vous séparez l'urgent de ce qui peut attendre, vous demandez ce que l'écran lui apporte, et vous prenez soin de votre semaine. La lecture prend environ une heure. Les tâches sont courtes, sur environ quatre semaines ; celles des deux premières leçons tiennent en une journée."
+goals:
+  - Écrire ce que vous voyez sous forme de faits simples, avec un jour et une heure, et sans étiquette
+  - Distinguer ce qui demande de l'aide aujourd'hui d'une inquiétude au long cours, et garder sur papier trois moyens d'obtenir de l'aide
+  - Noter vos propres réactions pendant sept soirs, et essayer une réaction différente
+  - Garder votre hypothèse sur la personne comme une question, et lui demander de vous montrer ce qu'elle aime
+  - Dire quels problèmes d'écran sont des diagnostics, et qui peut en évaluer un
+  - Trier ce qui relève de vous et ce qui relève de l'autre, et faire trois petits gestes qui vous appartiennent
+  - Dire à une personne ce que cela vous coûte, et garder dans votre semaine une chose pour vous
+  - Évaluer votre inquiétude et compter vos bons jours ensemble, au début puis de nouveau à la fin
+modules:
+  - id: h1-m1
+    title: Ce que vous voyez, et ce qui ne peut pas attendre
+    summary: Une description simple à la place d'une étiquette, quatre questions qui distinguent une urgence d'une inquiétude au long cours, et une semaine de notes sur vos propres réactions.
+    badge:
+      title: Regard clair
+      description: Vous avez décrit ce que vous avez vu avec des mots simples, et vous savez ce qui ne peut pas attendre.
+    challenge:
+      title: Une ligne par jour
+      description: Pendant sept soirs, écrivez une ligne sur le moment où l'inquiétude a été la plus forte, et sur ce que vous avez fait. Pendant les trois derniers, essayez une autre façon de réagir.
+  - id: h1-m2
+    title: Ce qui se passe peut-être
+    summary: Ce qu'un écran apporte peut-être à la personne, quels problèmes d'écran sont des diagnostics, et cinq jours pour lui demander de vous montrer.
+    badge:
+      title: Curiosité
+      description: Vous avez demandé qu'on vous montre, et vous avez accepté la réponse.
+    challenge:
+      title: Demander qu'on vous montre
+      description: Pendant cinq jours, demandez à la personne de vous montrer une chose qu'elle aime sur son écran. Acceptez chaque « pas maintenant », et notez ce que vous apprenez.
+  - id: h1-m3
+    title: Votre part et la sienne
+    summary: Ce qui relève de vous, ce qui relève de l'autre, et une invitation facile à refuser.
+    badge:
+      title: Constance
+      description: Vous avez fait trois gestes qui vous appartiennent.
+    challenge:
+      title: Trois petits gestes
+      description: En sept jours, faites une invitation, arrêtez une chose que vous faites, et faites une chose pour vous.
+  - id: h1-m4
+    title: Votre propre semaine
+    summary: Ce que cela vous coûte, une personne qui vous écoute, et une chose que vous gardez pour vous.
+    badge:
+      title: Votre propre semaine
+      description: Vous avez gardé dans votre semaine une chose pour vous.
+    challenge:
+      title: Une chose pour vous
+      description: Trois jours sur sept, à une heure que vous avez fixée, faites une chose que vous faisiez avant.

@@ -1,0 +1,20 @@
+id: hjetland-2025
+type: study
+citation: "Hjetland GJ, Skogen JC, Hysing M, Gradisar M, Sivertsen B. (2025). How and when screens are used: comparing different screen activities and sleep in Norwegian university students. Frontiers in Psychiatry, 16, 1548273."
+url: https://doi.org/10.3389/fpsyt.2025.1548273
+opened: full
+opened_on: 2026-12-14
+population: "45,202 full-time students aged 18 to 28 in higher education in Norway, from a national web survey (Students' Health and Wellbeing Study, February to April 2022). 169,572 students were invited and 59,544 answered, a response rate of 35.1%."
+finding: "Each additional hour of screen time after going to bed was associated with 59% higher odds of reporting symptoms of insomnia (OR = 1.59) and with 24 minutes less sleep. The link was the same for social media as for other screen activities. Independent of time, students who used only social media in bed had lower odds of insomnia and longer sleep than those who did other things or a mix."
+limits: "Cross-sectional and self-reported: one survey at one time. The authors say it shows a relationship and not causal effects, and that students who struggle to sleep may use screens to pass the time or as a sleep aid. Response rate 35.1%. Students in Norway aged 18 to 28, not older adults and not teenagers. It asks about screen use in bed, not about where the phone is kept."
+extracts:
+  - "A one-hour increase of screen time after going to bed was associated with 59% higher odds of having symptoms of insomnia and a reduction in sleep duration of 24 minutes."
+  - "The associations between screen time and sleep outcomes did not differ for social media use versus other activities."
+  - "First, the data are cross-sectional and only demonstrates a relationship between screen time and sleep, and not causal effects."
+  - "The association between time spent on screen activities and sleep may, as mentioned, be based on the fact that those who struggle with sleep use screens as a past-time or a sleep aid."
+supports:
+  - "In a 2022 survey of about 45,000 students aged 18 to 28 in Norway, each extra hour on a screen after going to bed was linked with 24 minutes less sleep."
+  - "Each extra hour on a screen in bed was also linked with 59% higher odds of insomnia symptoms."
+  - "Social media in bed was not linked with worse sleep than other screen activities in bed."
+  - "The survey cannot show which way the link runs. People who cannot sleep may pick up a screen to pass the time."
+notes: "Full text read through Europe PMC (PMC12015757). The abstract gives n=45,202; one sentence in the results says 46,202 and the conclusion says 'almost 40,000'; the card uses the abstract's figure. One author's post was funded by the DAM Foundation, which had no role in the study. Adults, screen use in bed: also exelmans-2016, zhong-2025."

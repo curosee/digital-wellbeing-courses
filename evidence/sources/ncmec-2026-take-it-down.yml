@@ -1,0 +1,25 @@
+id: ncmec-2026-take-it-down
+type: guideline
+citation: "National Center for Missing & Exploited Children (NCMEC) (undated web pages, copyright 2026, opened December 2026). Take It Down: home page, Frequently Asked Questions, and Participating Online Platforms."
+url: https://takeitdown.ncmec.org/
+opened: full
+opened_on: 2026-12-14
+population: "Official description of an image-removal service run by a United States child-protection organisation. For people whose nude, partially nude or sexually explicit image or video was taken when they were under 18; the FAQ says it can be used anywhere in the world. Not a study; no outcome data."
+finding: "Take It Down is a free service of NCMEC. The person selects the image or video on their own device; the tool creates a 'hash' (a digital fingerprint) of it; the image stays on the device and is not uploaded; only the hash goes to NCMEC, which shares its hash list with platforms that have agreed to scan their public or unencrypted services and can then remove matches. The person can stay anonymous and gives no name. People who were under 18 when the image was taken can use it even if they are adults now; images taken at 18 or older go to a different service (stopncii.org). The FAQ says not to download the image or have someone send it in order to submit it. Limits stated by the service: it does not work on encrypted platforms; it works only on participating platforms; it will not prevent upload on other sites; platforms may have limited ability to remove content already posted; the user is not told whether a match is found. The participants page listed 25 companies on the day it was opened, among them Facebook, Instagram, Threads, Snap Inc., TikTok, YouTube and yubo. The site's language menu listed 38 languages, including English, French, Spanish and Arabic; Persian was not in the menu."
+limits: "The service describes itself; the pages give no figures on how many images were removed or how often it works. The list of participating platforms and of languages changes over time (checked 2026-12-14). The pages print a phone number that a lesson must not repeat. The legal sentence in the FAQ is general ('in some jurisdictions') and is not legal advice for any country."
+extracts:
+  - "Take It Down is a free service that can help you remove or stop the online sharing of nude, partially nude, or sexually explicit images or videos taken of you when you were under 18 years old."
+  - "Take It Down is a service provided by the National Center for Missing & Exploited Children."
+  - "Your image or video remains on your device and is not uploaded."
+  - "No, if you’re under age 18, anywhere in the world and appear in nude, partially nude, or sexually explicit images that may have been shared online, you can use this service."
+  - "No! Do not download or share any nude, partially nude or sexually explicit image or video in order to submit to Take It Down."
+  - "Please note the image and video hashing technology used for this service will not work on encrypted platforms or surfaces."
+  - "No, while participating online platforms will be able to scan for your image or video on their public or unencrypted services, this will not prevent the content from being uploaded on other sites."
+supports:
+  - "Take It Down is a free service run by the US National Center for Missing & Exploited Children for nude or sexual images taken when the person was under 18. Its FAQ says it can be used anywhere in the world."
+  - "The service makes a digital fingerprint of the image on the person's own device. The image itself stays on the device and is not uploaded, and the person does not have to give a name."
+  - "Platforms that take part can use the fingerprint to find and remove copies on their public or unencrypted services."
+  - "The service says it does not work on encrypted platforms and cannot stop the image being uploaded on sites that do not take part."
+  - "The service tells users not to download the image or ask someone to send it to them in order to use the tool."
+  - "On 14 December 2026 the Take It Down site was offered in 38 languages, including English, French, Spanish and Arabic, but not Persian."
+notes: "Answers 8.5 for the worldwide tool. UK guidance (card ukcis-2024-sharing-nudes), the UK police page (nca-ceop-2026-fmse-parents) and UNICEF (unicef-2026-sextortion) all point to this tool. A lesson names it as an example of an official service, not as a guarantee: the service itself says removal is limited to participating, unencrypted platforms."

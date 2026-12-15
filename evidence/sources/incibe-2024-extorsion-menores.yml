@@ -1,0 +1,19 @@
+id: incibe-2024-extorsion-menores
+type: guideline
+citation: "Instituto Nacional de Ciberseguridad (INCIBE), sección Menores (2024). ¿Cómo actuar frente a casos de extorsión a menores? Blog, fecha de publicación 23/05/2024."
+url: https://www.incibe.es/menores/blog/como-actuar-frente-casos-de-extorsion-menores
+opened: full
+opened_on: 2026-12-14
+population: "Advice article in Spanish from Spain's national cybersecurity institute (a public body under the Spanish government), section for minors and families. Not a study. Most of the article is about sextortion that uses malware."
+finding: "The article explains that blackmailers often threaten to send intimate content to the victim's contacts, demand new content or demand a payment 'with which they promise to stop' the sharing, and that they often pretend to have switched on a webcam or to hold intimate material when they do not. Its advice to minors: do not give in to blackmail; even when the blackmailer really has intimate content, giving in does not guarantee that the extortion ends; ask a trusted adult for help and use the institute's free and confidential help line. Prevention advice covers privacy settings, passwords and not opening links or files from strangers."
+limits: "A short advice article focused on malware; it gives no ordered list of first steps for a family and nothing on evidence, police reports or image removal (see incibe-2026-sexting for those). No data. The help line is named by its phone number, which a lesson must not print."
+extracts:
+  - "Recuerda, no cedas a chantajes."
+  - "En el caso de que, sí dispongan de contenido íntimo, recuerda que acceder a sus peticiones no garantiza que la extorsión acabe."
+  - "También es habitual que intenten hacer creer al menor que han activado su cámara web y que poseen material íntimo, aun siendo mentira"
+  - "Siempre que lo necesites, pide ayuda a una persona adulta de confianza"
+supports:
+  - "Spain's national cybersecurity institute (INCIBE) tells minors not to give in to blackmail, and says that doing what the blackmailer asks does not guarantee that the extortion ends."
+  - "INCIBE warns that blackmailers often claim to have switched on a webcam or to hold intimate material when this is not true."
+  - "INCIBE advises a minor to ask a trusted adult for help."
+notes: "Spanish-language example for 8.3. For the steps a Spanish family is advised to take when an image is circulating, see incibe-2026-sexting; for the Spanish regulator's removal channel, see aepd-2026-canal-prioritario."

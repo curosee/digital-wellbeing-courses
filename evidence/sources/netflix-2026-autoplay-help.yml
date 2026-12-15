@@ -1,0 +1,20 @@
+id: netflix-2026-autoplay-help
+type: report
+citation: "Netflix Help Center (page read 14 December 2026). How to autoplay the next episode; and How to turn preview autoplay on or off. Netflix, Inc."
+url: https://help.netflix.com/en/node/121518
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. Two help pages of one streaming service, given as an example of a maker's own instructions. English pages, read on 14 December 2026. The pages show no date and no app version."
+finding: "The service has two separate autoplay switches, each set per profile: 'Autoplay Next Episode' and 'Autoplay Previews'. In the mobile app (Android, iPhone, iPad) the path given is: My Netflix, the profile name, Manage Profiles, choose the profile, then the switch. In a web browser: Account, Profiles, choose a profile, Playback settings, then the switch. The pages say the change is saved automatically and that a device may need a refresh (switch profile and back, or sign out and in) before it applies. The pages do not describe changing the setting from a TV app and say nothing specific about children's profiles."
+limits: "A maker's help page, not evidence of any effect. It describes where the switch is on the date read; menus change, and the page gives no version number. It does not say what the default is. Whether switching it off changes viewing is a separate question (see schaffner-2025, adults only)."
+extracts:
+  - "You can set Netflix to automatically play the next episode in a series."
+  - "Toggle the switch next to Autoplay Next Episode"
+  - "Your preference will update automatically. You may need to refresh your device to pick up the updated settings."
+  - "To help you find your next show or movie, you can set Netflix to play previews automatically."
+  - "Toggle the switch next to Autoplay Previews"
+supports:
+  - "On Netflix, for example, autoplay of the next episode can be switched off for each profile, in the profile settings of the app or under Playback settings on the website (help page checked 14 December 2026)."
+  - "The same service has a second switch for previews that play by themselves."
+  - "The help page says a device may need a refresh before the change applies."
+notes: "Dated check for question 1.11. Named as an example, not a recommendation. Previews page: https://help.netflix.com/en/node/2102 (the last two extracts are from it). Re-check before publication; paths are as written on the date read. Other streaming services were not checked: one help page (Prime Video) did not load and others were not tried within the budget."

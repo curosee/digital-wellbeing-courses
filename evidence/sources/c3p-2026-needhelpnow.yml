@@ -1,0 +1,24 @@
+id: c3p-2026-needhelpnow
+type: guideline
+citation: "Canadian Centre for Child Protection (C3P) (undated web pages, copyright 2026, opened December 2026). NeedHelpNow.ca: home page (Getting help; Regaining control of the situation) and Removing a sexual picture/video."
+url: https://needhelpnow.ca/en/
+opened: full
+opened_on: 2026-12-14
+population: "Advice site of a Canadian child-protection organisation for young people harmed online or worried that a nude or abusive image of them under 18 is being shared. Not a study. The page links to a French version, which was not opened."
+finding: "The site gives young people numbered steps: 1 do not respond (stopping contact is described as the most effective way to reduce harm; with threats or blackmail, tell a safe adult as soon as possible); 2 save the messages by screenshot before stopping contact, and avoid re-reading them; 3 report to the app or to Cybertip.ca; 4 delete and block the person, and ask close friends to do the same; 5 tell a safe adult such as a parent, teacher or school counsellor; 6 review and adjust privacy settings (the page says some apps let you limit who can search for you, who can send you friend or follow requests, and who can send you messages); 7 if other accounts make contact, do not engage, keep saving screenshots, block, and speak to a safe adult. It tells a young person who does not feel supported by the first adult to turn to another one. Its removal page warns against services that ask for money, identity documents or access to accounts in return for removing content, and lists direct report routes to large platforms. The organisation's support team sends removal notices to platforms."
+limits: "Advice from one organisation in Canada; no outcome data. The steps are written for sexual-image threats and online sexual violence, not for bullying in general. The pages print phone numbers that a lesson must not repeat. The legal page ('Knowing your rights') was not opened."
+extracts:
+  - "Review and adjust your privacy settings"
+  - "If you get texts, DMs, or if anything is posted about you, do not respond. In the thousands of cases we have seen, responding makes the harassment worse. The most effective way to reduce harm is to stop contact."
+  - "Before you stop contact with the person, screenshot all the messages. Depending on the situation, you may want or need to share them with a safe adult or police."
+  - "Try to avoid going back and reading what you have saved. The more you read the messages, the more distressing things may feel."
+  - "Speak to a safe adult (maybe a parent, teacher, or school counsellor) for support. Adults are there to help you and want to know what’s going on. It is their job to protect you."
+  - "If you’re not feeling reassured or supported by who you tell, consider turning to another safe or supportive adult, like a counsellor at your school, or reach out to our support team."
+  - "You have the right to be safe, supported, and protected."
+supports:
+  - "The Canadian Centre for Child Protection advises a young person not to respond to threats or harassment about an image, and says that in the thousands of cases it has seen, responding makes the harassment worse."
+  - "It advises taking screenshots of all the messages before stopping contact, then reporting to the app, blocking the person and telling a safe adult."
+  - "It tells young people that adults want to know what is going on and that protecting them is the adults' job."
+  - "It advises a young person who does not feel supported by the first adult they tell to turn to another safe adult."
+  - "It warns that a service which asks for money, identity documents or access to your accounts in return for removing an image is a red flag."
+notes: "Useful for 8.2, 8.4 and 8.15 (telling an adult; trying a second adult). The same organisation's sextortion page is card c3p-2026-sextortion."

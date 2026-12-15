@@ -1,0 +1,20 @@
+id: he-2020
+type: study
+citation: "He J-W, Tu Z-H, Xiao L, Su T, Tang Y-X. (2020). Effect of restricting bedtime mobile phone use on sleep, arousal, mood, and working memory: A randomized pilot trial. PLoS ONE, 15(2), e0228756."
+url: https://doi.org/10.1371/journal.pone.0228756
+opened: full
+opened_on: 2026-12-14
+population: "38 college students at a military medical university in Shanghai, China (mean age about 21; 26 men, 12 women), recruited through social media in April 2019. All had poor sleep quality (Pittsburgh Sleep Quality Index above 5) and a habit of using a phone for more than 30 minutes at bedtime. 72 were screened. Randomised: 19 to the intervention, 19 to a control group given no instructions."
+finding: "Students told not to use their phone for 30 minutes before their usual bedtime, for four weeks, fell asleep faster, slept longer and rated their sleep quality better than before. The authors report that sleep latency fell by around 12 minutes and sleep duration rose by around 18 minutes in the intervention group. Pre-sleep arousal fell, and positive mood and working memory scores improved. Sleep was measured by a sleep diary and a questionnaire, not by a device. The phone's bedtime lock was set by the researchers with the phone's screen time function on the Huawei and Apple phones (17 of 19); the other participants were told to switch the phone off. Researchers sent reminders and phoned participants each night to check."
+limits: "A small pilot (38 people) with no sample size calculation. One university in China, young adults, mostly men, all with poor sleep and all willing to cut bedtime phone use. Sleep was self-reported and participants knew which group they were in. The control group got no contact. Compliance was enforced by nightly reminders and calls, which a family at home would not have. The paper reports p values and approximate changes; the tables with group means were not read. Nobody under 18 took part."
+extracts:
+  - "Thirty-eight participants were randomized to either an intervention group (n = 19), where members were instructed to avoid using their mobile phone 30 minutes before bedtime, or a control group (n = 19), where the participants were given no such instructions."
+  - "Sleep latency in the intervention group was reduced by around 12 minutes and sleep duration was increased by around 18 minutes."
+  - "Third, the sample size was small, thus limiting the interpretation of the results."
+  - "However, these results might not be generally applicable to participants who did not agree that phone use around bedtime affects sleep and who lacked motivation to restrict mobile phone use around bedtime."
+supports:
+  - "In a small trial in China in 2020, 38 college students who slept badly were split into two groups. Half were told to stop using their phone 30 minutes before bed for four weeks."
+  - "The students who stopped fell asleep around 12 minutes sooner and slept around 18 minutes longer, by their own sleep diaries."
+  - "This was a small pilot trial in university students who already slept badly and wanted to change. It was not a trial in teenagers."
+  - "In the trial, researchers set a bedtime lock on most of the phones and called each night to check. The students did not do it alone."
+notes: "Randomised pilot trial; mixed ANOVA, group x time interaction significant for sleep latency, sleep duration and PSQI. Between-group post-test p = 0.049 for sleep latency, p < 0.01 for PSQI; the sleep duration change was significant within the intervention group (p = 0.035). The abstract and discussion say four weeks; one sentence in the methods says 'a week's trial' and the diary covered one week before and one week after. Funded by a Chinese military mental health research programme and the National Natural Science Foundation of China. For trials in under-18s see bartel-2019 and perrault-2019 if those cards exist."

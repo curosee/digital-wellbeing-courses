@@ -1,0 +1,22 @@
+id: unicef-2025-ai-children
+type: guideline
+citation: "UNICEF Innocenti - Global Office of Research and Foresight. (2025). UNICEF Guidance on AI and Children 3.0. UNICEF Innocenti, Florence, December 2025."
+url: https://www.unicef.org/innocenti/reports/policy-guidance-ai-children
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. Guidance for governments and businesses, version 3.0 (December 2025). UNICEF says it was informed by an expert advisory group, a consultation, peer review and a twelve-country UNICEF study with children and caregivers."
+finding: "The guidance sets 10 requirements for child-centred AI (among them: ensure safety for children; protect children's data and privacy). Version 3.0 adds a section on AI companions. It says chatbots must be built with robust safety training, must say openly that they are not human, and should never be intentionally designed to create emotional dependency. It says guardrails are needed to limit access by younger users, that states should consider requiring age assurance where necessary and proportionate, and that chatbots should redirect children who disclose risk of harm to support, with built-in referrals to professional or emergency services. It warns that some chatbots used for mental health support have given dangerous responses in crisis-level conversations. It notes that children are particularly vulnerable to forming attachments to companion apps and to general chatbots with companionship features, and that interactions with chatbots may displace human interaction. It does not call for a ban: a 'To ban or not to ban?' box reports the debate without taking a side. AI literacy should teach children 'that companion apps are not real or capable of human emotion'."
+limits: "Guidance addressed to governments and companies, not advice written for parents or children; it gives no list of things a child should not type. It is a rights-based position, not a test of effects. Its statements about risk rest on the sources it cites (for example Common Sense Media's testing of companion apps), not on new data about harm."
+extracts:
+  - "AI chatbots must be developed with robust supervised safety training, transparently and explicitly disclose that they are not humans and should never be intentionally designed to create emotional dependency."
+  - "Guardrails are needed to limit access by younger users."
+  - "redirect children who disclose risk of harm to support resources. In short, there should be built-in referrals for children who may need professional and/ or emergency services."
+  - "educating children on their rights as users and the limitations of AI technologies – such as that companion apps are not real or capable of human emotion"
+  - "The efforts should help families, caregivers and children reflect on what data children are allowed to share, why, with whom and where, and what AI systems children can use."
+supports:
+  - "UNICEF's 2025 guidance on AI and children says chatbots must say clearly that they are not human and should never be designed on purpose to make a child emotionally dependent."
+  - "UNICEF says chatbots should point a child who discloses a risk of harm towards support, including professional or emergency services."
+  - "UNICEF says children should be taught that companion apps are not real and cannot feel human emotion."
+  - "UNICEF advises that families talk about what data a child is allowed to share, why, with whom and where, and which AI systems the child can use."
+  - "UNICEF's guidance asks for guardrails that limit access by younger users. It reports the debate on banning companions for under-18s without taking a side."
+notes: "Answers 10.4 and part of 10.12. The guidance speaks to governments and businesses; a lesson may quote what UNICEF asks of them and the one sentence addressed to families (what data children are allowed to share). Translations of version 3.0 were not checked; version 2.0 (2021) exists in English, French, Spanish and Arabic."

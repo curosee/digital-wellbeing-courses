@@ -1,0 +1,18 @@
+id: zimmermann-2023
+type: study
+citation: "Zimmermann L, Sobolev M. (2023). Digital Strategies for Screen Time Reduction: A Randomized Field Experiment. Cyberpsychology, Behavior, and Social Networking, 26(1), 42-49. Read as the abstract."
+url: https://doi.org/10.1089/cyber.2022.0027
+opened: abstract
+opened_on: 2026-12-14
+population: "112 participants in a field experiment lasting several weeks. The abstract gives no ages or country; the outcome 'academic performance' indicates students."
+finding: "Preregistered randomized field experiment comparing three groups: a grey screen (called design friction), self-set time limits (called goal setting), and a control group that only monitored its own use. The grey screen led to an immediate, significant reduction in objectively measured screen time compared with control. Self-set limits led to a smaller and more gradual reduction. Reducing use had no immediate effect on subjective wellbeing or on academic performance."
+limits: "Only the abstract was read: no minutes, no ages, no country, no drop-out figures, and nothing on how often limits were overridden. Small sample; several weeks; no information on what happened afterwards. The self-monitoring group was the control, so the abstract says nothing about what self-monitoring does by itself."
+extracts:
+  - "We conducted a pre-registered field experiment (N = 112) over a period of several weeks to test the effectiveness of two widely available digital strategies for screen time reduction."
+  - "The design friction intervention led to an immediate, significant reduction of objectively measured screen time compared with the control condition. Conversely, the goal-setting intervention led to a smaller and more gradual screen time reduction."
+  - "In contrast to the popular belief that reducing screen time has broad benefits, we found no immediate causal effect of reducing usage on subjective well-being and academic performance."
+supports:
+  - "In a 2023 trial with 112 people, turning the phone screen grey cut screen time at once, compared with people who only kept track of their use."
+  - "In the same trial, setting your own time limits also cut screen time, but by less and more slowly."
+  - "Cutting screen time in that trial did not improve wellbeing or study results in the short term."
+notes: "Answers 3.7 at abstract level. Same study as PubMed 36577008 named in the plan. Abstract read through the Europe PMC record (PubMed's own page asked for cookies and was left alone); the journal's full text is behind a subscription. An earlier preprint by the same authors exists on PsyArXiv (doi 10.31234/osf.io/nmgdz, 2020, title mentions 'Digital Nudges'); it was not opened. For plan question 4.3: this abstract cannot support any statement about the effect of self-monitoring, because self-monitoring was the comparison group. For minutes saved by a grey screen use dekker-2024 (about 20 minutes a day, no control group)."

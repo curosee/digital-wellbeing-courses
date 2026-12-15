@@ -1,0 +1,21 @@
+id: zhang-2025
+type: review
+citation: "Zhang J, Zhang Q, Xiao B, Cao Y, Chen Y, Li Y (2025). Parental Technoference and Child Problematic Media Use: Meta-Analysis. Journal of Medical Internet Research, 27, e57636."
+url: https://doi.org/10.2196/57636
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 53 studies with 60 555 participants under 22 years (mean age 13.84 years), searched up to August 2024. 46 studies were cross-sectional and 7 longitudinal. The authors note a predominance of Chinese participants."
+finding: "Parental technoference (a parent's device use interrupting time with the child) was linked with the child's own problematic media use: r = 0.296 (95% CI 0.259 to 0.331). The link was stronger when both parents did it (r = 0.313) than the father only (0.211) or the mother only (0.208), and stronger in cross-sectional studies (r = 0.306) than in longitudinal ones (r = 0.223). The child's age did not change the size of the link."
+limits: "The outcome is the child's problematic media use only, not development, mood or behaviour. Correlations from questionnaire studies, mostly cross-sectional; the authors say this makes causality hard to establish. Most participants were in China. Mean age about 14, so it says little about young children."
+extracts:
+  - "A total of 53 studies with a total of 60,555 participants (mean age of 13.84, SD 1.18 years) were included."
+  - "The meta-analysis identified a significant positive association between parental technoference and child problematic media use (r=0.296, 95% CI 0.259-0.331)."
+  - "the association was stronger when both parents engaged in technoference compared to when only 1 parent did, and in cross-sectional studies compared to longitudinal studies. Age, gender, publication status, and type of problematic media use did not significantly moderate the relationship"
+  - "The predominance of Chinese participants in the sample limits the generalizability of findings to other cultural contexts"
+  - "the reliance on cross-sectional studies in the analyzed literature presents challenges in establishing causality and may introduce recall biases."
+supports:
+  - "In a 2025 review of 53 studies of young people (average age about 14), those whose parents' device use often interrupted time together were more likely to have problematic media use themselves."
+  - "The link was stronger when both parents did it than when one did."
+  - "The link is a correlation, most of the studies were in China, and the review cannot say which comes first."
+  - "The review measured the child's own media use, not the child's mood or development."
+notes: "Corrects the evidence plan: this paper (e57636) is NOT about child development and its age moderator was NOT significant ('moderated by age' in the plan is wrong). For question 5.16 it supports only a link between a parent's phone habits and an older child's own problematic media use. Table 2 gives the moderator values quoted above. Open access; full text read from the Europe PMC copy (PMC11799820). Third sources check of p1: the summary was verified on 14 December 2026; the full-text extracts could not be opened again that day."

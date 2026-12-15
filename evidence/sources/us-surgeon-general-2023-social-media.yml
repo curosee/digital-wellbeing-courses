@@ -1,0 +1,19 @@
+id: us-surgeon-general-2023-social-media
+type: guideline
+citation: "Office of the Surgeon General. (2023). Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory. Washington, DC: US Department of Health and Human Services. (Publications and Reports of the Surgeon General.) Read as the summary only."
+url: https://www.ncbi.nlm.nih.gov/books/NBK594761/
+opened: abstract
+opened_on: 2026-12-14
+population: "Advisory of the US Surgeon General about children and adolescents in the United States. Not a study. Only the summary and the table of contents in the bookshelf record were read."
+finding: "The summary states that social media use by youth is nearly universal: up to 95% of those aged 13 to 17 report using a social media platform and more than a third say they use it 'almost constantly'; nearly 40% of children aged 8 to 12 use social media although 13 is commonly the minimum age required by platforms in the US. It states that robust independent safety analyses on the impact of social media on youth have not yet been conducted, and that concern about the impact on youth mental health is increasing. The table of contents shows a chapter titled 'Social Media Has Both Positive and Negative Impacts on Children and Adolescents', with sections on potential benefits and potential harms."
+limits: "Only the summary was read (through the Europe PMC copy of the NCBI Bookshelf record); the government site and the NCBI page refused automated reading. The advisory's widely quoted sentences on safety ('cannot conclude ... sufficiently safe') and on 'more than 3 hours a day' are in the body, which was NOT read, so they are not on this card and must not be quoted from it. US figures, from surveys cited by the advisory and not named in the summary. An advisory is a call for attention, not a finding of proven harm."
+extracts:
+  - "Up to 95% of youth ages 13–17 report using a social media platform, with more than a third saying they use social media “almost constantly.”"
+  - "Although age 13 is commonly the required minimum age used by social media platforms in the U.S., nearly 40% of children ages 8–12 use social media."
+  - "Despite this widespread use among children and adolescents, robust independent safety analyses on the impact of social media on youth have not yet been conducted."
+  - "There are increasing concerns among researchers, parents and caregivers, young people, healthcare experts, and others about the impact of social media on youth mental health."
+supports:
+  - "The US Surgeon General's advisory of 2023 says that robust independent safety analyses of the impact of social media on young people have not yet been conducted."
+  - "The advisory reports that up to 95% of 13 to 17 year olds in the United States use social media, and that nearly 40% of children aged 8 to 12 do."
+  - "The advisory describes social media as having both positive and negative impacts on children and adolescents."
+notes: "Answers the first half of 7.5 only in the summary's words: the supported sentence is 'safety has not been independently established', NOT 'social media is unsafe' and not the exact 'cannot conclude it is sufficiently safe' wording. For the study behind 'more than three hours a day' see riehm-2019 (the match between that study and the advisory's footnote was not confirmed, because the body of the advisory was not read). If p1-m2-l2 needs the exact sentences, the advisory must be opened by hand on hhs.gov. The third 'supports' line rests on a chapter title in the table of contents. Extracts verified on 14 December 2026 against the summary at Europe PMC (PMID 37721985) (sources check of p1, round 2)."

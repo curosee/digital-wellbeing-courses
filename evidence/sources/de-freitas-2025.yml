@@ -1,0 +1,19 @@
+id: de-freitas-2025
+type: study
+citation: "De Freitas J, Oğuz-Uğuralp Z, Uğuralp AK, Puntoni S. (2025). AI Companions Reduce Loneliness. Journal of Consumer Research, 52(6), 1126-1148. doi:10.1093/jcr/ucaf040. Read in the preprint version, arXiv:2407.19096 (July 2024)."
+url: https://arxiv.org/abs/2407.19096
+opened: full
+opened_on: 2026-12-14
+population: "Adults recruited on online panels. Study 3: 296 adults (mean age 41) from Amazon Mechanical Turk after exclusions. Study 4: 1,072 adults (mean age 39.6) from CloudResearch Connect, of whom 922 finished. The chatbot was a custom app built by the researchers. No under-18s."
+finding: "Study 3 (one 15-minute session, random assignment): chatting with an AI companion lowered momentary loneliness about as much as chatting with another person, and more than watching YouTube videos. Study 4 (random assignment, 7 days): people who chatted daily with the companion felt less lonely straight after each session than before it (36.64 before vs 30.74 after on the study's scale, d = 0.20), and on most days less lonely than a control group that did not use the chatbot. Loneliness also fell over the week in the control group. People underestimated how much the chat would help. Feeling heard explained much of the effect."
+limits: "Read in the 2024 preprint; the journal version (2025) was not opened and may differ in detail. Loneliness was measured minutes after a chat, over one week at most: it shows short relief, not what months of companion use do. Paid adult panel members in a set task, not people who chose a companion app. A custom chatbot, not a commercial companion product. Funded in part by Harvard Business School. More people dropped out of the chatbot group (23%) than the control group (14%)."
+extracts:
+  - "Study 3 finds that AI companions successfully alleviate loneliness on par only with interacting with another person, and more than other activities such watching YouTube videos."
+  - "Study 4 uses a longitudinal design and finds that an AI companion consistently reduces loneliness over the course of a week."
+  - "loneliness before interaction was significantly higher than loneliness after interaction when we aggregated the data over all days (MBefore = 36.64 vs. MAfter = 30.74, t(2197) = 20.15, p < .001, d = 0.20)"
+  - "Given that we also see this reduction in loneliness in the control condition (b = -1.42, p < .001, figure 4A), this is likely due to the longitudinal nature of the design."
+supports:
+  - "In experiments with adults published in the Journal of Consumer Research in 2025, a 15-minute chat with an AI companion lowered the feeling of loneliness straight afterwards, about as much as a chat with another person."
+  - "In a one-week experiment from the same paper, adults felt a little less lonely right after each daily chat with the companion. The study did not look beyond one week."
+  - "These experiments show short relief in adults. They do not show what long use of a companion app does, and they did not include children or teenagers."
+notes: "Answers 10.10: yes, a peer-reviewed study exists, and it points to short-term relief. It appears to disagree with fang-2025 and zhang-2026 (more use linked with worse outcomes over weeks or months), but they measure different things: relief minutes after a chat versus the state of heavy users over time. A lesson should give both. Journal details are from the Crossref record."

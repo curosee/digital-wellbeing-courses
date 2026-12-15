@@ -1,0 +1,25 @@
+id: ncmec-2026-sextortion
+type: guideline
+citation: "National Center for Missing & Exploited Children (NCMEC) (undated web page, opened December 2026). Sextortion. MissingKids.org, section The Issues."
+url: https://www.missingkids.org/theissues/sextortion
+opened: full
+opened_on: 2026-12-14
+population: "Advice page of a United States child-protection organisation, written to children and teenagers ('you or a friend'). The numbers on the page are counts of reports received by NCMEC's CyberTipline, not a survey of young people."
+finding: "NCMEC lists steps for a young person threatened over a sexual image, in this order: remember the blackmailer is to blame and is committing a crime; get help before deciding whether to pay ('Cooperating or paying rarely stops the blackmail'); report the account with the platform's safety feature; block the person but do not delete your profile or messages; use NCMEC's help and its Take It Down service to get images removed; ask adults or professionals for help. It says teenage boys have been the most common targets in recent cases where money is demanded. The CyberTipline received more than 186,800 reports of 'online enticement' (the category that includes sextortion) in 2023, an increase of more than 300% between 2021 and 2023, and more than 456,000 in 2024 up to October 5."
+limits: "An advice page, not a study: it gives no data on what happens to victims who pay beyond the word 'rarely'. The page is undated. Report counts are reports to one US tipline for a category wider than sextortion, so they do not show how common sextortion is among young people. The page prints a phone number and an email address that a lesson must not repeat. It does not state in so many words that the child will not be in legal trouble."
+extracts:
+  - "Remember, the blackmailer is to blame, not you. Even if you made a choice you regret, what they are doing is a crime."
+  - "Get help before deciding whether to pay money or otherwise comply with the blackmailer. Cooperating or paying rarely stops the blackmail."
+  - "REPORT the account via the platform’s safety feature."
+  - "BLOCK the suspect but DO NOT DELETE your profile or messages because that can be helpful in stopping the blackmailer."
+  - "Ask for help. The problems can be very complex and require help from adults or professionals."
+  - "Teenage boys have been the most common targets in these recent cases."
+  - "In 2023, the CyberTipline received more than 186,800 reports of online enticement, the category that includes sextortion."
+supports:
+  - "The US National Center for Missing & Exploited Children tells a young person who is being blackmailed over a sexual image that the blackmailer is to blame, not them, and that what the blackmailer is doing is a crime."
+  - "NCMEC advises getting help before deciding whether to pay, and says that cooperating or paying rarely stops the blackmail."
+  - "NCMEC advises reporting the account on the platform and blocking the person, and says not to delete your profile or the messages, because they can help stop the blackmailer."
+  - "NCMEC advises asking an adult or a professional for help, because these problems can be complex."
+  - "NCMEC says teenage boys have been the most common targets in recent cases where the offender demands money."
+  - "In 2023 NCMEC's CyberTipline received more than 186,800 reports of online enticement, the category that includes sextortion."
+notes: "Order of steps differs slightly from the Canadian page (card c3p-2026-sextortion), which says to screenshot the messages and then 'Delete and block the sextorter', while NCMEC says block but do not delete your profile or messages. Both agree: keep the messages, do not pay, report, tell an adult. The image-removal tool is described in card ncmec-2026-take-it-down. The FBI page on the same topic refused automated reading and has no card."

@@ -1,0 +1,19 @@
+id: smahel-2020
+type: report
+citation: "Smahel D, Machackova H, Mascheroni G, Dedkova L, Staksrud E, Ólafsson K, Livingstone S, Hasebrink U (2020). EU Kids Online 2020: Survey results from 19 countries. EU Kids Online. doi:10.21953/lse.47fdeqj01ofo"
+url: https://www.lse.ac.uk/media-and-communications/assets/documents/research/eu-kids-online/reports/EU-Kids-Online-2020-10Feb2020.pdf
+opened: full
+opened_on: 2026-12-14
+population: "25,101 children aged 9 to 16 in 19 European countries, surveyed by national research teams between autumn 2017 and summer 2019. The question on who children talked to was answered only by children who had been bothered or upset by something online, and is reported for 15 countries."
+finding: "Children who had been bothered or upset by something online were asked who they talked to the last time it happened. Averaged across the countries in Table 5: 40% talked to a mother or father, 50% to a friend of their own age, 14% to a brother or sister, 5% to a teacher, 3% to someone whose job it is to help children, 9% to another adult they trust, and 19% talked to no one. The share who told no one ranged from 4% (France) to 30% (Estonia). In France 59% talked to a parent; in Spain 47% talked to a parent, 69% to a friend and 21% to no one. The share of children who said something online had bothered or upset them in the past year ranged from 7% to 45% by country (average 25%). The report does not ask why children told no one."
+limits: "Self-report, cross-sectional, Europe only, data from 2017 to 2019. 'Bothered or upset' covers everything from technical problems to bullying, so the figures are not specific to bullying or sexual threats. Country samples and methods differ. The running text gives the parent average as 41% and the friend average as 49%, one point different from Table 5 (40% and 50%). No reasons for not telling are reported."
+extracts:
+  - "Number of children who reported that they told no one about their negative experiences ranges between 4% (France) and 30% (Estonia)."
+  - "Most often, children told about the negative experience a parent or friend or both (rarely did they tell a teacher or professional whose job it is to help children)."
+  - "In all of the countries only a minority of the children talk to teachers (between 2% and 13%; Ave = 5%) or to a professional whose job it is to help children (0% to 9%; Ave = 3%)."
+  - "Finally, in almost all of the countries there are children who do not talk to anyone, their number ranging between 4% (France) and 30% (Estonia) (Ave = 19%)."
+supports:
+  - "In the EU Kids Online survey of 25,101 children aged 9 to 16 in 19 European countries (2017 to 2019), about four in ten of those upset by something online talked to a parent, and about half talked to a friend."
+  - "In the same survey, about one child in five who had been upset by something online told no one; the share ranged from 4% in France to 30% in Estonia."
+  - "Few children in the survey talked to a teacher (5% on average) or to a professional whose job is to help children (3%)."
+notes: "Answers the first half of 8.14 (how many tell) for Europe; it gives no reasons. Compare thorn-2021-responding-online-threats (US, 29% told a parent or trusted adult) and juvonen-2008 (US, older, 90% did not tell an adult about cyberbullying). The three differ in question, age and year, so quote each with its own wording."

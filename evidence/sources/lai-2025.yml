@@ -1,0 +1,21 @@
+id: lai-2025
+type: review
+citation: "Lai NM, Lim YS, Chaiyakunapruk N, Lee SWH, Liabsuetrakul T, Sabbir M, Mahmud SMH, Siddiqi UR, Ahmed T, Hasan FUL, Kuan PX. (2025). Review Article: The effectiveness of school-based interventions for reducing screen time: A systematic review and meta-analysis. Child and Adolescent Mental Health, 30(3), 223-237."
+url: https://doi.org/10.1111/camh.70022
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review of 39 randomised and cluster-randomised trials of school-based programmes, 95,033 participants, published between 1999 and 2023 in 18 countries (most in the USA, Australia and Germany). Most studies enrolled children and adolescents aged 8 to 16. 36 studies (84,694 participants) entered the meta-analysis; 27 gave data on screen time."
+finding: "School-based programmes reduced screen time by a small amount: standardised mean difference -0.10 (95% credible interval -0.14 to -0.06, 27 studies), rated low-certainty evidence. Physical activity rose by a similar small amount (SMD 0.10, 95% CrI 0.02 to 0.19, 21 studies, low certainty). No clear difference in body mass index (MD -0.15, 95% CrI -0.39 to 0.03, 13 studies), and no clear difference in internet or gaming addiction scores or in well-being. The review did NOT test whether programmes with a part for parents did better than programmes without: it only counts how many studies involved parents (five of the screen-time-focused programmes, eight of the broader lifestyle programmes)."
+limits: "Low-certainty evidence. 19 of the studies were judged at high risk of bias and only two at low risk. The studies differed a great deal (I-squared 85% for screen time) and the review could not explain why. Programme length ran from 2 hours to two school years. Screen time was mostly self-reported or parent-reported. An SMD of -0.10 is a small effect and the review does not turn it into minutes. No analysis by parent involvement, so the review cannot say whether involving families helps."
+extracts:
+  - "modestly reduced screen time (SMD: −0.10, 95% CrI: −0.14, −0.06, 27 studies"
+  - "Most studies enrolled children and adolescents aged 8–16 years from diverse school communities."
+  - "Five studies involved parental participation"
+  - "The high degree of heterogeneity in our analyses remained inadequately explained"
+  - "School‐based interventions demonstrate modest effectiveness in reducing screen time"
+supports:
+  - "A 2025 review of 39 school trials found that school programmes reduced pupils' screen time by a small amount, and rated that evidence as low certainty."
+  - "The same review found a small rise in physical activity and no clear change in weight, well-being or scores for problem gaming and internet use."
+  - "The 2025 review counted which school programmes involved parents but did not test whether those programmes worked better. That question is still open."
+  - "Most of the trials in the review were with pupils aged 8 to 16."
+notes: "Bayesian meta-analysis, registered in PROSPERO. Read through the Europe PMC full-text copy (PMC12351200); supplementary appendices (including the heterogeneity exploration, Appendix S5) were not read. The evidence plan described this as a meta-analysis of 27 studies: 27 is the number of studies in the screen-time pooling, 39 the number included. For question 12.2 (parents) this card gives no finding in either direction, so 'the family is the route' stays a view. The abstract says 1999 to 2024, the results section 1999 to 2023."

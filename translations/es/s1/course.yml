@@ -1,0 +1,49 @@
+source_hash: 6e310ad1c2f420bb
+title: Mira tu uso de pantallas tal como es
+subtitle: Qué usas, qué te retiene y qué te aporta
+description: Un primer curso para personas adultas, desde los 18 años, que quieren ver con claridad cómo usan su propio móvil. Primero miras, antes de cambiar nada. Lees el registro de tu propio móvil, clasificas tu uso con tres preguntas, encuentras dónde tus aplicaciones no tienen un punto de parada y te preguntas qué te aporta un hábito. Después pruebas un cambio pequeño durante una semana. Cada lección termina con una cosa para probar en tu propio móvil o en papel. La lectura lleva más o menos una hora. Las tareas en casa llevan unas cuatro semanas, un módulo por semana, y las tareas de las dos primeras lecciones caben en una misma noche.
+goals:
+  - Leer el registro de tu móvil y ponerlo al lado de tu propio cálculo
+  - Clasificar las aplicaciones que más usas en «vale la pena», «neutro» y «me deja peor»
+  - Señalar dónde tres de tus aplicaciones no tienen punto de parada, y poner tú uno propio
+  - Describir tu uso por lo que te cuesta controlar y por lo que se resiente
+  - Dibujar un ciclo desde la señal hasta el resultado, y nombrar lo que te aporta la aplicación
+  - Probar durante siete días otra forma de cubrir esa necesidad
+  - Repetir al final la primera medida, y comparar las dos diferencias
+modules:
+  - id: s1-m1
+    title: Lo que haces
+    summary: Lee el registro de tu móvil, ponlo al lado de tu cálculo y clasifica tu uso con tres preguntas.
+    badge:
+      title: Mirada honesta
+      description: Leíste tu registro durante cinco noches.
+    challenge:
+      title: Cinco noches con el registro
+      description: Cada noche, durante cinco noches, copia del registro tu total y la aplicación que más usaste, y clasifica esa aplicación con las tres preguntas.
+  - id: s1-m2
+    title: Lo que hacen las aplicaciones
+    summary: Encuentra dónde tus aplicaciones no tienen punto de parada, describe tu uso por el control y por lo que se resiente, y prueba un punto de parada propio.
+    badge:
+      title: Buen ojo
+      description: Encontraste dónde tus aplicaciones no tienen punto de parada.
+    challenge:
+      title: Cinco días con tu propio punto de parada
+      description: Durante cinco días, antes de abrir una lista sin fin, fija un punto de parada, como diez publicaciones o un temporizador, y marca si paraste ahí.
+  - id: s1-m3
+    title: Lo que te aporta
+    summary: Dibuja un ciclo desde la señal hasta el resultado, nombra lo que te aporta la aplicación y prueba a esperar un minuto antes de abrir una aplicación.
+    badge:
+      title: Ciclo a la vista
+      description: Dibujaste un ciclo desde la señal hasta el resultado.
+    challenge:
+      title: Cinco días con un minuto de espera
+      description: Durante cinco días, espera un minuto antes de abrir una aplicación que hayas elegido, y marca qué hiciste después de cada espera.
+  - id: s1-m4
+    title: Un primer cambio
+    summary: Pregunta a una persona qué nota, prueba una sustitución durante una semana y repite la primera medida.
+    badge:
+      title: Primera prueba
+      description: Probaste una sustitución durante siete días.
+    challenge:
+      title: Siete días con una sustitución
+      description: Escribe un plan con la forma «Si llega esta señal, entonces hago esta otra cosa», y marca cada uno de los siete días.

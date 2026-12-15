@@ -1,0 +1,20 @@
+id: incibe-2026-familiar-en-apuros
+type: guideline
+citation: "Instituto Nacional de Ciberseguridad (INCIBE). (2026). La estafa del familiar en apuros. INCIBE Ciudadanía blog, 1 April 2026."
+url: https://incibe.es/ciudadania/blog/la-estafa-del-familiar-en-apuros
+opened: full
+opened_on: 2026-12-14
+population: "Official guidance from Spain's National Cybersecurity Institute, for the general public (Spanish language area)."
+finding: "Describes the 'relative in trouble' scam: a text or WhatsApp message from an unknown number claims to be a family member, usually a son or daughter, who has lost or broken their phone, and then asks urgently for money, often by instant transfer or Bizum. Before paying: contact the relative another way than WhatsApp, for example by calling their usual number; distrust urgency, requests for secrecy and unusual payment methods; consider agreeing a family code word. If you have paid: cut all contact, report and block the number, keep the evidence (screenshots, numbers, conversations, payment receipts), file a report with the police, contact your bank as soon as possible to try to cancel the operation, and ask INCIBE's helpline 017 for help."
+limits: "Guidance, not a study. Covers one scam type and Spanish reporting routes (017, Bizum, Banco de España). Not written specifically for older adults."
+extracts:
+  - "Hola mamá, perdí mi teléfono y este es mi nuevo número"
+  - "intenta contactar con tu familiar por otra vía que no sea WhatsApp para confirmar su identidad"
+  - "Tener una palabra clave en el ámbito familiar puede ser útil ante estas situaciones."
+  - "contacta con tu entidad bancaria lo antes posible"
+supports:
+  - "Spain's National Cybersecurity Institute describes a scam in which a message from an unknown number claims to be your child with a new phone and then asks for money urgently."
+  - "The Spanish institute advises confirming who it is by another route, such as calling the relative's usual number, before sending any money."
+  - "The Spanish institute suggests that a family code word can help in these situations."
+  - "If money has been sent, the Spanish institute advises cutting contact, keeping the messages and receipts, reporting to the police and contacting the bank as soon as possible."
+notes: "Example for the Spanish language area. Quoted in Spanish; a lesson translates. The page lists the police report before the bank; both are advised without delay."

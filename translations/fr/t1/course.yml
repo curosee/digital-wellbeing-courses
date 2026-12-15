@@ -1,0 +1,50 @@
+source_hash: 0d26d7a7ff7b9efc
+title: Ce qu'un enseignant ou une enseignante peut faire face aux écrans
+subtitle: Répondre à un parent, envoyer une feuille à la maison, tenir une règle de classe, transmettre une inquiétude, garder vos soirées libres
+description: Un cours pour les enseignants d'élèves de 5 à 18 ans, dans tout pays. Il porte sur ce que vous faites, sans leçon pour les élèves. Vous comptez votre semaine, trouvez les mots pour un parent inquiet ou en colère, envoyez une feuille à la maison, tenez une règle de classe, transmettez le jour même une inquiétude pour un élève, et fixez des heures de messages. La politique de votre école et sa procédure de protection de l'enfance priment. La lecture prend environ une heure et demie. Les tâches durent quatre à cinq semaines de classe ; celles des modules 3 et 4 peuvent partager une semaine.
+goals:
+  - Compter vos échanges avec des parents au sujet des écrans, et combien se sont terminés sur une prochaine étape convenue, au début puis de nouveau à la fin
+  - Dire en deux phrases ce que les études associent à une règle sur les téléphones à l'école, et ce qu'elles n'ont pas montré
+  - Dire une reformulation et une question ouverte à un parent inquiet, et nommer le but commun avant la règle avec un parent en colère
+  - Envoyer une feuille à la maison avec une demande et une date, et compter combien de familles l'ont utilisée
+  - Tenir une règle de classe pendant cinq jours de classe avec la même première réponse
+  - Demander à un élève d'expliquer son travail, et indiquer pour une tâche quel usage de l'IA est permis
+  - Nommer la personne chargée de la protection de l'enfance dans votre établissement, et les étapes que vous suivez le jour même quand un élève vous inquiète
+  - Lire les messages de l'école à deux heures fixes les jours de travail
+modules:
+  - id: t1-m1
+    title: Là où vos efforts comptent
+    summary: Ce que les études ont trouvé sur les leçons à l'école et sur les règles concernant les téléphones, et votre propre semaine en chiffres.
+    badge:
+      title: Regard attentif
+      description: Vous avez compté pendant cinq jours de classe et choisi par où commencer.
+    challenge:
+      title: Cinq jours de classe à compter
+      description: Comptez quatre choses sur papier pendant cinq jours de classe, sans noms, et choisissez un chantier par lequel commencer.
+  - id: t1-m2
+    title: Travailler avec les parents
+    summary: Des mots pour un parent inquiet et pour un parent en colère, et une feuille qui revient utilisée.
+    badge:
+      title: Pont vers les familles
+      description: Vous avez envoyé une chose à la maison et demandé comment cela s'était passé.
+    challenge:
+      title: Une feuille à la maison, comptée après une semaine
+      description: Envoyez une feuille avec une demande et une date, et comptez au jour 7 combien de familles l'ont utilisée, sans noms.
+  - id: t1-m3
+    title: Dans votre classe
+    summary: Une règle que vous pouvez tenir, une réponse à l'usage de l'IA dans les devoirs, et une semaine sans écrans.
+    badge:
+      title: Règle tenue
+      description: Vous avez tenu une règle de classe pendant cinq jours de classe avec la même première réponse.
+    challenge:
+      title: Une règle de classe tenue pendant cinq jours de classe
+      description: Dites la règle une fois par jour, répondez à chaque écart de la même façon, et comptez les rappels par des marques, jamais par des noms.
+  - id: t1-m4
+    title: Moments difficiles et temps à vous
+    summary: Ce qu'il faut faire le jour même quand un élève vous inquiète, et comment garder vos soirées libres des messages de l'école.
+    badge:
+      title: Temps à soi
+      description: Vous avez tenu des heures fixes pour les messages pendant cinq jours de travail.
+    challenge:
+      title: Des heures fixes pour les messages pendant cinq jours de travail
+      description: Lisez les messages de l'école à deux heures fixes pendant cinq jours de travail, et comptez ce qui arrive en dehors.

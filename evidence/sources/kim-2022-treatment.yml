@@ -1,0 +1,20 @@
+id: kim-2022-treatment
+type: review
+citation: "Kim J, Lee S, Lee D, Shim S, Balva D, Choi KH, Chey J, Shin SH, Ahn WY. (2022). Psychological treatments for excessive gaming: a systematic review and meta-analysis. Scientific Reports, 12, 20485."
+url: https://doi.org/10.1038/s41598-022-24523-9
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review and meta-analysis (with a network meta-analysis) of 17 studies of psychological treatment for excessive gaming, searched from 2002 to 31 October 2022 in seven databases plus Google Scholar, including East Asian literature. 745 participants by the text (the per-study numbers in Table 1 add up to 715). 7 randomised trials and 10 non-randomised controlled studies. 7 studies from Korea, 6 from China, one each from Germany/Austria, Spain, the USA and the Philippines. 9 adult groups (ages 19 to 52) and 8 adolescent groups (ages 11 to 18). Every study had a comparison group: 8 no treatment, 4 wait-list, 5 an active treatment."
+finding: "All psychological treatments together reduced scores on gaming addiction scales more than the comparison groups (Hedges' g = 1.47, 95% CI 1.07 to 1.86, 17 studies). Against no treatment or a wait-list: g = 1.70 (1.27 to 2.12, 12 studies). Against an active comparison: g = 0.88 (0.21 to 1.56, 5 studies). Randomised trials alone: g = 1.26 (0.30 to 2.23, 7 studies); non-randomised: g = 1.60 (1.36 to 1.84, 10 studies). Adults: g = 1.19 (0.77 to 1.61); adolescents: g = 1.85 (1.12 to 2.57); the difference was not significant. At follow-up of 1 to 3 months: g = 1.54 (0.87 to 2.21, 9 studies); at 4 to 6 months: g = 1.23 (0.77 to 1.68, 2 studies). Depression (g = 0.52) and anxiety (g = 0.60) also fell; impulsivity did not change significantly. Cognitive-behavioural therapy (CBT) combined with mindfulness ranked highest in the network, but each top-ranked combination rested on one study. Time spent gaming was not an outcome of this review. The authors call the results preliminary."
+limits: "Only 7 of the 17 studies were randomised; non-randomised studies may inflate effects. All studies used self-report questionnaires (11 different scales), none a clinical interview. In 6 of the 7 randomised trials, deviations from the intended treatment were the main risk of bias. No GRADE or other certainty rating. Heterogeneity was high (I² 69% to 72%). Follow-up stopped at 6 months, with only 2 studies past 3 months. Most studies from Korea and China. The paper has small internal inconsistencies (745 versus 715 participants). Figures and the league table were images and were not read; the full text was read through the Europe PMC open-access copy."
+extracts:
+  - "psychological interventions reduce excessive gaming more than the inactive control"
+  - "the current results should be interpreted as preliminary"
+  - "deviations from intended interventions was most problematic"
+  - "all included studies used self-report measures without clinical interviews"
+supports:
+  - "A 2022 review of 17 controlled studies, 7 of them randomised, found that talking therapies reduced gaming-disorder symptoms more than no treatment."
+  - "In that review, most studies came from Korea and China, and every study measured symptoms with questionnaires that people filled in themselves."
+  - "The effect was still present one to three months later, but few studies looked further, and none past six months."
+  - "The reviewers called their results preliminary."
+notes: "Newer than king-2017 and stevens-2019 and, unlike stevens-2019, compares treatment with a comparison group. Effect sizes are large but rest mostly on non-randomised and small studies; compare chen-2023 (only 7 randomised trials, medium to high risk of bias, no pooling) and harpas-2025 (21 controlled trials, abstract). The id carries -treatment because kim-2022 is a different paper (prevalence of gaming disorder)."

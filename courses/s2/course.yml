@@ -1,0 +1,88 @@
+id: s2
+slug: set-up-your-phone-and-night
+aliases:
+  - rewire-your-day
+persona: self
+level: intermediate
+title: Set up your phone, your night and your messages
+subtitle: Rules you choose for alerts, one hard app, the night and evening messages
+description: A second course for adults who want their phone to follow rules they chose. You move your notifications to three set times, slow down one app that is hard to close, give the phone a place for the night, and propose a time when work or study messages stop. Each lesson says what was tested, in whom, and what is only our view. The reading takes about an hour. The tasks at home take four weeks, one week for each module, and the two tasks of the first module fit in the same week.
+hours: 1
+draft: true
+goals:
+  - Move your notifications to three set times a day, with calls still ringing
+  - Tell the people around you when you answer, and how to reach you fast
+  - Put one step of friction on the app you find hardest to close
+  - Switch off autoplay where an app allows it, and bring a stop from outside where it does not
+  - Choose a place for your phone at night, and what wakes you
+  - Propose a time when work or study messages stop, with a route for what is urgent
+  - Count your notifications and pickups and rate your set-up, at the start and again at the end
+modules:
+  - id: s2-m1
+    title: Fewer interruptions
+    summary: Notifications at three set times a day, the words to tell people when you answer, and a week to test both.
+    free: true
+    minutes: 17
+    lessons:
+      - s2-m1-l1
+      - s2-m1-l2
+      - s2-m1-l3
+    badge:
+      code: s2-m1-quiet
+      title: Quieter phone
+      description: You ran a week of three batches.
+    challenge:
+      id: s2-m1-ch1
+      title: Seven days of three batches
+      description: Let your notifications arrive three times a day for seven days, and rate each day's tension from 0 to 10 on paper.
+  - id: s2-m2
+    title: Apps that are hard to close
+    summary: One step of friction on one app, a stop from outside for feeds and series, and a week to count what changed.
+    free: false
+    minutes: 15
+    lessons:
+      - s2-m2-l1
+      - s2-m2-l2
+      - s2-m2-l3
+    badge:
+      code: s2-m2-friction
+      title: Friction builder
+      description: You made one app harder to open.
+    challenge:
+      id: s2-m2-ch1
+      title: Seven days of one friction
+      description: Keep one step of friction on one app, or a grey screen, for seven days, and copy the minutes each day.
+  - id: s2-m3
+    title: The night
+    summary: What is known about phones and adult sleep, a place for the phone at night, and seven nights to test it.
+    free: false
+    minutes: 17
+    lessons:
+      - s2-m3-l1
+      - s2-m3-l2
+      - s2-m3-l3
+    badge:
+      code: s2-m3-night
+      title: Night keeper
+      description: The phone had a place for seven nights.
+    challenge:
+      id: s2-m3-ch1
+      title: Seven nights out of reach
+      description: Put the phone in its place 30 minutes before lights out for seven nights, and note your bedtime and how rested you feel, from 0 to 10.
+  - id: s2-m4
+    title: Evening work and study messages
+    summary: The words to propose a time when messages stop, five evenings to test it, and your first numbers taken again.
+    free: false
+    minutes: 17
+    lessons:
+      - s2-m4-l1
+      - s2-m4-l2
+      - s2-m4-l3
+    badge:
+      code: s2-m4-evening
+      title: Evening keeper
+      description: You tested an evening cut-off.
+    challenge:
+      id: s2-m4-ch1
+      title: Five evenings with a cut-off
+      description: For five evenings, let work or study messages wait after the time you agreed, and note each message that could not wait.

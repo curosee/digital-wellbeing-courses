@@ -1,0 +1,21 @@
+id: toledo-vargas-2025
+type: review
+citation: "Toledo-Vargas M, Chong KH, Maddren CI, Howard SJ, Wakefield B, Okely AD (2025). Parental Technology Use in a Child's Presence and Health and Development in the Early Years: A Systematic Review and Meta-Analysis. JAMA Pediatrics. Published online May 2025. Read as the abstract."
+url: https://doi.org/10.1001/jamapediatrics.2025.0682
+opened: abstract
+opened_on: 2026-12-14
+population: "Systematic review and meta-analysis of studies published up to July 2024 on parents' technology use in the presence of their apparently healthy children from birth to age 4.9 years. 21 studies, 14 900 participants, 10 countries."
+finding: "Across 21 studies, more parental technology use in the young child's presence was linked with slightly lower cognition (r = -0.14), more internalizing behaviour and emotions (r = 0.13), more externalizing behaviour (r = 0.15), less prosocial behaviour (r = -0.08), weaker attachment (r = -0.10) and more child screen time (r = 0.23). The authors call the effect sizes small. No study looked at motor development, physical activity or sleep."
+limits: "Correlations only; the abstract reports associations and does not show that the parent's use caused the outcomes. Children under 5 only. Small effects. Abstract only: the designs of the 21 studies, how use was measured (likely parent report in many) and the risk-of-bias results were not read."
+extracts:
+  - "Twenty-one studies involving 14 900 participants from 10 countries were included in the meta-analysis."
+  - "Significant associations were found between parental technology use in the child's presence and cognition (r = -0.14; 95% CI, -0.23 to -0.04), internalizing behavior and emotions (r = 0.13; 95% CI, 0.08 to 0.19), externalizing behavior (r = 0.15; 95% CI, 0.09 to 0.21)"
+  - "attachment (r = -0.10; 95% CI, -0.19 to -0.01), and screen time (r = 0.23; 95% CI, 0.13 to 0.32)."
+  - "Parents' use of technology in their child's presence was negatively associated with cognitive and psychosocial outcomes and screen time among young children, although the effect sizes were small."
+  - "No study examined motor development, physical activity, or sleep."
+supports:
+  - "A 2025 review of 21 studies of children under 5 found that parents' device use near their child was linked with slightly lower scores on thinking skills and slightly more behaviour problems."
+  - "In the same review, children whose parents used devices more around them also had more screen time themselves."
+  - "The links were small, and they are correlations: the review does not show that the parent's phone caused the difference."
+  - "The review covers children under 5 only."
+notes: "Europe PMC record PMID 40323594 (abstract read there; author manuscript PMC12053794 could not be retrieved). Effect sizes are correlations r; 0.1 to 0.2 is small. Use 'linked with', never 'harms'. For older children and teenagers see zhang-2025; for caregiver screen use during routines see mallawaarachchi-2024."

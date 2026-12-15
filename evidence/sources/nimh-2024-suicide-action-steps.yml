@@ -1,0 +1,19 @@
+id: nimh-2024-suicide-action-steps
+type: guideline
+citation: "National Institute of Mental Health. (2024). 5 Action Steps to Help Someone Having Thoughts of Suicide. NIMH Identifier No. OM 24-4315, 2024."
+url: https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. A public information page of the US National Institute of Mental Health for anyone worried about another person."
+finding: "Five steps: ask ('Are you thinking about suicide?'); be there (listen without judgment); help keep them safe; help them connect (in the USA, the 988 Suicide & Crisis Lifeline, a trusted person or a mental health professional); follow up (stay in touch after a crisis). On asking, the page states that studies show that asking people if they are suicidal does not increase suicidal behaviour or thoughts."
+limits: "US guidance with a US phone number. The page says 'studies show' without naming the studies on the page (for a review see dazzi-2014). Quotes on this card came through a page reader that returns short fragments; spot-check them against the page before publication."
+extracts:
+  - "Are you thinking about suicide?"
+  - "Studies show that asking people if they are suicidal does not increase suicidal behavior or thoughts."
+  - "Listening without judgment is key to learning what the person is thinking and feeling."
+  - "Staying in touch with the person after they have experienced a crisis"
+supports:
+  - "The US National Institute of Mental Health advises asking the question plainly: 'Are you thinking about suicide?'"
+  - "The institute states that asking people whether they are suicidal does not increase suicidal thoughts or behaviour."
+  - "The institute's five steps are: ask, be there and listen without judging, help keep the person safe, help them connect with support, and stay in touch afterwards."
+notes: "Guidance half of 11.13, English-language national example. Agrees with who-2026-suicide-qa and dazzi-2014."

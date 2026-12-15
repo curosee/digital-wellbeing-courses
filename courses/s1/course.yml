@@ -1,0 +1,88 @@
+id: s1
+slug: see-your-screen-use
+aliases:
+  - reclaim-your-attention
+persona: self
+level: foundations
+title: See your screen use as it is
+subtitle: What you use, what holds you, and what it gives you
+description: A first course for adults, from 18, who want a clear look at their own phone use. You look before you change anything. You read your phone's own log, sort your use with three questions, find where your apps have no stopping point, and ask what one habit gives you. Then you test one small change for a week. Each lesson ends in one thing to try on your own phone or on paper. The reading takes about an hour. The tasks at home take about four weeks, one module a week, and the tasks of the first two lessons fit in one evening.
+hours: 1
+draft: true
+goals:
+  - Read your phone's log, and set it beside your own guess
+  - Sort your most used apps into worth it, neutral and worse after
+  - Name where three of your apps have no stopping point, and bring a stop of your own
+  - Describe your use by what is hard to control and what it costs you
+  - Draw one loop from cue to result, and name what the app gives you
+  - Test one other way to meet that need for seven days
+  - Take the first measure again at the end, and compare the two gaps
+modules:
+  - id: s1-m1
+    title: What you do
+    summary: Read your phone's log, set it beside your guess, and sort your use with three questions.
+    free: true
+    minutes: 16
+    lessons:
+      - s1-m1-l1
+      - s1-m1-l2
+      - s1-m1-l3
+    badge:
+      code: s1-m1-look
+      title: Honest look
+      description: You read your log on five evenings.
+    challenge:
+      id: s1-m1-ch1
+      title: Five evenings with the log
+      description: Each evening for five evenings, copy your total and your most used app from the log, and sort that app with the three questions.
+  - id: s1-m2
+    title: What the apps do
+    summary: Find where your apps have no stopping point, describe your use by control and cost, and test a stop of your own.
+    free: false
+    minutes: 17
+    lessons:
+      - s1-m2-l1
+      - s1-m2-l2
+      - s1-m2-l3
+    badge:
+      code: s1-m2-spotter
+      title: Feature spotter
+      description: You found where your apps have no stop.
+    challenge:
+      id: s1-m2-ch1
+      title: Five days with your own stop
+      description: On five days, set a stop before you open one feed, such as ten posts or a timer, and mark whether you stopped there.
+  - id: s1-m3
+    title: What it does for you
+    summary: Draw one loop from cue to result, name what the app gives you, and test a wait of one minute before one app.
+    free: false
+    minutes: 18
+    lessons:
+      - s1-m3-l1
+      - s1-m3-l2
+      - s1-m3-l3
+    badge:
+      code: s1-m3-loop
+      title: Loop finder
+      description: You drew one loop from cue to result.
+    challenge:
+      id: s1-m3-ch1
+      title: Five days of a one-minute wait
+      description: On five days, wait one minute before you open one chosen app, and mark what you did after each wait.
+  - id: s1-m4
+    title: A first change
+    summary: Ask one person what they notice, test one swap for a week, and take the first measure again.
+    free: false
+    minutes: 18
+    lessons:
+      - s1-m4-l1
+      - s1-m4-l2
+      - s1-m4-l3
+    badge:
+      code: s1-m4-first
+      title: First experimenter
+      description: You tested one swap for seven days.
+    challenge:
+      id: s1-m4-ch1
+      title: Seven days of one swap
+      description: Write one plan in the form "If this cue comes, then I do this other thing", and mark each of seven days.

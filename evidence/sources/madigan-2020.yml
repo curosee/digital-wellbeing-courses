@@ -1,0 +1,20 @@
+id: madigan-2020
+type: review
+citation: "Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA (2020). Associations Between Screen Use and Child Language Skills: A Systematic Review and Meta-analysis. JAMA Pediatrics, 174(7), 665-675. Read as the abstract."
+url: https://doi.org/10.1001/jamapediatrics.2020.0327
+opened: abstract
+opened_on: 2026-12-14
+population: "Meta-analysis of 42 studies (18 905 participants) published from 1960 to March 2019, on screen use and receptive or expressive language in children aged 12 years or younger."
+finding: "More screen time was linked with lower language skills (38 studies, r = -0.14), and so was background television (5 studies, r = -0.19). Educational programmes (13 studies, r = 0.13) and co-viewing (12 studies, r = 0.16) were linked with stronger language skills. Starting screen use at a later age was also linked with stronger language skills (4 studies, r = 0.17)."
+limits: "Correlations; the abstract does not establish cause, and families who co-view may differ in other ways. The background television result rests on 5 studies and the age-of-onset result on 4. Studies up to March 2019, many about television. Abstract only: the child ages in each analysis and the study designs were not read."
+extracts:
+  - "Participants totaled 18 905 from 42 studies included."
+  - "Greater quantity of screen use (hours per use) was associated with lower language skills (screen time [n = 38; r = -0.14; 95% CI, -0.18 to -0.10]; background television [n = 5; r = -0.19; 95% CI, -0.33 to -0.05])"
+  - "better-quality screen use (educational programs [n = 13; r = 0.13; 95% CI, 0.02-0.24]; co-viewing [n = 12; r = 0.16; 95% CI, 0.07-.24]) were associated with stronger child language skills."
+  - "The findings of this meta-analysis support pediatric recommendations to limit children's duration of screen exposure, to select high-quality programming, and to co-view when possible."
+supports:
+  - "A 2020 review of 42 studies found that television left on in the background was linked with weaker language skills in children. The link was small and rests on 5 studies."
+  - "In the same review, watching together with an adult and watching educational programmes were each linked with slightly stronger language skills."
+  - "In the same review, more screen time was linked with slightly weaker language skills."
+  - "These are links, not proof of cause."
+notes: "Europe PMC record PMID 32202633. Children up to 12 were eligible, so the co-viewing result is not limited to under-5s, but the abstract does not give the ages in the 12 co-viewing studies. Agrees with mallawaarachchi-2024. For co-viewing beyond early childhood see sanders-2024 (cluster 7 card)."

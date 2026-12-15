@@ -1,0 +1,24 @@
+id: elhai-2020
+type: review
+citation: "Elhai JD, Yang H, Levine JC. (2020). Applying fairness in labeling various types of internet use disorders. Commentary on: How to overcome taxonomical problems in the study of internet use disorders and what to do with \"smartphone addiction\"? Journal of Behavioral Addictions, 9(4), 924-927."
+url: https://doi.org/10.1556/2006.2020.00071
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. A short peer-reviewed commentary by three researchers (University of Toledo, USA; Tianjin Normal University, China) on a taxonomy paper by Montag and colleagues. No data were collected."
+finding: "The authors state that excessive use of the internet or a smartphone is not a clinically diagnosable disorder at present: neither ICD-11 nor DSM-5 includes a diagnosis of Internet Use Disorder or Smartphone Use Disorder. Internet gaming is a disorder in ICD-11 and a proposed disorder for future study in DSM-5. They add that for a minority of people excessive use is a real problem that harms their lives (they cite traffic accidents, sleep, work and school), and that the smartphone is a device, not a behaviour, so the problem lies in what is done on it. They prefer the term 'problematic smartphone use' in their own work, and argue that other kinds of excessive internet use should in future be classified as fairly as gaming."
+limits: "An opinion piece, not a systematic review. It was written in 2020 and speaks of DSM-5 (2013), not the 2022 text revision DSM-5-TR. The authors argue for a wider classification, so they are not neutral on the question. The harms they list come from studies they cite, mostly correlational; this card does not vouch for those studies."
+extracts:
+  - "Is excessive use of the internet or a smartphone a clinically diagnosable disorder? The answer is an unequivocal “No” – at the present time."
+  - "Neither the ICD-11 nor DSM-5 currently includes diagnoses specifically for Internet Use Disorder or Smartphone Use Disorder."
+  - "Internet Gaming is a disorder in ICD-11 (World Health Organization, 2019, April), and a proposed disorder for future study in DSM-5 (American Psychiatric Association, 2013)."
+  - "most people use the internet and smartphones daily, but only a minority will experience excessive overuse that adversely affects their functioning."
+  - "a smartphone is not a behavior – rather, it is a physical product."
+  - "this taxonomy would level the playing field such that treatment resources and health insurance funding"
+  - "could equally be obtained for excessive gaming as for other types of excessive internet use."
+supports:
+  - "Neither ICD-11 nor DSM-5 has a diagnosis for smartphone or internet overuse."
+  - "In DSM-5, internet gaming disorder is a proposed condition for further study, not an official diagnosis; in ICD-11, gaming disorder is a diagnosis."
+  - "Researchers who study heavy phone use often write 'problematic smartphone use' and avoid the word addiction, because no diagnosis supports it."
+  - "Most people use phones and the internet every day; only a minority have overuse that harms how they function."
+  - "Some researchers point out that a phone is a device, not a behaviour: the difficulty lies in what a person does on it."
+notes: "This is the paper behind PMC8969732 in the plan (9.3). It confirms the DSM-5 position on gaming and on phones. For DSM-5-TR see castro-calvo-2021 (DSM-5 only) and the report: the DSM-5-TR text and the American Psychiatric Association's public page could not be opened. Supports the standard's rule: no 'phone addiction' as a diagnosis."

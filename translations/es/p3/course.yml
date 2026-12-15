@@ -1,0 +1,50 @@
+source_hash: 2deb7bccbd5045fb
+title: Sigue adelante cuando las cosas se ponen difíciles
+subtitle: Conversaciones que siguen abiertas, problemas en internet, otros adultos y ceder decisiones
+description: Un tercer curso para madres, padres y personas que cuidan de niños y adolescentes de 0 a 17 años, con casi todos los ejemplos entre los 9 y los 16. Practicas la conversación que mantiene a tu hijo contándote cosas. Te preparas para el día en que algo sale mal en internet, como acoso o una amenaza con una imagen. Después sumas a otros adultos y cedes decisiones a tu hijo, una a una. Cada lección termina con algo pequeño que probar en casa. La lectura lleva una hora y cuarto. Las tareas llevan de cinco a seis semanas, un módulo por semana; las del módulo 2 pueden necesitar dos.
+goals:
+  - Hacer una pregunta abierta y repetir lo que oíste, antes de decir nada tuyo
+  - Reparar antes de que pase un día después de una discusión por una pantalla, y mantener la regla
+  - "Decir la promesa antes de cualquier problema: que tu hijo puede contártelo y que lo primero no será quitarle el móvil"
+  - Enumerar seis pasos para la primera hora después de una amenaza con una imagen sexual de tu hijo
+  - Pedir que te enseñen un chat con un chatbot de IA, y decir tres datos sobre él
+  - Pedir a otro adulto que mantenga una regla contigo, y adaptar una rutina para terminar para un niño al que parar le cuesta mucho más
+  - Ceder a tu hijo una decisión sobre pantallas, con un escalón atrás planeado
+  - Contar cuántas veces te habló tu hijo de su vida en internet sin que se lo preguntaras, y valorar cuánta seguridad tienes de que te contaría un problema, al principio y otra vez al final
+modules:
+  - id: p3-m1
+    title: Conversaciones que siguen abiertas
+    summary: La pregunta abierta, repetir lo que oíste y la reparación después de una discusión.
+    badge:
+      title: Buena escucha
+      description: Preguntaste, escuchaste y reparaste.
+    challenge:
+      title: Una pregunta abierta al día
+      description: Hazle a tu hijo una pregunta abierta al día durante siete días, y repite la respuesta una vez. Los tres primeros días tratan de cualquier cosa menos de pantallas.
+  - id: p3-m2
+    title: Problemas en internet, antes y después
+    summary: Una promesa hecha antes de los problemas, la primera hora después de una amenaza con una imagen y lo que se sabe de los compañeros de IA.
+    badge:
+      title: Alguien a quien contarlo
+      description: Le dijiste a tu hijo que puede contártelo, y qué no será lo primero que hagas.
+    challenge:
+      title: Cinco preguntas pequeñas en cinco días
+      description: Haz una pregunta de «qué harías si» al día durante cinco días. Tu hijo saca la pregunta, y cada uno la responde.
+  - id: p3-m3
+    title: Otros adultos, otras necesidades
+    summary: Una regla mantenida en varias casas y con varias personas que cuidan, y una rutina para terminar para un niño al que parar le cuesta mucho más.
+    badge:
+      title: Formas equipo
+      description: Otro adulto mantiene una regla contigo.
+    challenge:
+      title: Una regla en dos lugares
+      description: Mantén una regla durante una semana con otra persona que cuida de tu hijo, o sigue durante una semana una rutina adaptada para terminar.
+  - id: p3-m4
+    title: A largo plazo
+    summary: Ceder decisiones a tu hijo, escalón a escalón, y lo que se mantiene después del curso.
+    badge:
+      title: Relevo
+      description: Le cediste una decisión a tu hijo.
+    challenge:
+      title: Una semana de responsabilidad cedida
+      description: Tu hijo lleva él solo un ámbito del uso de pantallas durante una semana, y el día 7 lo revisas con él.

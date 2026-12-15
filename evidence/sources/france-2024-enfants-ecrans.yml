@@ -1,0 +1,25 @@
+id: france-2024-enfants-ecrans
+type: report
+citation: "Commission d'experts sur l'impact de l'exposition des jeunes aux écrans, co-présidée par Servane Mouton et Amine Benyamina (2024). Enfants et écrans. À la recherche du temps perdu. Rapport remis au Président de la République, avril 2024. Paris: vie-publique.fr, 142 p."
+url: https://www.vie-publique.fr/files/rapport/pdf/293978.pdf
+opened: full
+opened_on: 2026-12-14
+population: "Report of an expert commission appointed by the French President, co-chaired by a neurologist (Servane Mouton) and a psychiatrist and addiction specialist (Amine Benyamina), written after three months of hearings. It covers children and adolescents aged 0 to 18 in France. It is advice to the government, not law and not a study."
+finding: "The commission proposes age 'landmarks'. Under 3: no exposure to screens. Up to 6: screens advised against, or at least strongly limited, occasional, with educational content and with an adult. After 6: moderate and controlled exposure. No mobile phone before 11; from 11 a phone that cannot connect to the internet; from 13 a connected phone without access to social networks or illegal content; from 15 access only to social networks with an 'ethical' design. It gives no screen time in hours: it says any threshold would be arbitrary and not founded on convincing evidence, and that if authorities publish time limits it prefers a weekly limit to a daily maximum. It says an occasional short video call with a family member is not condemned."
+limits: "Expert opinion and proposals to the French state, written with a precautionary stance; the age landmarks are the commission's choice and it calls age limits 'necessarily an imperfect choice' to be re-evaluated. Not a trial or a systematic review. One country. For this card the synthesis (PDF pp. 9-11) and the recommendation chapter (PDF pp. 94-101) were read closely; the rest of the 142-page report was searched, not read line by line."
+extracts:
+  - "La Commission propose ainsi de renforcer la recommandation en vigueur de ne pas exposer les enfants de moins de 3 ans aux écrans, et de déconseiller leur usage jusqu’à l’âge de 6 ans, ou tout au moins qu’il soit fortement limité, occasionnel, avec des contenus à qualité éducative, et accompagné par un adulte."
+  - "Après 6 ans, il s’agit de tendre vers une exposition modérée et contrôlée"
+  - "à partir de 13 ans s’ils disposent d’un téléphone connecté, il ne doit pas permettre d’accéder aux réseaux sociaux ni aux contenus illégaux ; qu’à compter de 15 ans, âge symbolique de la majorité numérique, l’accès aux réseaux sociaux soit limité à ceux pourvus d’une conception éthique."
+  - "La Commission estime ainsi qu’il n’est pas opportun que les enfants disposent de téléphone portable avant l’âge de 11 ans, soit l’entrée dans le secondaire ; qu’à partir de 11 ans, s’ils disposent d’un téléphone, il est recommandé que celui-ci ne puisse pas être utilisé pour se connecter à Internet"
+  - "La Commission se garde, en l’état actuel des connaissances, d’émettre des recommandations en termes de temps d’écran, car le temps d’écran est une variable très imparfaite pour réguler les activités numériques"
+  - "tout seuil serait nécessairement arbitraire et non fondé sur des preuves probantes."
+supports:
+  - "The French expert commission (2024) advises no screens for children under 3."
+  - "The French expert commission (2024) advises against screens up to age 6, or at least use that is strongly limited, occasional, educational and shared with an adult."
+  - "After age 6, the French expert commission (2024) calls for moderate and controlled exposure and gives no number of hours."
+  - "The French expert commission (2024) advises no mobile phone before 11, a phone without internet from 11, a connected phone without social networks from 13, and social networks with an ethical design from 15."
+  - "The French expert commission (2024) declined to set a screen time in hours, saying any threshold would be arbitrary."
+  - "The French expert commission (2024) says an occasional short video call with a family member, such as a grandparent, is not condemned."
+  - "The French commission's ages are proposals to the government, not law."
+notes: "Matches the `fr-2024-commission` entry of content/guidelines/screen-time.yml in the content repo (all seven quoted passages confirmed against the PDF on 2026-12-14; the weekly-limit passage and the video-call passage are on PDF p. 95, the phone ages in the synthesis on p. 11 and in the chapter around pp. 99-101). The report also mentions that recreational screens 'trouvent difficilement leur place les jours d'école' (p. 94). Report page: https://www.vie-publique.fr/rapport/293978-exposition-des-enfants-aux-ecrans-rapport-au-president-de-la-republique"

@@ -1,0 +1,87 @@
+id: p1
+slug: see-screens-in-your-family
+aliases:
+  - why-is-my-kid-glued
+persona: parent
+level: foundations
+title: See what screens do in your family
+subtitle: Why stopping is hard, when to worry, and where to start
+description: A first course for parents and carers of children aged 0 to 17. You look before you change anything. You see what keeps your child on a screen, what official bodies advise, what your child sees of your own phone, and how screens are used across your household. Each lesson ends in one small thing to try at home. The reading takes about an hour and a quarter. The tasks at home are short notes on paper over four to five weeks, about one module a week, and the first three tasks fit in the same week.
+hours: 1
+goals:
+  - Name what keeps your child on a screen, and add one stopping point
+  - Tell heavy use from a problem that needs help, with three questions
+  - Say what one official body advises for your child's age
+  - Keep one daily routine without your own phone
+  - Draw your household's screens on one page, and choose one moment to work on
+  - Count the days with an argument about stopping a screen, and rate your worry, at the start and again at the end
+modules:
+  - id: p1-m1
+    title: Why stopping is hard
+    summary: What keeps a child on an app, what your child gets from it, and when to worry.
+    free: true
+    minutes: 23
+    lessons:
+      - p1-m1-l1
+      - p1-m1-l2
+      - p1-m1-l3
+      - p1-m1-l4
+    badge:
+      code: p1-m1-noticer
+      title: Noticer
+      description: You named what keeps your child on a screen.
+    challenge:
+      id: p1-m1-ch1
+      title: Five days of noticing
+      description: Note one screen moment a day for five days, on the notice sheet or on paper, without stepping in.
+  - id: p1-m2
+    title: What the advice and the studies say
+    summary: Advice by age from official bodies, what is known about social media and teenagers, and five questions for any screen activity.
+    free: false
+    minutes: 18
+    lessons:
+      - p1-m2-l1
+      - p1-m2-l2
+      - p1-m2-l3
+    badge:
+      code: p1-m2-reader
+      title: Careful reader
+      description: You described one screen moment with five questions.
+    challenge:
+      id: p1-m2-ch1
+      title: Five questions in one sitting
+      description: Sit down once with your child and answer five questions about the screen moment that repeated on your notice sheet. The five are child, content, calm, crowding out and communication.
+  - id: p1-m3
+    title: Your own phone
+    summary: What your child sees when you use your phone, and one daily routine without it.
+    free: false
+    minutes: 17
+    lessons:
+      - p1-m3-l1
+      - p1-m3-l2
+      - p1-m3-l3
+    badge:
+      code: p1-m3-present
+      title: Present
+      description: You kept one daily routine without your phone.
+    challenge:
+      id: p1-m3-ch1
+      title: One routine without your phone
+      description: Keep one daily routine with your child without your phone for five days. The phone stays in a place out of your reach.
+  - id: p1-m4
+    title: Your household on one page
+    summary: Who uses which screen, where and when, in every home where your child spends time.
+    free: false
+    minutes: 17
+    lessons:
+      - p1-m4-l1
+      - p1-m4-l2
+      - p1-m4-l3
+    badge:
+      code: p1-m4-mapper
+      title: Map maker
+      description: You drew your household's screens on one page.
+    challenge:
+      id: p1-m4-ch1
+      title: Seven days on the map
+      description: Mark the screens on your household map each evening for seven days, and circle two moments.

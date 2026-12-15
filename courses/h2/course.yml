@@ -1,0 +1,87 @@
+id: h2
+slug: talking-with-an-adult-about-screens
+aliases:
+  - words-that-open-doors
+persona: supporter
+level: intermediate
+title: Talk with an adult about their screen use
+subtitle: An opening line, two ways to listen, a limit of your own and one shared moment
+description: A second course for an adult who is worried about another adult, such as a partner, a grown child, a parent, a sibling or a friend. You practise an opening line with a fact and a feeling, two ways to listen without advice, a limit on your own actions, and one shared moment without screens that binds you both. The other person is an adult and decides about their own screen. If you are afraid of this person, the first lesson sends you to help for yourself. The reading takes about an hour. The practice at home takes four to five weeks, and modules 1 and 2 can share a week.
+hours: 1
+goals:
+  - Name what went wrong in your last talk, and choose a goal that one talk can reach
+  - Open a talk with one fact, one feeling of your own and one question
+  - Say back what you heard and ask an open question, for two turns, without advice
+  - State one limit on your own actions, without a threat
+  - Agree one shared moment without screens that binds you too
+  - Say what these skills were tested for, and what they cannot promise
+  - Count how your last three talks ended and rate how ready you feel, at the start and again at the end
+modules:
+  - id: h2-m1
+    title: Before you speak
+    summary: Four ways a talk about screens goes wrong, and a first sentence that holds a fact, a feeling and a question.
+    free: true
+    minutes: 17
+    lessons:
+      - h2-m1-l1
+      - h2-m1-l2
+      - h2-m1-l3
+    badge:
+      code: h2-m1-opener
+      title: First sentence
+      description: You have an opening line with a fact and a feeling.
+    challenge:
+      id: h2-m1-ch1
+      title: One opening line a day
+      description: For five days, say one opening line a day on a small subject, and note your own words on paper.
+  - id: h2-m2
+    title: Listen first
+    summary: Two moves that keep the other person talking. You say back what you heard, and you ask a question that you cannot answer yourself.
+    free: false
+    minutes: 15
+    lessons:
+      - h2-m2-l1
+      - h2-m2-l2
+      - h2-m2-l3
+    badge:
+      code: h2-m2-listener
+      title: Listener
+      description: You listened for five minutes and gave no advice.
+    challenge:
+      id: h2-m2-ch1
+      title: Five minutes of listening
+      description: On five days, listen to someone for five minutes. You only say back and ask, and afterwards you count where you advised.
+  - id: h2-m3
+    title: A limit and a shared moment
+    summary: A limit on your own actions, and one shared moment without screens that binds you both.
+    free: false
+    minutes: 18
+    lessons:
+      - h2-m3-l1
+      - h2-m3-l2
+      - h2-m3-l3
+    badge:
+      code: h2-m3-limit
+      title: Clear limit
+      description: You stated one limit on your own actions.
+    challenge:
+      id: h2-m3-ch1
+      title: One limit or one shared moment
+      description: For seven days, hold one limit on your own actions, or keep one shared moment without screens. You note what you did, not what the other person did.
+  - id: h2-m4
+    title: What these skills can promise
+    summary: What the listening skills were tested for, one planned talk of ten minutes, and a look back.
+    free: false
+    minutes: 17
+    lessons:
+      - h2-m4-l1
+      - h2-m4-l2
+      - h2-m4-l3
+    badge:
+      code: h2-m4-talk
+      title: One calm talk
+      description: You held one planned talk and stopped it on time.
+    challenge:
+      id: h2-m4-ch1
+      title: A ten-minute talk with a stop rule
+      description: Within seven days, hold one planned talk of ten minutes. You say your opening line, you listen for two turns, and you stop on time.

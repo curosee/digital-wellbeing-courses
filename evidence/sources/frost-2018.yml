@@ -1,0 +1,23 @@
+id: frost-2018
+type: review
+citation: "Frost H, Campbell P, Maxwell M, O'Carroll RE, Dombrowski SU, Williams B, Cheyne H, Coles E, Pollock A. (2018). Effectiveness of Motivational Interviewing on adult behaviour change in health and social care settings: A systematic review of reviews. PLoS ONE, 13(10), e0204890."
+url: https://doi.org/10.1371/journal.pone.0204890
+opened: full
+opened_on: 2026-12-14
+population: "A review of reviews: 104 reviews, 39 of them with meta-analyses (155 comparisons), found in seven databases from 2000 to May 2018. All concern motivational interviewing for the health behaviour of adults in health and social care settings: alcohol, smoking, substance use, gambling, physical activity, weight, medicines and others. Reviews only about children or adolescents were excluded. The interviewing was delivered by many kinds of health care professionals."
+finding: "Most meta-analysis evidence was graded low or very low quality (128 of 155 comparisons); none was high. Moderate quality evidence of statistically significant, small, mainly short-term (under 6 months) benefits was found in 11 of 155 comparisons (7%): reducing binge drinking, the frequency and quantity of alcohol consumption, substance abuse in people with dependency or addiction, and increasing physical activity. In the other 16 comparisons with moderate quality evidence, motivational interviewing showed no benefit or harm compared with usual care or other active interventions. Benefits appeared against weak comparators and not against strong ones. The paper notes that there is little information about how the professionals were trained."
+limits: "A review of reviews, so it inherits the weaknesses of the reviews and trials beneath it, with much overlap between them. Adults only. Effects are small and mostly measured within six months. Every deliverer was a professional in a health or social care setting; the paper says nothing about relatives, friends, parents or teachers using the skills. No outcome concerns screens, phones or gaming."
+extracts:
+  - "One hundred and four reviews, including 39 meta-analyses met the inclusion criteria."
+  - "Most meta-analysis evidence was graded as low or very low (128/155)."
+  - "Moderate quality evidence for mainly short term (<6 months) statistically significant small beneficial effects of Motivational Interviewing were found in 11 of 155 (7%) of meta-analysis comparisons."
+  - "These outcomes include reducing binge drinking, frequency and quantity of alcohol consumption, substance abuse in people with dependency or addiction, and increasing physical activity participation."
+  - "More high quality research is needed to be confident about the effectiveness of Motivational Interviewing."
+  - "there is little information about their training"
+supports:
+  - "Motivational interviewing is a way of talking that was tested mainly with trained health workers and adult patients."
+  - "A 2018 review of 104 reviews found small benefits of motivational interviewing, mostly measured within six months, for drinking, substance use and physical activity."
+  - "In that review most of the evidence was rated low or very low in quality, and only 11 of 155 comparisons showed a benefit backed by moderate quality evidence."
+  - "The review covers professionals in health and social care. It does not test these skills between relatives, friends, parents and children, or teachers and pupils."
+  - "The listening skills in this lesson are borrowed from motivational interviewing; the research does not promise that the other person will change."
+notes: "Shared card (11.5, 11.6, 11.10). Abstract quotes are verbatim from the Europe PMC record (PubMed 30335780); the last extract and the details on comparators and deliverers come from the full text on the PLOS site, read through a page reader that returns short fragments: spot-check before publication. For 11.10: this review is about trained helpers, so it is no evidence about advice between friends. See zhu-2024 for how the effect fades and beck-2023 for everyday practice."

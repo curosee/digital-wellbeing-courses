@@ -1,0 +1,19 @@
+id: iwf-2026-report-remove
+type: guideline
+citation: "Internet Watch Foundation (IWF) (undated web page, copyright 2026, opened December 2026). Report Remove."
+url: https://www.iwf.org.uk/our-technology/report-remove/
+opened: full
+opened_on: 2026-12-14
+population: "Official description of an image-removal service for people under 18 in the United Kingdom, run by Childline (a service of a UK children's charity) and the Internet Watch Foundation (a UK hotline charity). Not a study; no outcome data on this page."
+finding: "Report Remove lets a young person under 18 in the UK confidentially report a sexual image or video of themselves so that it can be removed from the internet. Steps: go to the Report Remove page on Childline's website; create a Childline account, which is used to send updates; report the image or video, which is handled by the IWF; talk to a Childline counsellor if wanted; check the Childline 'locker' a few days later for updates. Identity (age) is verified through a third-party service. The IWF reviews the case and works to get the content removed, 'particularly from UK-hosted websites'."
+limits: "This is the IWF's short description. The fuller Childline page refused automated reading, so this card does not cover what happens to the image technically, what the young person is told about the police, or the limits of the tool. No figures on how many reports lead to removal. UK only."
+extracts:
+  - "Report Remove is here to help young people under 18 in the UK to confidentially report sexual images and videos of themselves and remove them from the internet."
+  - "This initiative, a collaboration between Childline and the Internet Watch Foundation (IWF), offers a secure and anonymous way for minors to take control of their online presence and safety."
+  - "By creating a Childline account and submitting a report, young users can have their case reviewed by the IWF, which works swiftly to ensure the content is removed, particularly from UK-hosted websites."
+  - "The process includes verifying identity through Yoti, which enhances the capability to address these sensitive issues effectively."
+supports:
+  - "In the United Kingdom, Report Remove is a free service run by Childline and the Internet Watch Foundation. People under 18 can use it to report a sexual image or video of themselves and ask for it to be removed."
+  - "The young person makes the report through a Childline account, the Internet Watch Foundation reviews it, and updates come back through that account."
+  - "The Internet Watch Foundation says it works to get the content removed, particularly from websites hosted in the UK."
+notes: "Answers the UK half of 8.5. UK government guidance for schools also points to this tool (card ukcis-2024-sharing-nudes). Do not write that the police are never told or that the child cannot get into trouble on the strength of this card: the page opened does not say so."

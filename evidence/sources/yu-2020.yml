@@ -1,0 +1,17 @@
+id: yu-2020
+type: review
+citation: "Yu S, Sussman S. (2020). Does Smartphone Addiction Fall on a Continuum of Addictive Behaviors? International Journal of Environmental Research and Public Health, 17(2), 422. Read as the abstract."
+url: https://doi.org/10.3390/ijerph17020422
+opened: abstract
+opened_on: 2026-12-14
+population: "Not a study with participants. A literature review (search adapted from the PRISMA method) of 108 articles on smartphone addiction and problematic smartphone use published between 2017 and 2019, by two researchers at the University of Southern California."
+finding: "The review treats smartphone addiction as an 'emerging behavioral addiction' but reports that the research does not settle its status. Most of the 108 studies neither distinguished smartphone addiction from other technological addictions nor made clear whether the addiction was to the device or to the features it offers. Most studies also did not base their work on a theory of causes. The abstract states there is a debate on whether addiction to smartphone use is a valid behavioural addiction distinct from Internet and gaming addiction."
+limits: "Only the abstract is used for this card (the full text was retrieved, and the limitations and conclusions sections were looked at, but the results tables were not read). Search limited to 2017-2019 and to a few search terms. The authors start from the view that smartphone addiction may be an addiction; their own finding is that the studies do not define or separate it well."
+extracts:
+  - "There is, however, a debate on whether addiction to smartphone use is a valid behavioral addiction that is distinct from similar conditions, such as Internet and gaming addiction."
+  - "Most studies neither distinguished SA from other technological addictions nor clarified whether SA was an addiction to the actual smartphone device or to the features that the device offers."
+  - "Most studies also did not directly base their research on a theory to explain the etiologic origins or causal pathways of SA and its associations."
+supports:
+  - "Researchers disagree on whether heavy phone use is a behavioural addiction in its own right."
+  - "A 2020 review of 108 studies found that most did not separate 'smartphone addiction' from other technology problems, and did not make clear whether the difficulty was with the device or with what it offers."
+notes: "This is PMC7014405 in the plan (9.4): the more favourable side of the debate. Its conclusions section (not quoted, outside the abstract) calls smartphone addiction 'an ill-defined and heterogeneous construct' in the words of another paper and suggests it falls on a continuum from mild problematic use to more extreme behaviour. Even this side does not claim a recognised diagnosis. Compare panova-2018 and wegmann-2026."

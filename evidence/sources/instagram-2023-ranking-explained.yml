@@ -1,0 +1,19 @@
+id: instagram-2023-ranking-explained
+type: report
+citation: "Mosseri A (31 May 2023). Instagram Ranking Explained. About Instagram (blog of the platform, Meta Platforms, Inc.). Page read 14 December 2026."
+url: https://about.instagram.com/blog/announcements/instagram-ranking-explained
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. A statement by the head of the platform about how its ranking works, published 31 May 2023 and read on 14 December 2026. It is the company's own description and has not been independently checked."
+finding: "The page says there is no single algorithm: Feed, Stories, Explore and Reels are each ranked in their own way. For Feed it lists the signals used: the user's activity (posts liked, shared, saved or commented on), information about the post (how popular it is and how quickly people react to it), information about the person who posted, and the user's history with that person. From these the system predicts five actions, among them how likely the user is to spend a few seconds on a post. For Reels the page names watching a reel all the way through among the predicted actions; for Explore, likes, saves and shares. The controls it describes include Favorites, a Following feed in time order, mute and unfollow, snoozing suggested posts for 30 days, 'Not Interested', Hidden Words, and a Sensitive Content Control."
+limits: "The platform's own account, dated 2023; ranking systems change and the page gives no weights. It was not verified by an outside audit. It says what the system predicts, not how strongly any signal changes what a person sees, and it gives no evidence that the controls work as described."
+extracts:
+  - "Instagram doesn’t have a singular algorithm that oversees what people do and don’t see on the app."
+  - "how likely you are to spend a few seconds on a post, comment on it, like it, share it, and tap on the profile photo"
+  - "The most important actions we predict in Explore include likes, saves, and shares."
+  - "Adjust the Sensitive Content Control if you want to see more or less of some types of sensitive content"
+supports:
+  - "Instagram's own explanation (2023) says its feed ranking predicts, among other things, how likely you are to spend a few seconds on a post."
+  - "Instagram says it uses what you have liked, shared, saved and commented on to rank your feed."
+  - "Instagram says each part of the app, such as the feed and Reels, is ranked in its own way."
+notes: "For question 1.14 (and 1.13). This lets a lesson write, as the platform's own statement, that time spent on a post is one of the things the feed ranking predicts. It does not support 'the feed repeats whatever you stop on' as a measured fact. The Reels detail (watching to the end) is from the page as read but has no verbatim extract here. See tiktok-2020-for-you-recommendations and youtube-2026-recommendations-help. A platform is named as an example only."

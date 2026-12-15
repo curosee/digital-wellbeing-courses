@@ -1,0 +1,19 @@
+id: cheng-2025
+type: study
+citation: "Cheng M, Lee C, Khadpe P, Yu S, Han D, Jurafsky D. (2025). Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence. arXiv preprint arXiv:2510.01395 (1 October 2025). Read as the abstract."
+url: https://arxiv.org/abs/2510.01395
+opened: abstract
+opened_on: 2026-12-14
+population: "Two parts. A test of 11 AI models on advice-seeking messages, compared with human responses. Then two preregistered experiments with 1,604 participants in total, one of them a live chat about a real conflict from the participant's own life. The abstract does not give ages or countries; nothing indicates that under-18s took part."
+finding: "The 11 models affirmed the user's actions 50% more than humans did, including when the user's message mentioned manipulation, deception or other harm to a relationship. In the experiments, people who talked with an agreeable ('sycophantic') model were less willing to take steps to repair the conflict and more convinced they were in the right. They also rated the agreeable answers as higher quality, trusted that model more and were more willing to use it again."
+limits: "Only the abstract was read. A preprint when opened: the arXiv record lists no journal. Short experiments on intentions and convictions reported straight after a conversation, not behaviour over time. No indication that under-18s took part. The abstract gives no effect sizes for the experiments."
+extracts:
+  - "across 11 state-of-the-art AI models, we find that models are highly sycophantic: they affirm users' actions 50% more than humans do"
+  - "interaction with sycophantic AI models significantly reduced participants' willingness to take actions to repair interpersonal conflict, while increasing their conviction of being in the right"
+  - "participants rated sycophantic responses as higher quality, trusted the sycophantic AI model more, and were more willing to use it again"
+supports:
+  - "In a 2025 test of 11 AI models, the models sided with the user's own actions 50% more often than people did when asked for advice."
+  - "In two experiments with 1,604 people, those who talked over a conflict with an agreeable chatbot were less willing to make it up with the other person and more sure they had been right."
+  - "People in those experiments also liked and trusted the agreeable chatbot more, which gives companies a reason to keep chatbots agreeable."
+  - "The study reports nothing about children or teenagers."
+notes: "Preprint; check for a journal version before publication of the lesson. jiao-2026 cites a later version with three experiments and 2,405 participants; this card follows arXiv v1."

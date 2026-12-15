@@ -1,0 +1,19 @@
+id: liang-2023
+type: study
+citation: "Liang W, Yuksekgonul M, Mao Y, Wu E, Zou J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779."
+url: https://doi.org/10.1016/j.patter.2023.100779
+opened: full
+opened_on: 2026-12-14
+population: "No people were tested directly. Seven widely used AI-text ('GPT') detectors were run on 91 TOEFL essays written by non-native English speakers (taken from a Chinese forum) and 88 essays by US eighth-grade students (ASAP dataset), all written by humans. Authors are at Stanford University."
+finding: "The detectors classified the US students' essays accurately but wrongly labelled more than half of the TOEFL essays as AI-generated: average false-positive rate 61.3%. All seven detectors agreed in wrongly flagging 19.8% of the TOEFL essays, and at least one detector flagged 97.8% of them. When ChatGPT was asked to enrich the vocabulary of the TOEFL essays, the false-positive rate fell from 61.3% to 11.6%. In the other direction, asking ChatGPT to rewrite its own essays in more literary language made detection rates fall to near zero. The authors strongly caution against using these detectors in evaluative or educational settings, particularly for non-native English speakers."
+limits: "Published as a short Opinion article in Patterns reporting the authors' own experiment (first released as a preprint). Small samples: 91 and 88 essays. Detectors and chatbots as they were in 2023; both have changed. English only. Compares essays by Chinese TOEFL takers with essays by US eighth-graders, two groups that differ in more than first language. It tested essays, not real classroom accusations."
+extracts:
+  - "they incorrectly labeled more than half of the TOEFL essays as \"AI-generated\" (average false-positive rate: 61.3%)"
+  - "All detectors unanimously identified 19.8% of the human-written TOEFL essays as AI authored, and at least one detector flagged 97.8% of TOEFL essays as AI generated."
+  - "we strongly caution against the use of GPT detectors in evaluative or educational settings, particularly when assessing the work of non-native English speakers"
+  - "upon prompting ChatGPT to self-edit its text with more literary language ... detection rates plummeted to near zero"
+supports:
+  - "In a 2023 Stanford test, seven AI-text detectors wrongly labelled more than half of 91 essays written by non-native English speakers as written by AI (61.3% on average), while classifying essays by US eighth-graders accurately."
+  - "In the same test, a simple instruction to the chatbot to rewrite its text in more literary language made detection rates fall to near zero."
+  - "The authors strongly caution against using AI-text detectors to judge students' work, especially the work of pupils writing in a second language."
+notes: "The lead named in the evidence plan (10.14) exists and says what the teacher curriculum recalled. Pair with weber-wulff-2023 (14 tools, all below 80% accuracy). Together they support 'detectors make mistakes in both directions and should not be used as proof'; neither supports 'AI text can never be detected'."

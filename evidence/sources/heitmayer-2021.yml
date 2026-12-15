@@ -1,0 +1,19 @@
+id: heitmayer-2021
+type: study
+citation: "Heitmayer M, Lahlou S (2021). Why are smartphones disruptive? An empirical study of smartphone use in real-life contexts. Computers in Human Behavior, 116, 106637. Read as the authors' accepted manuscript."
+url: https://doi.org/10.1016/j.chb.2020.106637
+opened: full
+opened_on: 2026-12-14
+population: "37 adults aged 21 to 29 (43% female) in the UK, France and Germany, most living in Greater London. They wore a small camera on at least three days during everyday activities and then watched the film with a researcher. Over 200 hours of video and 1,130 separate phone interactions were coded."
+finding: "89% of the phone interactions were started by the user and 11% by a notification. Of those started by a notification, 59% were visual only. The authors note that participants had their phones on silent or out of noticeable reach in the vast majority of cases. An interaction lasted 64.4 seconds on average (half lasted 23 seconds or less), with 290.5 seconds on average between interactions (half of the gaps were 137 seconds or less). The gaps between interactions stayed much the same across activities and places."
+limits: "37 young adults who chose when to wear the camera; not a representative sample and no under-18s. Video coding, not device logs; the authors say logs give more reliable data on usage patterns and call for replication. The study did not record which notifications each person had switched on or off, and many phones were on silent, so it cannot show what alerts do when they are on."
+extracts:
+  - "we find that 89% of smartphone interactions are initiated by users, not by notifications."
+  - "Of the 11% of the interactions that were initiated by a notification, 59% were visual only"
+  - "we observed that participants had their phones on silent mode or located out of noticeable distance in the vast majority of cases as 89% of interactions were user-initiated."
+  - "this study is ultimately based on data from 37 participants."
+supports:
+  - "In a 2021 video study of 37 young adults, mostly in London, 89% of phone pickups were started by the person and 11% by a notification."
+  - "In the vast majority of the filmed cases the phone was on silent or out of reach, so the study cannot show what alerts do when they are switched on."
+  - "In that study the gaps between pickups stayed much the same across activities and places, which the authors read as habit."
+notes: "For question 1.7, with dekker-2025: neither study supports the sentence 'alerts raise pickups'. Small and qualitative-led; use 'in one small study'. The averages (about one minute of use every five minutes) describe this sample's filmed hours only and must not be turned into a count of checks a day (standard, Never claim 8). Read in the accepted version from LSE Research Online (https://researchonline.lse.ac.uk/id/eprint/107820): abstract, method, quantitative results, limitations and conclusion; the interview section was skimmed."

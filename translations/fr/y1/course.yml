@@ -1,0 +1,50 @@
+source_hash: 18313a0564c375a0
+title: Voir ce que fait ton téléphone
+subtitle: Ce qui te retient sur tes applications, ce que cela te coûte, et une chose qui mérite d'être changée
+description: Un premier cours pour les jeunes de 13 à 17 ans. Tu regardes avant de changer quoi que ce soit. Tu lis tes propres chiffres, tu nommes les fonctions qui font durer les fils d'actualité et les jeux, et tu notes tes nuits et ton humeur. Tu lis ce que les études peuvent dire et ne peuvent pas dire, et tu choisis un changement bien à toi. Chaque décision t'appartient. La lecture prend environ une heure. Les tâches sont de courtes notes sur papier, sur quatre à cinq semaines, et celles des deux premières leçons tiennent en une soirée.
+goals:
+  - Écrire ton estimation, puis les chiffres du relevé de ton téléphone, et évaluer quelle part de ton usage tu as choisie
+  - Nommer les fonctions qui te retiennent dans ton application la plus utilisée
+  - Faire une pause avant une application pendant sept jours, et décider si tu gardes la pause
+  - Noter trois nuits, et dire ce qui t'empêchait de dormir
+  - Repérer ce qui te fait te sentir moins bien, et quitter l'application quand c'est le cas
+  - Dire ce que les études sur les réseaux sociaux et les adolescents ont trouvé, et ce qu'elles n'ont pas trouvé
+  - Choisir l'adulte à qui tu en parlerais si quelque chose en ligne t'inquiète, et ta première phrase
+  - Tenir un changement pendant sept jours, puis reprendre ta première mesure
+modules:
+  - id: y1-m1
+    title: Ce qui te retient sur une application
+    summary: Tes propres chiffres tirés du relevé, six fonctions qui font durer les fils d'actualité et les jeux, et une pause avant une application.
+    badge:
+      title: Fonctions repérées
+      description: Tu as nommé les fonctions de ton application la plus utilisée.
+    challenge:
+      title: Une pause avant une application
+      description: Pendant sept jours, compte jusqu'à dix avant d'ouvrir ton application la plus utilisée. Note sur papier, chaque fois, si tu l'as ouverte ou si tu l'as laissée.
+  - id: y1-m2
+    title: Ta nuit et ton humeur
+    summary: Ce qui t'empêche de dormir le soir, et comment tu te sens après avoir fait défiler.
+    badge:
+      title: Regard attentif
+      description: Tu as noté ton humeur après avoir fait défiler, pendant une semaine.
+    challenge:
+      title: Mieux ou moins bien après 15 minutes
+      description: Pendant sept jours, sur une application, demande-toi au bout de 15 minutes si tu te sens mieux ou moins bien qu'au moment de l'ouvrir. Note la réponse sur papier, et quitte l'application si c'est moins bien.
+  - id: y1-m3
+    title: Ce que disent les études, et ce que tu dis
+    summary: Ce que les études sur les réseaux sociaux et les adolescents ont trouvé, et tes propres mots face à un adulte qui se plaint de ton téléphone.
+    badge:
+      title: Lecture des études
+      description: Tu sais dire ce que les études ont trouvé, et ce qu'elles n'ont pas trouvé.
+    challenge:
+      title: Un but par jour
+      description: Pendant cinq jours d'école, écris le matin un but pour ton téléphone. Le soir, coche si tu as respecté ce but.
+  - id: y1-m4
+    title: Ton choix, et un adulte de ton côté
+    summary: L'adulte à qui tu en parlerais, un changement bien à toi, et ta première mesure reprise.
+    badge:
+      title: Ton propre choix
+      description: Tu as décidé de ce que tu gardes.
+    challenge:
+      title: Un changement pendant sept jours
+      description: Choisis un changement, écris le plan si-alors qui va avec, et prends une note par jour pendant sept jours.

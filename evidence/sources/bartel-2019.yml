@@ -1,0 +1,19 @@
+id: bartel-2019
+type: study
+citation: "Bartel K, Scheeren R, Gradisar M. (2019). Altering Adolescents' Pre-Bedtime Phone Use to Achieve Better Sleep Health. Health Communication, 34(4), 456-462. Read as the abstract."
+url: https://doi.org/10.1080/10410236.2017.1422099
+opened: abstract
+opened_on: 2026-12-14
+population: "63 adolescents aged 14 to 18 (mean 16.3 years; 17% male) who provided data, studied in their own homes on school nights. Only 26% of those approached took part. The abstract does not name the country."
+finding: "A within-subjects experiment with no control group: after a baseline week, each adolescent was given an individual time to stop using the phone, 1 hour before bed, for one school week. Sleep was recorded in an online sleep diary. During the week of restriction the adolescents stopped using their phones 80 minutes earlier (p < .001), turned their lights off 17 minutes earlier (p = .01) and slept 21 minutes longer (p = .01). The authors note that low recruitment (26%) indicates many adolescents lack motivation to change their evening phone use."
+limits: "Only the abstract was read. Not a randomised trial: the same 63 teenagers were compared before and during the restriction, with no control group, so a change could have other causes. One school week. Sleep was self-reported in a diary. Mostly girls (83%). Only about a quarter of those invited took part, so these were teenagers willing to try it. The phone was not removed from the bedroom; it had a stop time."
+extracts:
+  - "Following a baseline week, adolescents were given individualized phone stop times, 1 hour before bed for one school week."
+  - "During one week of phone restriction, adolescents stopped using their phones earlier (80 min, p < .001), turned their lights off earlier (17 min, p = .01), and slept longer (21 min, p = .01)."
+  - "Participant recruitment was low (26%), indicating many adolescents lack motivation to negotiate changes to their evening phone use."
+supports:
+  - "In a 2019 study, 63 teenagers aged 14 to 18 stopped using their phone one hour before bed for one school week."
+  - "In that week they turned their lights off 17 minutes earlier and slept 21 minutes longer on school nights, by their own sleep diaries."
+  - "The study compared the same teenagers before and during the phone stop time. It had no comparison group, so it is weaker evidence than a randomised trial."
+  - "Only about one in four of the teenagers invited agreed to take part. The authors read this as a sign that many teenagers do not want to change their evening phone use."
+notes: "Abstract opened through Europe PMC (PubMed 29313721). Label for a lesson: an uncontrolled experiment in under-18s, one week. Not a trial of the phone kept out of the bedroom. Related: perrault-2019 (screens off after 9 pm, ages 12 to 19, also uncontrolled per its abstract), he-2020 (randomised pilot, university students)."

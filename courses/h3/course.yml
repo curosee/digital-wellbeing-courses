@@ -1,0 +1,88 @@
+id: h3
+slug: supporting-an-adult-hard-cases
+aliases:
+  - the-wise-ally
+persona: supporter
+level: advanced
+title: Hard cases and the long run
+subtitle: Outside help, shared money, an older relative, a threat, a setback, and when you have done enough
+description: A third course for adults who worry about another adult's screen use, gaming or betting. That person is an adult and decides. You decide about your own words, your own money and your own help. You offer outside help once, protect shared money without reading the other person's phone or accounts, agree a pact against scams with an older relative, plan for a threat, answer a setback, and say when you have done enough. The reading takes about an hour. The tasks at home take about four weeks, one module a week, and in each module the seven-day task can share a week with the two shorter tasks.
+hours: 1
+goals:
+  - List the help within your reach in two columns, one for them and one for you
+  - Offer outside help once, in three sentences, and accept the answer you get
+  - Contact one source of help for yourself
+  - Set three protections on your own side of the money you share, and say each one openly
+  - Agree with an older relative that each of you calls the other before paying anyone who asks
+  - Write what you say and do when a limit is met with a threat
+  - Say one of three sentences after a setback, theirs or yours
+  - Count the doors of help you can name and rate how alone you feel with this, at the start and again at the end, and write what is enough for you
+modules:
+  - id: h3-m1
+    title: Outside help
+    summary: What help exists and what it can promise, how to offer it once, and one door you open for yourself.
+    free: true
+    minutes: 17
+    lessons:
+      - h3-m1-l1
+      - h3-m1-l2
+      - h3-m1-l3
+    badge:
+      code: h3-m1-doors
+      title: Open doors
+      description: You found three doors and opened one.
+    challenge:
+      id: h3-m1-ch1
+      title: Open one door for yourself
+      description: In seven days, choose three sources of help for yourself and contact one of them.
+  - id: h3-m2
+    title: Money, and an older relative
+    summary: Protections that everyone knows about, set on your own side of the money or agreed with an older relative.
+    free: false
+    minutes: 16
+    lessons:
+      - h3-m2-l1
+      - h3-m2-l2
+      - h3-m2-l3
+    badge:
+      code: h3-m2-guard
+      title: Open protection
+      description: You set one protection everyone knows about.
+    challenge:
+      id: h3-m2-ch1
+      title: One open routine
+      description: For seven days, keep one routine that the other person knows about. Look at your own money at a set hour, or call an older relative at a time you agreed.
+  - id: h3-m3
+    title: Threats, and other people
+    summary: What you say and do after a threat, and one plain sentence for the children and relatives who ask.
+    free: false
+    minutes: 17
+    lessons:
+      - h3-m3-l1
+      - h3-m3-l2
+      - h3-m3-l3
+    badge:
+      code: h3-m3-plan
+      title: Ready
+      description: You wrote your crisis plan.
+    challenge:
+      id: h3-m3-ch1
+      title: One shared sentence
+      description: For seven days, use one sentence you agreed with another adult whenever a child or a relative asks.
+  - id: h3-m4
+    title: Setbacks and the long run
+    summary: Words for a setback, a week of noting what went right, and three lines of your own about what is enough.
+    free: false
+    minutes: 16
+    lessons:
+      - h3-m4-l1
+      - h3-m4-l2
+      - h3-m4-l3
+    badge:
+      code: h3-m4-longrun
+      title: Long run
+      description: You wrote your "enough".
+    challenge:
+      id: h3-m4-ch1
+      title: Seven days of what went right
+      description: Each day for seven days, write one thing that went well, and say it to the person in one sentence with no "but".

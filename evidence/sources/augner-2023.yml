@@ -1,0 +1,18 @@
+id: augner-2023
+type: review
+citation: "Augner C, Vlasak T, Aichhorn W, Barth A. (2023). The association between problematic smartphone use and symptoms of anxiety and depression: a meta-analysis. Journal of Public Health (Oxford), 45(1), 193-201. Read as the abstract."
+url: https://doi.org/10.1093/pubmed/fdab350
+opened: abstract
+opened_on: 2026-12-14
+population: "Meta-analysis of 27 studies published since 2014 with 120,895 participants. The abstract does not give the ages or countries of the samples."
+finding: "Problematic smartphone use was moderately associated with symptoms of anxiety (r = 0.29, 95% CI 0.23 to 0.35) and of depression (r = 0.28, 95% CI 0.22 to 0.34). Age of participants, publication year and study quality did not explain the differences between studies. No sign of publication bias on Egger's test."
+limits: "Abstract only. Pooled correlations; the abstract reports no test of which comes first, so it cannot say whether problematic use leads to low mood or low mood to problematic use. Problematic use is measured by self-report questionnaires and is not a diagnosis. The abstract does not say how many samples were adults."
+extracts:
+  - "Twenty-seven studies published since 2014 with 120 895 participants"
+  - "moderately but robustly associated with both anxiety, r = 0.29 (95% CI: 0.23-0.35)"
+  - "Neither the age of the participants, publication year nor the study quality could explain the heterogeneity."
+  - "PSU can be viewed as an indicator of symptoms of anxiety and depression."
+supports:
+  - "A meta-analysis of 27 studies and about 121,000 people found that problematic smartphone use was moderately linked with symptoms of depression and of anxiety (correlations of 0.28 and 0.29)."
+  - "The authors describe problematic phone use as an indicator of low mood or anxiety, a sign that may go with them. The meta-analysis does not show which comes first."
+notes: "First published online in 2021; in print 2023. The depression figure (r = 0.28, 95% CI 0.22 to 0.34) is from the abstract as read in the Europe PMC record. PSU = problematic smartphone use. For direction over time see fam-2025 (loneliness, small effects both ways). No meta-analysis of longitudinal studies of problematic use and depression in adults was found in this search."

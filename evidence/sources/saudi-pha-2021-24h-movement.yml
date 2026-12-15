@@ -1,0 +1,21 @@
+id: saudi-pha-2021-24h-movement
+type: guideline
+citation: "Public Health Authority, Kingdom of Saudi Arabia (2021). Twenty-Four-Hour Movement Practice Guidelines for Saudi Arabia: An Integration of Physical Activity, Sedentary Behavior, and Sleep Duration. Riyadh: Public Health Authority. 52 p."
+url: https://extranet.who.int/ncdccs/Data/SAU_D1bid_Twenty-Four-Hour%20Movement%20Practice%20Guidelines%20for%20Saudi%20Arabia.pdf
+opened: full
+opened_on: 2026-12-14
+population: "National practice guidelines of Saudi Arabia's Public Health Authority for all ages, from infants to older adults. Written by a national committee formed in February 2020, which reviewed guidelines published from January 2010 to April 2020 and agreed the wording through expert-panel voting. Not a study."
+finding: "For infants under 1 year the Saudi guidelines say screen time is not recommended. For toddlers aged 1 to 2, sedentary screen time is not recommended; from 2 to 3, no more than 1 hour through the day, 'the shorter the time, the better'. For pre-schoolers (3 to 5 years), no more than 1 hour through the day. For children and adolescents (6 to 17 years), sedentary recreational screen time of no more than 2 hours through the day. The under-5 lines follow the WHO (2019) wording closely."
+limits: "Adapted from existing international guidelines by expert voting, not from new evidence. The 2-hour figure for ages 6 to 17 is about recreational screen time. The document prints no publication year on the pages read; 2021 is the creation date of the PDF hosted in the WHO document store and the year of the committee's journal paper, so cite the year with that caution. The copy read is in English; an Arabic edition was not opened."
+extracts:
+  - "Screen time is not recommended."
+  - "For toddlers (1–2 years), sedentary screen time is not recommended."
+  - "For toddlers (2–3 years), sedentary screen time should be no more than 1 h throughout the day; the shorter the time, the better."
+  - "Sedentary screen time should be no more than 1 h throughout the day; the shorter the time, the better."
+  - "Limit sedentary recreational screen time to no more than 2 h throughout the day."
+supports:
+  - "Saudi Arabia's Public Health Authority advises no screen time for infants under 1 year and no sedentary screen time for toddlers aged 1 to 2."
+  - "Saudi Arabia's Public Health Authority advises no more than 1 hour of sedentary screen time through the day for children aged 2 to 5, and says shorter is better."
+  - "Saudi Arabia's Public Health Authority advises limiting recreational screen time to no more than 2 hours through the day for ages 6 to 17."
+  - "Some countries set a daily number for school-age children; Saudi Arabia is one example, with 2 hours of recreational screen time."
+notes: "Arabic language area: the one official document from an Arabic-speaking country found and opened. Not yet a source in content/guidelines/screen-time.yml. The companion journal paper (Alfawaz RA and colleagues, a joint consensus statement of the Saudi Public Health Authority, PMC8388570 / PMC8388569) was seen in search results only and not opened. Persian language area: two searches (Persian and English) found no screen-time guidance from Iran's Ministry of Health or an Iranian paediatric society; Iranian papers found in the search cite WHO and AAP figures. For Persian readers the lesson can name WHO (2019) and say that no Iranian national guidance was found."

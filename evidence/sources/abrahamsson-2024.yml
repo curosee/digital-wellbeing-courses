@@ -1,0 +1,19 @@
+id: abrahamsson-2024
+type: study
+citation: "Abrahamsson S. (2024). Smartphone Bans, Student Outcomes and Mental Health. Discussion Paper Series in Economics 1/2024, Department of Economics, Norwegian School of Economics (NHH). Read as the abstract."
+url: https://ideas.repec.org/p/hhs/nhheco/2024_001.html
+opened: abstract
+opened_on: 2026-12-14
+population: "Pupils in middle schools (the school's own summary page says Norwegian secondary schools). The abstract gives no number of pupils or schools and no ages. Administrative data joined to a survey of middle schools' smartphone policies."
+finding: "An event-study comparison around the time schools banned smartphones. According to the abstract: banning smartphones significantly decreased health care take-up for psychological symptoms and diseases among girls; bullying decreased among both girls and boys after a ban; girls' grade point average improved and girls became more likely to attend an academic high school track; effects were larger for girls from low socio-economic backgrounds. The abstract gives no effect sizes."
+limits: "Only the abstract of the 2024 working paper was read: no numbers, sample size or ages. Not a randomised trial: it compares schools before and after their own bans. One country. The abstract reports the benefits for girls; it reports no gain for boys other than less bullying. It says nothing about phone use at home. The later journal version (Journal of Human Resources, 2026) could not be opened, and its results may differ."
+extracts:
+  - "banning smartphones significantly decreases the health care take-up for psychological symptoms and diseases among girls."
+  - "Post-ban bullying among both genders decreases."
+  - "These effects are larger for girls from low socio-economic backgrounds."
+  - "Hence, banning smartphones from school could be a low-cost policy tool to improve student outcomes."
+supports:
+  - "A Norwegian study of middle schools that banned smartphones found fewer visits for psychological symptoms among girls, less bullying among girls and boys, and better grades for girls."
+  - "In that study the gains were mainly for girls, and were larger for girls from poorer families."
+  - "The Norwegian study compared schools before and after their own bans. It is not a trial, and other studies have not found the same benefits."
+notes: "Record read on IDEAS/RePEc; the author's repository (openaccess.nhh.no) did not resolve and the journal page (jhr.uwpress.org, doi 10.3368/jhr.0224-13403R2) returned 403. Country taken from the NHH summary page 'Smartphones should be out of the classrooms', which was opened and gives no numbers. Disagrees in part with goodyear-2025 (no wellbeing difference in England) and allcott-2026 (no clear change in perceived online bullying, test scores near zero in the USA)."

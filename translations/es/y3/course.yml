@@ -1,0 +1,50 @@
+source_hash: ae118a7a3d039c49
+title: Momentos difíciles, los demás y el largo plazo
+subtitle: Tu primer paso cuando algo sale mal en internet, cómo ayudar a un amigo o una amiga, y cómo volver a empezar después de un tropiezo
+description: El tercer curso para adolescentes de 13 a 17 años. Trata de los momentos difíciles de llevar a solas. Alguien amenaza con compartir una imagen, o te pide una. Un grupo te deja fuera o se vuelve contra ti. Un amigo o una amiga te cuenta algo demasiado grande. Vuelve un hábito antiguo. Para cada momento tienes un primer paso, palabras que decir y un adulto al que acudir. El primer módulo es gratuito y no necesita cuenta. La lectura lleva una hora. Las cuatro tareas llevan unas cuatro semanas, un módulo por semana, y las dos primeras pueden compartir semana.
+goals:
+  - Nombrar los cinco pasos de la primera hora después de una amenaza de compartir una imagen, y el adulto al que se lo contarías
+  - Decir un no corto a una petición de una imagen sexual, e irte cuando te lo vuelvan a pedir
+  - Comprobar cinco ajustes de privacidad en cinco días
+  - Escribir a una persona, y no al grupo, después de que te dejaran fuera
+  - Guardar pruebas, denunciar, bloquear y contárselo a un adulto cuando la gente se vuelve contra ti en internet
+  - Hacerle una pregunta a un amigo o una amiga antes de darle un consejo, y contárselo a un adulto ese mismo día cuando tu amigo o tu amiga está en peligro
+  - Escribir tu plan para después de un tropiezo, y proponerle un pequeño cambio a un grupo
+  - Contar los adultos a los que podrías contárselo y las situaciones en las que sabes tu primer paso, al principio y otra vez al final
+modules:
+  - id: y3-m1
+    title: Imágenes sexuales, presión y chantaje
+    summary: La primera hora después de una amenaza, un no corto y cinco comprobaciones de privacidad.
+    badge:
+      title: Pasos claros
+      description: Conoces tus cinco pasos, y nombraste a tu adulto.
+    challenge:
+      title: Cinco días, cinco comprobaciones de privacidad
+      description: Comprueba un ajuste al día durante cinco días. Los cinco son quién puede escribirte, quién ve tus publicaciones, la ubicación, los seguidores y la verificación en dos pasos.
+  - id: y3-m2
+    title: Cuando te dejan fuera o se meten contigo
+    summary: Qué hacer cuando un grupo te deja fuera, o se vuelve contra ti.
+    badge:
+      title: Mano tendida
+      description: Escribiste a una persona al día durante siete días.
+    challenge:
+      title: Un mensaje a una persona
+      description: Durante siete días, manda un mensaje al día a una persona que conozcas, y anota cada uno en papel.
+  - id: y3-m3
+    title: Ayudar a un amigo o una amiga
+    summary: Pregunta antes de aconsejar, y ten claro cuándo contárselo a un adulto.
+    badge:
+      title: Buena escucha
+      description: Hiciste una pregunta antes de dar un consejo.
+    challenge:
+      title: Primero pregunta, durante cinco días
+      description: Una vez al día durante cinco días, haz una pregunta, repite con tus palabras lo que oíste, y solo después da tu opinión.
+  - id: y3-m4
+    title: Tropiezos y un cambio para un grupo
+    summary: Qué hacer después de un tropiezo, y un pequeño cambio que un grupo prueba en conjunto.
+    badge:
+      title: Propuesta en marcha
+      description: Un grupo probó tu propuesta.
+    challenge:
+      title: Un grupo prueba una cosa
+      description: Una clase, un equipo o una familia acuerda una regla sobre el móvil para entre cinco y siete días, y después decide en conjunto qué hacer con ella.

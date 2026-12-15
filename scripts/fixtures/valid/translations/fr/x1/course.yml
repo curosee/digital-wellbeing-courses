@@ -1,0 +1,41 @@
+source_hash: d8ffe2c470481b25
+title: "Cours d'exemple : les téléphones la nuit"
+subtitle: Un cours inventé qui montre le format des fichiers
+description: Ce cours existe pour montrer le format des fichiers et pour tester les contrôles. Ses leçons sont des exemples, et l'étude qu'il cite est inventée.
+goals:
+  - Décider d'un endroit où tous les téléphones de la maison restent la nuit
+  - Tenir l'accord pendant une semaine et en reparler ensemble
+modules:
+  - id: x1-m1
+    title: Décider de l'endroit
+    summary: Les mots pour une règle que votre enfant aide à écrire, et une semaine pour l'essayer.
+    badge:
+      title: Premier accord
+      description: Vous avez décidé d'un endroit pour les téléphones la nuit.
+    challenge:
+      title: Sept nuits sur l'étagère
+      description: Gardez tous les téléphones à l'endroit décidé pendant sept nuits, et notez chaque nuit sur papier.
+  - id: x1-m2
+    title: Module de remplissage deux
+    summary: Des leçons de remplissage qui donnent au cours d'exemple sa forme complète.
+    badge:
+      title: Deuxième module
+      description: Vous avez terminé le deuxième module de remplissage.
+    challenge:
+      title: Défi de remplissage deux
+      description: Un défi de remplissage, pour que le module en ait un.
+  - id: x1-m3
+    title: Module de remplissage trois
+    summary: D'autres leçons de remplissage, dans d'autres formats.
+    badge:
+      title: Troisième module
+      description: Vous avez terminé le troisième module de remplissage.
+    challenge:
+      title: Défi de remplissage trois
+      description: Un défi de remplissage, pour que le module en ait un.
+  - id: x1-m4
+    title: Module de remplissage quatre
+    summary: Le dernier module se termine par la leçon de révision du cours.
+    badge:
+      title: Cours terminé
+      description: Vous avez terminé le cours d'exemple.

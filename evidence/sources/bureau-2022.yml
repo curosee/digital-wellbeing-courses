@@ -1,0 +1,18 @@
+id: bureau-2022
+type: review
+citation: "Bureau JS, Howard JL, Chong JXY, Guay F. (2022). Pathways to Student Motivation: A Meta-Analysis of Antecedents of Autonomous and Controlled Motivations. Review of Educational Research, 92(1), 46-72."
+url: https://doi.org/10.3102/00346543211042426
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 144 samples (1,718 correlations, 79,079 students), from primary school to university; mean age of students 16.55 years. The included studies are cross-sectional surveys in which students rate their teachers, their parents and their own motivation."
+finding: "Students who rated their teacher as more autonomy-supportive reported more self-driven motivation: the correlation with intrinsic motivation was .48 and with identified motivation (seeing the point of the work) .44, and -.32 with having no motivation. Autonomy support is defined as three behaviours: taking the student's perspective and acknowledging feelings, explaining the reasons for rules and demands, and offering meaningful chances to decide. Teachers' autonomy support was the strongest predictor of motivation; parents' autonomy support was positive but weaker (.23 with intrinsic motivation). Feeling competent was the strongest of the three needs that carry the link."
+limits: "Correlations from one-time surveys: it cannot show that explaining and offering choices causes motivation, and motivated students may rate teachers more kindly. Both sides are reported by the same student. The authors found signs of publication bias that inflate the teacher figures; adjusted estimates were smaller (about .09 to .29) though in the same direction. Mean age 16.5, so younger pupils are less well covered. It measures motivation for school work, not whether a class rule is kept."
+extracts:
+  - "is based on correlations, limiting conclusions regarding causality."
+  - "Teachers’ autonomy support was the strongest predictor of motivation through need satisfaction, although parental autonomy support was a positive but weaker antecedent."
+  - "competence is the most positive predictor of self-determined motivation, followed by autonomy and then by relatedness."
+supports:
+  - "Across 144 studies with about 79,000 students, pupils who said their teacher explained reasons, listened to their view and offered choices also reported more motivation of their own."
+  - "This is a link found in surveys. It does not prove that explaining a rule makes pupils motivated, and it says nothing about whether a rule will hold."
+  - "In the same review the link with motivation was stronger for teachers' support than for parents' support."
+notes: "Journal confirmed: Review of Educational Research (the evidence plan had not checked it). Read through the Europe PMC full text (PMC8935530); supplementary tables (countries, study list) were not read. Supports 'explain the reason' as good practice with a correlational label only."

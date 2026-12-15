@@ -1,0 +1,50 @@
+source_hash: 2deb7bccbd5045fb
+title: Tenir bon quand c'est difficile
+subtitle: Des conversations qui restent ouvertes, les problèmes en ligne, les autres adultes et le passage de relais
+description: Un troisième cours pour les parents et adultes qui s'occupent d'un enfant de 0 à 17 ans (surtout 9 à 16 ans). Vous vous exercez à la conversation qui fait que votre enfant continue de vous parler. Vous vous préparez au jour où quelque chose se passe mal en ligne, comme du harcèlement ou une menace liée à une image. Puis vous associez d'autres adultes et confiez des décisions à votre enfant, une à la fois. Chaque leçon se termine par une petite chose à essayer. La lecture prend environ une heure et quart. Les tâches prennent cinq à six semaines, un module par semaine environ.
+goals:
+  - Poser une question ouverte et redire ce que vous avez entendu, avant de dire quoi que ce soit de votre côté
+  - Réparer dans la journée qui suit une dispute au sujet d'un écran, et garder la règle
+  - "Dire la promesse avant tout problème : votre enfant peut vous parler, et vous ne prendrez pas le téléphone en premier"
+  - Lister six étapes pour la première heure après une menace liée à une image sexuelle de votre enfant
+  - Demander à voir une conversation avec un robot conversationnel, et dire trois faits à son sujet
+  - Demander à un autre adulte de tenir une règle avec vous, et adapter une routine de fin pour un enfant qui a beaucoup plus de mal à s'arrêter
+  - Confier à votre enfant une décision sur les écrans, avec une redescente prévue
+  - Compter combien de fois votre enfant vous a parlé de sa vie en ligne sans qu'on le lui demande, et noter votre certitude qu'il vous parlerait d'un problème, au début puis de nouveau à la fin
+modules:
+  - id: p3-m1
+    title: Des conversations qui restent ouvertes
+    summary: La question ouverte, redire ce que vous avez entendu, et la réparation après une dispute.
+    badge:
+      title: À l'écoute
+      description: Vous avez demandé, écouté et réparé.
+    challenge:
+      title: Une question ouverte par jour
+      description: Posez à votre enfant une question ouverte par jour pendant sept jours, et redites une fois la réponse. Les trois premiers jours, la question porte sur tout sauf les écrans.
+  - id: p3-m2
+    title: Les problèmes en ligne, avant et après
+    summary: Une promesse faite avant les problèmes, la première heure après une menace liée à une image, et ce que l'on sait des compagnons virtuels.
+    badge:
+      title: Quelqu'un à qui parler
+      description: Vous avez dit à votre enfant qu'il peut vous parler, et ce que vous ne ferez pas en premier.
+    challenge:
+      title: Cinq petites questions en cinq jours
+      description: Posez une question « qu'est-ce que tu ferais si » par jour pendant cinq jours. Votre enfant tire la question, et vous y répondez tous les deux.
+  - id: p3-m3
+    title: D'autres adultes, d'autres besoins
+    summary: Une règle tenue d'un foyer à l'autre et d'un adulte à l'autre, et une routine de fin pour un enfant qui a beaucoup plus de mal à s'arrêter.
+    badge:
+      title: Esprit d'équipe
+      description: Un autre adulte tient une règle avec vous.
+    challenge:
+      title: Une règle dans deux foyers
+      description: Tenez une règle pendant une semaine avec un autre adulte qui s'occupe de votre enfant, ou suivez une routine de fin adaptée pendant une semaine.
+  - id: p3-m4
+    title: Sur la durée
+    summary: Confier des décisions à votre enfant, échelon par échelon, et ce qui tient après le cours.
+    badge:
+      title: Passage de relais
+      description: Vous avez confié une décision à votre enfant.
+    challenge:
+      title: Une semaine de responsabilité confiée
+      description: Votre enfant gère seul un domaine de son usage des écrans pendant une semaine, et vous regardez cela ensemble le jour 7.

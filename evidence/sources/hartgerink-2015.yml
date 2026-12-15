@@ -1,0 +1,20 @@
+id: hartgerink-2015
+type: review
+citation: "Hartgerink CHJ, van Beest I, Wicherts JM, Williams KD. (2015). The ordinal effects of ostracism: A meta-analysis of 120 Cyberball studies. PLoS ONE, 10(5), e0127002."
+url: https://doi.org/10.1371/journal.pone.0127002
+opened: full
+opened_on: 2026-12-14
+population: "Meta-analysis of 120 experiments (N = 11,869) using Cyberball, an online ball-toss game in which the participant is either included or left out by the other (computer-controlled) players. Mean sample ages ranged from 10 to 32.5 years, average about 20.5: mostly young adults."
+finding: "Being left out of the game had a large effect on the first measure taken afterwards (feelings and basic needs such as belonging): average d = -1.36 (95% CI -1.54 to -1.18). On the last measure taken in each study the effect was smaller but still clear: d = -0.76 (95% CI -0.91 to -0.61). The effect held across gender, country, number of players and length of the game. Mean age of the sample did not change the size of the effect, and the time that had passed since the game did not predict the size of the last measure."
+limits: "Laboratory game with strangers (in fact a computer), lasting minutes, and outcomes measured minutes later: it shows that even a brief, trivial exclusion hurts, not what being left out of a real group chat by real friends does over days. Mostly young adults; the authors say few studies were with children. Very high heterogeneity (I2 = 92.99%). The first-to-last comparison was not tested directly. The test of age used the mean age of each sample, a weak test, so it does not rule out that adolescents react more strongly (see sebastian-2010). Signs of funnel-plot asymmetry."
+extracts:
+  - "We examined 120 Cyberball studies (N = 11,869) to determine the effect size of ostracism and conditions under which the effect may be reversed, eliminated, or small."
+  - "The analysis yielded an estimated average effect of d = -1.36, p < .001, 95% CI [-1.54, -1.18]."
+  - "The results confirmed the hypothesis that the ostracism effect decreased from the first (d = -1.36) to the last measure (d = -.76), although this decline was not predicted by our estimation of duration between first and last measure."
+  - "Whereas previous research has indicated increased sensitivity to ostracism in younger age groups [18], we failed to find moderation of ostracism effects by mean age of the study samples."
+  - "This indicates that most of the research with Cyberball has been done on young adults, with relatively few or no studies investigating children, middle-aged participants, or senior citizens."
+supports:
+  - "In 120 experiments with nearly 12,000 people, being left out of a simple online ball game by strangers for a few minutes clearly lowered mood and the sense of belonging."
+  - "In those experiments the effect was large straight after the game and smaller, but still present, on the later measures."
+  - "Most of those experiments were with young adults, and they measured feelings minutes after a game, not days after being left out by friends."
+notes: "Answers 7.12 (effects on mood, and that they fade within the session but do not vanish). It cannot answer 'how long they last' in real life or 'who is hit hardest'; for adolescents against adults see sebastian-2010, for an online 'likes' version with 11-year-olds see timeo-2020. Do not give d values to young readers; 'clearly' and 'large' are what the paper supports. Full text read on the PLoS site (open access)."

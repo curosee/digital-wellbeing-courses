@@ -1,0 +1,21 @@
+id: cnil-pipc-2026-generative-ai-privacy
+type: guideline
+citation: "Commission nationale de l'informatique et des libertés (CNIL, France) and Personal Information Protection Commission (PIPC, South Korea). (2026). Generative AI & privacy: 6 questions to ask yourself when using AI. Poster, published 27 May 2026."
+url: https://www.cnil.fr/en/generative-ai-and-privacy-pipc-and-cnil-jointly-produced-poster
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. A one-page poster by the data protection authorities of France and South Korea, written for users of generative AI and aimed at teenagers in particular. Available in French, English and Korean."
+finding: "The poster gives six questions for before, during and after use. Before: compare AI services and read the privacy policy; use AI without an account if possible, or protect the account with a strong password; check the settings that limit use of your data for AI training, use temporary mode and turn off chat history if you can. During: 'I avoid sharing private or sensitive information because AI may misuse my data. For example, I hide my real name, address, school, passwords, bank details, or personal problems'; AI can make mistakes, so double-check important information with reliable sources. After: review and delete past chats if possible, delete the account if you no longer use the service, log out on shared devices."
+limits: "Advice from two regulators, not evidence of harm or of what works. One page, no sources given. The advice to hide 'personal problems' is about privacy; it is not advice against seeking help from people."
+extracts:
+  - "I avoid sharing private or sensitive information because AI may misuse my data."
+  - "For example, I hide my real name, address, school, passwords, bank details, or personal problems."
+  - "I check the settings to limit how my data may be used for AI training."
+  - "I review and delete my past chats if possible."
+  - "AI can make mistakes and does not know what is true or false."
+supports:
+  - "The data protection authorities of France and South Korea advise young users not to give a chatbot their real name, address, school, passwords, bank details or personal problems."
+  - "The same authorities advise checking the settings that limit how your chats are used to train the AI, and turning off chat history where possible."
+  - "They advise deleting past chats where possible, and deleting the account when you stop using the service."
+  - "They remind users that AI can make mistakes and that important information should be checked against reliable sources."
+notes: "The clearest answer found to 10.12 (what a young user should not type). Covers the French language area (French version on the same page) and is available in English. A lesson for teenagers should add our own line that a personal problem is worth telling a trusted person; the poster does not say this."

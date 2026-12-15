@@ -1,0 +1,22 @@
+id: verbeij-2021
+type: study
+citation: "Verbeij T, Pouwels JL, Beyens I, Valkenburg PM (2021). The accuracy and validity of self-reported social media use measures among adolescents. Computers in Human Behavior Reports, 3, 100090."
+url: https://doi.org/10.1016/j.chbr.2021.100090
+opened: full
+opened_on: 2026-12-14
+population: "125 adolescents (mean age 14.1 years, 48% girls, 98.5% Dutch) from one secondary school in the south of the Netherlands, all with Android phones. Their own estimates of time on Instagram, WhatsApp and Snapchat were compared with tracking software on their phones over three weeks in 2020. Preregistered."
+finding: "On average the adolescents said they spent more time on social media than their phones recorded: about 6 hours 37 minutes more for a 'typical week' and 6 hours 59 minutes more for the previous week. For a typical week, 74% overestimated (by 7 hours 59 minutes on average) and 26% underestimated (by 1 hour 23 minutes on average). For the previous week, 66% overestimated and 34% underestimated. Between adolescents, estimates and logs agreed moderately (r from .55 to .65): those who said they used more did tend to use more. Estimates were more accurate for Instagram than for Snapchat, which is used in shorter bursts."
+limits: "One school, one country, 125 teenagers aged about 14, Android phones only (iPhone users were left out, and the two groups differed). Three platforms only, not total screen time. Phone logs have their own errors (crashes, apps counted while running in the background). Data were collected around the end of COVID-19 school closures. It measures how well teenagers estimate; it does not test whether seeing the log changes use."
+extracts:
+  - "The final sample of this study therefore consisted of 125 middle adolescents"
+  - "In both retrospective surveys and ESM, adolescents overestimated their time spent on social media."
+  - "most adolescents overestimated their typical weekly social media use (74%) by an average of 7 h and 59 min, and (26%) underestimated their social media use by an average of 1 h and 23 min."
+  - "we found that adolescents overestimated the time they spent on social media in both retrospective surveys (about 7 hours per week) and ESM (about 8 min per hour)."
+  - "this overestimation is comparable to the overestimation reported in adult samples"
+supports:
+  - "In a Dutch study of 125 teenagers aged about 14, most guessed that they spent more time on social media than their phones had recorded."
+  - "About three in four guessed too high for a typical week, and about one in four guessed too low."
+  - "On average the guess for a week was about seven hours above the phone's record."
+  - "Teenagers who said they used social media more did tend to use it more, but the amounts they gave were not accurate."
+  - "This is one study in one school with Android phones only, so it cannot speak for all teenagers."
+notes: "Read in full (open access; University of Amsterdam repository copy). ESM = short surveys sent to the phone several times a day; in those, 86% overestimated use in the previous hour. Within one person over time, estimates and logs agreed poorly (r = .32). Answers question 4.2 together with parry-2021, which had too few adolescent samples for a separate result. Note the direction: parry-2021 found over- and under-reporting equally common across studies (mostly of adults and total phone use); this teenage sample mostly overestimated social media time. A lesson should say 'guesses are often wrong, in either direction', not 'teenagers underestimate'."

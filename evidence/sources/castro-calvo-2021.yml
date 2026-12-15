@@ -1,0 +1,21 @@
+id: castro-calvo-2021
+type: study
+citation: "Castro-Calvo J, King DL, Stein DJ, Brand M, Carmi L, Chamberlain SR, et al. (2021). Expert appraisal of criteria for assessing gaming disorder: an international Delphi study. Addiction, 116(9), 2463-2475."
+url: https://doi.org/10.1111/add.15411
+opened: full
+opened_on: 2026-12-14
+population: "29 international experts with clinical and/or research experience in gaming disorder, who completed three rounds of a Delphi survey (a structured method to reach expert agreement). 11 of the 29 were members of the WHO advisory group on gaming disorder."
+finding: "The paper states that DSM-5 lists internet gaming disorder in Section III, which holds tentative disorders whose evidence base is not yet deemed sufficient for formal recognition, defined as at least five of nine criteria with significant impairment or distress; and that WHO officially included gaming disorder in ICD-11. The experts agreed that some DSM-5 criteria (for example tolerance, deception, escapism or mood regulation) had low validity, and that some could not tell problematic from non-problematic gaming. The four ICD-11 items (functional impairment, continuation or escalation of gaming, impaired control, increasing priority given to gaming) each reached agreement on at least one of diagnostic validity, clinical utility or prognostic value. The authors conclude that ICD-11 guidelines are likely to diagnose gaming disorder adequately and avoid pathologizing."
+limits: "Expert opinion, not data from patients. A small panel (29), 11 of whom sat on the WHO advisory group, so agreement with ICD-11 is partly agreement with their own work; the authors say they cannot tell whether the panel is representative. It speaks of DSM-5 (2013); the text revision DSM-5-TR was published after the study. It does not say who may make a diagnosis."
+extracts:
+  - "This review led to the inclusion of IGD in Section III of the DSM‐5 [4]. Section III includes tentative disorders for which the evidence base is not yet deemed sufficient for formal recognition."
+  - "In the DSM‐5, IGD refers to a gaming pattern that results in significant impairment or distress and is characterized by meeting at least five of nine criteria"
+  - "Crucially, some DSM‐5 criteria (e.g. escapism/mood regulation, tolerance) were regarded as incapable of distinguishing between problematic and non‐problematic gaming."
+  - "There was expert agreement that some DSM‐5 criteria were not clinically relevant and may pathologize non‐problematic patterns of gaming, whereas ICD‐11 diagnostic guidelines are likely to diagnose GD adequately and avoid pathologizing."
+  - "it is worth mentioning that 11 of the 29 experts in the study were members of the WHO advisory group on GD"
+supports:
+  - "In DSM-5, internet gaming disorder sits in Section III, the section for tentative disorders whose evidence is not yet judged sufficient for formal recognition."
+  - "The DSM-5 proposal asks for at least five of nine criteria, with significant impairment or distress."
+  - "In a 2021 study, 29 international experts agreed that some of the proposed DSM-5 signs, such as playing to escape or to lift mood, cannot tell problematic gaming from ordinary keen gaming."
+  - "The same experts judged that the ICD-11 description, built on loss of control, priority over other things, continuing despite harm, and real impairment, is likely to avoid labelling normal gaming as a disorder."
+notes: "This is PMC8451754 in the plan. Answers 9.3 for DSM-5 and 9.16 (the reply to the objections in aarseth-2017). Useful for 9.6: playing a lot, playing to feel better, or thinking about games often are not by themselves signs of a problem; loss of control and real impairment are. The citation is shortened; the paper has many more authors (last author Billieux J)."

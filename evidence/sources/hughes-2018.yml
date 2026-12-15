@@ -1,0 +1,20 @@
+id: hughes-2018
+type: study
+citation: "Hughes N, Burke J. (2018). Sleeping with the frenemy: How restricting 'bedroom use' of smartphones impacts happiness and wellbeing. Computers in Human Behavior, 85, 236-244."
+url: https://doi.org/10.1016/j.chb.2018.03.047
+opened: full
+opened_on: 2026-12-14
+population: "95 adult smartphone owners, most based in the UK (92.6%) and most female (67%); 72.7% were born 1977 to 1995. Recruited by snowball sampling through social networking sites. Divided randomly into an experimental group (49) and a control group (46)."
+finding: "The experimental group did not use their smartphone in the bedroom for one week; the control group carried on as usual. Sleep was not measured. Questionnaires on happiness, quality of life, smartphone addiction and emotions were filled in at the start and end of the week. In the experimental group, happiness scores rose (18.0 to 19.3, p < 0.003) and smartphone addiction scores fell (14.5 to 12.9, p < 0.030); the authors call the impacts relatively small. The control group did not change on these measures. Positive emotion scores did not change significantly. Asked an open question afterwards, participants in the experimental group wrote about falling asleep faster and sleeping better. Of 47 who answered, 74.5% said they would consider continuing and 19.1% said they might."
+limits: "Sleep was not an outcome: the only sleep evidence is participants' own comments to an open question, with no count and no comparison with the control group. Small effects on self-report questionnaires, analysed as before-and-after tests within each group, not as a comparison between groups. One week. Volunteers recruited through social networks. Participants knew what was being tested. Some already did not use their phone in the bedroom, and no hours were fixed, so some may have used the phone just as much in another room."
+extracts:
+  - "Experimental group participants abstained from smartphone use in the bedroom for one week."
+  - "In three out of four measures (SAS-SV, SHS and QOLS) the hypothesis was upheld, although impacts were relatively small."
+  - "the strongest impact on participants, who have improved their ability to fall asleep faster and reported better quality of sleep."
+  - "It is possible that some participants may still have spent extended times periods on their phone prior to bedtime, but in another room and then popped in to their bedroom just before sleep."
+supports:
+  - "In a 2018 study in the UK, 49 adults kept their smartphone out of bedroom use for one week and 46 carried on as usual."
+  - "After the week, those who kept the phone out of the bedroom scored slightly higher on a happiness questionnaire. The authors call the effects relatively small."
+  - "The study did not measure sleep. Some participants wrote afterwards that they fell asleep faster or slept better."
+  - "About three in four said they would consider keeping the phone out of the bedroom after the study."
+notes: "Read from the Maynooth University repository copy of the published article. Smartphone Addiction Scale is the name of the questionnaire; a lesson does not use the word as a diagnosis. This is the only experiment found on the place of the phone at night in adults, and it cannot support a sleep claim beyond participants' comments. Observational evidence in adults: exelmans-2016, zhong-2025, hjetland-2025."

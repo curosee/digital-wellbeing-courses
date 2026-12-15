@@ -1,0 +1,23 @@
+id: bit-2024-bank-gambling-tools
+type: report
+citation: "Behavioural Insights Team, Gambling Policy & Research Unit. (2024). Gambling support via financial services firms: explore phase. May 2024. London: Behavioural Insights Ltd."
+url: https://www.bi.team/wp-content/uploads/2024/05/Gambling-support-via-financial-services-firms-explore-phase-1.pdf
+opened: full
+opened_on: 2026-12-14
+population: "A 68-page slide report on work done from September 2022 to December 2023 in the United Kingdom: a rapid scan of existing research on bank tools for people who gamble, expert interviews, user journey mapping of bank apps, a survey of people who gamble frequently online in the UK, user interviews and workshops. The evidence on the bank gambling block comes from two earlier studies it summarises: a GambleAware study and the team's own study with one bank's customers."
+finding: "A bank gambling block is a switch in a bank account that stops card payments to gambling firms; turning it off starts a cooling-off period of 48 to 72 hours at most banks. The report's first finding is that evidence on the effectiveness of these tools is scarce. There is some evidence that enabling the block reduces gambling transactions, 'though findings lack specificity'. In the GambleAware study, 11 of 26 block users surveyed tried to gamble once the block was on, and one bank's data showed an average of 2-3 gambling transactions blocked per customer per month. In the team's study with one bank, the proportion of people who gamble betting in the week after turning on the block dropped from 58% to 5%; 36% of those who gamble had lifted the block at least once; and block users did not appear to switch to cash. Awareness and uptake are low: in UK surveys 33% to 40% knew of the block, and in one survey 2% were aware and had used it. There is no robust evidence on which cooling-off length works best. A very small fraction of gambling payments still go through, largely because some operators use an incorrect merchant code."
+limits: "A slide report by a research consultancy, not a peer-reviewed study. The figures on the block come from two earlier studies that were not opened; they are before-and-after observations of people who chose to turn the block on, with no comparison group, in one bank each and one country. 'Betting dropped from 58% to 5%' covers one week and only card payments from that account; gambling paid for with another account, e-wallet or cash is not fully seen. Nothing on long-term gambling harm. The funder of the unit is not stated in the pages read."
+extracts:
+  - "Evidence on the effectiveness of tools is scarce."
+  - "There is some evidence that enabling the block reduces gambling transactions, though findings lack specificity."
+  - "The proportion of people who gamble betting in the week after block activation dropped from 58% to 5%."
+  - "Only 1% of people who do not gamble had lifted the block at least once, compared to 36% of those who gamble"
+  - "Awareness and uptake of the gambling block is low, particularly for older groups."
+  - "but there is no robust evidence on what period is most effective."
+supports:
+  - "Some banks let a customer block card payments to gambling firms; at most UK banks, switching the block off takes effect only after a wait of 48 to 72 hours."
+  - "A 2024 UK report found that evidence on how well bank gambling tools work is scarce."
+  - "In one UK bank, the share of customers who gamble and who placed a bet fell from 58% to 5% in the week after they switched the block on; about a third of them lifted the block at least once later."
+  - "A bank block does not catch every payment: some gambling firms are coded wrongly, and in the report's survey 37% of people who gamble online paid in through PayPal."
+  - "Few people use the block: in one UK survey 2% knew of it and had used it."
+notes: "Answers the bank-block part of 9.14: no controlled measurement exists in what was opened. Write 'adds a delay and blocks most card payments', not 'stops gambling'. In the report's survey of people who gamble frequently online, 64% used a debit card to deposit and 37% used PayPal, so a card block on one account does not cover every route. UK only: whether banks elsewhere offer a block was not researched."

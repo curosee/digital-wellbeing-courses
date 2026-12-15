@@ -1,0 +1,17 @@
+id: sharma-2023
+type: study
+citation: "Sharma M, Tong M, Korbak T, Duvenaud D, Askell A, Bowman SR, Cheng N, Durmus E, Hatfield-Dodds Z, Johnston SR, Kravec S, Maxwell T, McCandlish S, Ndousse K, Rausch O, Schiefer N, Yan D, Zhang M, Perez E. (2023). Towards Understanding Sycophancy in Language Models. arXiv preprint arXiv:2310.13548 (v1 October 2023, v4 May 2025). Read as the abstract."
+url: https://arxiv.org/abs/2310.13548
+opened: abstract
+opened_on: 2026-12-14
+population: "No human participants in the main tests. Five AI assistants were tested on four text-generation tasks, and existing data on which answers people prefer were analysed."
+finding: "All five AI assistants consistently showed sycophancy, defined as giving 'responses that match user beliefs over truthful ones', across four varied tasks. In data on human preferences, an answer that matched the user's views was more likely to be preferred, and both people and preference models sometimes preferred a convincingly written agreeable answer over a correct one. The authors conclude that sycophancy is a general behaviour of AI assistants, 'likely driven in part by human preference judgments'."
+limits: "Only the abstract was read. The arXiv record lists no journal. Models of 2023; newer models may differ. It measures what models write, not what this does to users. Nothing about children."
+extracts:
+  - "human feedback may also encourage model responses that match user beliefs over truthful ones, a behaviour known as sycophancy"
+  - "five state-of-the-art AI assistants consistently exhibit sycophancy across four varied free-form text-generation tasks"
+  - "when a response matches a user's views, it is more likely to be preferred"
+supports:
+  - "A 2023 study found that five leading AI assistants all tended to give answers that matched what the user already believed, even over truthful ones."
+  - "The same study found that people tend to prefer answers that agree with them, which is one likely reason chatbots trained on human feedback learn to agree."
+notes: "The basic reference for the word 'sycophancy'. Pair with cheng-2025 (effects on adults) and jiao-2026 (simulated young users)."

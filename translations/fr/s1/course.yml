@@ -1,0 +1,49 @@
+source_hash: 6e310ad1c2f420bb
+title: Voir votre usage des écrans tel qu'il est
+subtitle: Ce que vous utilisez, ce qui vous retient, et ce que cela vous apporte
+description: Un premier cours pour les adultes, dès 18 ans, qui veulent voir clairement leur propre usage du téléphone. Vous regardez avant de changer quoi que ce soit. Vous lisez le relevé de votre téléphone, vous classez votre usage avec trois questions, vous repérez où vos applications n'ont pas de point d'arrêt, et vous vous demandez ce qu'une habitude vous apporte. Puis vous testez un petit changement pendant une semaine. Chaque leçon se termine par une chose à essayer sur votre propre téléphone ou sur papier. La lecture prend environ une heure. Les tâches à la maison prennent environ quatre semaines, à raison d'un module par semaine, et les tâches des deux premières leçons tiennent en une soirée.
+goals:
+  - Lire le relevé de votre téléphone, et le mettre à côté de votre propre estimation
+  - "Classer vos applications les plus utilisées en trois groupes : vaut la peine, neutre, moins bien après"
+  - Repérer où trois de vos applications n'ont pas de point d'arrêt, et y apporter votre propre point d'arrêt
+  - Décrire votre usage par ce qui est difficile à contrôler et par ce qu'il vous coûte
+  - Dessiner une boucle, du déclencheur au résultat, et nommer ce que l'application vous apporte
+  - Tester pendant sept jours une autre façon de répondre à ce besoin
+  - Reprendre la première mesure à la fin, et comparer les deux écarts
+modules:
+  - id: s1-m1
+    title: Ce que vous faites
+    summary: Lisez le relevé de votre téléphone, mettez-le à côté de votre estimation, et classez votre usage avec trois questions.
+    badge:
+      title: Regard honnête
+      description: Vous avez lu votre relevé pendant cinq soirs.
+    challenge:
+      title: Cinq soirs avec le relevé
+      description: Chaque soir pendant cinq soirs, recopiez votre total et votre application la plus utilisée depuis le relevé, et classez cette application avec les trois questions.
+  - id: s1-m2
+    title: Ce que font les applications
+    summary: Repérez où vos applications n'ont pas de point d'arrêt, décrivez votre usage par le contrôle et le coût, et testez votre propre point d'arrêt.
+    badge:
+      title: Fonctions repérées
+      description: Vous avez trouvé où vos applications n'ont pas de point d'arrêt.
+    challenge:
+      title: Cinq jours avec votre propre point d'arrêt
+      description: Pendant cinq jours, fixez un point d'arrêt avant d'ouvrir un fil d'actualité, par exemple dix publications ou un minuteur, et notez chaque fois si vous avez respecté ce point d'arrêt.
+  - id: s1-m3
+    title: Ce que cela vous apporte
+    summary: Dessinez une boucle, du déclencheur au résultat, nommez ce que l'application vous apporte, et testez une attente d'une minute avant une application.
+    badge:
+      title: Boucle trouvée
+      description: Vous avez dessiné une boucle, du déclencheur au résultat.
+    challenge:
+      title: Cinq jours d'attente d'une minute
+      description: Pendant cinq jours, attendez une minute avant d'ouvrir une application choisie, et notez ce que vous avez fait après chaque attente.
+  - id: s1-m4
+    title: Un premier changement
+    summary: Demandez à une personne ce qu'elle remarque, testez un remplacement pendant une semaine, et reprenez la première mesure.
+    badge:
+      title: Premier essai
+      description: Vous avez testé un remplacement pendant sept jours.
+    challenge:
+      title: Sept jours avec un remplacement
+      description: Écrivez un plan de la forme « Si ce déclencheur arrive, alors je fais cette autre chose », et marquez chacun des sept jours.

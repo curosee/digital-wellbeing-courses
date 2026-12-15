@@ -1,0 +1,21 @@
+id: burnell-2025
+type: review
+citation: "Burnell K, Meter D, Andrade F, Slocum A, George M. (2025). The effects of social media restriction: Meta-analytic evidence from randomized controlled trials. SSM - Mental Health, 7, 100459. Read as the abstract."
+url: https://doi.org/10.1016/j.ssmmh.2025.100459
+opened: abstract
+opened_on: 2026-12-14
+population: "32 articles reporting randomized controlled trials, 5,544 individuals, 91 effect sizes. All samples were college students or adults (mean age 23.38), about 70% female."
+finding: "Meta-analysis of trials that told people to limit or completely stop social media for a set time. Restricting social media significantly improved subjective wellbeing by a small amount (pooled g = 0.17, 95% CI 0.08 to 0.27), for positive indicators (g = 0.17, 95% CI 0.04 to 0.29) and negative indicators (g = 0.18, 95% CI 0.08 to 0.27). Estimates varied by individual indicator such as life satisfaction and depressive symptoms. Moderation by age, gender, length of programme and type of programme (limit or full stop) was not consistent. The authors call this only weak support for restricting social media use."
+limits: "Only the abstract was read, on a co-author's institutional publication record, because the publisher's page did not open: no per-outcome figures, no risk-of-bias detail, and no separate figure for a full break against a limit. College students and adults only; no under-18 samples. Short programmes with self-reported outcomes."
+extracts:
+  - "Thirty-two articles fit our criteria and were included in analyses (5544 individuals; 91 effect sizes)."
+  - "All studies included college student or adult samples (M-age = 23.38) and samples skewed female (70 %)."
+  - "Moderation by study characteristics (age, gender, length of intervention, type of intervention) was not consistent."
+  - "suggesting only weak support for the effectiveness of restricting social media use."
+  - "Future studies should focus on these mechanisms, rather than broadly restricting time spent using social media."
+supports:
+  - "A 2025 analysis of 32 randomized trials with 5,544 students and adults found that limiting or stopping social media improved wellbeing by a small amount on average."
+  - "The authors describe this as only weak support for restricting social media."
+  - "In that analysis, whether people stopped completely or only cut down made no consistent difference."
+  - "All the trials were in college students or adults; none was in under-18s."
+notes: "Answers 3.15 at abstract level. Abstract read at https://www.rti.org/publication/the-effects-of-social-media-restriction-meta-analytic-evidence-fr through a page reader that returned the sentences above as quotes; the effect sizes were returned with the page's rendering of g-bar. Consistent in size with liu-2025 (0.233) and may-2025 (0.25 for depressive symptoms); lemahieu-2025 finds no significant effect for full breaks on mood and life satisfaction."

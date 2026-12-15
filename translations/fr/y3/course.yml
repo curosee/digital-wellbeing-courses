@@ -1,0 +1,50 @@
+source_hash: ae118a7a3d039c49
+title: Les moments difficiles, les autres et le long terme
+subtitle: Ta première étape quand quelque chose tourne mal en ligne, comment aider un ami ou une amie, et comment reprendre après un écart
+description: "Le troisième cours pour les jeunes de 13 à 17 ans. Il parle des moments difficiles à affronter seul ou seule. Quelqu'un menace de diffuser une image, ou t'en demande une. Un groupe te laisse de côté ou se retourne contre toi. Un ami te confie quelque chose de trop lourd. Une vieille habitude revient. Pour chaque moment : une première étape, des mots à dire, un adulte vers qui aller. Le premier module est gratuit, sans compte. La lecture prend environ une heure. Les quatre tâches prennent environ quatre semaines, et les deux premières peuvent tenir dans la même semaine."
+goals:
+  - Nommer les cinq étapes de la première heure après une menace de diffuser une image, et l'adulte à qui tu en parlerais
+  - Dire un non court à une demande d'image sexuelle, et partir quand on te la redemande
+  - Vérifier cinq réglages de confidentialité en cinq jours
+  - Écrire à une seule personne, et pas au groupe, après une mise à l'écart
+  - Garder des preuves, signaler, bloquer et en parler à un adulte quand des gens se retournent contre toi en ligne
+  - Poser une question à un ami ou une amie avant de donner un conseil, et en parler à un adulte le jour même quand un ami ou une amie est en danger
+  - Écrire ton plan pour après un écart, et proposer un petit changement à un groupe
+  - Compter les adultes à qui tu pourrais en parler et les situations où tu connais ta première étape, au début puis de nouveau à la fin
+modules:
+  - id: y3-m1
+    title: Images sexuelles, pression et chantage
+    summary: La première heure après une menace, un non court, et cinq vérifications de confidentialité.
+    badge:
+      title: Plan en main
+      description: Tu connais tes cinq étapes, et tu as nommé ton adulte.
+    challenge:
+      title: Cinq jours, cinq vérifications de confidentialité
+      description: "Vérifie un réglage par jour pendant cinq jours. Les cinq sont : qui peut t'envoyer des messages, qui voit tes publications, la localisation, les abonnés et la connexion en deux étapes."
+  - id: y3-m2
+    title: Quand on te laisse de côté ou qu'on s'en prend à toi
+    summary: Que faire quand un groupe te laisse de côté, ou se retourne contre toi.
+    badge:
+      title: Main tendue
+      description: Tu as écrit à une personne par jour pendant sept jours.
+    challenge:
+      title: Un message à une personne
+      description: Pendant sept jours, envoie chaque jour un message à une personne que tu connais, et note chacun sur papier.
+  - id: y3-m3
+    title: Aider un ami ou une amie
+    summary: Pose une question avant de conseiller, et sache quand en parler à un adulte.
+    badge:
+      title: Bonne écoute
+      description: Tu as posé une question avant de donner un conseil.
+    challenge:
+      title: Demander d'abord, pendant cinq jours
+      description: Une fois par jour pendant cinq jours, pose une question, redis ce que tu as entendu, et seulement ensuite donne ton avis.
+  - id: y3-m4
+    title: Les écarts, et un changement pour un groupe
+    summary: Que faire après un écart, et un petit changement qu'un groupe essaie ensemble.
+    badge:
+      title: Initiative de groupe
+      description: Un groupe a essayé ta proposition.
+    challenge:
+      title: Un groupe essaie une chose
+      description: Une classe, une équipe ou une famille se met d'accord sur une règle pour les téléphones pendant cinq à sept jours, puis décide ensemble de ce qu'elle en fait.

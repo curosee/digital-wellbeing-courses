@@ -1,0 +1,24 @@
+id: incibe-2026-sexting
+type: guideline
+citation: "Instituto Nacional de Ciberseguridad (INCIBE), sección Menores (undated web page, opened December 2026). Sexting. Página temática."
+url: https://www.incibe.es/menores/tematicas/sexting
+opened: full
+opened_on: 2026-12-14
+population: "Thematic advice page in Spanish for families and educators from Spain's national cybersecurity institute. About minors who send sexual images and what to do when an image spreads. Not a study."
+finding: "Under 'how to react in case of conflict' the page gives families five numbered steps: 1 respond calmly, to support the child and not to overreact; 2 contact, where possible, the people who are spreading or have received the content and ask them to stop and delete it, and consider contacting the school; 3 report to the service provider so that the content is removed (this limits the spread but does not guarantee that nobody made a copy); 4 a formal police complaint may be needed, above all in cases of extortion and grooming, and for that take screenshots and keep all proof; 5 psychological support if needed. It lists legal consequences that can arise depending on each person's role and age, including producing, spreading and holding content of sexual abuse of minors, and offences against privacy. For prevention it tells adults to teach minors not to take part in spreading such content and to respect the other person's privacy, and says that expecting no minor ever to do this is unrealistic, so prevention should reduce risk."
+limits: "Undated page from one national body in Spain; advice, no data. The legal list is general and names no article of law or penalty. Step 2 (contact the people spreading the image) is advice for images shared among peers, not for a blackmailer; other bodies say not to respond to a blackmailer. The help line is named by its phone number, which a lesson must not print."
+extracts:
+  - "Responder con calma. Estamos para apoyarles y ayudarles a resolver el problema, no para reaccionar de manera exagerada o negativa."
+  - "Es recomendable contactar, si es posible, con quienes estén difundiendo los contenidos e incluso con quienes los hayan recibido para evitar que se sigan enviando y pedir su eliminación."
+  - "Esto no garantiza que alguien no haya hecho alguna copia, pero sí limita en buena medida su difusión."
+  - "En estos casos, será necesario hacer capturas de pantalla y guardar todas las pruebas."
+  - "Generación, producción, difusión y tenencia de contenido sobre abuso sexual a menores."
+  - "No fomentar el sexting ni participar en su difusión."
+supports:
+  - "Spain's national cybersecurity institute (INCIBE) tells families to respond calmly when a child's image has spread: the adults are there to support the child, not to overreact."
+  - "When another young person has shared the image, INCIBE advises contacting those who are spreading it or have received it, where possible, to ask them to stop and delete it, and says the school may be able to help."
+  - "INCIBE advises reporting the content to the platform, and notes that this limits the spread but cannot guarantee that no copy exists."
+  - "INCIBE says a formal police complaint may be needed, above all in cases of extortion, and that screenshots and all proof should be kept for it."
+  - "INCIBE warns that, in Spain, spreading or holding sexual content of a minor can be a criminal offence, depending on the person's role and age."
+  - "INCIBE tells adults to teach minors not to take part in spreading someone else's intimate image."
+notes: "Spanish-language example for 8.1, 8.6 and 8.8. Note for writers: 'screenshots and all proof' here is proof for a police complaint about extortion; UK school guidance (ukcis-2024-sharing-nudes) forbids staff to copy the image itself. Write 'screenshots of the messages and the account'."

@@ -1,0 +1,18 @@
+id: geldof-2026
+type: review
+citation: "Geldof LTD, Verlinden A, Baillien E, DeSmet A. (2026). The association between organizational culture and climate elements on W-ICT (non-)use outside working hours and employee psychological wellbeing: a systematic review of qualitative and quantitative studies. Frontiers in Organizational Psychology, 4."
+url: https://doi.org/10.3389/forgp.2026.1919818
+opened: full
+opened_on: 2026-12-14
+population: "Systematic review (PRISMA, preregistered in PROSPERO) of 24 papers with 25 studies of employees in many occupations, including teachers, academics, social workers, managers, IT staff and blue-collar workers. Europe 11 studies, Asia 7, North America 4, Australia/New Zealand 3. Designs: 10 cross-sectional surveys, 8 interview studies, 5 intensive longitudinal (diary) studies, 2 mixed-methods, 1 quasi-experiment. Studies from the COVID-19 period were excluded."
+finding: "Workplace expectations and norms that staff be available for work messages outside working hours were consistently linked with poorer employee wellbeing (less switching off, more exhaustion, more interference of work with home). Workplace support for keeping work and private time apart was generally linked with better wellbeing. Evidence on concrete practices and procedures was mixed. Direct evidence on sleep was thin (one study with insomnia as an outcome)."
+limits: "Narrative synthesis; no pooled effect. The included studies were mainly cross-sectional, so they do not show cause. The single quasi-experimental study had a high risk of bias. The review studied workplace expectations and climate, not a tested cut-off rule. Read through an automated page reader that covered the main text; the last part of the page (largely tables and references) was not read."
+extracts:
+  - "were consistently associated with poorer employee wellbeing."
+  - "organizational support for segmentation and boundary management was generally linked to more favorable wellbeing."
+  - "these findings are limited by those of the included studies, that mainly consisted of cross-sectional studies."
+supports:
+  - "A 2026 systematic review of 25 studies found that a workplace expectation to stay reachable after hours was consistently linked with poorer wellbeing in employees."
+  - "In the same review, workplaces that supported staff in keeping work and private time apart were generally linked with better wellbeing."
+  - "Most of the studies were single surveys, so they show a link and not a cause. The review found no sound trial of an agreed cut-off time for messages."
+notes: "W-ICT = work-related information and communication technology. Complements kuhner-2023 (meta-analysis of actually working after hours). Examples of single-study results quoted in the review: availability expectations predicted lower detachment and higher exhaustion. Teachers were among the occupations in the included studies, but the review gives no separate result for teachers."

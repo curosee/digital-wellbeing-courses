@@ -1,0 +1,22 @@
+id: may-2025
+type: review
+citation: "May W, Malouff JM, Meynadier J. (2025). Reducing Social Media Use Decreases Depression Symptoms: A Meta-Analysis of Randomised Controlled Trials. European Journal of Investigation in Health, Psychology and Education, 15(11), 222."
+url: https://doi.org/10.3390/ejihpe15110222
+opened: full
+opened_on: 2026-12-14
+population: "10 randomized controlled trials, 1,491 participants in total (75% female, mean age 24.2), from community and university samples in Germany, Czechia, Canada, Sweden and other countries. No trial lasted longer than three weeks."
+finding: "Meta-analysis of trials that asked people to limit or stop social media, with depressive symptoms as the outcome. Reducing social media lowered depressive symptoms by a small amount: g = 0.25 (95% CI 0.10 to 0.41) after adjusting for publication bias. In subgroups, the seven limited-use trials showed a significant effect (g = 0.33, 95% CI 0.16 to 0.51); the three full-abstinence trials did not (g = 0.15, 95% CI -0.18 to 0.49); the difference between the two types was not significant (p = 0.36). Length of the programme and number of platforms covered made no significant difference."
+limits: "Only ten small trials, mostly young women; none in people with problematic use or a depressive disorder. No programme longer than three weeks and only three trials measured depression after the end, so lasting effects are unknown. Outcomes are self-reported and participants knew their group. Moderate heterogeneity (I2 47%). Published in an MDPI journal; no external funding."
+extracts:
+  - "The results indicate that reducing social media use significantly decreases depressive symptoms, with an effect size of g = 0.25, 95% CI [0.10, 0.41], p < 0.001, after adjusting for publication bias."
+  - "Although interventions aimed at reducing use of social media had twice the depression effect size of interventions aimed at abstinence from social media, the difference was not significant."
+  - "Sub-group analysis found that the full abstinence interventions had a nonsignificant effect on depression. However, the pooled effect size for limited-use interventions was significant (g = 0.33, p < 0.001, k = 7)."
+  - "No intervention was longer than three weeks and only three studies measured depression later than post-intervention."
+  - "Across the 10 studies, there were 1491 participants (75.39% female) with a mean age of 24.2."
+supports:
+  - "A 2025 analysis of 10 randomized trials with 1,491 people found that cutting down or stopping social media lowered signs of low mood by a small amount on average."
+  - "In that analysis the trials of a limit on use showed a clear small effect; the trials of a full break did not show a reliable effect. The difference between the two was not statistically significant."
+  - "The authors conclude that a full break is not needed: a limit can be enough."
+  - "None of the trials lasted more than three weeks, and few checked again later, so it is not known whether the effect lasts."
+  - "The participants were mostly young adult women, with a mean age of about 24."
+notes: "Table 2 of the paper also shows that the six trials that left non-compliers out of the analysis had g = 0.33, and the four that kept them had g = 0.25 (95% CI -0.14 to 0.64, not significant): a sign that the average may be flattered by who stayed in. This is the 'PMC12651081' item of plan question 3.17. Included trials: Brailovskaia 2020 and 2022, Chlupova and Lukavska 2023, Faulhaber 2023, de Hesselle and Montag 2024, Hunt 2023, Lambert 2022, Schwarz 2023, Thai 2021, Wolgast 2023. Agrees with liu-2025 and lemahieu-2025 that a full break does not beat a limit."

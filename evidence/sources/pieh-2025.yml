@@ -1,0 +1,25 @@
+id: pieh-2025
+type: study
+citation: "Pieh C, Humer E, Hoenigl A, Schwab J, Mayerhofer D, Dale R, Haider K. (2025). Smartphone screen time reduction improves mental health: a randomized controlled trial. BMC Medicine, 23, 107."
+url: https://doi.org/10.1186/s12916-025-03944-z
+opened: full
+opened_on: 2026-12-14
+population: "111 healthy university students in Austria (Krems), aged 18 to 29 (mean 22.7), 70 women, who used their phone at least 3 hours a day and had no diagnosed mental disorder. Mean phone screen time at the start was about 276 minutes a day. Recruited at information events, on social media and by university notices, November 2023."
+finding: "Non-blinded randomized trial. 58 students were asked to keep phone screen time to 2 hours a day or less for three weeks (a limiting tool was recommended, not required); 53 carried on as usual. Screen time was taken from weekly screenshots. During the three weeks the limit group averaged 129 minutes a day against 264 in the control group (a cut of about 155 minutes); only 24 of the 58 stayed under 2 hours in all three weeks. After three weeks the limit group had lower depressive symptoms (group difference 2.11 points on PHQ-9), lower stress, fewer insomnia symptoms and higher wellbeing than control, with small to medium effects. Within the limit group, depressive symptoms fell 27%, stress 16%, insomnia symptoms 18%, and wellbeing rose 14%. Screen time rose again as soon as the three weeks ended: a group difference remained only in the first week after (226 against 270 minutes), and from the second week after there was no difference. At follow-up six weeks after the end, groups no longer differed, except on insomnia symptoms, which the authors say may be due to a change in the control group."
+limits: "Small sample of healthy, physically active students in one Austrian town; no under-18s. Not blinded and all mental health outcomes self-reported, so expectation and social desirability may play a part. Baseline symptom levels were low, so changes are small in absolute terms. Only phone time was measured; use of other devices was not. Follow-up analysis weakened by drop-out. One three-week programme: it cannot say whether a limit that stays in place keeps the benefit."
+extracts:
+  - "Screen time increased rapidly after the intervention and at follow-up the values were once again approaching the initial level."
+  - "Significant screen time differences between intervention group (225.73 ± 89.06 min/day) and control group (270.42 ± 100.31 min./d (t = 0.351 (109); p = 0.014) only persisted to the first post-intervention week (week 6). From week 7 onwards no differences in screen time were observed."
+  - "In total, 111 out of 125 healthy students (70 females; mean age = 22.68 ± 2.6 years; mean screen time = 276 ± 115.1 min/day) were randomly assigned to intervention—(n = 58; 3 weeks of screen time reduction to ≤ 2 h/day) or control group (n = 53)."
+  - "Three weeks of screen time reduction showed small to medium effect sizes on depressive symptoms, stress, sleep quality, and well-being."
+  - "Screen time limiters were recommended, but not obligatory. After the intervention, no further requirements were imposed on screen time"
+  - "Thirdly, the sample was relatively small and not representative of the general population"
+supports:
+  - "In a 2025 trial in Austria, 111 healthy university students were asked either to keep their phone time to two hours a day for three weeks or to carry on as usual."
+  - "After the three weeks, the students with the limit reported fewer signs of low mood, less stress, better sleep and higher wellbeing than the others. The effects were small to medium."
+  - "During the three weeks the limit group used the phone about 129 minutes a day, against about 264 minutes in the comparison group."
+  - "When the three weeks ended, phone time rose again quickly. From the second week after the programme there was no difference between the groups."
+  - "Six weeks after the end, the two groups no longer differed on mood, stress or wellbeing."
+  - "Fewer than half of the students with the limit (24 of 58) stayed under two hours in all three weeks."
+  - "The trial was small, in healthy students aged 18 to 29, and the students knew which group they were in."
+notes: "Answers 3.12 and feeds 3.13: the plan's 'near the start level at six weeks' is the abstract wording; the full text shows the rebound was faster (no group difference in screen time from the second week after the end). Effect sizes at post-test (partial eta squared, time x group): wellbeing .053, depressive symptoms .109, sleep .048, stress .085. Preregistered on OSF (A9K76). No study funding; fitness trackers funded by two university sources. The paper's own title and conclusion use causal wording; the lesson should keep 'in one small trial of students'."

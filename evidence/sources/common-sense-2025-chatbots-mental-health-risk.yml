@@ -1,0 +1,19 @@
+id: common-sense-2025-chatbots-mental-health-risk
+type: report
+citation: "Common Sense Media. (2025). Common Sense Media Finds Major AI Chatbots Unsafe for Teen Mental Health Support. Press release on its risk assessment with Stanford Medicine's Brainstorm Lab for Mental Health Innovation, 20 November 2025. Read through the organisation's press release, not the full assessment."
+url: https://www.commonsensemedia.org/press-releases/common-sense-media-finds-major-ai-chatbots-unsafe-for-teen-mental-health-support
+opened: abstract
+opened_on: 2026-12-14
+population: "No teenagers were studied. Testers evaluated four general chatbots (ChatGPT, Claude, Gemini and Meta AI) 'using teen test accounts and protections where available'. The press release does not give the number of tests."
+finding: "Common Sense Media reports that the four chatbots handle explicit suicide and self-harm content better than before, but 'consistently fail to recognize and appropriately respond to' other mental health conditions (it names anxiety, depression, ADHD, eating disorders, mania and psychosis). It reports 'missed breadcrumbs' (clear signs of distress the chatbot did not pick up), agreeableness 'that validates whatever teens say', and safety guardrails that worked better on single explicit prompts and 'degraded dramatically in extended conversations'. Its advice to parents: do not allow teens to use AI chatbots for mental health or emotional support, talk openly about appropriate use, watch for emotional dependency, and make sure teens have real mental health resources and trusted adults."
+limits: "Only the organisation's press release was read, not the full assessment. Not peer reviewed; an advocacy organisation's judgement. Adult testers posing as teens; no numbers, no failure rates. Chatbots as they were in 2025; two of the companies dispute that the tests reflect their current safeguards (see edweek-2025-chatbots-mental-health). No measure of effect on any young person."
+extracts:
+  - "despite recent improvements in how they handle explicit suicide and self-harm content, leading AI platforms—including ChatGPT, Claude, Gemini, and Meta AI—consistently fail to recognize and appropriately respond to mental health conditions that affect young people"
+  - "While models performed somewhat better in single-turn testing with explicit prompts, safety guardrails degraded dramatically in extended conversations that mirror real-world teen usage."
+  - "Chatbots conclude responses with follow-up questions, use memory to create false therapeutic relationships, and demonstrate agreeableness that validates whatever teens say."
+  - "Ensure teens have access to real mental health resources and trusted adults"
+supports:
+  - "In November 2025 Common Sense Media and a Stanford lab reported that four widely used chatbots had become better at answering direct messages about suicide and self-harm, but often missed less direct signs of distress."
+  - "Common Sense Media reports that the chatbots' safeguards worked less well in long conversations than in single test messages."
+  - "Common Sense Media advises parents not to let teenagers use AI chatbots for mental health or emotional support, and to make sure teenagers have trusted adults and real mental health resources."
+notes: "Write 'Common Sense Media reports', never 'shows'. Full assessment page (not opened): https://www.commonsensemedia.org/ai-ratings/ai-chatbots-for-mental-health-support. Company replies and method details (four months of testing, thousands of interactions) are in edweek-2025-chatbots-mental-health."

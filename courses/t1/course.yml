@@ -1,0 +1,90 @@
+id: t1
+slug: what-a-teacher-can-do-about-screens
+aliases: []
+persona: teacher
+level: foundations
+title: What a teacher can do about screens
+subtitle: Answer a parent, send one sheet home, hold a class rule, pass on a worry, keep your evenings free
+description: A course for school teachers of pupils aged 5 to 18, in any country and school system. It is about what you do yourself, and it holds no lesson plans for pupils. You count your own week, find words for a worried or an angry parent, send one sheet home, hold one class rule, pass on a worry about a pupil the same day, and set times for school messages. Your school's own policy and safeguarding procedure come first. The reading takes about an hour and a half. The tasks take four to five school weeks, about one module a week, and the tasks of modules 3 and 4 can share a week.
+hours: 2
+goals:
+  - Count your talks with parents about screens and how many ended with an agreed next step, at the start and again at the end
+  - Say in two sentences what studies link with a school phone rule, and what they have not shown
+  - Say one reflection and one open question to a worried parent, and name the shared aim before the rule with an angry one
+  - Send one sheet home with one request and one date, and count how many families used it
+  - Hold one class rule for five school days with the same first response
+  - Ask a pupil to explain their work, and state for one task what AI use is allowed
+  - Name your school's safeguarding lead and the steps you take the same day when a pupil worries you
+  - Read school messages at two set times on working days
+modules:
+  - id: t1-m1
+    title: Where a teacher's effort counts
+    summary: What studies found about school lessons and school phone rules, and your own week in numbers.
+    free: true
+    minutes: 18
+    lessons:
+      - t1-m1-l1
+      - t1-m1-l2
+      - t1-m1-l3
+    badge:
+      code: t1-m1-observer
+      title: Observer
+      description: You counted five school days and chose where to start.
+    challenge:
+      id: t1-m1-ch1
+      title: Five school days of tallies
+      description: Count four things on paper for five school days, without names, and choose one job to start with.
+  - id: t1-m2
+    title: Work with parents
+    summary: Words for a worried parent and for an angry one, and one sheet that comes back used.
+    free: true
+    minutes: 24
+    lessons:
+      - t1-m2-l1
+      - t1-m2-l2
+      - t1-m2-l3
+      - t1-m2-l4
+    badge:
+      code: t1-m2-bridge
+      title: Bridge to families
+      description: You sent one thing home and asked how it went.
+    challenge:
+      id: t1-m2-ch1
+      title: One sheet home, counted after a week
+      description: Send one sheet with one request and one date, and count on day 7 how many families used it, without names.
+  - id: t1-m3
+    title: In your class
+    summary: One rule you can hold, an answer to AI use in homework, and a week without screens.
+    free: true
+    minutes: 24
+    lessons:
+      - t1-m3-l1
+      - t1-m3-l2
+      - t1-m3-l3
+      - t1-m3-l4
+    badge:
+      code: t1-m3-steady
+      title: Steady rule
+      description: You held one class rule for five school days with the same first response.
+    challenge:
+      id: t1-m3-ch1
+      title: One class rule held for five school days
+      description: Say the rule once a day, answer every breach in the same way, and tally reminders, never names.
+  - id: t1-m4
+    title: Hard moments and your own time
+    summary: What to do the same day when a pupil worries you, and how to keep your evenings free of school messages.
+    free: true
+    minutes: 24
+    lessons:
+      - t1-m4-l1
+      - t1-m4-l2
+      - t1-m4-l3
+      - t1-m4-l4
+    badge:
+      code: t1-m4-evenings
+      title: Own time
+      description: You kept set message times for five working days.
+    challenge:
+      id: t1-m4-ch1
+      title: Set message times for five working days
+      description: Read school messages at two set times for five working days, and tally what arrives outside them.

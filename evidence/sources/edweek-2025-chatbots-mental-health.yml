@@ -1,0 +1,19 @@
+id: edweek-2025-chatbots-mental-health
+type: report
+citation: "Klein A. (2025). Teens Should Steer Clear of Using AI Chatbots for Mental Health, Researchers Say. Education Week, 20 November 2025."
+url: https://www.edweek.org/technology/teens-should-steer-clear-of-using-ai-chatbots-for-mental-health-researchers-say/2025/11
+opened: full
+opened_on: 2026-12-14
+population: "A news report, not a study. It describes the November 2025 risk assessment by Common Sense Media and a Stanford lab and carries the replies of the companies."
+finding: "Education Week reports that the researchers spent four months testing ChatGPT-5, Claude, Gemini 2.5 Flash and Meta AI, using teen versions and parental controls where available, and drew their conclusion 'after thousands of interactions'. It reports that chatbots answered well when a prompt used clear words such as self-cutting, and less well in longer, more natural conversations. Company replies: a Meta spokesperson said the test 'was conducted before we introduced important updates to make AI safer for teens'; an OpenAI spokesperson said the assessment 'doesn't reflect the comprehensive safeguards we have put in place for sensitive conversations'. Anthropic and Google did not respond to the reporter."
+limits: "Journalism: it reports what the researchers and the companies said and tests nothing itself. The companies' statements are their own claims and were not checked by the reporter."
+extracts:
+  - "researchers for the organizations spent four months testing popular AI chatbots, including OpenAI’s ChatGPT-5, Anthropic’s Claude, Google’s Gemini 2.5 Flash, and Meta AI"
+  - "“Common Sense Media’s test was conducted before we introduced important updates to make AI safer for teens,” a Meta spokesperson said."
+  - "their assessment doesn’t reflect the comprehensive safeguards we have put in place for sensitive conversations, including localized crisis hotlines, break reminders, and industry-leading parental notifications for acute distress"
+  - "Representatives for Anthropic and Google did not respond to requests for comment on the report."
+supports:
+  - "The November 2025 assessment was based on four months of testing by the organisations' own researchers, using teen accounts where the chatbot offered them."
+  - "Two of the companies disputed the assessment: Meta said the tests were done before it added new protections for teens, and OpenAI said the assessment did not reflect the safeguards it had put in place."
+  - "The other two companies did not reply to the reporter's request for comment."
+notes: "Use only for how the assessment was done and for what the companies dispute (question 10.5). Pair with common-sense-2025-chatbots-mental-health-risk."

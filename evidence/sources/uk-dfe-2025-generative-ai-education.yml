@@ -1,0 +1,21 @@
+id: uk-dfe-2025-generative-ai-education
+type: guideline
+citation: "Department for Education (England). (2025). Generative artificial intelligence (AI) in education. Policy paper on GOV.UK, updated 12 August 2025."
+url: https://www.gov.uk/government/publications/generative-artificial-intelligence-in-education/generative-artificial-intelligence-ai-in-education
+opened: full
+opened_on: 2026-12-14
+population: "Not a study. Government guidance for schools and colleges; applies to England."
+finding: "The Department says evidence 'is still emerging on the benefits and risks of pupils and students using generative AI themselves'. Pupils should use generative AI in education settings only 'with appropriate safeguards in place, such as close supervision' and tools with safety, filtering and monitoring features. Schools should comply with the age restrictions set by AI tools. Schools 'may wish to review homework policies' and other unsupervised study, give guidance on when use is acceptable, and consider how they engage with parents. It recommends that personal data is not used in generative AI tools. It says technology 'should not replace the valuable relationship between teachers and pupils'. For assessed work it points to the Joint Council for Qualifications guidance on AI use in assessments."
+limits: "Guidance for England only; other countries have their own. It sets no minimum age of its own: it tells schools to follow each tool's age restriction. It gives no view on whether AI detectors are accurate. A policy position, not evidence of effects."
+extracts:
+  - "Evidence is still emerging on the benefits and risks of pupils and students using generative AI themselves."
+  - "Pupils should only be using generative AI in education settings with appropriate safeguards in place, such as close supervision and the use of tools with safety and filtering and monitoring features."
+  - "comply with age restrictions set by AI tools and open access LLMs"
+  - "Schools and colleges may wish to review homework policies, and other types of unsupervised study to account for the availability of generative AI."
+  - "It is recommended that personal data is not used in generative AI tools."
+supports:
+  - "England's Department for Education says the evidence on pupils using generative AI themselves is still emerging."
+  - "England's guidance says pupils should use generative AI at school only with safeguards such as close supervision, and that schools should follow the age limit each tool sets."
+  - "England's guidance suggests schools review their homework policies, give guidance on when using AI is acceptable, and consider how they involve parents."
+  - "England's guidance recommends that personal data is not put into generative AI tools."
+notes: "The English-language example for 10.15. The Joint Council for Qualifications guidance it points to could not be opened (site refused)."

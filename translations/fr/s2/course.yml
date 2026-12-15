@@ -1,0 +1,49 @@
+source_hash: cb9914be405be014
+title: Régler votre téléphone, vos nuits et vos messages
+subtitle: Des règles que vous choisissez pour les alertes, une application difficile à fermer, la nuit et les messages du soir
+description: Un deuxième cours pour les adultes qui veulent que leur téléphone suive des règles qu'ils ont choisies. Vous regroupez vos notifications à trois heures fixes, vous ralentissez une application difficile à fermer, vous donnez au téléphone une place pour la nuit, et vous proposez une heure après laquelle les messages de travail ou d'études s'arrêtent. Chaque leçon dit ce qui a été testé, chez qui, et ce qui n'est que notre avis. La lecture prend environ une heure. Les tâches à la maison prennent quatre semaines, à raison d'un module par semaine, et les deux tâches du premier module tiennent dans la même semaine.
+goals:
+  - Regrouper vos notifications à trois heures fixes par jour, en laissant les appels sonner
+  - Dire à vos proches quand vous répondez, et comment vous joindre vite
+  - Ajouter un cran de friction à l'application que vous avez le plus de mal à fermer
+  - Désactiver la lecture automatique là où l'application le permet, et apporter un arrêt venu de l'extérieur là où elle ne le permet pas
+  - Choisir une place pour votre téléphone la nuit, et ce qui vous réveille
+  - Proposer une heure après laquelle les messages de travail ou d'études s'arrêtent, avec un moyen rapide de vous joindre pour l'urgent
+  - Compter vos notifications et vos prises en main, et évaluer vos réglages, au début puis de nouveau à la fin
+modules:
+  - id: s2-m1
+    title: Moins d'interruptions
+    summary: Les notifications à trois heures fixes par jour, les mots pour dire aux gens quand vous répondez, et une semaine pour tester les deux.
+    badge:
+      title: Téléphone plus calme
+      description: Vous avez tenu une semaine de notifications en trois lots.
+    challenge:
+      title: Sept jours de notifications en trois lots
+      description: Laissez vos notifications arriver trois fois par jour pendant sept jours, et notez sur papier la tension de chaque jour, de 0 à 10.
+  - id: s2-m2
+    title: Les applications difficiles à fermer
+    summary: Un cran de friction sur une application, un arrêt venu de l'extérieur pour les fils d'actualité et les séries, et une semaine pour compter ce qui a changé.
+    badge:
+      title: Friction en place
+      description: Vous avez rendu une application plus difficile à ouvrir.
+    challenge:
+      title: Sept jours avec une friction
+      description: Gardez un cran de friction sur une application, ou un écran en nuances de gris, pendant sept jours, et recopiez les minutes chaque jour.
+  - id: s2-m3
+    title: La nuit
+    summary: Ce que l'on sait du téléphone et du sommeil des adultes, une place pour le téléphone la nuit, et sept nuits pour la tester.
+    badge:
+      title: Nuits protégées
+      description: Le téléphone a eu sa place pendant sept nuits.
+    challenge:
+      title: Sept nuits hors de portée
+      description: Pendant sept nuits, posez le téléphone à sa place 30 minutes avant d'éteindre la lumière, et notez l'heure de votre coucher et à quel point votre nuit a été reposante, de 0 à 10.
+  - id: s2-m4
+    title: Les messages de travail et d'études le soir
+    summary: Les mots pour proposer une heure après laquelle les messages s'arrêtent, cinq soirs pour la tester, et vos premiers chiffres relevés de nouveau.
+    badge:
+      title: Soirées protégées
+      description: Vous avez testé une heure limite le soir.
+    challenge:
+      title: Cinq soirs avec une heure limite
+      description: Pendant cinq soirs, laissez attendre les messages de travail ou d'études après l'heure convenue, et notez chaque message qui ne pouvait pas attendre.

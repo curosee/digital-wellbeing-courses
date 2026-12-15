@@ -1,0 +1,50 @@
+source_hash: 4f2540ef28658f23
+title: Casos difíciles y el largo plazo
+subtitle: Ayuda de fuera, dinero compartido, un familiar mayor, una amenaza, un retroceso, y cuándo has hecho suficiente
+description: Un tercer curso si te preocupa cómo usa otra persona adulta las pantallas, los videojuegos o las apuestas. Es adulta y decide. Tú decides sobre tus palabras, tu dinero y tu ayuda. Ofreces ayuda externa una vez, proteges el dinero compartido sin leer su móvil ni sus cuentas, pactas con un familiar mayor contra las estafas, planeas qué hacer ante una amenaza, respondes a un retroceso y dices cuándo has hecho suficiente. La lectura lleva una hora. Las tareas llevan unas cuatro semanas, un módulo por semana, y la tarea de siete días de cada módulo puede compartir semana con las dos cortas.
+goals:
+  - Hacer una lista de la ayuda a tu alcance en dos columnas, una para la otra persona y otra para ti
+  - Ofrecer ayuda de fuera una sola vez, en tres frases, y aceptar la respuesta que recibas
+  - Contactar con una fuente de ayuda para ti
+  - Poner tres protecciones en tu propio lado del dinero que compartes, y decir cada una abiertamente
+  - Acordar con un familiar mayor que, antes de pagar a quien pida dinero, cada persona llame a la otra
+  - Escribir lo que dices y haces cuando responden a un límite con una amenaza
+  - Decir una de tres frases después de un retroceso, suyo o tuyo
+  - Contar las puertas de ayuda que puedes nombrar y puntuar cuánto te sientes a solas con esto, al principio y otra vez al final, y escribir qué es suficiente para ti
+modules:
+  - id: h3-m1
+    title: Ayuda de fuera
+    summary: Qué ayuda existe y qué puede prometer, cómo ofrecerla una sola vez, y una puerta que abres para ti.
+    badge:
+      title: Puertas abiertas
+      description: Encontraste tres puertas y abriste una.
+    challenge:
+      title: Abre una puerta para ti
+      description: En un plazo de siete días, elige tres fuentes de ayuda para ti y contacta con una de ellas.
+  - id: h3-m2
+    title: El dinero, y un familiar mayor
+    summary: Protecciones que todo el mundo conoce, puestas en tu propio lado del dinero o acordadas con un familiar mayor.
+    badge:
+      title: Protección a la vista
+      description: Pusiste una protección que todo el mundo conoce.
+    challenge:
+      title: Una rutina a la vista
+      description: Durante siete días, mantén una rutina que la otra persona conoce. Mira tu propio dinero a una hora fija, o llama a un familiar mayor a una hora acordada.
+  - id: h3-m3
+    title: Las amenazas, y otras personas
+    summary: Lo que dices y haces después de una amenaza, y una frase sencilla para los niños y los familiares que preguntan.
+    badge:
+      title: Con un plan
+      description: Escribiste tu plan para una crisis.
+    challenge:
+      title: Una frase compartida
+      description: Durante siete días, usa una frase que acordaste con otra persona adulta cada vez que un niño o un familiar pregunte.
+  - id: h3-m4
+    title: Los retrocesos y el largo plazo
+    summary: Palabras para un retroceso, una semana anotando lo que salió bien, y tres líneas tuyas sobre qué es suficiente.
+    badge:
+      title: Largo plazo
+      description: Escribiste tu «suficiente».
+    challenge:
+      title: Siete días de lo que salió bien
+      description: Cada día, durante siete días, escribe una cosa que salió bien, y díselo a la persona en una frase sin ningún «pero».

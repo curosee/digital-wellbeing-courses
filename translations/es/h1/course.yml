@@ -1,0 +1,50 @@
+source_hash: 71ee49b2c535e582
+title: "Te preocupa cómo usa las pantallas otra persona adulta: verlo con claridad"
+subtitle: Di lo que ves, reconoce lo que no puede esperar y da tres pasos propios
+description: Un primer curso para una persona adulta preocupada por el uso de pantallas de otra. Puede ser tu pareja, un hijo o una hija mayor, tu padre o tu madre, un hermano, una hermana o una amistad. Esa persona decide por sí misma, así que ninguna lección te pide vigilarla ni revisar su dispositivo. Describes lo que ves sin etiquetas, distingues lo urgente de una preocupación de fondo, preguntas qué le da la pantalla y cuidas tu propia semana. La lectura lleva una hora. Las tareas, breves, llevan unas cuatro semanas, un módulo por semana. Las de las dos primeras lecciones caben en un día.
+goals:
+  - Escribir lo que ves como hechos simples, con un día y una hora, y sin etiquetas
+  - Distinguir lo que necesita ayuda hoy de una preocupación de fondo, y tener en papel tres formas de pedir ayuda
+  - Anotar tus propias reacciones durante siete noches, y probar una reacción distinta
+  - Mantener tu suposición sobre la persona como una pregunta, y pedirle que te enseñe lo que le gusta
+  - Decir qué problemas con las pantallas son diagnósticos, y quién puede evaluarlos
+  - Separar lo que te toca decidir a ti de lo que le toca decidir a la otra persona, y dar tres pasos pequeños propios
+  - Contarle a una persona lo que esto te cuesta, y guardar algo de tu semana para ti
+  - Puntuar tu preocupación y contar tus días buenos juntos, al principio y otra vez al final
+modules:
+  - id: h1-m1
+    title: Lo que ves, y lo que no puede esperar
+    summary: Una descripción simple en lugar de una etiqueta, cuatro preguntas que distinguen una urgencia de una preocupación de fondo, y una semana de notas sobre tus propias reacciones.
+    badge:
+      title: Mirada clara
+      description: Describiste con palabras simples lo que viste, y sabes lo que no puede esperar.
+    challenge:
+      title: Una línea al día
+      description: Durante siete noches, escribe una línea sobre el momento en que más sentiste la preocupación y sobre lo que hiciste. En las tres últimas, prueba una reacción tuya distinta.
+  - id: h1-m2
+    title: Lo que puede estar pasando
+    summary: Lo que una pantalla puede darle a la persona, qué problemas con las pantallas son diagnósticos, y cinco días de pedirle que te enseñe algo.
+    badge:
+      title: Curiosidad
+      description: Pediste que te enseñaran algo, y aceptaste la respuesta.
+    challenge:
+      title: Pide que te enseñe algo
+      description: Durante cinco días, pide a la persona que te enseñe una cosa que le guste en su pantalla. Acepta cada «ahora no», y anota lo que aprendes.
+  - id: h1-m3
+    title: Tu parte y su parte
+    summary: Lo que te toca decidir a ti, lo que le toca a la otra persona, y una invitación fácil de rechazar.
+    badge:
+      title: Paso firme
+      description: Diste tres pasos propios.
+    challenge:
+      title: Tres pasos pequeños
+      description: En siete días, haz una invitación, deja de hacer una cosa y haz una cosa para ti.
+  - id: h1-m4
+    title: Tu propia semana
+    summary: Lo que esto te cuesta, una persona que te escucha, y una cosa que guardas para ti.
+    badge:
+      title: Tu propia semana
+      description: Guardaste algo de tu semana para ti.
+    challenge:
+      title: Una cosa para ti
+      description: En tres de siete días, a una hora que tú eliges, haz una cosa que hacías antes.

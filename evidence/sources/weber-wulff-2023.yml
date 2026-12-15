@@ -1,0 +1,22 @@
+id: weber-wulff-2023
+type: study
+citation: "Weber-Wulff D, Anohina-Naumeca A, Bjelobaba S, Foltýnek T, Guerrero-Dib J, Popoola O, Šigut P, Waddington L. (2023). Testing of detection tools for AI-generated text. International Journal for Educational Integrity, 19, 26."
+url: https://doi.org/10.1007/s40979-023-00146-z
+opened: full
+opened_on: 2026-12-14
+population: "No people were tested. 14 detection tools (12 publicly available and two commercial systems, Turnitin and PlagiarismCheck) were each given 54 English test documents whose origin was known: human-written, human-written then machine-translated into English, ChatGPT-generated, and ChatGPT-generated then edited by hand or by a paraphrasing tool. 756 tests, run March to May 2023."
+finding: "All 14 tools scored below 80% accuracy and only 5 scored over 70%. The tools were biased towards calling a text human-written: about 20% of AI-generated texts would likely be attributed to humans, and paraphrasing or hand-editing made detection worse. Six of the fourteen tools produced false positives on human-written text, and the risk rose sharply for human text that had been machine-translated. The authors conclude the tools are 'neither accurate nor reliable', are unsuitable as evidence of academic misconduct, and should not be used in academic settings."
+limits: "Tools and ChatGPT as they were in spring 2023; both have changed. Only 54 documents, all in English, prepared by the nine researchers themselves, not by school pupils. It measured tool output, not what happened to real students."
+extracts:
+  - "the available detection tools are neither accurate nor reliable and have a main bias towards classifying the output as human-written rather than detecting AI-generated text"
+  - "all scored below 80% of accuracy and only 5 over 70%"
+  - "Six of the fourteen tools tested generated false positives, with the risk increasing dramatically for machine-translated texts."
+  - "This paper exposes serious limitations of the state-of-the-art AI-generated text detection tools and their unsuitability for use as evidence of academic misconduct."
+  - "Written assessment should focus on the process of development of student skills rather than the final product."
+supports:
+  - "A 2023 test of 14 AI-text detection tools found that none reached 80% accuracy."
+  - "In that test the tools missed about one in five AI-written texts, and six of the fourteen wrongly flagged some human-written texts."
+  - "The risk of a false flag rose sharply when a person had written the text in another language and used machine translation."
+  - "The authors conclude that the output of these tools should not be used as evidence that a student cheated."
+  - "The same authors advise that written assessment should look at the process by which a student built the work, not only the final product."
+notes: "Peer-reviewed, open access. The last support is the nearest thing found to evidence for 10.17 (asking a pupil how the work was made): it is the authors' recommendation, not a tested method. Pair with liang-2023."

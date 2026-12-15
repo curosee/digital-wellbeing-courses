@@ -1,0 +1,20 @@
+id: carter-2016
+type: review
+citation: "Carter B, Rees P, Hale L, Bhattacharjee D, Paradkar MS. (2016). Association Between Portable Screen-Based Media Device Access or Use and Sleep Outcomes: A Systematic Review and Meta-analysis. JAMA Pediatrics, 170(12), 1202-1208. Read as the abstract."
+url: https://doi.org/10.1001/jamapediatrics.2016.2341
+opened: abstract
+opened_on: 2026-12-14
+population: "20 cross-sectional studies, found by a search of 12 databases for 1 January 2011 to 15 June 2015, of school-age children between 6 and 19 years: 125 198 children in all (mean age 14.5 years, SD 2.2; 50.1% male). Portable devices only (such as mobile phones and tablets); televisions and desktop computers were excluded."
+finding: "Children who used a media device at bedtime had higher odds of inadequate sleep quantity (odds ratio 2.17; 95% CI, 1.42-3.32), poor sleep quality (OR 1.46; 95% CI, 1.14-1.88) and excessive daytime sleepiness (OR 2.72; 95% CI, 1.32-5.61). Children who had access to a media device at night but did not use it also had higher odds of inadequate sleep quantity (OR 1.79; 95% CI, 1.39-2.31), poor sleep quality (OR 1.53; 95% CI, 1.11-2.10) and excessive daytime sleepiness (OR 2.27; 95% CI, 1.54-3.35)."
+limits: "Only the abstract was read. All 20 studies were cross-sectional, so the review shows a link at one point in time and cannot show that the device caused the poor sleep. Results differed a lot between studies (I2 up to 90% for bedtime use and sleep quantity). The studies were published between 2011 and mid-2015, before today's phones and apps. The abstract does not say how sleep and device access were measured or in which countries."
+extracts:
+  - "Of 467 studies identified, 20 cross-sectional studies were assessed for methodological quality."
+  - "The studies involved 125 198 children (mean [SD] age, 14.5 [2.2] years; 50.1% male)."
+  - "In addition, children who had access to (but did not use) media devices at night were more likely to have inadequate sleep quantity (OR, 1.79; 95% CI, 1.39-2.31) (P < .001, I2 = 64%), poor sleep quality (OR, 1.53; 95% CI, 1.11-2.10) (P = .009, I2 = 74%)"
+  - "Bedtime access to and use of a media device were significantly associated with the following: inadequate sleep quantity, poor sleep quality, and excessive daytime sleepiness."
+supports:
+  - "A 2016 review pooled 20 studies of 125,198 children aged 6 to 19, with an average age of 14 and a half."
+  - "Children who used a phone or tablet at bedtime had about twice the odds of getting too little sleep (odds ratio 2.17)."
+  - "Children who had a phone or tablet in the place where they slept, even when they did not use it at bedtime, were also more likely to get too little sleep (odds ratio 1.79) and to sleep poorly (odds ratio 1.53)."
+  - "All 20 studies looked at one point in time. They show a link between a device in the bedroom and poorer sleep. They cannot show which causes which."
+notes: "Systematic review and meta-analysis. Abstract opened through Europe PMC (PubMed 27802500); the full text (PMC5380441 and the Cardiff repository copy) refused automated reading. 'About twice as likely' restates an odds ratio; a lesson that wants to be exact gives the odds ratio. Later night-by-night evidence with objective measures: brosnan-2024."

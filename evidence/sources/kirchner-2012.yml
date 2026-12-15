@@ -1,0 +1,21 @@
+id: kirchner-2012
+type: study
+citation: "Kirchner TR, Shiffman S, Wileyto EP (2012). Relapse dynamics during smoking cessation: recurrent abstinence violation effects and lapse-relapse progression. Journal of Abnormal Psychology, 121(1), 187-197. Read as the abstract."
+url: https://doi.org/10.1037/a0024451
+opened: abstract
+opened_on: 2026-12-14
+population: "203 smokers who had achieved abstinence. They answered questions on self-blame (internal attribution), confidence to stay off cigarettes (abstinence self-efficacy) and guilt after a total of 1,001 lapses, in near real time. Some were on nicotine patches, some on placebo."
+finding: "Self-blame, confidence and guilt after the first lapse did not predict relapse. Over later lapses, a drop in confidence went with faster progression to the next lapse (HR = 1.09, CI 1.02 to 1.15), while more self-blame went with slightly slower progression (HR = 0.98, CI 0.97 to 0.99). Guilt worked differently in the patch and placebo groups. The authors conclude that confidence predicts progression from one lapse to the next, while self-blame and guilt 'influenced progression in unexpected ways'."
+limits: "Only the abstract was read. Smoking, with physical dependence and a drug treatment in the design; not screen use. Observational within a trial: reactions went with later lapses but were not shown to cause them. The effects are small (hazard ratios close to 1)."
+extracts:
+  - "Neither self-blame, self-efficacy, nor guilt following participants' first lapse predicted relapse."
+  - "predict lapse progression, such that drops in self-efficacy were associated with accelerated progression"
+  - "to a subsequent lapse (HR = 1.09, CI = 1.02-1.15), while increases in internal attributions of blame"
+  - "actually protected against lapsing (HR = 0.98, CI = 0.97-0.99)."
+  - "self-efficacy predicts progression from one lapse to the next, while attributions of self-blame"
+supports:
+  - "In a 2012 study of 203 people quitting smoking, how much they blamed themselves or felt guilty after the first slip did not predict a full return to smoking."
+  - "Across later slips, people whose confidence dropped after a slip went on to the next slip sooner."
+  - "Self-blame did not work as the 'I have failed' idea predicts: in this study more self-blame went with slightly slower progression to the next slip."
+  - "This was a study of smoking, not of screen use."
+notes: "Abstract read from the Europe PMC record (PMID 21787035); the free full-text copy refused automated reading. HR = hazard ratio. Names the three components of the abstinence violation effect as internal attribution, abstinence self-efficacy and guilt, citing Marlatt and Gordon (1985). Read with shiffman-1996 and grilo-1994. The most defensible lesson sentence across the three cards: losing confidence after a slip, more than guilt itself, went with slipping again; so the useful response to a slip is a next step, not a verdict on oneself. That last clause is our view, not a tested finding for screens."

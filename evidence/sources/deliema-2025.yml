@@ -1,0 +1,21 @@
+id: deliema-2025
+type: study
+citation: "DeLiema M, Gao S, Brannock D, Langton L. (2025). The effects of risky behaviors and social factors on the frequency of fraud victimization among known victims. Innovation in Aging, 9(2), igae111."
+url: https://doi.org/10.1093/geroni/igae111
+opened: full
+opened_on: 2026-12-14
+population: "823 adults aged 60 or older in the United States (mean age 77.7, range 60 to 98), from 934 completed surveys. All came from households that the U.S. Postal Inspection Service had identified as having sent money in response to mail scam solicitations between July 2021 and January 2023. Response rate 23%. Cross-sectional survey."
+finding: "Among these known victims, lonelier people reported more fraud incidents in the past year: each step up on a three-item loneliness scale went with about 46% more incidents (exponentiated coefficient 1.46, 95% CI 1.28 to 1.67). Financial fragility went with about 30% more incidents (1.30, 95% CI 1.05 to 1.61). More frequent social engagement (0.94, not significant) and living with others (1.02, not significant) made no difference. More frequent online activity went with fewer incidents (0.86, 95% CI 0.76 to 0.97), against the authors' hypothesis."
+limits: "One survey at one time, so no direction: being defrauded may also make people lonelier. Everyone in the sample was already a known victim of mail fraud, with no comparison group, so it cannot show who becomes a victim in the first place. Self-reported incidents; the person answering may not be the one who paid. 23% response rate. Memory and decision-making capacity were not measured. Counts incidents, not money lost. United States only. It did not measure television or viewing hours."
+extracts:
+  - "financial fragility and loneliness also were associated with greater victimization frequency"
+  - "more frequent social engagement and living with others (the presence of capable guardians) had no effect."
+  - "more frequent online activity was negatively associated with victimization frequency"
+  - "Older adults who are financially fragile and experiencing loneliness require more safeguards."
+  - "The survey sample only included persons known to have experienced mail fraud."
+supports:
+  - "In a 2025 survey of 823 older adults in the United States who had already sent money to mail scams, those who felt lonelier reported more scam incidents in the past year."
+  - "In the same survey, seeing people more often and living with someone were not linked with fewer scam incidents. The feeling of loneliness mattered, not the amount of contact."
+  - "In the same survey, older adults who were online more often reported fewer scam incidents, not more."
+  - "This is one survey of people who were already victims. It shows a link between loneliness and repeated scams. It does not show that company prevents scams."
+notes: "Loneliness: three-item UCLA scale (left out, lacking companionship, isolated), scored 1 to 3. Outcome: log number of self-reported incidents across five scam types (investment; sweepstakes and lottery; romance and family or friend imposter; fake products and services; charity). Read via Europe PMC full text (PMC11809244). Compare shang-2022, which judged the loneliness evidence for online fraud uncertain. No study was found that links long viewing hours with scam losses."

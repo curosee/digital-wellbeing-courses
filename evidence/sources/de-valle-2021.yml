@@ -1,0 +1,20 @@
+id: de-valle-2021
+type: review
+citation: "de Valle MK, Gallego-García M, Williamson P, Wade TD. (2021). Social media, body image, and the question of causation: Meta-analyses of experimental and longitudinal evidence. Body Image, 39, 276-292. Read as the abstract."
+url: https://doi.org/10.1016/j.bodyim.2021.10.001
+opened: abstract
+opened_on: 2026-12-14
+population: "Four meta-analyses: 24 experimental samples (n = 3,816) comparing appearance-ideal social media images with non-appearance content; 21 experimental samples (n = 3,482) on features around such images, such as comments and captions; 14 experimental samples (n = 2,641) comparing appearance-ideal images with other appearance images; 10 longitudinal samples (n = 5,177) on social media use and body image. The abstract does not give ages or countries."
+finding: "In experiments, viewing appearance-ideal social media images had a moderate negative effect on body image compared with non-appearance content (Hedges' g = -0.61), and a moderately larger effect than other appearance images (g = -0.68, p = .05). Images were more damaging in higher-risk contexts than lower-risk ones (g = -0.12). These effects were smaller but still significant when outlier studies were removed. Over time, overall social media use had a very small negative correlation with body image (Fisher's Z = -0.08). No significant moderators emerged."
+limits: "The experiments measure how people feel about their body straight after viewing images in a study; the abstract says nothing about how long the effect lasts. The abstract does not give participants' ages, so it does not show the effect is the same in young teenagers. The effects shrank when outliers were removed. The longitudinal link is very small. Only the abstract was read."
+extracts:
+  - "Social media appearance-ideal images had a moderate negative effect on body image (Hedges' g = -0.61, p < .01), were more damaging in higher- than lower-risk contexts (Hedges' g = -0.12, p < .01), and were moderately more impactful than other social media appearance images (Hedges' g = -0.68, p = .05)."
+  - "These effects were smaller but significant with outliers removed."
+  - "Social media use had a very small, negative correlation with body image longitudinally (Fisher's Z = -0.08, p < .001). No significant moderators emerged."
+  - "24 experimental samples comparing the effect of appearance-ideal social media images to non-appearance-related conditions (n = 3816)"
+supports:
+  - "In a 2021 meta-analysis of 24 experiments, people who were shown idealized appearance images from social media felt worse about their bodies afterwards than people shown other content. The effect was of moderate size."
+  - "In the same analysis, the general amount of social media use had only a very small link with body image over time."
+  - "The evidence points to what is viewed, idealized appearance images, more than to time on social media in general."
+  - "These experiments measured feelings shortly after viewing; they do not show how long the effect lasts."
+notes: "Answers 7.9 on size and on experiments against long-term studies; it does NOT answer 'who' (ages are not in the abstract) or 'how long it lasts'. Lessons for 11 to 14 year olds should not say the experiments were done with children of their age. The third 'supports' line is an inference from the contrast between g = -0.61 (images, experiments) and Z = -0.08 (use, longitudinal); keep its cautious wording. Agrees with apa-2023-social-media (recommendation on appearance comparison). Read through the Europe PMC record (PMID 34695681)."

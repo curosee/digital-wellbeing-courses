@@ -1,0 +1,22 @@
+id: sanders-2024
+type: review
+citation: "Sanders T, Noetel M, Parker P, Del Pozo Cruz B, Biddle S, Ronto R, et al. (2024). An umbrella review of the benefits and risks associated with youths' interactions with electronic screens. Nature Human Behaviour, 8(1), 82-99. Read as the abstract."
+url: https://doi.org/10.1038/s41562-023-01712-8
+opened: abstract
+opened_on: 2026-12-14
+population: "Children and adolescents. Umbrella review (a review of meta-analyses), prospectively registered (PROSPERO CRD42017076051): 102 meta-analyses covering 2,451 primary studies and 1,937,501 participants."
+finding: "Of the effects harmonized from 102 meta-analyses, 43 effects from 32 meta-analyses met the authors' criteria for statistical certainty. Associations between screen use and outcomes were small to moderate (range r = -0.14 to 0.33). In health, social media was associated with depression: r = 0.12 (95% CI 0.05 to 0.19; 12 studies; N = 93,740). In education results were mixed: screen use was negatively associated with literacy (r = -0.14), but the association was positive when parents watched with their children (r = 0.15). On quality, the authors report medium-to-high risk of bias in 95 of the 102 meta-analyses and high heterogeneity in most."
+limits: "These are associations pooled from meta-analyses, not proof of cause. The authors themselves list few studies per outcome, medium-to-high risk of bias in 95 of 102 meta-analyses, and high heterogeneity (I2 above 50% in 17 of 22 education effects and 20 of 21 health effects). Only the abstract was read."
+extracts:
+  - "we harmonized effects from 102 meta-analyses (2,451 primary studies; 1,937,501 participants) of screen time and outcomes. In total, 43 effects from 32 meta-analyses met our criteria for statistical certainty."
+  - "Meta-analyses of associations between screen use and outcomes showed small-to-moderate effects (range: r = -0.14 to 0.33)."
+  - "In health, we found evidence for several small negative associations; for example, social media was associated with depression (r = 0.12, 95% confidence interval (CI) = 0.05 to 0.19, P ≤ 0.001, k = 12, N = 93,740)."
+  - "Limitations of our review include the limited number of studies for each outcome, medium-to-high risk of bias in 95 out of 102 included meta-analyses and high heterogeneity"
+  - "screen use was negatively associated with literacy (r = -0.14, 95% confidence interval (CI) = -0.20 to -0.09, P ≤ 0.001, k = 38, N = 18,318), but this effect was positive when parents watched with their children (r = 0.15, 95% CI = 0.02 to 0.28, P = 0.028, k = 12, N = 6,083)."
+  - "We recommend that caregivers and policymakers carefully weigh the evidence for potential harms and benefits of specific types of screen use."
+supports:
+  - "A 2024 review brought together 102 meta-analyses on screens and young people. It found a small link between social media use and depression (r = 0.12)."
+  - "The authors of that review called the links they found small to moderate, and rated 95 of the 102 meta-analyses as having a medium-to-high risk of bias."
+  - "In the same review, screen use was linked with weaker literacy, but the link was positive when parents watched with their children."
+  - "The authors advise caregivers and policymakers to weigh harms and benefits of specific types of screen use, not screens as one thing."
+notes: "Answers 7.2; also used by 5.8 and 13.1. r = 0.12 is a correlation: it is a link of small size and says nothing about direction. 'k = 12' is the number of studies behind the social media and depression figure. Read through the Europe PMC record (PMID 37957284); full text is paywalled."

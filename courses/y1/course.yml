@@ -1,0 +1,88 @@
+id: y1
+slug: see-what-your-phone-does
+aliases:
+  - your-phone-not-your-boss
+persona: youth
+level: foundations
+title: See what your phone does
+subtitle: What keeps you on your apps, what it costs you, and one thing worth changing
+description: A first course for teenagers aged 13 to 17. You look before you change anything. You read your own numbers, name the features that keep feeds and games going, and note your nights and your mood. You read what studies can and cannot say, and you choose one change of your own. Every decision in this course is yours. The reading takes about an hour. The tasks are short notes on paper over four to five weeks, about one module a week, and the tasks of the first two lessons fit in one evening.
+hours: 1
+goals:
+  - Write your guess, then the figures from your phone's log, and rate how much of your use you chose
+  - Name the features that keep your top app going
+  - Pause before one app for seven days, and decide whether to keep the pause
+  - Note three nights, and say what kept you awake
+  - Mark what leaves you feeling worse, and leave a session when it does
+  - Say what studies of social media and teenagers found, and what they did not find
+  - Choose the adult you would tell when something online worries you, and your first sentence
+  - Run one change for seven days, then take your first measure again
+modules:
+  - id: y1-m1
+    title: What keeps you on an app
+    summary: Your own numbers from the log, six features that keep feeds and games going, and a pause before one app.
+    free: true
+    minutes: 18
+    lessons:
+      - y1-m1-l1
+      - y1-m1-l2
+      - y1-m1-l3
+    badge:
+      code: y1-m1-spotter
+      title: Feature spotter
+      description: You named the features of your top app.
+    challenge:
+      id: y1-m1-ch1
+      title: A pause before one app
+      description: For seven days, count to ten before you open your top app. Mark on paper each time whether you opened it or left it.
+  - id: y1-m2
+    title: Your night and your mood
+    summary: What keeps you awake in the evening, and how you feel after scrolling.
+    free: false
+    minutes: 17
+    lessons:
+      - y1-m2-l1
+      - y1-m2-l2
+      - y1-m2-l3
+    badge:
+      code: y1-m2-noticer
+      title: Careful noticer
+      description: You noted your mood after scrolling for a week.
+    challenge:
+      id: y1-m2-ch1
+      title: Better or worse after 15 minutes
+      description: For seven days, on one app, ask after 15 minutes whether you feel better or worse than when you opened it. Mark the answer on paper, and leave if it is worse.
+  - id: y1-m3
+    title: What studies say, and what you say
+    summary: What studies of social media and teenagers found, and your own words for an adult who complains about your phone.
+    free: false
+    minutes: 18
+    lessons:
+      - y1-m3-l1
+      - y1-m3-l2
+      - y1-m3-l3
+    badge:
+      code: y1-m3-reader
+      title: Evidence reader
+      description: You can say what the studies found, and what they did not find.
+    challenge:
+      id: y1-m3-ch1
+      title: One purpose a day
+      description: On five school days, write one purpose for your phone in the morning. At night, tick whether you kept to it.
+  - id: y1-m4
+    title: Your choice, and an adult on your side
+    summary: The adult you would tell, one change of your own, and your first measure taken again.
+    free: false
+    minutes: 18
+    lessons:
+      - y1-m4-l1
+      - y1-m4-l2
+      - y1-m4-l3
+    badge:
+      code: y1-m4-chooser
+      title: Your own choice
+      description: You decided what to keep.
+    challenge:
+      id: y1-m4-ch1
+      title: One change for seven days
+      description: Choose one change, write an if-then plan for it, and make one note a day for seven days.

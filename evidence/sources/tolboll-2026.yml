@@ -1,0 +1,22 @@
+id: tolboll-2026
+type: review
+citation: "Tølbøll KB. (2026). Review: Social media use and adolescent mental health - an umbrella review and power analysis. Child and Adolescent Mental Health, 31(4), 319-332."
+url: https://doi.org/10.1111/camh.70071
+opened: full
+opened_on: 2026-12-14
+population: "Umbrella review of 72 reviews published 2021 to 2025 on social media use and mental health in adolescents, defined here as ages 10 to 24: 20 meta-analyses, 25 systematic reviews, 16 narrative reviews and 11 scoping reviews. Power analysis on 1,070 effect estimates from 452 empirical studies in 17 meta-analyses. Single author, Aarhus University, Denmark."
+finding: "Across the reviews, general social media use showed weak and inconsistent associations with both well-being and ill-being, while problematic social media use was consistently linked to ill-being. Studies of problematic use and ill-being were well powered (every meta-analysis had a median study-level power above 99%). Only 4 of the 15 meta-analyses of general use reached a median study-level power above 80%. The author concludes that mixed findings may come from limited statistical power, not from an absence of real effects, and that screen time alone is a less meaningful thing to generalize from than problematic use."
+limits: "A review of reviews: it reports associations and cannot show cause. The author lists: some reviews may have been missed; English only; self-harm, suicidality and externalizing problems were left out; publication bias may inflate effect sizes (4 of 18 meta-analyses that tested for it found signs of it). 'Adolescent' here runs to age 24. 'Problematic use' is measured by questionnaires that already ask about distress and loss of control, so its link with ill-being is partly built into the measure (this last point is the card writer's caution, not the author's). No specific funding."
+extracts:
+  - "Across reviews, general SMU showed weak and inconsistent associations with both well-being and ill-being, while problematic SMU was consistently linked to ill-being."
+  - "In contrast, only 4 out of the 15 meta-analyses using general SMU reached a median study-level power above 80%."
+  - "Mixed findings in the literature may stem from limited statistical power rather than an absence of real effects, especially in studies of general SMU and well-being."
+  - "The weak and inconsistent associations between general SMU and mental health suggest that generalizations based on screen time alone may be less meaningful. In contrast, problematic SMU shows consistent links to negative mental health effects and should be the focus of concern."
+  - "Seventy-two reviews met the inclusion criteria, including 20 meta-analyses, 25 systematic reviews, 16 narrative reviews, and 11 scoping reviews."
+  - "There is also a possibility of publication bias in the included meta-analyses and reviews, as primary studies reporting statistically significant results are more likely to be published"
+supports:
+  - "A 2026 review of 72 reviews found that how much young people use social media in general had weak and inconsistent links with their mental health."
+  - "In the same review, problematic use (use a young person finds hard to control and that gets in the way of daily life) was consistently linked with poorer mental health."
+  - "The author, Katrine Tølbøll of Aarhus University, writes that many studies of general use were too small to detect small effects, so mixed results do not prove there is no effect."
+  - "The review suggests that the hours alone tell little, and that signs of problematic use deserve more attention than the total time."
+notes: "Answers 7.3 (who wrote it: one author, Katrine B. Tølbøll, Department of Political Science and TrygFonden's Centre for Child Research, Aarhus University; journal: Child and Adolescent Mental Health, Wiley for ACAMH, open access). Also used by 9.6. SMU = social media use. Full text read through Europe PMC (PMC13668480). The bracketed definition of problematic use in the second 'supports' line is a plain-language gloss; check it against apa-2023-social-media, which lists the indicators."
