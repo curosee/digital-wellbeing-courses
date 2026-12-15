@@ -584,10 +584,10 @@ cases('help', [
 ]);
 
 describe('help: wording file', () => {
-  test('docs/help-wording.md gives a sentence for each of the five languages, and a second form for fr, ar and fa', () => {
+  test('docs/help-wording.md gives a sentence for each of the six languages, and a second form for fr, ar and fa', () => {
     const help = loadHelpWording();
-    assert.deepEqual(Object.keys(help).sort(), ['ar', 'en', 'es', 'fa', 'fr']);
-    assert.deepEqual([help.en.length, help.es.length, help.fr.length, help.ar.length, help.fa.length], [1, 1, 2, 2, 2]);
+    assert.deepEqual(Object.keys(help).sort(), ['ar', 'en', 'es', 'fa', 'fr', 'pt']);
+    assert.deepEqual([help.en.length, help.es.length, help.fr.length, help.ar.length, help.fa.length, help.pt.length], [1, 1, 2, 2, 2, 1]);
     for (const sentences of Object.values(help)) for (const sentence of sentences) assert.ok(sentence.includes('[Find A Helpline](https://findahelpline.com)'));
   });
 
