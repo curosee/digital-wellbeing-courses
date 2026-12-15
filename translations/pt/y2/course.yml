@@ -1,0 +1,50 @@
+source_hash: e229ac07db099f16
+title: Configure seu celular, suas noites e suas regras
+subtitle: Notificações, chats de grupo, noites, semanas de prova, seu feed e uma regra em casa
+description: Um segundo curso para adolescentes de 13 a 17 anos. Você configura o celular do jeito que escolher. Decide quando as notificações chegam, o que diz aos amigos em um chat de grupo, onde o celular passa a noite, como estuda na semana de provas, o que o seu feed mostra e uma regra em casa. A maioria dessas configurações foi testada só com adultos, e cada aula diz isso. A leitura leva cerca de uma hora. As tarefas levam quatro semanas, um módulo por semana. Cada módulo tem duas tarefas curtas e uma terceira que testa o que você configurou por cinco a sete dias da mesma semana.
+goals:
+  - Definir três horários do dia para suas notificações chegarem e testar se uma ligação de casa ainda chega até você
+  - Silenciar um chat de grupo e dizer aos seus amigos quando você responde
+  - Testar uma configuração por sete dias e decidir se vai manter, ajustar ou abandonar
+  - Dar ao seu celular um horário, um lugar e um substituto para a noite
+  - Fazer um bloco de estudo com o celular em silêncio e fora do alcance
+  - Dizer ao seu feed o que você quer ver e escrever três regras para chatbots de IA
+  - Pedir a um responsável que mude uma regra, com um motivo, um teste e uma data
+  - Escrever o seu número de notificações e a hora em que larga o celular no começo e de novo no fim
+modules:
+  - id: y2-m1
+    title: Notificações e chats de grupo
+    summary: Quando o celular pode interromper você. Três horários de entrega por dia, um chat de grupo silenciado com uma frase para os seus amigos e uma configuração que você testa por sete dias.
+    badge:
+      title: Horário próprio
+      description: Suas notificações chegam nos horários que você escolheu.
+    challenge:
+      title: Uma configuração por sete dias
+      description: Teste uma configuração por sete dias. Escolha três horários de entrega, um limite diário em um aplicativo ou uma tela em tons de cinza. Anote um número do registro do celular antes e depois.
+  - id: y2-m2
+    title: Noites e semanas de prova
+    summary: Um lugar para o celular à noite, uma sessão de estudo para as semanas de prova e cinco noites de escola com o seu próprio plano.
+    badge:
+      title: Planejador da noite
+      description: Você cumpriu cinco noites de escola com o seu próprio plano.
+    challenge:
+      title: Cinco noites de escola
+      description: Em cinco noites de escola, coloque o celular no lugar dele 30 minutos antes da hora em que quer dormir. Anote a hora e dê uma nota de 0 a 10 para a sua manhã.
+  - id: y2-m3
+    title: Seu feed e os chatbots de IA
+    summary: Diga ao seu feed o que você quer ver, decida para que serve um chatbot de IA e edite o seu feed por sete dias.
+    badge:
+      title: Editor do feed
+      description: Você editou o seu feed por sete dias.
+    challenge:
+      title: Sete dias editando o seu feed
+      description: Todos os dias, por sete dias, silencie três coisas no seu feed, acrescente uma coisa que você quer ver e anote o seu humor.
+  - id: y2-m4
+    title: Regras que você faz e regras em casa
+    summary: Peça a um responsável que mude uma regra, mantenha uma regra por sete dias e anote de novo os seus dois números.
+    badge:
+      title: Negociador justo
+      description: Você propôs uma regra, a testou e a revisou.
+    challenge:
+      title: Sete dias com uma regra
+      description: Mantenha uma regra por sete dias. Pode ser a sua própria regra para jogos ou séries, ou o teste que você combinou em casa.
